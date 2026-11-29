@@ -4232,6 +4232,66 @@
    ],
    "ignored_unrealistic": [],
    "reason": "Ondanks de junior-titel vraagt de inhoud om diepe expertise en zelfstandigheid op medior/senior niveau die nog niet volledig past bij een starter."
+  },
+  "b543d66fe5c0": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "JavaScript",
+    "Python",
+    "SQL",
+    "REST API’s"
+   ],
+   "missing_realistic": [
+    "UX/UI design"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt sterke programmeervaardigheden en ervaring met webdevelopment die goed aansluiten bij deze rol."
+  },
+  "c70467d2c626": {
+   "is_junior": false,
+   "score": 40,
+   "matched_skills": [
+    "Python",
+    "REST API’s",
+    "Git / Bitbucket"
+   ],
+   "missing_realistic": [
+    "machine learning",
+    "Generative AI engineering",
+    "process mining"
+   ],
+   "ignored_unrealistic": [
+    "ervaring met geavanceerde RAG-oplossingen en productieomgevingen"
+   ],
+   "reason": "Deze rol vraagt diepgaande data science en machine learning-ervaring die verder gaat dan jouw achtergrond."
+  },
+  "016753e7a926": {
+   "is_junior": true,
+   "score": 75,
+   "matched_skills": [
+    "analytisch vermogen",
+    "procesmatig werken"
+   ],
+   "missing_realistic": [
+    "specifieke datakwaliteits- en procesoptimalisatie-ervaring"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Jouw hbo-achtergrond en sterke analytische vaardigheden passen goed bij een onderzoekende stage."
+  },
+  "20ec71587786": {
+   "is_junior": true,
+   "score": 60,
+   "matched_skills": [
+    "C#",
+    "Python",
+    "Java"
+   ],
+   "missing_realistic": [
+    "specifieke achtergrond in embedded systems en elektrotechniek"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Hoewel je een sterke IT-achtergrond hebt, mis je de specifieke focus op embedded systems."
   }
  }
 }
