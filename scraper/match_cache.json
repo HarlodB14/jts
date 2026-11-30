@@ -1,21 +1,6 @@
 {
  "cv_hash": "2ee06dbb22b325d1",
  "results": {
-  "3ed0128e45bb": {
-   "is_junior": true,
-   "score": 85,
-   "matched_skills": [
-    "PHP / Laravel",
-    "C# / .NET",
-    "Python",
-    "SQL",
-    "REST API’s",
-    "Git / Bitbucket"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je brede programmeerervaring en achtergrond in maatwerksoftware en koppelingen sluiten erg goed aan bij deze logistieke rol."
-  },
   "5bf2dd6fa008": {
    "is_junior": true,
    "score": 60,
@@ -4621,6 +4606,224 @@
    ],
    "ignored_unrealistic": [],
    "reason": "Je ervaring met klantgesprekken en AI-integraties sluit uitstekend aan bij deze consultant- en AI-rol."
+  },
+  "a08bcb232fe0": {
+   "is_junior": false,
+   "score": 40,
+   "matched_skills": [
+    "Python",
+    "Linux",
+    "AWS"
+   ],
+   "missing_realistic": [
+    "GPU architecture",
+    "InfiniBand/RoCE"
+   ],
+   "ignored_unrealistic": [
+    "massive scale GPU fleet operations",
+    "tens of thousands of GPUs"
+   ],
+   "reason": "Je hebt affiniteit met Linux en Python, maar deze rol vraagt specifieke zware infrastructuurervaring die nog te ver weg staat."
+  },
+  "86f944660106": {
+   "is_junior": true,
+   "score": 65,
+   "matched_skills": [
+    "SQL",
+    "Python"
+   ],
+   "missing_realistic": [
+    "Business Intelligence tools",
+    "Data analytics"
+   ],
+   "ignored_unrealistic": [
+    "international manufacturing process automation"
+   ],
+   "reason": "Je analytische achtergrond en programmeerskills passen redelijk bij deze junior business analyst rol."
+  },
+  "62f69939564e": {
+   "is_junior": true,
+   "score": 70,
+   "matched_skills": [
+    "SQL",
+    "Python"
+   ],
+   "missing_realistic": [
+    "Master-student inschrijving"
+   ],
+   "ignored_unrealistic": [
+    "redefine the grocery shopping experience"
+   ],
+   "reason": "Je hebt al een BSc Informatica, maar de focus op data-analyse en modellering sluit goed aan bij je vaardigheden."
+  },
+  "8e2a1f8681fc": {
+   "is_junior": true,
+   "score": 55,
+   "matched_skills": [
+    "C#",
+    "Linux"
+   ],
+   "missing_realistic": [
+    "C++17 of hoger",
+    "Embedded systems"
+   ],
+   "ignored_unrealistic": [
+    "jarenlange embedded ervaring"
+   ],
+   "reason": "Je hebt een sterke IT-achtergrond met C# en Linux, maar mist specifieke C++ en embedded ervaring voor deze rol."
+  },
+  "26bfff0a2ffb": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "C#",
+    ".NET",
+    "REST API’s",
+    "Azure",
+    "OAuth / MFA"
+   ],
+   "missing_realistic": [
+    "Azure Logic Apps"
+   ],
+   "ignored_unrealistic": [
+    "enterprise integration architecture"
+   ],
+   "reason": "Je C# en Azure-ervaring sluiten erg goed aan bij de wensen voor deze cloud developer functie."
+  },
+  "84b04f7f468a": {
+   "is_junior": true,
+   "score": 60,
+   "matched_skills": [
+    "SQL",
+    "REST API’s"
+   ],
+   "missing_realistic": [
+    "Salesforce administration",
+    "GTM stack experience"
+   ],
+   "ignored_unrealistic": [
+    "revenue operations ownership"
+   ],
+   "reason": "Je technische basis en procesmatige ervaring passen redelijk, hoewel specifieke RevOps-kennis ontbreekt."
+  },
+  "099a37777d43": {
+   "is_junior": true,
+   "score": 60,
+   "matched_skills": [
+    "Windows Server",
+    "Linux",
+    "Support"
+   ],
+   "missing_realistic": [
+    "PLC programming"
+   ],
+   "ignored_unrealistic": [
+    "superjacht commissioning"
+   ],
+   "reason": "Je hebt goede IT- en supportvaardigheden opgebouwd, hoewel PLC-programmeren echt nieuw voor je is."
+  },
+  "fab145caf46a": {
+   "is_junior": true,
+   "score": 90,
+   "matched_skills": [
+    "Playwright (testing)",
+    "JavaScript",
+    "C#",
+    "PHP"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je brede development- en testachtergrond met Playwright sluit naadloos aan bij dit IT-traineeship."
+  },
+  "d5daf0d9ac6f": {
+   "is_junior": true,
+   "score": 70,
+   "matched_skills": [
+    "C#",
+    ".NET"
+   ],
+   "missing_realistic": [
+    "Ervaring met mobiele app ontwikkeling (iOS/Android/UWP)"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt sterke C# en .NET vaardigheden als junior, maar ervaring met mobiele apps ontbreekt in je cv."
+  },
+  "2fa452684247": {
+   "is_junior": true,
+   "score": 90,
+   "matched_skills": [
+    "C#",
+    ".NET",
+    "Cloud"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je achtergrond in C# en cloudsoftware sluit als junior developer naadloos aan bij deze rol."
+  },
+  "1bdf62769021": {
+   "is_junior": true,
+   "score": 90,
+   "matched_skills": [
+    "C#",
+    ".NET",
+    "Software Engineering"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt al junior ervaring met C# en .NET in de zorg-ICT, waardoor je hier direct kunt starten."
+  },
+  "7fc826bf8f94": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "Python",
+    "C#",
+    "AI"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je programmeerkennis in Python en C# in combinatie met je technische achtergrond sluit erg goed aan bij deze startersrol."
+  },
+  "3f4cca4af89e": {
+   "is_junior": true,
+   "score": 60,
+   "matched_skills": [
+    "Frans",
+    "Engels",
+    "Klantencontact"
+   ],
+   "missing_realistic": [
+    "Portugees op professioneel niveau"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je spreekt uitstekend Frans en Engels en hebt servicedesk-ervaring, maar je Portugees is slechts op basisniveau."
+  },
+  "9c9f391f10d8": {
+   "is_junior": true,
+   "score": 80,
+   "matched_skills": [
+    "Nederlands",
+    "Python",
+    "SQL",
+    "Data Science",
+    "Analytisch vermogen"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je opleiding Informatica en affiniteit met data en AI passen erg goed binnen dit traineeship."
+  },
+  "022aada8da06": {
+   "is_junior": false,
+   "score": 40,
+   "matched_skills": [
+    "Creativiteit",
+    "Productontwikkeling"
+   ],
+   "missing_realistic": [
+    "Ervaring met productontwerp en fysieke knutselproducten"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Deze rol vraagt specifiek om productdesign en fysieke hobby-ontwikkeling, wat niet aansluit bij je IT-achtergrond."
   }
  }
 }
