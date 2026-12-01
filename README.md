@@ -51,6 +51,10 @@ Jij bent de ATS. JTS haalt elk uur junior IT-vacatures en traineeships op, check
   - **↻ met GitHub-token**: als je bij Profiel een repo en token invult, start ↻ de scraper direct. De app wacht dan tot de nieuwe vacatures binnen zijn (±2 min) en leest ze rechtstreeks uit je repo, zonder de ~10 minuten cache van GitHub Pages.
   - Het token maak je via GitHub → Settings → Developer settings → Fine-grained tokens, met alleen toegang tot je JTS-repo: *Actions: Read and write* en *Contents: Read-only*.
   - Het token blijft alleen op je eigen apparaat.
+- **Details van een vacature**: tik op een vacature (in de lijst of op de swipe-kaart) voor een overzicht met:
+  - **Salaris**: uit de vacature of de vacaturetekst, omgerekend naar bruto per maand en per jaar. Staat er niets, dan zie je een duidelijk gemarkeerde schatting voor junior IT.
+  - **Locatie en reistijd**: afstand en geschatte reistijd met auto en OV vanaf je vertrekplaats (standaard Tilburg, aan te passen bij Profiel). Dit wordt lokaal berekend, er gaat niets naar een externe dienst. Voor exacte tijden zijn er knoppen naar Google Maps en 9292.
+  - **Match met je cv**: de AI-score met uitleg, plus welke skills uit de vacature je volgens je cv al hebt en welke je nog mist.
 - **Swipe-overzicht**: boven de kaart staat een scrollbare strook met 10 vacatures per pagina. Tik op een vacature om hem bovenop te leggen, of blader met *‹ Vorige 10* / *Volgende 10 ›* (op desktop ook met pijltje omhoog/omlaag).
 - **Voortgang van de brief**: tijdens het schrijven zie je een balk en elke stap (vacature lezen, gegevens verzamelen, schrijven, ATS-controle, verbeteren, opslaan) met een groen vinkje als hij klaar is. Gaat er iets mis, dan zie je wat er fout ging met een knop *Opnieuw proberen*. Met *← Terug naar formulier* (eigen vacature) of *← Profiel aanpassen* ga je terug om iets aan te passen. Bij een eigen vacature kun je ook na afloop nog *✎ Vacature aanpassen* kiezen.
 - **Swipe rechts** (of ✓ / pijltje rechts): de brief wordt gemaakt. Daarna *Kopieer brief* → *Open vacature* → plakken en zelf versturen → *Markeer als gesolliciteerd*.

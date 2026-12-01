@@ -9,7 +9,7 @@
     set(k, v) { try { localStorage.setItem("jts." + k, JSON.stringify(v)); } catch { /* privé-modus */ } },
   };
   const profile = Object.assign({ name: "", email: "", phone: "", cv: "", coreStory: L.CORE_STORY, coreStoryEn: L.CORE_STORY_EN,
-    key: "", model: L.DEFAULT_MODEL, minScore: null }, store.get("profile", {}));
+    key: "", model: L.DEFAULT_MODEL, home: "Tilburg", minScore: null }, store.get("profile", {}));
   profile.model = L.normalizeModel(profile.model);   // oude, trage modelkeuze omzetten
   const status = store.get("status", {});      // id -> {s: skip|saved|applied, at, title, company, url}
   const letters = store.get("letters2", {});   // id -> tekst (nieuwe versie: oude, onvolledige brieven niet hergebruiken)
@@ -376,15 +376,16 @@
   }
 
   function attachSwipe(el) {
-    let x0 = null, y0 = 0, dx = 0;
+    let x0 = null, y0 = 0, dx = 0, moved = 0, t0 = 0, st0 = 0;
     el.addEventListener("pointerdown", (e) => {
       if (e.target.closest("a,button")) return;
-      x0 = e.clientX; y0 = e.clientY; dx = 0; el.classList.add("dragging");
+      x0 = e.clientX; y0 = e.clientY; dx = 0; moved = 0; t0 = Date.now(); st0 = el.scrollTop; el.classList.add("dragging");
     });
     el.addEventListener("pointermove", (e) => {
       if (x0 === null) return;
       if (pulling) { x0 = null; el.classList.remove("dragging"); el.style.transform = ""; return; }  // omlaag trekken = verversen, geen swipe
       dx = e.clientX - x0;
+      moved = Math.max(moved, Math.abs(dx), Math.abs(e.clientY - y0));
       if (Math.abs(dx) < 8 && Math.abs(e.clientY - y0) > 8) return;
       if (Math.abs(dx) > 8) el.setPointerCapture(e.pointerId);
       el.style.transform = `translateX(${dx}px) rotate(${dx / 20}deg)`;
@@ -394,6 +395,13 @@
     const end = () => {
       if (x0 === null) return;
       x0 = null; el.classList.remove("dragging");
+      // Tikken (niet slepen of scrollen) opent de details.
+      if (moved < 8 && Date.now() - t0 < 500 && Math.abs(el.scrollTop - st0) < 4) {
+        el.style.transform = "";
+        const job = jobs.find((j) => j.id === el.dataset.id);
+        if (job) openDetail(job, "swipe");
+        return;
+      }
       if (dx > 100) decide("yes");
       else if (dx < -100) decide("no");
       else { el.style.transform = ""; el.querySelectorAll(".stamp").forEach((s) => (s.style.opacity = 0)); }
@@ -436,6 +444,8 @@
         <a class="btn" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener">Vacature</a>
         ${st}</div>`;
       $("[data-a=letter]", el).onclick = () => openSheet(j);
+      el.classList.add("tappable");
+      el.onclick = (e) => { if (!e.target.closest("a,button")) openDetail(j); };
       $("#list").appendChild(el);
     });
   }
@@ -460,6 +470,90 @@
     a.href = URL.createObjectURL(new Blob([lines.join("\n")], { type: "text/csv" }));
     a.download = `jts-sollicitaties-${new Date().toISOString().slice(0, 10)}.csv`;
     a.click();
+  }
+
+  // ---------- detail: salaris, reistijd en cv-match ----------
+  const I = window.JTSInsights;
+  const euro = (n) => "€ " + Math.round(n).toLocaleString("nl-NL");
+  const home = () => profile.home || "Tilburg";
+  function scoreLabel(sc) {
+    if (sc == null) return ["Nog geen score", ""];
+    return sc >= 75 ? ["Sterke match", "hi"] : sc >= 55 ? ["Redelijke match", "mid"] : ["Zwakke match", "lo"];
+  }
+  function openDetail(job, from = "list") {
+    cancelGen();
+    $("#sheet-bg").classList.add("on"); $("#sheet").classList.add("on");
+    document.body.classList.add("sheet-open");
+    const m = I.cvMatch(job, profile.cv, findSkills);
+    const sc = m.ai ?? m.local ?? m.pct;
+    const [label, cls] = scoreLabel(sc);
+    const sal = I.parseSalary(job);
+    const tr = I.travel(home(), job.location, job.remote);
+    const st = status[job.id]?.s;
+    const salSrc = { vacature: "Uit de vacature", tekst: "Gevonden in de vacaturetekst", schatting: "Schatting: geen salaris vermeld" }[sal.source];
+    // Positie van de salarisband op een schaal van € 2.000 tot € 7.000 per maand.
+    const pos = (n) => Math.max(0, Math.min(100, (n - 2000) / 50));
+    const dest = encodeURIComponent(job.location || job.company), orig = encodeURIComponent(home());
+    const salHtml = sal.odd
+      ? `<div class="big">${esc(sal.raw)}</div><div class="muted">Zoals vermeld (uurtarief of vergoeding, niet omgerekend)</div>`
+      : `<div class="big">${euro(sal.lo)}${sal.hi > sal.lo ? ` – ${euro(sal.hi)}` : ""} <small>bruto p/m</small></div>
+         <div class="muted">≈ ${euro(sal.lo * 12.96)}${sal.hi > sal.lo ? ` – ${euro(sal.hi * 12.96)}` : ""} per jaar incl. 8% vakantiegeld</div>
+         <div class="salbar" aria-hidden="true"><i style="left:${pos(sal.lo)}%;width:${Math.max(2, pos(sal.hi) - pos(sal.lo))}%"></i></div>
+         <div class="salscale muted"><span>€ 2.000</span><span>€ 4.500</span><span>€ 7.000</span></div>`;
+    let travelHtml;
+    if (!tr.to) {
+      travelHtml = tr.remote ? `<div class="big">Remote</div><div class="muted">Geen reistijd, check wel of je soms op kantoor moet zijn.</div>`
+        : `<div class="big">${esc(job.location || "Onbekend")}</div><div class="muted">Plaats niet herkend, gebruik de routeknoppen voor de reistijd.</div>`;
+    } else {
+      travelHtml = `<div class="big">${esc(tr.to)} <small>${tr.same ? "in je eigen plaats" : `${tr.km} km hemelsbreed vanaf ${esc(tr.from)}`}</small></div>
+        <div class="trav">
+          <div><span class="ti">🚗</span><b>${I.fmtMin(tr.car.min)}</b><span class="muted">auto · ±${tr.car.km} km</span></div>
+          <div><span class="ti">🚆</span><b>${I.fmtMin(tr.ov.min)}</b><span class="muted">OV${tr.ov.station === 0 ? " · laatste stuk bus" : tr.ov.station === 2 ? " · intercity" : ""}</span></div>
+        </div>
+        <div class="muted">Schatting enkele reis. Exacte tijden via de knoppen hieronder.</div>`;
+    }
+    const chips = (arr, c) => arr.map((x) => `<span class="b ${c}">${esc(x)}</span>`).join("");
+    const desc = esc(job.full_text || job.short_desc || "").replace(/\s*(?:\n|(?<=[.!?])\s+(?=[-•]\s))\s*/g, "\n").replace(/\n{2,}/g, "\n");
+    sheetShell(job, `
+      <div class="dhero">
+        <div class="ring ${cls}" style="--p:${sc ?? 0}"><b>${sc ?? "–"}${sc != null ? "%" : ""}</b></div>
+        <div><div class="dlabel ${cls}">${label}</div>
+          ${m.reason ? `<div class="muted">${esc(m.reason)}</div>` : ""}
+          <div class="badges" style="margin-top:6px">
+            ${job.traineeship ? `<span class="b tr">Traineeship</span>` : ""}
+            ${job.applicants != null ? `<span class="b ${fewApplicants(job) ? "hi" : job.applicants > 100 ? "lo" : "mid"}">${job.applicants} sollicitanten</span>` : ""}
+            <span class="b">${esc(ago(job))}</span><span class="b">${esc(job.publisher || job.source || "")}</span>
+          </div></div>
+      </div>
+      <div class="dgrid">
+        <section class="dcard"><h4>💶 Salaris</h4>${salHtml}<div class="src ${sal.source}">${esc(salSrc)}${sal.note ? ` · ${esc(sal.note)}` : ""}</div></section>
+        <section class="dcard"><h4>📍 Locatie en reistijd</h4>${travelHtml}
+          <div class="row wrap dlinks">
+            <a class="btn small" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&origin=${orig}&destination=${dest}&travelmode=driving">Route auto ↗</a>
+            <a class="btn small" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&origin=${orig}&destination=${dest}&travelmode=transit">Route OV ↗</a>
+            <a class="btn small" target="_blank" rel="noopener" href="https://9292.nl/">9292 ↗</a>
+          </div></section>
+        <section class="dcard wide"><h4>🎯 Match met je cv</h4>
+          <div class="mbars">
+            ${m.ai != null ? `<div><span>AI-beoordeling (cv + vacature)</span><b>${m.ai}%</b><div class="bar"><i class="${cls}" style="width:${m.ai}%"></i></div></div>` : ""}
+            ${m.pct != null ? `<div><span>Skills uit je cv (dit apparaat)</span><b>${m.have.length}/${m.jobSkills.length}</b><div class="bar"><i class="${scoreLabel(m.pct)[1]}" style="width:${m.pct}%"></i></div></div>` : ""}
+          </div>
+          ${!profile.cv ? `<p class="muted">Vul je cv in bij Profiel voor een match op skills.</p>` : ""}
+          ${m.have.length ? `<div class="mlabel">Heb je</div><div class="cov">${chips(m.have, "ok")}</div>` : ""}
+          ${m.miss.length || m.aiMissing.length ? `<div class="mlabel">Mis je nog</div><div class="cov">${chips([...new Set([...m.miss, ...m.aiMissing])], "cv")}</div>` : ""}
+          ${m.ignored.length ? `<div class="mlabel">Genegeerd (onrealistisch voor junior)</div><div class="cov">${chips(m.ignored, "no")}</div>` : ""}
+        </section>
+      </div>
+      ${(job.benefits || []).length ? `<div class="badges" style="margin:10px 0">${chips(job.benefits, "")}</div>` : ""}
+      <details class="covbox"><summary>Volledige vacaturetekst</summary><div class="dtext">${desc}</div></details>`,
+      `<button class="btn primary" id="d-letter">Brief maken</button>
+       ${job.url ? `<a class="btn" href="${esc(safeUrl(job.url))}" target="_blank" rel="noopener">Open vacature ↗</a>` : ""}
+       <button class="btn wide" id="d-save">${st === "saved" ? "Bewaard ☆" : st === "applied" ? "Gesolliciteerd ✓" : "☆ Bewaar in tracker"}</button>`);
+    $("#d-letter").onclick = () => openSheet(job);
+    $("#d-save").onclick = () => {
+      if (!st) { setStatus(job, "saved"); toast("Bewaard in tracker"); }
+      closeSheet();
+    };
   }
 
   // ---------- brief-sheet ----------
@@ -792,12 +886,12 @@
   }
   function fillProfile() {
     const f = $("#profile");
-    for (const k of ["name", "email", "phone", "cv", "coreStory", "coreStoryEn", "key", "model", "ghRepo", "ghToken", "ghBranch"]) f.elements[k].value = profile[k] || "";
+    for (const k of ["name", "email", "phone", "cv", "coreStory", "coreStoryEn", "key", "model", "home", "ghRepo", "ghToken", "ghBranch"]) f.elements[k].value = profile[k] || "";
     f.elements.minScore.value = profile.minScore ?? "";
   }
   function saveProfile(msg) {
     const f = $("#profile");
-    for (const k of ["name", "email", "phone", "cv", "coreStory", "coreStoryEn", "key", "model", "ghRepo", "ghToken", "ghBranch"]) profile[k] = f.elements[k].value.trim();
+    for (const k of ["name", "email", "phone", "cv", "coreStory", "coreStoryEn", "key", "model", "home", "ghRepo", "ghToken", "ghBranch"]) profile[k] = f.elements[k].value.trim();
     profile.minScore = f.elements.minScore.value === "" ? null : Number(f.elements.minScore.value);
     store.set("profile", profile);
     $("#profile-msg").textContent = msg;
@@ -980,4 +1074,6 @@
     else if (Date.now() - lastLoad > 6e4) load({ quiet: true });
   });
   window.addEventListener("pagehide", markSeen);
+  // Schaduw onder de vaste balk zodra de lijst eronder scrolt.
+  addEventListener("scroll", () => $("#appbar").classList.toggle("scrolled", scrollY > 4), { passive: true });
 })();

@@ -12,6 +12,7 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="appbar" id="appbar">
   <header class="top">
     <div class="brand"><span class="logo">JTS</span><span class="sub">Job Tracking System</span></div>
     <div class="top-right">
@@ -32,6 +33,7 @@
       <button data-f="reset" class="chip reset" id="f-reset" hidden>✕ Wis filters</button>
     </nav>
   </div>
+  </div>
 
   <main>
     <section id="view-swipe" class="view">
@@ -42,7 +44,7 @@
         <button class="round save" id="btn-save" aria-label="Bewaren">☆</button>
         <button class="round yes" id="btn-yes" aria-label="Solliciteren">✓</button>
       </div>
-      <p class="hint">Swipe rechts om een brief te maken, links om over te slaan. Scroll door de strook bovenaan om een andere vacature te kiezen.</p>
+      <p class="hint">Swipe rechts om een brief te maken, links om over te slaan. Tik voor details. Scroll door de strook bovenaan om een andere vacature te kiezen.</p>
     </section>
 
     <section id="view-list" class="view on">
@@ -72,6 +74,7 @@
         <label>Kernverhaal Engels (voor Engelstalige vacatures)
           <textarea name="coreStoryEn" rows="6"></textarea>
         </label>
+        <label>Vertrekplaats (voor reistijd naar vacatures) <input name="home" placeholder="Tilburg" autocomplete="address-level2"></label>
         <label>Gemini API-key <input name="key" type="password" autocomplete="off" placeholder="Gratis via Google AI Studio"></label>
         <label>Gemini-model <input name="model" placeholder="gemini-3.5-flash"></label>
         <h3 style="margin:8px 0 0">Live vernieuwen (optioneel)</h3>
@@ -124,6 +127,7 @@
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
   <script src="letter.js"></script>
+  <script src="insights.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

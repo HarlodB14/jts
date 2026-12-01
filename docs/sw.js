@@ -1,6 +1,6 @@
 // JTS service worker: altijd eerst vers van het netwerk (zonder browsercache), cache alleen als offline-terugval.
-const CACHE = "jts-v14";
-const SHELL = ["./", "index.html", "style.css", "app.js", "letter.js", "skills.txt", "manifest.json", "icon.svg"];
+const CACHE = "jts-v15";
+const SHELL = ["./", "index.html", "style.css", "app.js", "letter.js", "insights.js", "skills.txt", "manifest.json", "icon.svg"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL.map((u) => new Request(u, { cache: "reload" }))))
