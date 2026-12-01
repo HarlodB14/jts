@@ -4522,6 +4522,20 @@
     "Sr. Business Analyst rol"
    ],
    "reason": "Deze rol vraagt om senior ervaring als businessanalist die jij nog mist."
+  },
+  "ae9d6f66010b": {
+   "is_junior": false,
+   "score": 40,
+   "matched_skills": [
+    "HBO werk- en denkniveau",
+    "projectmatig werken"
+   ],
+   "missing_realistic": [
+    "ruime ervaring met functioneel beheer",
+    "kennis van AFAS"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt wel HBO werk- en denkniveau, maar je mist de specifieke en ruime ervaring met functioneel beheer en het AFAS-systeem."
   }
  }
 }

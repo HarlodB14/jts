@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-01T23:32:54.572377+00:00",
+ "updated_at": "2026-12-01T23:42:55.224211+00:00",
  "sources": {
   "linkedin_apify": 0,
   "jsearch": 0,
-  "jobspy": 533,
+  "jobspy": 536,
   "jobicy": 200,
   "adzuna": 0,
   "jooble": 0,
@@ -12,7 +12,7 @@
   "remotive": 36,
   "himalayas": 2
  },
- "count": 346,
+ "count": 347,
  "jobs": [
   {
    "id": "13ccad2bd8c8",
@@ -1060,6 +1060,54 @@
     "local_score": 100,
     "ai": true,
     "check": true,
+    "visible": false
+   }
+  },
+  {
+   "id": "ae9d6f66010b",
+   "source": "JobSpy",
+   "title": "Functioneel Beheerder AFAS",
+   "company": "HealthBytes",
+   "location": "Schiedam, ZH, Netherlands",
+   "remote": false,
+   "posted_at": "2026-12-01T00:00:00+00:00",
+   "url": "https://nl.indeed.com/viewjob?jk=22945c571dec660e",
+   "salary": "€4500 - €5500 per maand",
+   "tags": [
+    "",
+    "parttime, fulltime"
+   ],
+   "full_text": "HealthBytes is op zoek naar een Functioneel Beheerder AFAS met een ‘no-nonsense’ mentaliteit voor een zorg-organisatie in de regio Rotterdam. De functie Binnen deze organisatie ligt de nadruk van de rol van Functioneel Beheerder mede op de procesoptimalisatie. Het is van belang om met de afdelingen mee te denken en de behoeften van de interne klant te vertalen naar een goede én verbeterde systeeminrichting. Kennis van AFAS Financieel en / of Ordermanagement is een pré, maar geen vereiste. Het is voornamelijk van belang dat je, naast de kennis van AFAS, bedreven bent in het doorgronden van processen en zelfstandig verbeteringen kan realiseren. Je fungeert dus echt als een spin in het web en schakelt met de diverse stakeholders over de verbeteringen die er mogelijk zijn. Je bent pro-actief en je bent een sterkhouder in de projecten waar je aan deelneemt. Verantwoordelijkheden Het beheren, onderhouden en verbeteren van de inrichting van AFAS Het analyseren van wensen en behoeften van gebruikers en deze vertalen naar functionele oplossingen Het trainen en ondersteunen van collega's in het gebruik van AFAS Het signaleren van kansen voor procesoptimalisatie en het begeleiden van verbeteringen Ervaring in het schakelen met collega’s, leveranciers en stakeholders over de wensen, knelpunten en wijzigingen Jouw profiel HBO werk- en denkniveau Ruime ervaring met Functioneel Beheer Kennis van en ervaring met AFAS als beheerder of als key-user Ervaring met projectmatig werken en kennis van procesoptimalisatie Sterke analytische vaardigheden en een oplossingsgerichte instelling Uitstekende communicatieve vaardigheden om met collega's op alle niveaus te schakelen Uitstekende beheersing van de Nederlandse taal in woord en geschrift Wat wij bieden Een goed salaris van € 4.500 tot € 5.500 (op basis van een 36-urige werkweek) ingeschaald op basis van kennis en ervaring Uitstekende secundaire arbeidsvoorwaarden Persoonlijke opleidings- en ontwikkelingsmogelijkheden De functie is vanaf 24 uur in te vullen De X-factor Wat deze functie zo uniek maakt is dat je jouw kennis en ervaring breed kan inzetten binnen de organisatie. AFAS neemt een steeds belangrijkere positie in binnen de organisatie en met jouw kennis en ervaring kan je daarmee de gebruikers ook daadwerkelijk ontlasten. Je ziet de resultaten van jouw werk direct terug bij je collega’s. Interesse? Als je meer wilt weten of interesse hebt, 'solliciteer nu' of bel me op 06-51644006. Wil je een afspraak inboeken om andere mogelijkheden door te spreken, dan kan je me ook via albert@healthbytes.nl bereiken. Salaris: €4.500,00 - €5.500,00 per maand Arbeidsvoorwaarden: Budget voor professionele ontwikkeling Pensioen Reiskostenvergoeding Werklocatie: Fysiek",
+   "applicants": null,
+   "publisher": "Indeed",
+   "title_junior": false,
+   "traineeship": false,
+   "short_desc": "HealthBytes is op zoek naar een Functioneel Beheerder AFAS met een ‘no-nonsense’ mentaliteit voor een zorg-organisatie in de regio Rotterdam. De functie Binnen deze organisatie ligt de nadruk van de rol van Functioneel Beheerder mede op de procesoptimalisatie. Het is van belang om met de afdelingen...",
+   "benefits": [
+    "Pensioen",
+    "Reiskosten"
+   ],
+   "skills": [],
+   "lang": "nl",
+   "linkedin": false,
+   "unrealistic_hint": false,
+   "first_seen": "2026-12-01T23:42:55.224211+00:00",
+   "match": {
+    "is_junior": false,
+    "score": 40,
+    "matched_skills": [
+     "HBO werk- en denkniveau",
+     "projectmatig werken"
+    ],
+    "missing_realistic": [
+     "ruime ervaring met functioneel beheer",
+     "kennis van AFAS"
+    ],
+    "ignored_unrealistic": [],
+    "reason": "Je hebt wel HBO werk- en denkniveau, maar je mist de specifieke en ruime ervaring met functioneel beheer en het AFAS-systeem.",
+    "local_score": 50,
+    "ai": true,
+    "check": false,
     "visible": false
    }
   },
@@ -8248,6 +8296,51 @@
    }
   },
   {
+   "id": "d3a7e9c41575",
+   "source": "JobSpy",
+   "title": "Junior Product Developer Bottoms",
+   "company": "Just Brands",
+   "location": "Lijnden, NH, Netherlands",
+   "remote": false,
+   "posted_at": "2026-11-26T00:00:00+00:00",
+   "url": "https://nl.indeed.com/viewjob?jk=a2cafd67e0e3fe80",
+   "salary": null,
+   "tags": [
+    "",
+    "fulltime"
+   ],
+   "full_text": "About Just Brands and our product team: At Just Brands, we build menswear brands with character. PME Legend, Cast Iron and Vanguard each have their own voice, audience and place in the market. We are team first: people help each other, ideas matter more than job titles, and we keep improving while making room to enjoy the ride. Lijnden | Junior Product Developer Bottoms| 40 hours | Fulltime Job Purpose and Role Summary As a Junior Product Developer Bottoms for PME, you support the development of commercial, high-quality collections that reflect the brand identity, style direction and range plan. Working closely with experienced developers, Design, Buying, Logistics and suppliers, you help turn product concepts into accurate, well-executed sales samples while keeping quality, timing and target margins in focus. You contribute to the day-to-day development process from initial concept through to sales sample handover. You follow up on samples, product information, fit comments and deadlines, identify issues at an early stage and escalate them when needed. This role offers the opportunity to build technical and commercial product knowledge while taking increasing responsibility for clearly defined development tasks. Key Responsibility Areas 1. Collection Development Support the development of assigned PME bottoms styles in line with the agreed style direction, range plan and margin targets. Assist with preparing and following up on product briefs, specifications, material choices and sample requests under the guidance of the Product Developer. Collect and check product information to support informed decisions on design, quality and commercial feasibility. 2. Critical Path and Sample Management Monitor agreed development milestones from concept to sales samples and follow up on outstanding actions with internal teams and suppliers. Coordinate sample requests, deliveries and feedback, ensuring that the right samples and information are available for reviews and meetings. Flag delays, missing information and potential development issues promptly to the responsible developer or manager. 3. Supplier Coordination Maintain day-to-day contact with suppliers on sample status, product details, comments and agreed deadlines. Follow up on supplier responses and document updates accurately, escalating pricing, lead-time or quality concerns where required. Support the preparation of supplier meetings and visits when relevant. 4. Fit and Quality Assist with fitting sessions and sample reviews, recording measurements, fit comments and required corrections. Follow up on sample adjustments with suppliers and relevant internal colleagues. Help check that samples and product details are consistent with PME quality standards and agreed specifications. 5. Costing and Commercial Awareness Collect and maintain supplier cost information and support basic costing and margin checks. Identify differences between quoted costs and agreed targets and raise these with the responsible developer. Develop an understanding of how material, construction, quality and delivery choices affect product cost and commercial performance. 6. Sustainability and Compliance Support the collection of material, supplier and product information needed for sustainability and compliance requirements. Follow established procedures and flag incomplete documentation or potential issues to the appropriate colleagues. 7. Cross-Functional Collaboration Work closely with Design, Buying, Logistics, Quality and other product colleagues to keep development activities aligned. Share clear, timely updates on sample progress, outstanding actions and product information. Contribute to an organized and collaborative way of working across the development process. 8. Product Data and Reporting Keep product records, sample status, specifications, costings and development updates accurate in the relevant systems and task overviews. Prepare information and overviews for product meetings, reviews and handovers. Support a complete and timely transfer of approved sales sample information to the buying team. Education/Experience Relevant education in Fashion, Textiles, Product Development or a related field; a bachelor’s degree is preferred. Internship or initial work experience in fashion product development, buying or a related area is an advantage. Interest in menswear and willingness to develop knowledge of garment construction, fit, materials and production processes. Fluency in English is required; Dutch is an advantage. Key Competencies Attention to Detail: Works accurately with product specifications, samples, data and deadlines. Planning and Organization: Structures day-to-day tasks and follows up consistently on agreed actions. Collaboration: Builds positive working relationships with colleagues and suppliers. Communication: Shares information clearly and raises questions or concerns in a timely manner. Learning Agility: Seeks feedback, builds product knowledge and applies guidance in daily work. Problem-Solving: Recognizes issues, gathers relevant facts and seeks support to resolve them. Key Skills Basic understanding of the product development process, from concept to sales samples, or the ability to learn quickly. Ability to work accurately with product data, measurements, fit comments and sample documentation. Knowledge of Deloque. Working knowledge of Excel and Microsoft Office; experience with PDM or ERP systems is an advantage. Basic numerical skills and an interest in product costing and margin calculations. Good written and verbal communication skills and the ability to manage multiple tasks and deadlines Ready to apply? Interested in the Junior Product Developer Bottoms role at Just Brands HQ in Lijnden? Click the \"Apply\" button and tell us why you are the right person for this role. Acquisition in response to this vacancy is not appreciated. JUST ONE BUTTON TO GO Heb je tot deze laatste alinea doorgelezen? Vertel ons dan waarom jij onze enthousi",
+   "applicants": null,
+   "publisher": "Indeed",
+   "title_junior": true,
+   "traineeship": false,
+   "short_desc": "About Just Brands and our product team: At Just Brands, we build menswear brands with character. PME Legend, Cast Iron and Vanguard each have their own voice, audience and place in the market. We are team first: people help each other, ideas matter more than job titles, and we keep improving while...",
+   "benefits": [],
+   "skills": [
+    "Go",
+    "Excel",
+    "Requirements",
+    "Engels",
+    "Nederlands"
+   ],
+   "lang": "en",
+   "linkedin": false,
+   "unrealistic_hint": false,
+   "first_seen": "2026-11-26T23:46:24.321236+00:00",
+   "match": {
+    "is_junior": false,
+    "score": 0,
+    "matched_skills": [],
+    "missing_realistic": [],
+    "ignored_unrealistic": [],
+    "reason": "Deze vacature is voor productontwikkeling in de modebranche en past niet bij je IT-achtergrond.",
+    "local_score": 30,
+    "ai": true,
+    "check": false,
+    "visible": false
+   }
+  },
+  {
    "id": "2f2e1351cc4f",
    "source": "JobSpy",
    "title": "Hardware Engineer",
@@ -8293,6 +8386,59 @@
      "begeleiden van junior engineers"
     ],
     "reason": "Je hebt geen achtergrond in elektrotechnische hardwareontwikkeling omdat je ICT- en software-opleidingen hebt gevolgd.",
+    "local_score": 50,
+    "ai": true,
+    "check": false,
+    "visible": false
+   }
+  },
+  {
+   "id": "3737deb65bcc",
+   "source": "JobSpy",
+   "title": "Junior/Medior Electrical Engineer",
+   "company": "Seatools B.V.",
+   "location": "Numansdorp, ZH, Netherlands",
+   "remote": false,
+   "posted_at": "2026-11-26T00:00:00+00:00",
+   "url": "https://nl.indeed.com/viewjob?jk=51cf60113ebd676e",
+   "salary": "€3000 - €5150 per maand",
+   "tags": [
+    "",
+    ""
+   ],
+   "full_text": "Standplaats: Numansdorp Ervaring: 2 jaar Functiecategorie: Electrical engineering Opleidingsniveau: MBO4/HBO Jouw functie Als Electrical Engineer speel je een belangrijke rol in het in team verband ontwerpen van uitdagen onderwater systemen; hierbij hoort het ontwerpen, ontwikkelen en optimaliseren van elektronische schakelkasten, componenten, schakelingen en embedded systemen. Je bent betrokken bij het volledige ontwikkelproces: van concept en ontwerp tot prototyping, testen, validatie en implementatie. Samen met software-, mechanical- en andere multidisciplinaire engineeringteams om innovatieve en betrouwbare oplossingen te realiseren. Je draagt actief bij aan de ontwikkeling en verbetering van producten door technische vraagstukken te analyseren en op te lossen, technische documentatie en testplannen op te stellen en contact te onderhouden met leveranciers. Daarnaast werk je volgens de geldende kwaliteits- en veiligheidsnormen, waaronder ISO 9001, en blijf je op de hoogte van de nieuwste technologische ontwikkelingen. Afhankelijk van de projecten kunnen installatie- en servicewerkzaamheden bij klanten in binnen- en buitenland deel uitmaken van je werkzaamheden. Wat vragen we van jou? Een MBO niveau 4 of HBO-diploma Elektronica, Elektrotechniek, Mechatronica, Embedded Systems of een vergelijkbare technische opleiding; Ervaring binnen de elektronica, elektrotechniek, embedded systemen of een vergelijkbaar technisch vakgebied; Kennis van embedded systemen en industriële besturingstechniek; Kennis van test- en meetapparatuur en het analyseren en oplossen van technische vraagstukken; Ervaring met CAD-software, zoals EPLAN en Autocad; Bekendheid met EMC-richtlijnen, certificeringseisen en kwaliteitsnormen, zoals CE en ISO 9001, is een pré; Goede communicatieve en sociale vaardigheden; Een goede beheersing van de Nederlandse en Engelse taal is vereist. Wat bieden wij jou? 30 vakantiedagen per jaar o.b.v. een fulltime dienstverband en de mogelijkheid om 10 extra vakantiedagen te kopen; Flexibele werktijden; Een salaris tussen € 3000 en € 5150 bruto per maand; Een vergoeding voor elke nacht die niet thuis kan worden doorgebracht i.v.m. werkzaamheden; Reiskostenvergoeding van € 0.25 per kilometer; Pensioenregeling bij Nationale Nederlanden; Een gezonde werkomgeving met dagelijks vers fruit op kantoor, een fietsplan en een maandelijkse bijdrage voor je sportabonnement. Seatools als werkgever Seatools is dé specialist in onderwatertechniek: wij leveren wereldwijd op maat gemaakte oplossingen, standaard en semi-standaard producten voor de offshore- en baggerindustrie. Bij ons staan onderlinge samenwerking, teamspirit en een goede privé-werk balans centraal. Wij houden van aanpakken en zijn continu op zoek naar nieuwe oplossingen voor onze klanten, waarbij wij onze kennis van mechanica, hydrauliek, elektrotechniek en software combineren. Dit doen we vanuit een platte organisatie met korte communicatielijnen in Numansdorp. Sea you at Seatools! Is jouw interesse gewekt en wil je solliciteren dan kun je je sollicitatie en motivatie in het Nederlands richten aan career@seatools.com. Voor aanvullende informatie kan je contact opnemen met Talitha de Zeeuw, HR Generalist, via career@seatools.com en via 0186-680000.",
+   "applicants": null,
+   "publisher": "Indeed",
+   "title_junior": true,
+   "traineeship": false,
+   "short_desc": "Standplaats: Numansdorp Ervaring: 2 jaar Functiecategorie: Electrical engineering Opleidingsniveau: MBO4/HBO Jouw functie Als Electrical Engineer speel je een belangrijke rol in het in team verband ontwerpen van uitdagen onderwater systemen; hierbij hoort het ontwerpen, ontwikkelen en optimaliseren...",
+   "benefits": [
+    "Opleidingsbudget",
+    "Pensioen",
+    "Reiskosten",
+    "Flexibele uren"
+   ],
+   "skills": [
+    "Nederlands"
+   ],
+   "lang": "nl",
+   "linkedin": false,
+   "unrealistic_hint": false,
+   "first_seen": "2026-11-26T23:46:24.321236+00:00",
+   "match": {
+    "is_junior": true,
+    "score": 45,
+    "matched_skills": [
+     "C#"
+    ],
+    "missing_realistic": [
+     "Elektronica",
+     "Embedded systems"
+    ],
+    "ignored_unrealistic": [
+     "2 jaar ervaring"
+    ],
+    "reason": "Je hebt wel een technische opleiding en C#-kennis, maar mist specifieke ervaring met elektrotechniek en hardware.",
     "local_score": 50,
     "ai": true,
     "check": false,
@@ -8458,59 +8604,6 @@
     "ai": true,
     "check": false,
     "visible": true
-   }
-  },
-  {
-   "id": "3737deb65bcc",
-   "source": "JobSpy",
-   "title": "Junior/Medior Electrical Engineer",
-   "company": "Seatools B.V.",
-   "location": "Numansdorp, ZH, Netherlands",
-   "remote": false,
-   "posted_at": "2026-11-26T00:00:00+00:00",
-   "url": "https://nl.indeed.com/viewjob?jk=51cf60113ebd676e",
-   "salary": "€3000 - €5150 per maand",
-   "tags": [
-    "",
-    ""
-   ],
-   "full_text": "Standplaats: Numansdorp Ervaring: 2 jaar Functiecategorie: Electrical engineering Opleidingsniveau: MBO4/HBO Jouw functie Als Electrical Engineer speel je een belangrijke rol in het in team verband ontwerpen van uitdagen onderwater systemen; hierbij hoort het ontwerpen, ontwikkelen en optimaliseren van elektronische schakelkasten, componenten, schakelingen en embedded systemen. Je bent betrokken bij het volledige ontwikkelproces: van concept en ontwerp tot prototyping, testen, validatie en implementatie. Samen met software-, mechanical- en andere multidisciplinaire engineeringteams om innovatieve en betrouwbare oplossingen te realiseren. Je draagt actief bij aan de ontwikkeling en verbetering van producten door technische vraagstukken te analyseren en op te lossen, technische documentatie en testplannen op te stellen en contact te onderhouden met leveranciers. Daarnaast werk je volgens de geldende kwaliteits- en veiligheidsnormen, waaronder ISO 9001, en blijf je op de hoogte van de nieuwste technologische ontwikkelingen. Afhankelijk van de projecten kunnen installatie- en servicewerkzaamheden bij klanten in binnen- en buitenland deel uitmaken van je werkzaamheden. Wat vragen we van jou? Een MBO niveau 4 of HBO-diploma Elektronica, Elektrotechniek, Mechatronica, Embedded Systems of een vergelijkbare technische opleiding; Ervaring binnen de elektronica, elektrotechniek, embedded systemen of een vergelijkbaar technisch vakgebied; Kennis van embedded systemen en industriële besturingstechniek; Kennis van test- en meetapparatuur en het analyseren en oplossen van technische vraagstukken; Ervaring met CAD-software, zoals EPLAN en Autocad; Bekendheid met EMC-richtlijnen, certificeringseisen en kwaliteitsnormen, zoals CE en ISO 9001, is een pré; Goede communicatieve en sociale vaardigheden; Een goede beheersing van de Nederlandse en Engelse taal is vereist. Wat bieden wij jou? 30 vakantiedagen per jaar o.b.v. een fulltime dienstverband en de mogelijkheid om 10 extra vakantiedagen te kopen; Flexibele werktijden; Een salaris tussen € 3000 en € 5150 bruto per maand; Een vergoeding voor elke nacht die niet thuis kan worden doorgebracht i.v.m. werkzaamheden; Reiskostenvergoeding van € 0.25 per kilometer; Pensioenregeling bij Nationale Nederlanden; Een gezonde werkomgeving met dagelijks vers fruit op kantoor, een fietsplan en een maandelijkse bijdrage voor je sportabonnement. Seatools als werkgever Seatools is dé specialist in onderwatertechniek: wij leveren wereldwijd op maat gemaakte oplossingen, standaard en semi-standaard producten voor de offshore- en baggerindustrie. Bij ons staan onderlinge samenwerking, teamspirit en een goede privé-werk balans centraal. Wij houden van aanpakken en zijn continu op zoek naar nieuwe oplossingen voor onze klanten, waarbij wij onze kennis van mechanica, hydrauliek, elektrotechniek en software combineren. Dit doen we vanuit een platte organisatie met korte communicatielijnen in Numansdorp. Sea you at Seatools! Is jouw interesse gewekt en wil je solliciteren dan kun je je sollicitatie en motivatie in het Nederlands richten aan career@seatools.com. Voor aanvullende informatie kan je contact opnemen met Talitha de Zeeuw, HR Generalist, via career@seatools.com en via 0186-680000.",
-   "applicants": null,
-   "publisher": "Indeed",
-   "title_junior": true,
-   "traineeship": false,
-   "short_desc": "Standplaats: Numansdorp Ervaring: 2 jaar Functiecategorie: Electrical engineering Opleidingsniveau: MBO4/HBO Jouw functie Als Electrical Engineer speel je een belangrijke rol in het in team verband ontwerpen van uitdagen onderwater systemen; hierbij hoort het ontwerpen, ontwikkelen en optimaliseren...",
-   "benefits": [
-    "Opleidingsbudget",
-    "Pensioen",
-    "Reiskosten",
-    "Flexibele uren"
-   ],
-   "skills": [
-    "Nederlands"
-   ],
-   "lang": "nl",
-   "linkedin": false,
-   "unrealistic_hint": false,
-   "first_seen": "2026-11-26T23:46:24.321236+00:00",
-   "match": {
-    "is_junior": true,
-    "score": 45,
-    "matched_skills": [
-     "C#"
-    ],
-    "missing_realistic": [
-     "Elektronica",
-     "Embedded systems"
-    ],
-    "ignored_unrealistic": [
-     "2 jaar ervaring"
-    ],
-    "reason": "Je hebt wel een technische opleiding en C#-kennis, maar mist specifieke ervaring met elektrotechniek en hardware.",
-    "local_score": 50,
-    "ai": true,
-    "check": false,
-    "visible": false
    }
   },
   {
@@ -9621,51 +9714,6 @@
     ],
     "ignored_unrealistic": [],
     "reason": "Deze communicatieve en beleidsmatige rol sluit minder aan bij je technische software engineering profiel.",
-    "local_score": 30,
-    "ai": true,
-    "check": false,
-    "visible": false
-   }
-  },
-  {
-   "id": "d3a7e9c41575",
-   "source": "JobSpy",
-   "title": "Junior Product Developer Bottoms",
-   "company": "Just Brands",
-   "location": "Lijnden, NH, Netherlands",
-   "remote": false,
-   "posted_at": "2026-11-26T00:00:00+00:00",
-   "url": "https://nl.indeed.com/viewjob?jk=a2cafd67e0e3fe80",
-   "salary": null,
-   "tags": [
-    "",
-    "fulltime"
-   ],
-   "full_text": "About Just Brands and our product team: At Just Brands, we build menswear brands with character. PME Legend, Cast Iron and Vanguard each have their own voice, audience and place in the market. We are team first: people help each other, ideas matter more than job titles, and we keep improving while making room to enjoy the ride. Lijnden | Junior Product Developer Bottoms| 40 hours | Fulltime Job Purpose and Role Summary As a Junior Product Developer Bottoms for PME, you support the development of commercial, high-quality collections that reflect the brand identity, style direction and range plan. Working closely with experienced developers, Design, Buying, Logistics and suppliers, you help turn product concepts into accurate, well-executed sales samples while keeping quality, timing and target margins in focus. You contribute to the day-to-day development process from initial concept through to sales sample handover. You follow up on samples, product information, fit comments and deadlines, identify issues at an early stage and escalate them when needed. This role offers the opportunity to build technical and commercial product knowledge while taking increasing responsibility for clearly defined development tasks. Key Responsibility Areas 1. Collection Development Support the development of assigned PME bottoms styles in line with the agreed style direction, range plan and margin targets. Assist with preparing and following up on product briefs, specifications, material choices and sample requests under the guidance of the Product Developer. Collect and check product information to support informed decisions on design, quality and commercial feasibility. 2. Critical Path and Sample Management Monitor agreed development milestones from concept to sales samples and follow up on outstanding actions with internal teams and suppliers. Coordinate sample requests, deliveries and feedback, ensuring that the right samples and information are available for reviews and meetings. Flag delays, missing information and potential development issues promptly to the responsible developer or manager. 3. Supplier Coordination Maintain day-to-day contact with suppliers on sample status, product details, comments and agreed deadlines. Follow up on supplier responses and document updates accurately, escalating pricing, lead-time or quality concerns where required. Support the preparation of supplier meetings and visits when relevant. 4. Fit and Quality Assist with fitting sessions and sample reviews, recording measurements, fit comments and required corrections. Follow up on sample adjustments with suppliers and relevant internal colleagues. Help check that samples and product details are consistent with PME quality standards and agreed specifications. 5. Costing and Commercial Awareness Collect and maintain supplier cost information and support basic costing and margin checks. Identify differences between quoted costs and agreed targets and raise these with the responsible developer. Develop an understanding of how material, construction, quality and delivery choices affect product cost and commercial performance. 6. Sustainability and Compliance Support the collection of material, supplier and product information needed for sustainability and compliance requirements. Follow established procedures and flag incomplete documentation or potential issues to the appropriate colleagues. 7. Cross-Functional Collaboration Work closely with Design, Buying, Logistics, Quality and other product colleagues to keep development activities aligned. Share clear, timely updates on sample progress, outstanding actions and product information. Contribute to an organized and collaborative way of working across the development process. 8. Product Data and Reporting Keep product records, sample status, specifications, costings and development updates accurate in the relevant systems and task overviews. Prepare information and overviews for product meetings, reviews and handovers. Support a complete and timely transfer of approved sales sample information to the buying team. Education/Experience Relevant education in Fashion, Textiles, Product Development or a related field; a bachelor’s degree is preferred. Internship or initial work experience in fashion product development, buying or a related area is an advantage. Interest in menswear and willingness to develop knowledge of garment construction, fit, materials and production processes. Fluency in English is required; Dutch is an advantage. Key Competencies Attention to Detail: Works accurately with product specifications, samples, data and deadlines. Planning and Organization: Structures day-to-day tasks and follows up consistently on agreed actions. Collaboration: Builds positive working relationships with colleagues and suppliers. Communication: Shares information clearly and raises questions or concerns in a timely manner. Learning Agility: Seeks feedback, builds product knowledge and applies guidance in daily work. Problem-Solving: Recognizes issues, gathers relevant facts and seeks support to resolve them. Key Skills Basic understanding of the product development process, from concept to sales samples, or the ability to learn quickly. Ability to work accurately with product data, measurements, fit comments and sample documentation. Knowledge of Deloque. Working knowledge of Excel and Microsoft Office; experience with PDM or ERP systems is an advantage. Basic numerical skills and an interest in product costing and margin calculations. Good written and verbal communication skills and the ability to manage multiple tasks and deadlines Ready to apply? Interested in the Junior Product Developer Bottoms role at Just Brands HQ in Lijnden? Click the \"Apply\" button and tell us why you are the right person for this role. Acquisition in response to this vacancy is not appreciated. JUST ONE BUTTON TO GO Heb je tot deze laatste alinea doorgelezen? Vertel ons dan waarom jij onze enthousi",
-   "applicants": null,
-   "publisher": "Indeed",
-   "title_junior": true,
-   "traineeship": false,
-   "short_desc": "About Just Brands and our product team: At Just Brands, we build menswear brands with character. PME Legend, Cast Iron and Vanguard each have their own voice, audience and place in the market. We are team first: people help each other, ideas matter more than job titles, and we keep improving while...",
-   "benefits": [],
-   "skills": [
-    "Go",
-    "Excel",
-    "Requirements",
-    "Engels",
-    "Nederlands"
-   ],
-   "lang": "en",
-   "linkedin": false,
-   "unrealistic_hint": false,
-   "first_seen": "2026-11-26T23:46:24.321236+00:00",
-   "match": {
-    "is_junior": false,
-    "score": 0,
-    "matched_skills": [],
-    "missing_realistic": [],
-    "ignored_unrealistic": [],
-    "reason": "Deze vacature is voor productontwikkeling in de modebranche en past niet bij je IT-achtergrond.",
     "local_score": 30,
     "ai": true,
     "check": false,
