@@ -475,7 +475,7 @@
     $("#sheet-x").onclick = closeSheet;
   }
   function closeSheet() {
-    genSeq++;   // lopende brief niet meer tonen
+    cancelGen();   // lopende brief stoppen
     $("#sheet").classList.remove("on"); $("#sheet-bg").classList.remove("on");
     document.body.classList.remove("sheet-open");
     render();
@@ -483,7 +483,9 @@
 
   // ---------- voortgang tijdens het schrijven ----------
   // Elke stap krijgt een status: todo, active, done (groen vinkje), skip of error. Met balk, tijd, retry en terug-knop.
-  let genSeq = 0;
+  let genSeq = 0, genCtl = null;
+  // Lopende brief stoppen: niet meer tonen én de requests naar Gemini echt afbreken (scheelt quotum en drukte).
+  function cancelGen() { genSeq++; if (genCtl) { genCtl.abort(); genCtl = null; } }
   const isOwn = (job) => String(job.id || "").startsWith("own-");
   // Velden van een eigen vacature terug in het formulier, zodat je ze kunt aanpassen.
   const ownForm = (job) => ({ editId: job.id, text: job.full_text, title: job.title, company: job.company,
@@ -504,7 +506,9 @@
     ];
   }
   function startProgress(job, steps, { title, back, retry }) {
-    const seq = ++genSeq, t0 = Date.now();
+    cancelGen();
+    genCtl = new AbortController();
+    const seq = genSeq, t0 = Date.now(), signal = genCtl.signal;
     const state = Object.fromEntries(steps.map((st) => [st.id, "todo"]));
     sheetShell(job, `
       <div class="prog" aria-live="polite">
@@ -520,8 +524,8 @@
       </div>`,
       `<button class="btn wide" id="prog-back">${esc(back.label)}</button>
        <button class="btn primary" id="prog-retry" hidden>↻ Opnieuw proberen</button>`);
-    const alive = () => seq === genSeq;
-    $("#prog-back").onclick = () => { genSeq++; back.go(); };
+    const alive = () => seq === genSeq && !signal.aborted;
+    $("#prog-back").onclick = () => { cancelGen(); back.go(); };
     $("#prog-retry").onclick = () => retry();
     const timer = setInterval(() => {
       const el = $("#prog-time");
@@ -539,7 +543,7 @@
       $(".prog-bar").classList.toggle("busy", vals.includes("active"));
     };
     const api = {
-      alive,
+      alive, signal,
       set(id, st, detail) {
         if (!alive() || !(id in state)) return;
         // Een nieuwe actieve stap rondt alle eerdere actieve stappen af.
@@ -550,6 +554,7 @@
         if (detail != null) $("[data-detail]", li).textContent = detail;
         paint();
       },
+      current: () => Object.keys(state).find((k) => state[k] === "active"),
       fail(msg) {
         clearInterval(timer);
         if (!alive()) return;
@@ -573,9 +578,10 @@
   }
   function friendlyError(msg) {
     if (/\b(400|401|403)\b|API key/i.test(msg)) return "Je Gemini API-key lijkt niet te kloppen. Controleer hem bij Profiel.";
+    if (/PerDay/i.test(msg)) return "Je daglimiet bij Gemini is op. Morgen werkt het weer, of gebruik een key van een ander Google-project.";
     if (/\b429\b/.test(msg)) return "Gemini is druk of je limiet is bereikt. Wacht even en probeer opnieuw.";
     if (/\b(500|503)\b/.test(msg)) return "Gemini is tijdelijk niet beschikbaar. Probeer het zo opnieuw.";
-    if (/timeout|aborted/i.test(msg)) return "Het duurde te lang. Probeer het opnieuw.";
+    if (/timeout|aborted/i.test(msg)) return "Gemini reageerde te traag (vaak drukte of je limiet per minuut). Wacht een halve minuut en probeer opnieuw.";
     if (/failed to fetch|network/i.test(msg)) return "Geen verbinding. Controleer je internet en probeer opnieuw.";
     return "De brief kon niet worden gemaakt.";
   }
@@ -586,7 +592,7 @@
     document.body.classList.add("sheet-open");
     const openBtn = job.url ? `<a class="btn" href="${esc(safeUrl(job.url))}" target="_blank" rel="noopener">Open vacature ↗</a>` : "";
     if (!profile.cv || !profile.key) {
-      genSeq++;
+      cancelGen();
       sheetShell(job, `<p>Vul eerst je cv en Gemini API-key in bij Profiel.</p>`,
         `<button class="btn primary" id="go-prof">Naar profiel</button>${openBtn}`);
       $("#go-prof").onclick = () => { closeSheet(); show("profile"); };
@@ -596,7 +602,7 @@
     let text = letters[key];
     // Opgeslagen brief in de verkeerde taal (bijv. een eerdere mislukte EN-poging)? Dan opnieuw schrijven.
     if (text && L.wordCount(text) > 40 && L.detectLang(text) !== lang) text = "";
-    if (text && !extraKeywords) { genSeq++; return renderSheet(job, text); }
+    if (text && !extraKeywords) { cancelGen(); return renderSheet(job, text); }
     const prog = startProgress(job, letterSteps(job, lang, extraKeywords), {
       title: `Brief schrijven voor ${job.company}`, back: backTarget(job), retry: () => openSheet(job, extraKeywords),
     });
@@ -609,17 +615,20 @@
     let res;
     try {
       res = await L.generate({ job: { ...job, lang }, cv: profile.cv, profile, coreStory: profile.coreStory, coreStoryEn: profile.coreStoryEn,
-        key: profile.key, model: profile.model, extraKeywords,
+        key: profile.key, model: profile.model, extraKeywords, signal: prog.signal,
         onProgress: (step, info) => {
+          if (step === "wait") prog.set(prog.current() || "write", "active", `Gemini is druk, ${info.seconds} s wachten en dan opnieuw (advies van Google)`);
+          if (step === "fix-failed") prog.set("fix", "done", `Verbeteren lukte niet (${info.reason.slice(0, 60)}), beste versie bewaard`);
           if (step === "prompt") prog.set("prompt", "active");
           if (step === "write") prog.set("write", "active", `Gemini (${info.model}) schrijft de brief, meestal 5 tot 10 seconden`);
-          if (step === "fallback") prog.set("write", "active", `Model is druk, overgestapt op ${info.model}`);
+          if (step === "fallback") prog.set(prog.current() || "write", "active", `Model is druk, overgestapt op ${info.model}`);
           if (step === "check") prog.set("check", "active", `${info.words} woorden ontvangen, regels controleren`);
           if (step === "fix") prog.set("fix", "active", `Poging ${info.attempt} van ${info.of}: ${info.issues.join(", ")}`);
           if (step === "done") {
             prog.set("check", "done", info.issues.length ? `Nog aandachtspunten: ${info.issues.join(", ")}` : `${info.words} woorden, ATS-clean`);
-            if (!$('.step[data-step="fix"]').classList.contains("active")) prog.set("fix", "skip", STEP_SKIPPED.fix);
-            else prog.set("fix", "done", info.issues.length ? "Beste versie gekozen" : "Verbeterd en goedgekeurd");
+            const fixEl = $('.step[data-step="fix"]');
+            if (fixEl.classList.contains("active")) prog.set("fix", "done", info.issues.length ? "Beste versie gekozen" : "Verbeterd en goedgekeurd");
+            else if (!fixEl.classList.contains("done")) prog.set("fix", "skip", STEP_SKIPPED.fix);
           }
         } });
     } catch (e) {
@@ -632,7 +641,7 @@
     prog.set("save", "active");
     prog.set("save", "done", "Bewaard op dit apparaat");
     prog.finish();
-    setTimeout(() => { if (prog.alive()) { genSeq++; renderSheet(job, res.text); } }, 650);
+    setTimeout(() => { if (prog.alive()) { cancelGen(); renderSheet(job, res.text); } }, 650);
   }
 
   function renderSheet(job, text) {
@@ -692,7 +701,7 @@
     (t.match(/\b(de|het|een|en|je|jouw|wij|met|van)\b/gi) || []).length;
 
   function openOwnSheet(pre = {}, msg = "") {
-    genSeq++;
+    cancelGen();
     $("#sheet-bg").classList.add("on"); $("#sheet").classList.add("on");
     document.body.classList.add("sheet-open");
     if (!profile.cv || !profile.key) {
@@ -746,9 +755,10 @@
     prog.set("read", "active");
     if (!f.title || !f.company || !f.location) {
       try {
-        const x = await L.extractJob({ key: profile.key, model: profile.model, text: f.text });
+        const x = await L.extractJob({ key: profile.key, model: profile.model, text: f.text, signal: prog.signal });
         f.title ||= x.title; f.company ||= x.company; f.location ||= x.location; lang = x.lang;
       } catch (e) {
+        if (!prog.alive()) return;
         if (!f.title || !f.company) return prog.fail(e.message || String(e));
       }
     }
@@ -771,7 +781,7 @@
     $(".sheet-title h3").textContent = job.title;
     $(".sheet-title .muted").textContent = [job.company, job.location].filter(Boolean).join(" · ");
     // Terug-knop en retry gaan vanaf nu over de aangemaakte vacature.
-    $("#prog-back").onclick = () => { genSeq++; openOwnSheet(ownForm(job)); };
+    $("#prog-back").onclick = () => { cancelGen(); openOwnSheet(ownForm(job)); };
     $("#prog-retry").onclick = () => openSheet(job);
     await writeLetter(job, undefined, prog);
   }

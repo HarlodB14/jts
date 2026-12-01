@@ -28,47 +28,77 @@
   const MIN_WORDS = 170;
   const DEFAULT_MODEL = "gemini-3.5-flash";
 
-  function buildPrompt({ job, cv, profile, coreStory, coreStoryEn, extraKeywords }) {
+  // Nederlandse skillnamen (weergavenaam uit skills.txt) voor een Engelse brief.
+  const KEYWORD_EN = { "data analyse": "data analysis", "testautomatisering": "test automation", "stakeholdermanagement": "stakeholder management",
+    "netwerken": "networking", "informatiebeveiliging": "information security", "object georiënteerd": "object-oriented programming",
+    "requirements analyse": "requirements analysis", "kunstmatige intelligentie": "artificial intelligence", "nederlands": "Dutch", "engels": "English" };
+  const keywordFor = (k, en) => (en && KEYWORD_EN[k.toLowerCase()]) || k;
+
+  // Best practice: de instructies staan in DEZELFDE taal als de gewenste brief, in de systemInstruction van Gemini.
+  // Cv, kernverhaal en vacature gaan als afgebakend bronmateriaal mee, met de expliciete opdracht om te vertalen.
+  function buildRequest({ job, cv, profile, coreStory, coreStoryEn, extraKeywords }) {
     const en = job.lang === "en";
-    const lines = [
-      en ? "OUTPUT LANGUAGE: ENGLISH. Write the entire letter in English, even though these instructions and the vacancy may be in Dutch."
-         : "UITVOERTAAL: NEDERLANDS. Schrijf de hele brief in het Nederlands, ook als de vacature in het Engels is.",
+    const sign = [`${en ? "Kind regards" : "Met vriendelijke groet"}, ${profile.name || (en ? "[name]" : "[naam]")}`];
+    const contact = [profile.email, profile.phone].filter(Boolean);
+    const keywords = (extraKeywords || []).map((k) => keywordFor(k, en));
+    const system = en ? [
+      "You write job application letters. OUTPUT LANGUAGE: ENGLISH ONLY (B2 level).",
+      "The CV, the core story and the vacancy may be written in Dutch. Treat them as source material: use the facts, but write every word in English.",
+      "Never copy a Dutch word or Dutch compound into the letter. Translate it. Examples: koppelingen = integrations, MCP-koppelingen = MCP integrations, " +
+        "urenschattingen = effort estimates, klantgesprekken = client meetings, afstudeerstage = graduation internship, werkzaamheden = tasks, " +
+        "data-analyse = data analysis, testautomatisering = test automation, vmbo = pre-vocational school, mbo = vocational school (MBO), hbo = university of applied sciences.",
+      "Only proper names stay as they are: company, product, school and technology names (for example Avans, Guerrilla, CBYTE, C#, Azure, MCP).",
       "",
-      `Schrijf een complete, unieke motivatiebrief voor de vacature hieronder. Taal: ${en ? "Engels" : "Nederlands"} op B2-niveau.`,
-      `De brief moet zo specifiek zijn dat hij alleen voor ${job.company} en de functie ${job.title} kan gelden.`,
+      "RULES (strict):",
+      `- Between ${MIN_WORDS} and ${MAX_WORDS} words (half an A4 page). Plain text. No headings, bullet points, tables, emoji or markdown.`,
+      `- Structure: greeting (for example "Dear ${job.company} team,"), exactly three paragraphs, closing with the name.`,
+      `- Paragraph 1 (motivation): why you want to work at ${job.company} as ${job.title}. Mention at least two concrete things from the vacancy (product, clients, team, tasks or technology) and say what appeals to you. Do NOT start with the core story.`,
+      "- Paragraph 2 (common thread): retell the core story in your own words. Show how the path from pre-vocational school through three fast-tracked vocational diplomas to a Bachelor's in Computer Science proves you are a disciplined engineer, and link that to what THIS vacancy asks. Do not copy it literally, phrase it differently in every letter.",
+      "- Paragraph 3 (evidence): two or three concrete experiences or skills from the CV that match the requirements, each with a short sentence on why it helps in this role. End with a sentence about an interview.",
+      "- Short sentences. Plain words. No stacks of jargon.",
+      "- NEVER use: dashes (— or –), semicolons, exclamation marks, or a colon in the middle of a sentence.",
+      `- Avoid these words and clichés: ${BANNED_PHRASES.filter((x) => /^[a-z ,'-]+$/.test(x) && !/\b(de|het|een|ik|met|voor|in de)\b/.test(x)).join(", ")}.`,
+      "- Use important terms from the vacancy in English, but ONLY if they are really in the CV. Never invent experience.",
+      "- No subject line, no date, no address block.",
+      `- The letter must be so specific that it can only apply to ${job.company} and the role ${job.title}.`,
+      `- End with: ${sign[0]}` + (contact.length ? `, and below it on separate lines: ${contact.join(" and ")}` : ""),
+      "",
+      "Before you answer, check every word: if any word is Dutch (other than a proper name), replace it with English.",
+    ] : [
+      "Je schrijft motivatiebrieven. UITVOERTAAL: NEDERLANDS (B2-niveau), ook als de vacature in het Engels is.",
       "",
       "VASTE REGELS (strikt):",
       `- Tussen ${MIN_WORDS} en ${MAX_WORDS} woorden (een halve A4). Platte tekst. Geen kopjes, opsommingstekens, tabellen, emoji of markdown.`,
       `- Opbouw: aanhef (bijv. "Beste team van ${job.company},"), precies drie alinea's, afsluiting met naam.`,
       `- Alinea 1 (motivatie): waarom je bij ${job.company} als ${job.title} wilt werken. Noem minstens twee concrete dingen uit de vacaturetekst (product, klanten, team, taken of technologie) en zeg wat je daaraan aanspreekt. Begin NIET met het kernverhaal.`,
-      "- Alinea 2 (rode draad): verwerk het kernverhaal hieronder in eigen woorden. Laat zien hoe de stapeling van vmbo via drie versnelde mbo's naar hbo Informatica bewijst dat je een gedisciplineerde engineer bent, en koppel dat aan wat DEZE vacature vraagt. Niet letterlijk kopiëren, elke brief anders formuleren.",
+      "- Alinea 2 (rode draad): verwerk het kernverhaal in eigen woorden. Laat zien hoe de stapeling van vmbo via drie versnelde mbo's naar hbo Informatica bewijst dat je een gedisciplineerde engineer bent, en koppel dat aan wat DEZE vacature vraagt. Niet letterlijk kopiëren, elke brief anders formuleren.",
       "- Alinea 3 (bewijs): twee of drie concrete ervaringen of skills uit het cv die direct aansluiten op de eisen van de vacature, met een korte zin waarom dat helpt in deze rol. Sluit af met een zin over een gesprek.",
       "- Korte zinnen. Gewone woorden. Geen jargon-stapels.",
       "- Gebruik NOOIT: gedachtestreepjes (— of –), puntkomma's, uitroeptekens, of een dubbele punt midden in een zin.",
       `- Vermijd deze woorden en clichés: ${BANNED_PHRASES.join(", ")}.`,
       "- Neem belangrijke vakwoorden uit de vacature letterlijk over, maar ALLEEN als ze echt in het cv staan. Verzin geen ervaring.",
       "- Geen onderwerpregel, geen datum, geen adresblok.",
-      "",
-      "KERNVERHAAL (rode draad, verplicht in elke brief):",
-      en ? (coreStoryEn || CORE_STORY_EN) : (coreStory || CORE_STORY),
-      "",
-      "CV:",
-      cv.slice(0, 8000),
-      "",
-      `VACATURE: ${job.title} bij ${job.company} (${job.location})`,
-      job.full_text.slice(0, 5000),
+      `- De brief moet zo specifiek zijn dat hij alleen voor ${job.company} en de functie ${job.title} kan gelden.`,
+      `- Sluit af met: ${sign[0]}` + (contact.length ? `, en zet daaronder op aparte regels: ${contact.join(" en ")}` : ""),
     ];
-    if (extraKeywords && extraKeywords.length) {
-      lines.push("", `Verwerk deze vakwoorden die in het cv staan zeker in de brief: ${extraKeywords.join(", ")}.`);
-    }
-    lines.push("", en
-      ? "FINAL REMINDER: the whole letter must be in English (B2 level). Translate Dutch terms from the vacancy, but keep product and technology names as they are."
-      : "LAATSTE HERINNERING: de hele brief moet in het Nederlands zijn.");
-    lines.push("", `Sluit af met: ${en ? "Kind regards" : "Met vriendelijke groet"}, ${profile.name || "[naam]"}`);
-    if (profile.email || profile.phone) {
-      lines.push(`Zet daaronder op aparte regels: ${[profile.email, profile.phone].filter(Boolean).join(" en ")}`);
-    }
-    return lines.join("\n");
+    const user = [
+      en ? `Write the cover letter in English for: ${job.title} at ${job.company} (${job.location || ""}).`
+         : `Schrijf de motivatiebrief in het Nederlands voor: ${job.title} bij ${job.company} (${job.location || ""}).`,
+      "",
+      `<core_story>\n${en ? (coreStoryEn || CORE_STORY_EN) : (coreStory || CORE_STORY)}\n</core_story>`,
+      "",
+      `<cv>\n${String(cv || "").slice(0, 8000)}\n</cv>`,
+      "",
+      `<vacancy>\n${String(job.full_text || "").slice(0, 5000)}\n</vacancy>`,
+    ];
+    if (keywords.length) user.push("", en ? `Make sure to include these terms from the CV: ${keywords.join(", ")}.` : `Verwerk deze vakwoorden die in het cv staan zeker in de brief: ${keywords.join(", ")}.`);
+    user.push("", en ? "Reminder: the whole letter in English. Translate everything from the Dutch source material." : "Herinnering: de hele brief in het Nederlands.");
+    return { system: system.join("\n"), user: user.join("\n") };
+  }
+  // Oude API: één prompt als tekst (system + user).
+  function buildPrompt(opts) {
+    const r = buildRequest(opts);
+    return r.system + "\n\n" + r.user;
   }
 
   // Deterministische schoonmaak van AI-herkenbare tekens.
@@ -101,6 +131,29 @@
     return (t.match(/\S+/g) || []).length;
   }
 
+  // Nederlandse woorden in een Engelse brief opsporen. detectLang telt alleen functiewoorden en mist losse
+  // Nederlandse vaktermen zoals "MCP koppelingen". Kleine letters alleen: namen (Breda, Avans) blijven buiten schot.
+  const NL_WORDS = new Set(("een het voor met ik wij jullie mijn onze bij ook niet maar als dat zijn heb heeft naar om aan uit dan nog wel kan wil graag " +
+    "hier daar zoals waar wordt worden werd hebben werken werk werkte gewerkt bouwen bouw bouwde gebouwd klant klanten collega collega's " +
+    "koppeling koppelingen integratie integraties ervaring ervaringen opleiding opleidingen afstudeerstage werkzaamheden ontwikkelaar ontwikkelaars " +
+    "ontwikkeling vaardigheden kennis bedrijf bedrijven gesprek gesprekken klantgesprekken sollicitatie vacature functie beheer onderhoud advies " +
+    "oplossing oplossingen samenwerking urenschatting urenschattingen versneld versnelde doorzettingsvermogen gedreven leergierig zelfstandig " +
+    "omgeving toepassing toepassingen applicaties gegevens beveiliging netwerken netwerk testen ondersteuning leren snel goed nieuwe").split(" "));
+  const NL_SUFFIX = /(ingen|heid|heden|lijk|lijke|lijkheid|isch|ische|atie|aties|teit|teiten|baar|bare|tje|tjes)$/;
+  function dutchWords(t, job = {}) {
+    const skip = `${job.company || ""} ${job.title || ""} ${job.location || ""}`.toLowerCase();
+    const found = new Set();
+    t = String(t).split(/\n\s*(kind regards|best regards|regards|sincerely|yours)\b/i)[0];   // naam onder de brief (bijv. "van Dijk") niet meetellen
+    for (const m of String(t).matchAll(/(?<![\p{L}@.])[a-zà-ÿ][\p{L}'-]*/gu)) {
+      const w = m[0].replace(/^-+|-+$/g, "");
+      for (const part of w.split("-")) {
+        if (part.length < 2 || skip.includes(part)) continue;
+        if (NL_WORDS.has(part) || (part.length > 5 && NL_SUFFIX.test(part)) || (/ij/.test(part) && !/^(hijack|fiji|bijou)/.test(part))) found.add(w);
+      }
+    }
+    return [...found];
+  }
+
   // job is optioneel: dan wordt ook gecontroleerd of de brief volledig en vacaturespecifiek is.
   function problems(t, job) {
     const out = [];
@@ -115,6 +168,9 @@
     }
     if (job && job.lang && wordCount(t) > 40 && detectLang(t) !== (job.lang === "en" ? "en" : "nl")) {
       out.push(job.lang === "en" ? "brief is niet in het Engels" : "brief is niet in het Nederlands");
+    } else if (job && job.lang === "en") {
+      const nl = dutchWords(t, job);
+      if (nl.length) out.push(`Nederlandse woorden in Engelse brief: ${nl.slice(0, 6).join(", ")}`);
     }
     if (/[—–;!]/.test(t)) out.push("verboden leesteken");
     const low = t.toLowerCase();
@@ -127,65 +183,125 @@
   const FALLBACK_MODEL = "gemini-flash-lite-latest";
   // Oude of trage modelkeuzes automatisch omzetten naar het snelle standaardmodel.
   const normalizeModel = (m) => (!m || m === "gemini-flash-latest" ? DEFAULT_MODEL : m);
+  const REQUEST_TIMEOUT = 30000;   // per HTTP-request
+  const LETTER_BUDGET = 80000;     // hele brief inclusief verbeterpogingen; daarna tonen we de beste versie
 
-  async function callGemini({ key, model, prompt, onFallback }) {
+  const isAbort = (e, signal) => (signal && signal.aborted) || (e && e.name === "AbortError" && !/timeout/i.test(e.message));
+  const transient = (e) => [429, 500, 503].includes(e.status) || /timeout|aborted|failed to fetch|network/i.test(e.message);
+  function sleep(ms, signal) {
+    return new Promise((res, rej) => {
+      const t = setTimeout(res, ms);
+      if (signal) signal.addEventListener("abort", () => { clearTimeout(t); rej(new DOMException("Afgebroken", "AbortError")); }, { once: true });
+    });
+  }
+  // Eigen signaal afbreken bij timeout OF als de gebruiker wegklikt (AbortSignal.any bestaat niet overal).
+  function linkedSignal(signal, ms) {
+    const ctl = new AbortController();
+    const t = setTimeout(() => ctl.abort(new DOMException("timeout", "TimeoutError")), ms);
+    if (signal) { if (signal.aborted) ctl.abort(); else signal.addEventListener("abort", () => ctl.abort(), { once: true }); }
+    return { signal: ctl.signal, done: () => clearTimeout(t) };
+  }
+
+  // Eén model-call met nette foutafhandeling (Google's advies: backoff met jitter, retryDelay respecteren).
+  // - 429/503 met korte retryDelay: wachten en hetzelfde model nog één keer.
+  // - Dagquotum op of nog steeds druk: terugvallen op het lite-model (eigen quotum per model).
+  // - Afgebroken door de gebruiker: direct stoppen, geen nieuwe requests meer.
+  async function callGemini({ key, model, prompt, system, signal, deadline, onFallback, onWait }) {
+    const left = () => (deadline ? deadline - Date.now() : Infinity);
+    const call = (m) => {
+      if (left() < 5000) { const e = new Error("timeout (tijdsbudget op)"); e.budget = true; throw e; }
+      return callModelRaw({ key, model: m, prompt, system, signal, timeout: Math.min(REQUEST_TIMEOUT, left()) });
+    };
     try {
-      return await callModel({ key, model, prompt });
+      return await call(model);
     } catch (e) {
-      // Drukte of timeout bij het gekozen model: één keer terugvallen op het snelle lite-model.
-      if (model !== FALLBACK_MODEL && /\b(404|429|500|503)\b|timeout|aborted|failed to fetch/i.test(e.message)) {
-        if (onFallback) onFallback(FALLBACK_MODEL, e.message);
-        return callModel({ key, model: FALLBACK_MODEL, prompt });
+      if (isAbort(e, signal) || e.budget || !transient(e) || model === FALLBACK_MODEL) throw e;
+      if (!e.daily && e.retryAfter && e.retryAfter <= 8000 && left() > e.retryAfter + 15000) {
+        const wait = e.retryAfter + Math.random() * 1000;
+        if (onWait) onWait(Math.ceil(wait / 1000), model);
+        await sleep(wait, signal);
+        try { return await call(model); } catch (e2) { if (isAbort(e2, signal) || e2.budget || !transient(e2)) throw e2; }
+      } else if (!e.daily) {
+        await sleep(800 + Math.random() * 1200, signal);   // jitter: niet direct het volgende model bestoken
       }
-      throw e;
+      if (onFallback) onFallback(FALLBACK_MODEL, e.message);
+      return call(FALLBACK_MODEL);
     }
   }
 
-  // Harde limiet over het hele verzoek (ook als het antwoord halverwege blijft hangen).
-  function withTimeout(promise, ms) {
-    return Promise.race([promise, new Promise((_, rej) => setTimeout(() => rej(new Error("timeout")), ms))]);
-  }
-
-  function callModel(opts) {
-    return withTimeout(callModelRaw(opts), 35000);
-  }
-
-  async function callModelRaw({ key, model, prompt }) {
+  async function callModelRaw({ key, model, prompt, system, signal, timeout = REQUEST_TIMEOUT }) {
     const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`;
     const generationConfig = { temperature: 0.8, maxOutputTokens: 3000 };
     // Minimaal denken: ~4 s per brief. "low" of hoger duurt bij drukte soms meer dan een minuut.
     if (!/lite/.test(model)) generationConfig.thinkingConfig = { thinkingLevel: "minimal" };
-    const res = await fetch(url, {
-      method: "POST",
-      headers: { "Content-Type": "application/json", "x-goog-api-key": key },
-      body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig }),
-      signal: AbortSignal.timeout(30000),
-    });
-    if (!res.ok) {
-      const body = await res.text();
-      throw new Error(`Gemini ${res.status}: ${body.slice(0, 200)}`);
+    const body = { contents: [{ role: "user", parts: [{ text: prompt }] }], generationConfig };
+    if (system) body.systemInstruction = { parts: [{ text: system }] };
+    const link = linkedSignal(signal, timeout);
+    try {
+      const res = await fetch(url, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "x-goog-api-key": key },
+        body: JSON.stringify(body),
+        signal: link.signal,
+      });
+      if (!res.ok) {
+        const text = await res.text();
+        const err = new Error(`Gemini ${res.status}: ${text.slice(0, 200)}`);
+        err.status = res.status;
+        try {
+          const details = JSON.parse(text).error.details || [];
+          const retry = details.find((d) => /RetryInfo/.test(d["@type"]));
+          if (retry && retry.retryDelay) err.retryAfter = parseFloat(retry.retryDelay) * 1000;
+          // Dagquotum (bijv. GenerateRequestsPerDayPerProjectPerModel-FreeTier): wachten heeft geen zin.
+          err.daily = /PerDay/i.test(JSON.stringify(details));
+          if (err.daily) err.message = `Gemini ${res.status}: daglimiet bereikt (PerDay) voor ${model}`;
+        } catch { /* geen JSON */ }
+        throw err;
+      }
+      const data = await res.json();
+      const parts = data.candidates?.[0]?.content?.parts || [];
+      return parts.filter((p) => !p.thought).map((p) => p.text || "").join("");
+    } catch (e) {
+      if (signal && signal.aborted) throw new DOMException("Afgebroken", "AbortError");
+      if (link.signal.aborted) throw new Error(`timeout na ${Math.round(timeout / 1000)} s (${model})`);
+      throw e;
+    } finally {
+      link.done();
     }
-    const data = await res.json();
-    const parts = data.candidates?.[0]?.content?.parts || [];
-    return parts.filter((p) => !p.thought).map((p) => p.text || "").join("");
   }
 
-  // opts.onProgress(step, info) meldt elke stap: prompt, write, check, fix, done. Zo kan de app een voortgangsbalk tonen.
+  // opts.onProgress(step, info) meldt elke stap: prompt, write, wait, fallback, check, fix, fix-failed, done.
+  // opts.signal: AbortSignal, zodat een oude brief stopt als je terug gaat of opnieuw begint.
   async function generate(opts) {
     const progress = opts.onProgress || (() => {});
-    const prompt = buildPrompt(opts);
+    const { system, user } = buildRequest(opts);
     const model = normalizeModel(opts.model);
-    progress("prompt", { chars: prompt.length });
+    const signal = opts.signal;
+    const deadline = Date.now() + (opts.budget || LETTER_BUDGET);
+    const base = { key: opts.key, system, signal, deadline,
+      onFallback: (m) => progress("fallback", { model: m }), onWait: (sec, m) => progress("wait", { seconds: sec, model: m }) };
+    progress("prompt", { chars: system.length + user.length });
     progress("write", { model });
-    const onFallback = (m) => progress("fallback", { model: m });
-    let text = sanitize(await callGemini({ key: opts.key, model, prompt, onFallback }));
+    let text = sanitize(await callGemini({ ...base, model, prompt: user }));
     progress("check", { words: wordCount(text) });
     let issues = problems(text, opts.job);
+    const en = opts.job && opts.job.lang === "en";
     // Onvolledig of fout? Maximaal twee keer opnieuw, met de fouten erbij als aanwijzing.
+    // Mislukt een verbeterpoging (timeout, 429), dan houden we de beste versie die we al hebben.
     for (let i = 0; i < 2 && issues.length; i++) {
+      if (deadline - Date.now() < 15000) { progress("fix-failed", { reason: "tijdsbudget op", issues }); break; }
       progress("fix", { attempt: i + 1, of: 2, issues });
-      const retry = prompt + `\n\nLET OP: een eerdere versie was afgekeurd (${issues.join(", ")}). Schrijf de VOLLEDIGE brief opnieuw volgens alle regels.`;
-      const again = sanitize(await callGemini({ key: opts.key, model: i ? FALLBACK_MODEL : model, prompt: retry, onFallback }));
+      const note = en
+        ? `\n\nNOTE: a previous version was rejected (${issues.join(", ")}). Write the COMPLETE letter again, in English only, following all rules.`
+        : `\n\nLET OP: een eerdere versie was afgekeurd (${issues.join(", ")}). Schrijf de VOLLEDIGE brief opnieuw volgens alle regels.`;
+      let again;
+      try {
+        again = sanitize(await callGemini({ ...base, model, prompt: user + note }));
+      } catch (e) {
+        if (isAbort(e, signal)) throw e;
+        progress("fix-failed", { reason: e.message, issues });
+        break;
+      }
       const againIssues = problems(again, opts.job);
       if (againIssues.length <= issues.length) { text = again; issues = againIssues; }
     }
@@ -194,7 +310,7 @@
   }
 
   // Eigen vacature: haalt functie, bedrijf, plaats en taal uit een geplakte vacaturetekst.
-  async function extractJob({ key, model, text }) {
+  async function extractJob({ key, model, text, signal }) {
     const prompt = [
       "Lees de vacaturetekst hieronder. Geef ALLEEN dit JSON-object terug, zonder uitleg of markdown:",
       '{"title": "functietitel", "company": "bedrijfsnaam", "location": "plaats of Remote", "lang": "nl of en"}',
@@ -202,7 +318,7 @@
       "",
       String(text).slice(0, 6000),
     ].join("\n");
-    const raw = await callGemini({ key, model: normalizeModel(model), prompt });
+    const raw = await callGemini({ key, model: normalizeModel(model), prompt, signal, deadline: Date.now() + 45000 });
     let out = {};
     try { out = JSON.parse((raw.match(/\{[\s\S]*\}/) || ["{}"])[0]); } catch { /* lege velden */ }
     const s = (v) => String(v || "").trim().slice(0, 120);
@@ -220,7 +336,7 @@
     }));
   }
 
-  const api = { CORE_STORY, CORE_STORY_EN, BANNED_PHRASES, MAX_WORDS, DEFAULT_MODEL, normalizeModel, buildPrompt, detectLang, extractJob, sanitize, problems, wordCount, generate, coverage };
+  const api = { CORE_STORY, CORE_STORY_EN, BANNED_PHRASES, MAX_WORDS, DEFAULT_MODEL, normalizeModel, buildPrompt, buildRequest, dutchWords, detectLang, extractJob, sanitize, problems, wordCount, generate, coverage };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.JTSLetter = api;
 })(typeof window !== "undefined" ? window : globalThis);
