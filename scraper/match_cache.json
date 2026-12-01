@@ -1,104 +1,6 @@
 {
  "cv_hash": "2ee06dbb22b325d1",
  "results": {
-  "aef2e09e00ae": {
-   "is_junior": true,
-   "score": 90,
-   "matched_skills": [
-    "Windows Server",
-    "Active Directory",
-    "Linux"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je achtergrond als ICT-beheerder en servicedeskmedewerker sluit naadloos aan bij deze junior systeembeheerfunctie."
-  },
-  "0c787255a6bd": {
-   "is_junior": true,
-   "score": 85,
-   "matched_skills": [
-    "Microsoft Azure"
-   ],
-   "missing_realistic": [
-    "Terraform",
-    "Bicep",
-    "Azure DevOps"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt al basiservaring met Azure en cloud, al mis je nog specifieke tools zoals Terraform en Bicep."
-  },
-  "f1092197472e": {
-   "is_junior": false,
-   "score": 40,
-   "matched_skills": [],
-   "missing_realistic": [
-    "Pega"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Deze rol is te senior en vraagt specifieke Pega-ervaring die niet op je cv staat."
-  },
-  "250c6bcc11f1": {
-   "is_junior": true,
-   "score": 45,
-   "matched_skills": [
-    "JavaScript"
-   ],
-   "missing_realistic": [
-    "Swift",
-    "iOS app development"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt sterke programmeerskills, maar mist professionele ervaring met Swift en native iOS-ontwikkeling."
-  },
-  "bd33b4cb2f2a": {
-   "is_junior": true,
-   "score": 30,
-   "matched_skills": [],
-   "missing_realistic": [
-    "Opleidingskunde",
-    "Didactiek"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Deze rol vraagt specifiek om onderwijskundige en didactische vaardigheden in plaats van technische softwareontwikkeling."
-  },
-  "2db1c4a0e5c6": {
-   "is_junior": true,
-   "score": 45,
-   "matched_skills": [
-    "JavaScript"
-   ],
-   "missing_realistic": [
-    "Swift",
-    "iOS app development"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je sterke developmentachtergrond past bij softwarebouw, maar je mist de gevraagde Swift- en iOS-ervaring."
-  },
-  "9cdae995e848": {
-   "is_junior": true,
-   "score": 60,
-   "matched_skills": [
-    "SQL"
-   ],
-   "missing_realistic": [
-    "OutSystems"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt een sterke achtergrond in software engineering, maar je mistvaring met het OutSystems low-code platform."
-  },
-  "b2dacfc26881": {
-   "is_junior": true,
-   "score": 75,
-   "matched_skills": [
-    "Python",
-    "REST API’s",
-    "AWS",
-    "Microsoft Azure"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je ervaring met Python, API's en cloudintegraties sluit goed aan bij deze AI-engineer consultant rol."
-  },
   "790b7d764112": {
    "is_junior": false,
    "score": 0,
@@ -586,19 +488,6 @@
    "ignored_unrealistic": [],
    "reason": "Je combinatie van IT-beheerervaring en adviesvaardigheden past uitstekend bij deze rol."
   },
-  "c700b6d0965e": {
-   "is_junior": true,
-   "score": 90,
-   "matched_skills": [
-    "Windows Server",
-    "Active Directory",
-    "netwerken",
-    "helpdesk"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je achtergrond als systeembeheerder en helpdeskmedewerker sluit naadloos aan bij deze junior functie."
-  },
   "253ee75a72f7": {
    "is_junior": true,
    "score": 90,
@@ -623,30 +512,6 @@
    "ignored_unrealistic": [],
    "reason": "Je hebt sterke IT-support en beheerervaring die goed aansluit bij deze servicedeskrol."
   },
-  "679879d1d6c8": {
-   "is_junior": false,
-   "score": 40,
-   "matched_skills": [],
-   "missing_realistic": [
-    "ervaring met functioneel beheer",
-    "kennis van iStandaarden"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Deze rol vraagt specifieke functioneel beheer- en wetgevingskennis die in je cv ontbreekt."
-  },
-  "97aeff3abbee": {
-   "is_junior": true,
-   "score": 60,
-   "matched_skills": [
-    "klantgerichtheid",
-    "probleemoplossend vermogen"
-   ],
-   "missing_realistic": [
-    "ervaring met AFAS"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt goede communicatieve skills, maar mist gerichte ervaring met het beheerspakket AFAS."
-  },
   "b90f3a5c3c08": {
    "is_junior": true,
    "score": 65,
@@ -659,17 +524,6 @@
    ],
    "ignored_unrealistic": [],
    "reason": "Je past goed bij de leerzame insteek van deze startersfunctie, hoewel HR-ervaring ontbreekt."
-  },
-  "601f52ae94a4": {
-   "is_junior": false,
-   "score": 35,
-   "matched_skills": [],
-   "missing_realistic": [
-    "ervaring met AFAS inrichten",
-    "ervaring met HR- en payrollprocessen"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Deze rol is te zwaar en vraagt diepgaande AFAS-inrichtingskennis voor complexe bedrijfsprocessen."
   },
   "2589467d9792": {
    "is_junior": false,
@@ -742,46 +596,6 @@
    "ignored_unrealistic": [],
    "reason": "Je achtergrond in IT-support en systeembeheer sluit goed aan bij deze ondersteunende rol."
   },
-  "bcef1b78ef2e": {
-   "is_junior": true,
-   "score": 70,
-   "matched_skills": [
-    "Windows Server",
-    "Active Directory",
-    "Linux"
-   ],
-   "missing_realistic": [
-    "Ervaring als functioneel beheerder"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je IT-achtergrond en communicatieve vaardigheden passen goed, hoewel je nog weinig directe ervaring hebt als functioneel beheerder."
-  },
-  "882d9518fd8d": {
-   "is_junior": true,
-   "score": 75,
-   "matched_skills": [
-    "Windows Server",
-    "Active Directory"
-   ],
-   "missing_realistic": [
-    "Ervaring met TOPdesk"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt relevante beheers- en servicedesk-ervaring, hoewel specifieke kennis van TOPdesk ontbreekt."
-  },
-  "6260ecb4498e": {
-   "is_junior": false,
-   "score": 30,
-   "matched_skills": [],
-   "missing_realistic": [
-    "Master-doctoraal",
-    "Jarenlange senior business analyse ervaring"
-   ],
-   "ignored_unrealistic": [
-    "Master-doctoraal gevraagd terwijl je een hbo-bachelor hebt"
-   ],
-   "reason": "Deze rol vraagt om een master en senior werk- en denkniveau wat niet past bij een startende hbo'er."
-  },
   "841e6565040a": {
    "is_junior": false,
    "score": 30,
@@ -791,16 +605,6 @@
    ],
    "ignored_unrealistic": [],
    "reason": "De vacature bevat onvoldoende details voor een junior match op inkoopgebied."
-  },
-  "ac22d8a69982": {
-   "is_junior": true,
-   "score": 50,
-   "matched_skills": [],
-   "missing_realistic": [
-    "Ervaring met KYC en compliance"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt klantgerichte ervaring en affiniteit met security, maar mist specifieke KYC-analist ervaring."
   },
   "48538a20c24d": {
    "is_junior": false,
@@ -849,30 +653,6 @@
    "ignored_unrealistic": [],
    "reason": "Je hebt geen achtergrond in productanalyse binnen de e-commerce."
   },
-  "eaf3b11e4b09": {
-   "is_junior": false,
-   "score": 35,
-   "matched_skills": [
-    "SQL"
-   ],
-   "missing_realistic": [
-    "data-analyse ervaring"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt affiniteit met data, maar deze functie vraagt om specifieke ervaring als data- en businessanalist."
-  },
-  "eef25cf24284": {
-   "is_junior": true,
-   "score": 85,
-   "matched_skills": [
-    "Windows Server",
-    "Active Directory",
-    "Ubuntu / Linux"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je IT-servicedeskervaring bij OGD sluit erg goed aan bij deze ondersteunende IT-rol."
-  },
   "8590e7857135": {
    "is_junior": true,
    "score": 75,
@@ -895,17 +675,6 @@
    ],
    "ignored_unrealistic": [],
    "reason": "Je achtergrond is volledig in software en IT-beheer, terwijl deze rol zich richt op bouwkundige en industriële utilities."
-  },
-  "107a08bfdada": {
-   "is_junior": false,
-   "score": 10,
-   "matched_skills": [],
-   "missing_realistic": [
-    "bouwkundige achtergrond",
-    "ervaring met utilities en industriële installaties"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt een ICT-achtergrond en deze rol vraagt specifiek om bouwkundige en industriële ervaring."
   },
   "024450f5b27a": {
    "is_junior": true,
@@ -4565,6 +4334,194 @@
     "uitgebreide senior consultancy eisen"
    ],
    "reason": "Je hebt weliswaar basiskennis van cloud en security, maar deze rol vraagt senior consultancy- en risicobeheerervaring die niet past bij jouw junior profiel."
+  },
+  "13ccad2bd8c8": {
+   "is_junior": true,
+   "score": 60,
+   "matched_skills": [
+    "Python",
+    "SQL"
+   ],
+   "missing_realistic": [
+    "Ervaring met trading en risicoanalyse"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt een relevante hbo-achtergrond en programmeer ervaring, maar de rol vraagt specifieke affiniteit met trading en marktrisico's die niet direct uit je cv blijkt."
+  },
+  "a158a94e316f": {
+   "is_junior": true,
+   "score": 75,
+   "matched_skills": [
+    "Python",
+    "Java"
+   ],
+   "missing_realistic": [
+    "Diepgaande C++ ervaring"
+   ],
+   "ignored_unrealistic": [
+    "Vereiste laatste jaar van studie in 2027"
+   ],
+   "reason": "Je hebt een sterke basis in Python en Java en een goede opleiding Informatica, wat goed past bij dit graduateship."
+  },
+  "a7c612002cb7": {
+   "is_junior": true,
+   "score": 90,
+   "matched_skills": [
+    "Playwright (testing)",
+    "REST API’s",
+    "Git / Bitbucket"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je ervaring met Playwright, API's en testen sluit naadloos aan bij deze testrol voor een junior."
+  },
+  "1661f6fe3896": {
+   "is_junior": true,
+   "score": 90,
+   "matched_skills": [
+    "Python",
+    "LLM’s",
+    "MCP / AI-koppelingen"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je stage-ervaring met Python en AI-toepassingen sluit erg goed aan bij deze meewerkstage."
+  },
+  "e9334e79d4ed": {
+   "is_junior": false,
+   "score": 65,
+   "matched_skills": [
+    "C# / .NET"
+   ],
+   "missing_realistic": [
+    "Enkele jaren professionele backend-ervaring"
+   ],
+   "ignored_unrealistic": [
+    "Een paar jaar ervaring met Node of C#"
+   ],
+   "reason": "Je hebt al wat C#-ervaring opgedaan, maar de vacature vraagt expliciet om enkele jaren professionele werkervaring."
+  },
+  "317d00fe3141": {
+   "is_junior": true,
+   "score": 50,
+   "matched_skills": [
+    "Ubuntu / Linux"
+   ],
+   "missing_realistic": [
+    "Embedded systems ervaring"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt een Linux-basis, maar mist gerichte ervaring met embedded softwareontwikkeling."
+  },
+  "3d1a257e108b": {
+   "is_junior": false,
+   "score": 40,
+   "matched_skills": [],
+   "missing_realistic": [
+    "Jarenlange consultancy-ervaring",
+    "Diepgaande netwerkarchitectuur"
+   ],
+   "ignored_unrealistic": [
+    "Salarisindicatie die past bij een senior consultant"
+   ],
+   "reason": "Deze consultantrol op senior niveau vraagt veel meer ervaring dan je tot nu toe hebt opgebouwd."
+  },
+  "da4145a8552a": {
+   "is_junior": true,
+   "score": 80,
+   "matched_skills": [
+    "SQL",
+    "Analytisch vermogen"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [
+    "Specifieke bedrijfskunde achtergrond"
+   ],
+   "reason": "Je hbo-bachelor Informatica en je communicatieve vaardigheden passen goed bij deze verbetertrajecten."
+  },
+  "d0d27de71dc3": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "Windows Server",
+    "Active Directory",
+    "Ubuntu / Linux"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt al goede ervaring met systeembeheer en Windows Server opgedaan bij OGD."
+  },
+  "f91bb004deb7": {
+   "is_junior": true,
+   "score": 90,
+   "matched_skills": [
+    "Windows Server",
+    "Active Directory"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je achtergrond bij OGD sluit erg goed aan bij deze startersrol in de it-support."
+  },
+  "c1dca6ae3081": {
+   "is_junior": true,
+   "score": 80,
+   "matched_skills": [
+    "Windows Server",
+    "Active Directory",
+    "Microsoft Azure"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je technische en communicatieve vaardigheden passen goed bij deze beheersrol."
+  },
+  "4d6c31f7ef73": {
+   "is_junior": false,
+   "score": 40,
+   "matched_skills": [],
+   "missing_realistic": [
+    "Ervaring als functioneel beheerder"
+   ],
+   "ignored_unrealistic": [
+    "Salaris tot €5.654"
+   ],
+   "reason": "Deze functie is te senior qua salaris en gevraagde ervaring voor een starter."
+  },
+  "969a2c6396d1": {
+   "is_junior": false,
+   "score": 45,
+   "matched_skills": [],
+   "missing_realistic": [
+    "Ervaring met specifiek functioneel beheer"
+   ],
+   "ignored_unrealistic": [
+    "Relevante werkervaring binnen functioneel beheer"
+   ],
+   "reason": "De vacature vraagt specifiek om al opgedane werkervaring in functioneel beheer."
+  },
+  "f4f75eebe379": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "Windows Server",
+    "Active Directory"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je servicedesk-ervaring bij OGD sluit naadloos aan op deze ondersteunende rol."
+  },
+  "3204100b556e": {
+   "is_junior": false,
+   "score": 30,
+   "matched_skills": [
+    "Java"
+   ],
+   "missing_realistic": [
+    "Ervaring als business analist"
+   ],
+   "ignored_unrealistic": [
+    "Sr. Business Analyst rol"
+   ],
+   "reason": "Deze rol vraagt om senior ervaring als businessanalist die jij nog mist."
   }
  }
 }
