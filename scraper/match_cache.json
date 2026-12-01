@@ -1,118 +1,6 @@
 {
  "cv_hash": "2ee06dbb22b325d1",
  "results": {
-  "aa9e053150e7": {
-   "is_junior": false,
-   "score": 10,
-   "matched_skills": [],
-   "missing_realistic": [
-    "notariële administratie",
-    "juridische ondersteuning",
-    "kennis van ondernemingsrecht"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt een technische achtergrond in IT en software development, terwijl deze rol zich richt op juridische en notariële ondersteuning."
-  },
-  "fc9f4e881541": {
-   "is_junior": true,
-   "score": 65,
-   "matched_skills": [
-    "C#",
-    ".NET",
-    "Python"
-   ],
-   "missing_realistic": [
-    "PLC-programmering",
-    "inbedrijfstellen van fysieke machines"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je C#- en .NET-ervaring sluit goed aan bij het ontwerpen van software, al mis je specifieke industriële automatisering en PLC-kennis."
-  },
-  "1ee2d54627b6": {
-   "is_junior": true,
-   "score": 75,
-   "matched_skills": [
-    "incidenten oplossen",
-    "ondersteunen van gebruikers"
-   ],
-   "missing_realistic": [
-    "ervaring met onderwijsapplicaties zoals Osiris of Canvas"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je achtergrond in IT-beheer en servicedesk past goed bij het functioneel beheer en de ondersteuning van gebruikers."
-  },
-  "73aca2252ffa": {
-   "is_junior": true,
-   "score": 70,
-   "matched_skills": [
-    "SQL",
-    "data-analyseren"
-   ],
-   "missing_realistic": [
-    "Power BI",
-    "ervaring binnen het sociaal domein of Wmo"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je SQL-vaardigheden en analytische vermogen vormen een goede basis voor data-analyse, al mis je nog ervaring met Power BI."
-  },
-  "6fd3c9c12b60": {
-   "is_junior": false,
-   "score": 50,
-   "matched_skills": [
-    "Python",
-    "software testen en documenteren"
-   ],
-   "missing_realistic": [
-    "PLC-code",
-    "ervaring met machines en industriële besturing"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je programmeerervaring sluit gedeeltelijk aan, maar de rol vraagt diepgaande kennis van PLC-systemen en machinebouw die je niet hebt."
-  },
-  "1fdaca868509": {
-   "is_junior": false,
-   "score": 40,
-   "matched_skills": [
-    "JavaScript",
-    "Python",
-    "SQL",
-    "Git"
-   ],
-   "missing_realistic": [
-    "ervaring binnen consultancy of private equity"
-   ],
-   "ignored_unrealistic": [
-    "jarenlange senior consultancy ervaring"
-   ],
-   "reason": "Je hebt sterke programmeerskills, maar de context van private equity en consultancy past beter bij een ervaren profiel."
-  },
-  "54565e2c2511": {
-   "is_junior": true,
-   "score": 85,
-   "matched_skills": [
-    "Ubuntu / Linux",
-    "SQL",
-    "Git / Bitbucket",
-    "REST API’s"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je technische ondersteuningservaring en kennis van Linux en databases sluiten goed aan bij deze support- en implementatierol."
-  },
-  "c12155288a4b": {
-   "is_junior": false,
-   "score": 40,
-   "matched_skills": [
-    "Python",
-    "SQL",
-    "AWS"
-   ],
-   "missing_realistic": [
-    "Ervaring als medior/senior data engineer"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt affiniteit met Python en cloudopslag, maar de rol van data engineer vraagt meer diepgaande engineeringervaring dan je als starter meebrengt."
-  },
   "aef2e09e00ae": {
    "is_junior": true,
    "score": 90,
@@ -4554,6 +4442,129 @@
     "geen strafblad"
    ],
    "reason": "Je hebt al je bachelordiploma Informatica en past goed bij de gevraagde .NET-, JavaScript- en PHP-kennis."
+  },
+  "300ff58372c3": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "Java",
+    "Git / Bitbucket"
+   ],
+   "missing_realistic": [
+    "MongoDB",
+    "Reactive programming"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je Java-kennis en leergierigheid sluiten goed aan bij dit startersprogramma."
+  },
+  "fc7139d8d680": {
+   "is_junior": true,
+   "score": 60,
+   "matched_skills": [
+    "JavaScript",
+    "C#"
+   ],
+   "missing_realistic": [
+    "Mendix platform experience"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt sterke programmeersites maar mist specifieke Mendix-ervaring voor deze functie."
+  },
+  "afa1420d5769": {
+   "is_junior": true,
+   "score": 75,
+   "matched_skills": [
+    "Cyber Security Awareness",
+    "Principles of Secure Coding"
+   ],
+   "missing_realistic": [
+    "Risk & Compliance background"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je achtergrond in security en goede communicatieve vaardigheden passen bij deze adviesrol."
+  },
+  "1cbc859792b5": {
+   "is_junior": false,
+   "score": 30,
+   "matched_skills": [
+    "C#",
+    ".NET",
+    "Python"
+   ],
+   "missing_realistic": [
+    "PLC programming",
+    "Industrial automation"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Deze rol richt zich op industriële PLC-systemen in plaats van reguliere software engineering."
+  },
+  "2ef86a353d44": {
+   "is_junior": true,
+   "score": 50,
+   "matched_skills": [
+    "SQL"
+   ],
+   "missing_realistic": [
+    "SAP S/4HANA",
+    "SAP Pricing"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je IT-achtergrond is passend, maar je mist specifieke SAP-ervaring voor dit consultancy-traject."
+  },
+  "ee4c1d79aa25": {
+   "is_junior": true,
+   "score": 80,
+   "matched_skills": [
+    "Ubuntu / Linux",
+    "Windows Server",
+    "Active Directory",
+    "AWS"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je mbo ICT-beheerdiploma en ervaring met servers sluiten uitstekend aan bij deze beheerfunctie."
+  },
+  "c1d3f8585377": {
+   "is_junior": true,
+   "score": 70,
+   "matched_skills": [
+    "SQL",
+    "Klantencontact"
+   ],
+   "missing_realistic": [
+    "Functioneel beheer ervaring"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je brede ICT-achtergrond en klantgerichte ervaring bieden een goede basis voor functioneel beheer."
+  },
+  "60b21e0ff831": {
+   "is_junior": false,
+   "score": 20,
+   "matched_skills": [],
+   "missing_realistic": [
+    "Elektrotechniek",
+    "Installatietechniek"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Deze functie vraagt een afgeronde opleiding elektrotechniek in plaats van IT."
+  },
+  "867c7ce51f2d": {
+   "is_junior": false,
+   "score": 30,
+   "matched_skills": [
+    "AWS",
+    "Azure",
+    "Cloud"
+   ],
+   "missing_realistic": [
+    "consultancy en risk management",
+    "regulatory compliance ervaring"
+   ],
+   "ignored_unrealistic": [
+    "salaris €6,500 tot €8,000",
+    "uitgebreide senior consultancy eisen"
+   ],
+   "reason": "Je hebt weliswaar basiskennis van cloud en security, maar deze rol vraagt senior consultancy- en risicobeheerervaring die niet past bij jouw junior profiel."
   }
  }
 }
