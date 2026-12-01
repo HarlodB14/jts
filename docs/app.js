@@ -311,17 +311,61 @@
     deck.style.height = Math.max(280, Math.min(680, innerHeight - top - below)) + "px";
   }
   addEventListener("resize", sizeDeck);
+  // Swipe-overzicht: 10 vacatures per pagina, scrollbaar in een strook boven de kaart.
+  const PAGE = 10;
+  let swipeCur = null, swipePos = 0;   // id van de huidige kaart, en positie als terugval als die verdwenen is
+  function deckState(list) {
+    let pos = list.findIndex((j) => j.id === swipeCur);
+    if (pos < 0) pos = Math.min(swipePos, list.length - 1);
+    pos = Math.max(0, pos);
+    swipeCur = list[pos] ? list[pos].id : null; swipePos = pos;
+    return { pos, page: Math.floor(pos / PAGE), pages: Math.max(1, Math.ceil(list.length / PAGE)) };
+  }
+  function goSwipe(list, pos) {
+    pos = Math.max(0, Math.min(list.length - 1, pos));
+    if (list[pos]) { swipeCur = list[pos].id; swipePos = pos; }
+    renderDeck();
+  }
+  function renderPager(list, st) {
+    const pager = $("#swipe-pager");
+    if (!list.length) { pager.innerHTML = ""; return; }
+    const from = st.page * PAGE, items = list.slice(from, from + PAGE);
+    const scCls = (sc) => (sc == null ? "" : sc >= 75 ? "hi" : sc >= 55 ? "mid" : "lo");
+    pager.innerHTML = `
+      <div class="pager-row">
+        <button class="btn small" data-pg="prev" ${st.page ? "" : "disabled"} aria-label="Vorige 10 vacatures">‹ Vorige 10</button>
+        <span class="muted">${from + 1}-${from + items.length} van ${list.length} · pagina ${st.page + 1}/${st.pages}</span>
+        <button class="btn small" data-pg="next" ${st.page < st.pages - 1 ? "" : "disabled"} aria-label="Volgende 10 vacatures">Volgende 10 ›</button>
+      </div>
+      <div class="qstrip" role="list">${items.map((j, i) => `
+        <button class="qitem${from + i === st.pos ? " on" : ""}" role="listitem" data-pos="${from + i}" title="${esc(j.title)} · ${esc(j.company)}">
+          <span class="qn">${from + i + 1}</span>
+          <span class="qt">${esc(j.title)}</span>
+          <span class="qc">${esc(j.company)}</span>
+          ${score(j) != null ? `<span class="b score ${scCls(score(j))}">${score(j)}%</span>` : ""}
+        </button>`).join("")}</div>`;
+    pager.onclick = (e) => {
+      const b = e.target.closest("button"); if (!b || b.disabled) return;
+      if (b.dataset.pg === "prev") goSwipe(list, (st.page - 1) * PAGE);
+      else if (b.dataset.pg === "next") goSwipe(list, (st.page + 1) * PAGE);
+      else if (b.dataset.pos) goSwipe(list, +b.dataset.pos);
+    };
+    const on = $(".qitem.on", pager);
+    if (on) { const strip = on.parentElement; strip.scrollLeft = on.offsetLeft - (strip.clientWidth - on.offsetWidth) / 2; }
+  }
   function renderDeck() {
     const deck = $("#deck");
-    requestAnimationFrame(sizeDeck);
     const list = filtered({ deck: true });
+    const st = deckState(list);
+    renderPager(list, st);
+    requestAnimationFrame(sizeDeck);
     deck.innerHTML = "";
     if (!list.length) {
       deck.innerHTML = `<div class="empty">Alles gezien in deze selectie.<br>Bekijk alle vacatures in de <a href="#" id="to-list">lijst</a>.</div>`;
       $("#to-list").onclick = (e) => { e.preventDefault(); show("list"); };
       return;
     }
-    list.slice(0, 2).reverse().forEach((j, i, arr) => {
+    list.slice(st.pos, st.pos + 2).reverse().forEach((j, i, arr) => {
       const el = document.createElement("article");
       el.className = "card" + (i < arr.length - 1 ? " behind" : "");
       el.innerHTML = `<div class="stamp yes">SOLLICITEER</div><div class="stamp no">SKIP</div>` + cardHtml(j);
@@ -362,6 +406,9 @@
     const top = $("#deck").lastElementChild;
     if (!top || !top.dataset.id) return;
     const job = jobs.find((j) => j.id === top.dataset.id);
+    // Volgende kaart onthouden: bewaarde of gekozen vacatures blijven in de lijst staan.
+    const list = filtered({ deck: true }), pos = list.findIndex((j) => j.id === job.id);
+    if (list[pos + 1]) { swipeCur = list[pos + 1].id; swipePos = pos + (kind === "no" ? 0 : 1); }
     const dir = kind === "no" ? -1 : 1;
     top.style.transform = `translateX(${dir * 600}px) rotate(${dir * 30}deg)`;
     top.style.opacity = 0;
@@ -428,16 +475,118 @@
     $("#sheet-x").onclick = closeSheet;
   }
   function closeSheet() {
+    genSeq++;   // lopende brief niet meer tonen
     $("#sheet").classList.remove("on"); $("#sheet-bg").classList.remove("on");
     document.body.classList.remove("sheet-open");
     render();
   }
+
+  // ---------- voortgang tijdens het schrijven ----------
+  // Elke stap krijgt een status: todo, active, done (groen vinkje), skip of error. Met balk, tijd, retry en terug-knop.
+  let genSeq = 0;
+  const isOwn = (job) => String(job.id || "").startsWith("own-");
+  // Velden van een eigen vacature terug in het formulier, zodat je ze kunt aanpassen.
+  const ownForm = (job) => ({ editId: job.id, text: job.full_text, title: job.title, company: job.company,
+    location: job.location, url: job.url, letterLang: letterLang[job.id] || "" });
+  function backTarget(job) {
+    return isOwn(job)
+      ? { label: "← Terug naar formulier", go: () => openOwnSheet(ownForm(job)) }
+      : { label: "← Profiel aanpassen", go: () => { closeSheet(); show("profile"); } };
+  }
+  function letterSteps(job, lang, extraKeywords) {
+    return [
+      { id: "prompt", label: "Gegevens verzamelen", detail: `Cv, kernverhaal en vacaturetekst van ${job.company || "de werkgever"}` +
+        (extraKeywords && extraKeywords.length ? ` + ${extraKeywords.length} ontbrekende vakwoorden` : "") },
+      { id: "write", label: `${lang === "en" ? "Engelse" : "Nederlandse"} brief schrijven`, detail: "Gemini schrijft de brief, meestal 5 tot 10 seconden" },
+      { id: "check", label: "ATS-controle", detail: "Lengte, drie alinea's, taal, clichés en verboden leestekens" },
+      { id: "fix", label: "Verbeteren", detail: "Alleen nodig als de controle iets vindt" },
+      { id: "save", label: "Opslaan", detail: "Brief bewaren op dit apparaat" },
+    ];
+  }
+  function startProgress(job, steps, { title, back, retry }) {
+    const seq = ++genSeq, t0 = Date.now();
+    const state = Object.fromEntries(steps.map((st) => [st.id, "todo"]));
+    sheetShell(job, `
+      <div class="prog" aria-live="polite">
+        <div class="prog-title"><b id="prog-title">${esc(title)}</b><span class="muted" id="prog-time">0 s</span></div>
+        <div class="prog-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="prog-fill"></i></div>
+        <div class="muted" id="prog-pct">0%</div>
+        <ol class="steps">${steps.map((st) => `
+          <li class="step todo" data-step="${st.id}">
+            <span class="dot" aria-hidden="true"></span>
+            <div><b>${esc(st.label)}</b><div class="muted" data-detail>${esc(st.detail || "")}</div></div>
+          </li>`).join("")}</ol>
+        <div class="prog-err" id="prog-err" hidden></div>
+      </div>`,
+      `<button class="btn wide" id="prog-back">${esc(back.label)}</button>
+       <button class="btn primary" id="prog-retry" hidden>↻ Opnieuw proberen</button>`);
+    const alive = () => seq === genSeq;
+    $("#prog-back").onclick = () => { genSeq++; back.go(); };
+    $("#prog-retry").onclick = () => retry();
+    const timer = setInterval(() => {
+      const el = $("#prog-time");
+      if (!alive() || !el) return clearInterval(timer);
+      el.textContent = Math.round((Date.now() - t0) / 1000) + " s";
+    }, 500);
+    const paint = () => {
+      if (!alive()) return;
+      const vals = Object.values(state);
+      const done = vals.filter((v) => v === "done" || v === "skip").length + vals.filter((v) => v === "active").length * 0.4;
+      const pct = Math.round((done / vals.length) * 100);
+      $("#prog-fill").style.width = pct + "%";
+      $("#prog-pct").textContent = pct + "%";
+      $(".prog-bar").setAttribute("aria-valuenow", pct);
+      $(".prog-bar").classList.toggle("busy", vals.includes("active"));
+    };
+    const api = {
+      alive,
+      set(id, st, detail) {
+        if (!alive() || !(id in state)) return;
+        // Een nieuwe actieve stap rondt alle eerdere actieve stappen af.
+        if (st === "active") for (const k in state) { if (k === id) break; if (state[k] === "active" || state[k] === "todo") api.set(k, state[k] === "todo" ? "skip" : "done"); }
+        state[id] = st;
+        const li = $(`.step[data-step="${id}"]`);
+        li.className = "step " + st;
+        if (detail != null) $("[data-detail]", li).textContent = detail;
+        paint();
+      },
+      fail(msg) {
+        clearInterval(timer);
+        if (!alive()) return;
+        const cur = Object.keys(state).find((k) => state[k] === "active") || Object.keys(state).find((k) => state[k] === "todo");
+        if (cur) api.set(cur, "error");
+        $("#prog-title").textContent = "Er ging iets mis";
+        $(".prog-bar").classList.add("failed");
+        const err = $("#prog-err");
+        err.hidden = false;
+        err.innerHTML = `<b>${esc(friendlyError(msg))}</b><div class="muted">${esc(msg)}</div>`;
+        $("#prog-retry").hidden = false;
+        $("#prog-back").classList.remove("wide");
+      },
+      finish() {
+        clearInterval(timer);
+        for (const k in state) if (state[k] === "active") api.set(k, "done"); else if (state[k] === "todo") api.set(k, "skip");
+        if (alive()) $("#prog-title").textContent = "Klaar";
+      },
+    };
+    return api;
+  }
+  function friendlyError(msg) {
+    if (/\b(400|401|403)\b|API key/i.test(msg)) return "Je Gemini API-key lijkt niet te kloppen. Controleer hem bij Profiel.";
+    if (/\b429\b/.test(msg)) return "Gemini is druk of je limiet is bereikt. Wacht even en probeer opnieuw.";
+    if (/\b(500|503)\b/.test(msg)) return "Gemini is tijdelijk niet beschikbaar. Probeer het zo opnieuw.";
+    if (/timeout|aborted/i.test(msg)) return "Het duurde te lang. Probeer het opnieuw.";
+    if (/failed to fetch|network/i.test(msg)) return "Geen verbinding. Controleer je internet en probeer opnieuw.";
+    return "De brief kon niet worden gemaakt.";
+  }
+  const STEP_SKIPPED = { fix: "Niet nodig, de brief kwam direct door de controle" };
 
   async function openSheet(job, extraKeywords) {
     $("#sheet-bg").classList.add("on"); $("#sheet").classList.add("on");
     document.body.classList.add("sheet-open");
     const openBtn = job.url ? `<a class="btn" href="${esc(safeUrl(job.url))}" target="_blank" rel="noopener">Open vacature ↗</a>` : "";
     if (!profile.cv || !profile.key) {
+      genSeq++;
       sheetShell(job, `<p>Vul eerst je cv en Gemini API-key in bij Profiel.</p>`,
         `<button class="btn primary" id="go-prof">Naar profiel</button>${openBtn}`);
       $("#go-prof").onclick = () => { closeSheet(); show("profile"); };
@@ -447,21 +596,43 @@
     let text = letters[key];
     // Opgeslagen brief in de verkeerde taal (bijv. een eerdere mislukte EN-poging)? Dan opnieuw schrijven.
     if (text && L.wordCount(text) > 40 && L.detectLang(text) !== lang) text = "";
-    if (!text || extraKeywords) {
-      sheetShell(job, `<div class="sheet-loading"><span class="spinner"></span>${lang === "en" ? "Engelse" : "Nederlandse"} brief schrijven voor ${esc(job.company)}...<div class="muted">Duurt meestal 5 tot 10 seconden</div></div>`);
-      try {
-        const res = await L.generate({ job: { ...job, lang }, cv: profile.cv, profile, coreStory: profile.coreStory, coreStoryEn: profile.coreStoryEn,
-          key: profile.key, model: profile.model, extraKeywords });
-        text = res.text;
-        letters[key] = text; store.set("letters2", letters);
-      } catch (e) {
-        sheetShell(job, `<p class="issues">Fout bij genereren: ${esc(e.message)}</p>`,
-          `<button class="btn primary" id="retry">Opnieuw proberen</button>${openBtn}`);
-        $("#retry").onclick = () => openSheet(job);
-        return;
-      }
+    if (text && !extraKeywords) { genSeq++; return renderSheet(job, text); }
+    const prog = startProgress(job, letterSteps(job, lang, extraKeywords), {
+      title: `Brief schrijven voor ${job.company}`, back: backTarget(job), retry: () => openSheet(job, extraKeywords),
+    });
+    await writeLetter(job, extraKeywords, prog);
+  }
+
+  // Schrijft de brief en werkt de voortgang bij. Wordt ook gebruikt door de eigen-vacature-flow.
+  async function writeLetter(job, extraKeywords, prog) {
+    const lang = langOf(job), key = letterKey(job);
+    let res;
+    try {
+      res = await L.generate({ job: { ...job, lang }, cv: profile.cv, profile, coreStory: profile.coreStory, coreStoryEn: profile.coreStoryEn,
+        key: profile.key, model: profile.model, extraKeywords,
+        onProgress: (step, info) => {
+          if (step === "prompt") prog.set("prompt", "active");
+          if (step === "write") prog.set("write", "active", `Gemini (${info.model}) schrijft de brief, meestal 5 tot 10 seconden`);
+          if (step === "fallback") prog.set("write", "active", `Model is druk, overgestapt op ${info.model}`);
+          if (step === "check") prog.set("check", "active", `${info.words} woorden ontvangen, regels controleren`);
+          if (step === "fix") prog.set("fix", "active", `Poging ${info.attempt} van ${info.of}: ${info.issues.join(", ")}`);
+          if (step === "done") {
+            prog.set("check", "done", info.issues.length ? `Nog aandachtspunten: ${info.issues.join(", ")}` : `${info.words} woorden, ATS-clean`);
+            if (!$('.step[data-step="fix"]').classList.contains("active")) prog.set("fix", "skip", STEP_SKIPPED.fix);
+            else prog.set("fix", "done", info.issues.length ? "Beste versie gekozen" : "Verbeterd en goedgekeurd");
+          }
+        } });
+    } catch (e) {
+      prog.fail(e.message || String(e));
+      return;
     }
-    renderSheet(job, text);
+    // Ook als je intussen bent teruggegaan, bewaren we de brief.
+    letters[key] = res.text; store.set("letters2", letters);
+    if (!prog.alive()) return;
+    prog.set("save", "active");
+    prog.set("save", "done", "Bewaard op dit apparaat");
+    prog.finish();
+    setTimeout(() => { if (prog.alive()) { genSeq++; renderSheet(job, res.text); } }, 650);
   }
 
   function renderSheet(job, text) {
@@ -481,6 +652,7 @@
           <button class="chip ${lang === "en" ? "on" : ""}" data-lang="en" aria-pressed="${lang === "en"}">EN</button>
         </div>
         <button class="btn" id="regen">↻ Nieuwe versie</button>
+        ${isOwn(job) ? `<button class="btn" id="edit-own">✎ Vacature aanpassen</button>` : ""}
         ${fixable.length ? `<button class="btn" id="fix">+ Verwerk ontbrekende (${fixable.length})</button>` : ""}
       </div>
       ${cov.length ? `<details class="covbox"><summary>Keyword-dekking (${cov.filter((c) => c.inLetter).length}/${cov.length} in brief)</summary>
@@ -505,6 +677,7 @@
     if ($("#open")) $("#open").onclick = () => { if (!status[job.id]) setStatus(job, "saved"); };
     if (fixable.length) $("#fix").onclick = () => openSheet(job, fixable);
     $("#regen").onclick = () => { delete letters[key]; openSheet(job); };
+    if ($("#edit-own")) $("#edit-own").onclick = () => openOwnSheet(ownForm(job));
     document.querySelectorAll("#sheet [data-lang]").forEach((b) => b.onclick = () => {
       if (b.dataset.lang === lang) return;
       letterLang[job.id] = b.dataset.lang; store.set("letterLang", letterLang);
@@ -519,6 +692,7 @@
     (t.match(/\b(de|het|een|en|je|jouw|wij|met|van)\b/gi) || []).length;
 
   function openOwnSheet(pre = {}, msg = "") {
+    genSeq++;
     $("#sheet-bg").classList.add("on"); $("#sheet").classList.add("on");
     document.body.classList.add("sheet-open");
     if (!profile.cv || !profile.key) {
@@ -534,13 +708,14 @@
         <div class="seg" role="group" aria-label="Taal van de brief">
           ${[["", "Auto"], ["nl", "NL"], ["en", "EN"]].map(([v, t]) => `<button class="chip ${(pre.letterLang || "") === v ? "on" : ""}" data-ownlang="${v}" aria-pressed="${(pre.letterLang || "") === v}">${t}</button>`).join("")}
         </div></div>
+      ${pre.editId ? `<p class="muted">Pas de vacaturetekst of de velden aan en schrijf de brief opnieuw.</p>` : ""}
       <details class="covbox"${open ? " open" : ""}><summary>Functie, bedrijf en link (optioneel, anders leest JTS ze zelf uit)</summary>
         <label class="field">Functie <input id="own-title" value="${esc(pre.title || "")}"></label>
         <label class="field">Bedrijf <input id="own-company" value="${esc(pre.company || "")}"></label>
         <label class="field">Plaats <input id="own-loc" value="${esc(pre.location || "")}"></label>
         <label class="field">Link naar vacature <input id="own-url" type="url" value="${esc(pre.url || "")}" placeholder="https://..."></label>
       </details>`,
-      `<button class="btn primary wide" id="own-go">Lees vacature en schrijf brief</button>`);
+      `<button class="btn primary wide" id="own-go">${pre.editId ? "Schrijf brief opnieuw" : "Lees vacature en schrijf brief"}</button>`);
     if ($("#own-paste")) $("#own-paste").onclick = async () => {
       try { $("#own-text").value = await navigator.clipboard.readText(); } catch { toast("Plakken niet toegestaan, houd het veld ingedrukt en kies Plakken"); }
     };
@@ -551,7 +726,7 @@
         x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", x === b);
       });
     });
-    $("#own-go").onclick = () => makeOwnJob({ letterLang: ownLang,
+    $("#own-go").onclick = () => makeOwnJob({ letterLang: ownLang, editId: pre.editId,
       text: $("#own-text").value.trim(), title: $("#own-title").value.trim(), company: $("#own-company").value.trim(),
       location: $("#own-loc").value.trim(), url: $("#own-url").value.trim(),
     });
@@ -560,23 +735,45 @@
   async function makeOwnJob(f) {
     if (f.text.length < 80) return openOwnSheet(f, "Plak eerst de vacaturetekst. Een link alleen is niet genoeg, JTS kan de pagina zelf niet openen.");
     let lang = looksEnglish(f.text) ? "en" : "nl";
+    const id = f.editId && ownJobs[f.editId] ? f.editId : "own-" + Date.now().toString(36);
+    const draft = { id, title: f.title || "Eigen vacature", company: f.company || "", location: f.location };
+    const steps = [{ id: "read", label: "Vacature lezen", detail: "Functie, bedrijf, plaats en taal uitlezen" },
+      ...letterSteps(draft, f.letterLang || lang)];
+    const prog = startProgress(draft, steps, {
+      title: "Vacature lezen en brief schrijven", back: { label: "← Terug naar formulier", go: () => openOwnSheet(f) },
+      retry: () => makeOwnJob(f),
+    });
+    prog.set("read", "active");
     if (!f.title || !f.company || !f.location) {
-      sheetShell(OWN, `<div class="sheet-loading"><span class="spinner"></span>Vacature lezen...<div class="muted">Functie, bedrijf en plaats uitlezen</div></div>`);
       try {
         const x = await L.extractJob({ key: profile.key, model: profile.model, text: f.text });
         f.title ||= x.title; f.company ||= x.company; f.location ||= x.location; lang = x.lang;
-      } catch { /* zelf invullen */ }
+      } catch (e) {
+        if (!f.title || !f.company) return prog.fail(e.message || String(e));
+      }
     }
+    if (!prog.alive()) return;
     if (!f.company || !f.title) return openOwnSheet(f, "JTS kon functie of bedrijf niet vinden. Vul ze hieronder zelf in.");
+    prog.set("read", "done", [f.title, f.company, f.location].filter(Boolean).join(" · "));
     const job = {
-      id: "own-" + Date.now().toString(36), title: f.title, company: f.company, location: f.location, lang,
+      id, title: f.title, company: f.company, location: f.location, lang,
       url: /^https?:\/\//i.test(f.url) ? f.url : "", full_text: f.text, skills: findSkills(f.text),
-      source: "Eigen vacature", first_seen: new Date().toISOString(),
+      source: "Eigen vacature", first_seen: ownJobs[id]?.first_seen || new Date().toISOString(),
     };
     ownJobs[job.id] = job; store.set("ownJobs", ownJobs);
-    if (f.letterLang) { letterLang[job.id] = f.letterLang; store.set("letterLang", letterLang); }
-    setStatus(job, "saved");   // staat meteen in de tracker, ook als je de brief later afmaakt
-    openSheet(job);
+    if (f.letterLang) letterLang[job.id] = f.letterLang; else delete letterLang[job.id];
+    store.set("letterLang", letterLang);
+    // Aangepaste vacature: oude brieven weggooien, die horen bij de vorige tekst.
+    if (f.editId) { delete letters[job.id]; delete letters[`${job.id}@nl`]; delete letters[`${job.id}@en`]; store.set("letters2", letters); }
+    if (!status[job.id] || status[job.id].s === "saved") setStatus(job, "saved");   // staat meteen in de tracker
+    else { Object.assign(status[job.id], { title: job.title, company: job.company, url: job.url }); store.set("status", status); }
+    // Kop van het scherm bijwerken met de uitgelezen functie en het bedrijf.
+    $(".sheet-title h3").textContent = job.title;
+    $(".sheet-title .muted").textContent = [job.company, job.location].filter(Boolean).join(" · ");
+    // Terug-knop en retry gaan vanaf nu over de aangemaakte vacature.
+    $("#prog-back").onclick = () => { genSeq++; openOwnSheet(ownForm(job)); };
+    $("#prog-retry").onclick = () => openSheet(job);
+    await writeLetter(job, undefined, prog);
   }
 
   // ---------- profiel ----------
@@ -736,6 +933,11 @@
     if (store.get("view", "list") !== "swipe") return;
     if (e.key === "ArrowLeft") decide("no");
     if (e.key === "ArrowRight") decide("yes");
+    if (e.key === "ArrowUp" || e.key === "ArrowDown") {
+      e.preventDefault();
+      const list = filtered({ deck: true });
+      goSwipe(list, deckState(list).pos + (e.key === "ArrowDown" ? 1 : -1));
+    }
   });
 
   if ("serviceWorker" in navigator) {

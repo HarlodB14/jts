@@ -128,12 +128,13 @@
   // Oude of trage modelkeuzes automatisch omzetten naar het snelle standaardmodel.
   const normalizeModel = (m) => (!m || m === "gemini-flash-latest" ? DEFAULT_MODEL : m);
 
-  async function callGemini({ key, model, prompt }) {
+  async function callGemini({ key, model, prompt, onFallback }) {
     try {
       return await callModel({ key, model, prompt });
     } catch (e) {
       // Drukte of timeout bij het gekozen model: één keer terugvallen op het snelle lite-model.
       if (model !== FALLBACK_MODEL && /\b(404|429|500|503)\b|timeout|aborted|failed to fetch/i.test(e.message)) {
+        if (onFallback) onFallback(FALLBACK_MODEL, e.message);
         return callModel({ key, model: FALLBACK_MODEL, prompt });
       }
       throw e;
@@ -169,18 +170,26 @@
     return parts.filter((p) => !p.thought).map((p) => p.text || "").join("");
   }
 
+  // opts.onProgress(step, info) meldt elke stap: prompt, write, check, fix, done. Zo kan de app een voortgangsbalk tonen.
   async function generate(opts) {
+    const progress = opts.onProgress || (() => {});
     const prompt = buildPrompt(opts);
     const model = normalizeModel(opts.model);
-    let text = sanitize(await callGemini({ key: opts.key, model, prompt }));
+    progress("prompt", { chars: prompt.length });
+    progress("write", { model });
+    const onFallback = (m) => progress("fallback", { model: m });
+    let text = sanitize(await callGemini({ key: opts.key, model, prompt, onFallback }));
+    progress("check", { words: wordCount(text) });
     let issues = problems(text, opts.job);
     // Onvolledig of fout? Maximaal twee keer opnieuw, met de fouten erbij als aanwijzing.
     for (let i = 0; i < 2 && issues.length; i++) {
+      progress("fix", { attempt: i + 1, of: 2, issues });
       const retry = prompt + `\n\nLET OP: een eerdere versie was afgekeurd (${issues.join(", ")}). Schrijf de VOLLEDIGE brief opnieuw volgens alle regels.`;
-      const again = sanitize(await callGemini({ key: opts.key, model: i ? FALLBACK_MODEL : model, prompt: retry }));
+      const again = sanitize(await callGemini({ key: opts.key, model: i ? FALLBACK_MODEL : model, prompt: retry, onFallback }));
       const againIssues = problems(again, opts.job);
       if (againIssues.length <= issues.length) { text = again; issues = againIssues; }
     }
+    progress("done", { issues, words: wordCount(text), fixed: issues.length === 0 });
     return { text, issues, words: wordCount(text) };
   }
 
