@@ -116,10 +116,16 @@ def detect_lang(text):
     return "nl" if nl >= en else "en"
 
 
+MONTHS = {"jan": 1, "feb": 2, "mrt": 3, "mar": 3, "apr": 4, "mei": 5, "may": 5, "jun": 6, "jul": 7, "aug": 8,
+          "sep": 9, "okt": 10, "oct": 10, "nov": 11, "dec": 12}
+
+
 def parse_date(v):
     if v is None or v == "":
         return None
     if isinstance(v, (int, float)):
+        if v > 1e11:   # milliseconden
+            v = v / 1000
         return datetime.fromtimestamp(v, tz=timezone.utc)
     s = str(v).strip()
     for fmt in ("%a, %d %b %Y %H:%M:%S %Z", "%a, %d %b %Y %H:%M:%S %z"):
@@ -132,7 +138,32 @@ def parse_date(v):
         d = datetime.fromisoformat(s.replace("Z", "+00:00"))
         return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
     except ValueError:
-        return None
+        pass
+    # 25-11-2026 of 25/11/2026 (Nederlandse volgorde: dag eerst)
+    m = re.fullmatch(r"(\d{1,2})[-/.](\d{1,2})[-/.](\d{4})", s)
+    if m:
+        try:
+            return datetime(int(m[3]), int(m[2]), int(m[1]), tzinfo=timezone.utc)
+        except ValueError:
+            return None
+    # 25 november 2026 / 25 nov. 2026
+    m = re.fullmatch(r"(\d{1,2})\s+([a-z]{3})[a-z]*\.?\s+(\d{4})", s.lower())
+    if m and m[2] in MONTHS:
+        try:
+            return datetime(int(m[3]), MONTHS[m[2]], int(m[1]), tzinfo=timezone.utc)
+        except ValueError:
+            return None
+    # Relatief: "3 days ago", "30+ dagen geleden", "vandaag", "just posted"
+    low = s.lower()
+    if re.search(r"today|vandaag|just posted|zojuist|net geplaatst", low):
+        return NOW
+    m = re.search(r"(\d+)\+?\s*(minute|minuut|minuten|hour|uur|day|dag|dagen|week|weken|month|maand|maanden)", low)
+    if m and re.search(r"ago|geleden", low):
+        n, unit = int(m[1]), m[2]
+        hours = n / 60 if unit.startswith("min") else n if unit in ("hour", "uur") else \
+            n * 24 if unit.startswith(("day", "dag")) else n * 168 if unit.startswith("we") else n * 720
+        return NOW - timedelta(hours=hours)
+    return None
 
 
 def make_job(source, title, company, location, text, url, posted, remote=False, salary=None, tags=None,
@@ -391,6 +422,37 @@ SOURCES = [src_linkedin_apify, src_jsearch, src_jobspy, src_jobicy, src_adzuna, 
 
 # ---------- filters en verrijking ----------
 
+# ---------- datums: alleen vacatures van de afgelopen week ----------
+DATE_IN_TEXT = r"(\d{1,2}[-/.]\d{1,2}[-/.]20\d{2}|\d{1,2}\s+(?:januari|februari|maart|april|mei|juni|juli|augustus|september|oktober|november|december|jan|feb|mrt|apr|jun|jul|aug|sept?|okt|oct|nov|dec|january|february|march|may|june|july|october)\.?\s+20\d{2}|20\d{2}-\d{2}-\d{2})"
+# "Geplaatst op 12-01-2026": de echte plaatsingsdatum, ook als de bron hem als nieuw doorgeeft (opnieuw geplaatst).
+POSTED_TEXT_RE = re.compile(r"(?:geplaatst op|gepubliceerd op|publicatiedatum|datum plaatsing|plaatsingsdatum|posted on|published on|date posted)\s*:?\s*" + DATE_IN_TEXT, re.I)
+# "Reageren kan tot 1 december 2026": sluitingsdatum voorbij = niet meer solliciteren.
+DEADLINE_RE = re.compile(r"(?:sluitingsdatum|deadline|reageren|reageer|solliciteer|solliciteren|reacties|sollicitaties|apply|applications?|closing date)"
+                         r"[^.\n]{0,40}?(?:tot en met|t/m|tot|voor|v\u00f3\u00f3r|uiterlijk|by|before|until|:)\s*(?:\w+dag\s+)?" + DATE_IN_TEXT, re.I)
+
+
+def job_date(job):
+    """Beste schatting van de plaatsingsdatum: de datum van de bron, tenzij de tekst een oudere noemt.
+    Een datum in de toekomst (parse-fout) telt niet."""
+    posted = parse_date(job.get("posted_at"))
+    if posted and posted > NOW + timedelta(days=1):
+        posted = None
+    m = POSTED_TEXT_RE.search(job.get("full_text") or "")
+    if m:
+        in_text = parse_date(m.group(1))
+        if in_text and in_text <= NOW and (not posted or in_text < posted):
+            posted = in_text
+    return posted
+
+
+def deadline_passed(text):
+    for m in DEADLINE_RE.finditer(text or ""):
+        d = parse_date(m.group(1))
+        if d and d + timedelta(days=1) <= NOW:   # de hele sluitingsdag telt nog mee
+            return d
+    return None
+
+
 def classify(job):
     """Geeft (keep, reden) terug en zet categorie-velden."""
     title = job["title"].lower()
@@ -430,6 +492,9 @@ def enrich(job):
     job["unrealistic_hint"] = bool(YEARS_RE.search(text)) and job.get("title_junior", False)
     if not job.get("closed") and CLOSED_RE.search(text[:800] + " " + text[-800:]):
         job["closed"], job["closed_reason"] = True, "tekst: geen sollicitaties meer"
+    passed = None if job.get("closed") else deadline_passed(text)
+    if passed:
+        job["closed"], job["closed_reason"] = True, f"sluitingsdatum {passed:%d-%m-%Y} voorbij"
     job.setdefault("closed", False)
     job.setdefault("closed_reason", "")
     return job
@@ -457,10 +522,17 @@ def main():
     reasons = {}
     merged = {}
     for job in fetched:
-        posted = parse_date(job["posted_at"])
+        posted = job_date(job)
         if posted and posted < max_age:
             reasons["te oud"] = reasons.get("te oud", 0) + 1
             continue
+        prev_seen = (old.get(job["id"]) or {}).get("first_seen")
+        if not posted and parse_date(prev_seen) and parse_date(prev_seen) < max_age:
+            # Geen datum van de bron: JTS ziet hem al langer dan een week, dus niet meer tonen.
+            reasons["te oud (geen datum)"] = reasons.get("te oud (geen datum)", 0) + 1
+            continue
+        job["posted_at"] = posted.isoformat() if posted else None
+        job["date_known"] = bool(posted)
         keep, why = classify(job)
         if not keep:
             reasons[why] = reasons.get(why, 0) + 1
@@ -478,12 +550,18 @@ def main():
 
     cutoff = NOW - timedelta(days=CFG["history_days"])
     for jid, job in old.items():
-        if jid not in merged and parse_date(job.get("first_seen")) and parse_date(job["first_seen"]) > cutoff:
-            # Oude vacatures gaan opnieuw door het filter, zodat nieuwe filterregels ook voor hen gelden.
-            if classify(job)[0]:
-                merged[jid] = enrich(job)
-            else:
-                reasons["oud, nu uitgefilterd"] = reasons.get("oud, nu uitgefilterd", 0) + 1
+        # Bewaren telt vanaf de PLAATSINGSdatum (niet vanaf wanneer JTS hem zag), zodat niets ouder dan een week blijft staan.
+        age_date = job_date(job) or parse_date(job.get("first_seen"))
+        if jid in merged:
+            continue
+        if not age_date or age_date < max_age or age_date < cutoff:
+            reasons["oud, verwijderd"] = reasons.get("oud, verwijderd", 0) + 1
+            continue
+        # Oude vacatures gaan opnieuw door het filter, zodat nieuwe filterregels ook voor hen gelden.
+        if classify(job)[0]:
+            merged[jid] = enrich(job)
+        else:
+            reasons["oud, nu uitgefilterd"] = reasons.get("oud, nu uitgefilterd", 0) + 1
 
     jobs = sorted(merged.values(), key=lambda j: j.get("posted_at") or j["first_seen"], reverse=True)
     OUT.parent.mkdir(parents=True, exist_ok=True)

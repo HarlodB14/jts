@@ -45,7 +45,7 @@ Jij bent de ATS. JTS haalt elk uur junior IT-vacatures en traineeships op, check
 - **Zoeken en filters**: het zoekveld zoekt in titel, bedrijf, plaats, skills en vacaturetekst. De filters zijn Traineeships, NL, Remote, ≤ 25 sollicitanten (alleen LinkedIn) en Alleen top-match. Het getal op elke filter is het aantal vacatures. *Alles* of *✕ Wis filters* zet alles terug.
   - Let op: filters en zoeken werken op de vacatures die al opgehaald zijn. Ze starten geen nieuwe zoekopdracht.
 - **Verversen**:
-  - De app haalt elke 5 minuten zelf nieuwe data op, en ook meteen als je de app weer opent. Nieuwe vacatures worden toegevoegd, oude blijven 7 dagen staan, ook als ze uit de bron verdwijnen. Offline zie je de laatst opgehaalde lijst.
+  - De app haalt elke 5 minuten zelf nieuwe data op, en ook meteen als je de app weer opent. Nieuwe vacatures worden toegevoegd. Een vacature blijft staan tot 7 dagen na de **plaatsingsdatum**, ook als hij uit de bron verdwijnt. Noemt de tekst een oudere plaatsingsdatum (bijv. bij opnieuw geplaatste vacatures), dan telt die. Is de sluitingsdatum in de tekst voorbij, dan verdwijnt de vacature ook. Offline zie je de laatst opgehaalde lijst.
   - **Trek omlaag** (bovenaan de lijst of op de swipe-kaart) of tik op **↻**: haalt direct de nieuwste lijst op.
   - Zonder GitHub-token ververst dit alleen de lijst (de scraper zelf draait elk uur).
   - **↻ met GitHub-token**: als je bij Profiel een repo en token invult, start ↻ de scraper direct. De app wacht dan tot de nieuwe vacatures binnen zijn (±2 min) en leest ze rechtstreeks uit je repo, zonder de ~10 minuten cache van GitHub Pages.

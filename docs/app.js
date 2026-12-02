@@ -36,8 +36,11 @@
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const safeUrl = (u) => (/^https?:\/\//i.test(u || "") ? u : "#");
   const hoursOld = (j) => (Date.now() - new Date(j.posted_at || j.first_seen).getTime()) / 36e5;
+  const MAX_AGE_H = 7 * 24;   // alleen vacatures van de afgelopen week
+  const tooOld = (j) => { const h = hoursOld(j); return !(h <= MAX_AGE_H); };   // ook ongeldige datum = weg
   function ago(j) {
     const h = hoursOld(j);
+    if (!j.posted_at) return h < 24 ? "datum onbekend, vandaag gevonden" : `datum onbekend, ${Math.round(h / 24)} dag${h >= 36 ? "en" : ""} geleden gevonden`;
     if (h < 1) return "net geplaatst";
     if (h < 24) return `${Math.round(h)} uur geleden`;
     return `${Math.round(h / 24)} dag${h >= 36 ? "en" : ""} geleden`;
@@ -78,8 +81,8 @@
   }
 
   function saveCache() {
-    const cutoff = Date.now() - 7 * 864e5;
-    for (const [id, j] of Object.entries(cache)) if (new Date(j.first_seen).getTime() < cutoff) delete cache[id];
+    // Opruimen op plaatsingsdatum (of eerste keer gezien als de bron geen datum gaf): niets ouder dan een week.
+    for (const [id, j] of Object.entries(cache)) if (tooOld(j)) delete cache[id];
     try { store.set("jobsCache", cache); } catch { /* opslag vol: alleen in geheugen */ }
   }
 
@@ -236,7 +239,7 @@
   const isClosed = (j) => !!j.closed || status[j.id]?.s === "closed";
   function filtered({ includeDone = false, deck = false, f = F } = {}) {
     return jobs.filter((j) => {
-      if (isClosed(j)) return false;
+      if (isClosed(j) || tooOld(j)) return false;
       if (!includeDone && status[j.id] && status[j.id].s !== "saved") return false;
       if ((deck || f.top) && !isVisible(j)) return false;
       if (notJunior(j)) return false;
