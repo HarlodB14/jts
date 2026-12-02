@@ -11,6 +11,14 @@
   const profile = Object.assign({ name: "", email: "", phone: "", cv: "", coreStory: L.CORE_STORY, coreStoryEn: L.CORE_STORY_EN,
     key: "", model: L.DEFAULT_MODEL, home: "Tilburg", minScore: null }, store.get("profile", {}));
   profile.model = L.normalizeModel(profile.model);   // oude, trage modelkeuze omzetten
+  // Kernverhaal bijwerken: oude standaardtekst of de oude CBYTE-zin (tegenwoordige tijd) naar de nieuwe versie.
+  {
+    const nl = L.upgradeStory(profile.coreStory, "nl"), en = L.upgradeStory(profile.coreStoryEn, "en");
+    if (nl !== profile.coreStory || en !== profile.coreStoryEn) {
+      profile.coreStory = nl; profile.coreStoryEn = en; store.set("profile", profile);
+      setTimeout(() => toast("Kernverhaal bijgewerkt: CBYTE staat nu in de verleden tijd"), 1500);
+    }
+  }
   const status = store.get("status", {});      // id -> {s: skip|saved|applied, at, title, company, url}
   const letters = store.get("letters2", {});   // id -> tekst (nieuwe versie: oude, onvolledige brieven niet hergebruiken)
   const letterLang = store.get("letterLang", {}); // id -> "nl" | "en": gekozen brieftaal (anders de taal van de vacature)

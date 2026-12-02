@@ -2,20 +2,41 @@
 (function (root) {
   // Kernverhaal uit het cv-profiel. Komt in elke brief terug, telkens in andere woorden.
   // Overschrijfbaar via het profiel-scherm.
+  // NL en EN zijn zin voor zin dezelfde tekst (7 zinnen). CBYTE is een vorige werkgever: verleden tijd.
   const CORE_STORY =
     "Ik ben begonnen op het vmbo en heb daarna drie mbo-opleidingen gehaald, alle drie versneld. " +
     "Daarna heb ik de hbo-bachelor Informatica (Software Engineering) aan Avans afgerond. " +
     "Die stapeling vroeg discipline, doorzettingsvermogen en een vaste manier van werken. " +
     "Tijdens mijn afstudeerstage bij Guerrilla werkte ik voor het eerst in een grote AAA-codebase zonder eerdere game-ervaring. " +
-    "Bij CBYTE bouw ik software voor klanten en zit ik ook bij klantgesprekken, urenschattingen en support. " +
-    "Ik leer snel en praat makkelijk met klanten en collega's. Ik wil groeien als developer-consultant die klanten adviseert en de oplossing zelf mee bouwt.";
+    "Bij CBYTE bouwde ik software voor klanten en zat ik ook bij klantgesprekken, urenschattingen en support. " +
+    "Ik leer snel en praat makkelijk met klanten en collega's. " +
+    "Ik wil groeien als developer-consultant die klanten adviseert en de oplossing zelf mee bouwt.";
   const CORE_STORY_EN =
-    "I started in pre-vocational school and then earned three vocational (MBO) diplomas, all fast-tracked, " +
-    "followed by a Bachelor's in Computer Science (Software Engineering) at Avans. " +
+    "I started in pre-vocational school (VMBO) and then earned three vocational (MBO) diplomas, all three fast-tracked. " +
+    "After that I completed a Bachelor's in Computer Science (Software Engineering) at Avans University of Applied Sciences. " +
     "That path took discipline, persistence and a structured way of working. " +
-    "During my graduation internship at Guerrilla I worked in a large AAA codebase for the first time, without prior game dev experience. " +
-    "At CBYTE I build software for clients and join client meetings, effort estimates and support. " +
-    "I learn fast and communicate easily, and I want to grow as a developer consultant who advises clients and builds the solution.";
+    "During my graduation internship at Guerrilla I worked in a large AAA codebase for the first time, without prior game development experience. " +
+    "At CBYTE I built software for clients and also took part in client meetings, effort estimates and support. " +
+    "I learn fast and communicate easily with clients and colleagues. " +
+    "I want to grow as a developer consultant who advises clients and helps build the solution myself.";
+
+  // Oude standaardteksten (CBYTE nog in de tegenwoordige tijd). Staat zo'n tekst nog in je profiel,
+  // dan zet upgradeStory hem om naar de nieuwe versie. Eigen teksten blijven staan; alleen de oude
+  // CBYTE-zin wordt dan vervangen.
+  const LEGACY = {
+    nl: { story: "Ik ben begonnen op het vmbo en heb daarna drie mbo-opleidingen gehaald, alle drie versneld. Daarna heb ik de hbo-bachelor Informatica (Software Engineering) aan Avans afgerond. Die stapeling vroeg discipline, doorzettingsvermogen en een vaste manier van werken. Tijdens mijn afstudeerstage bij Guerrilla werkte ik voor het eerst in een grote AAA-codebase zonder eerdere game-ervaring. Bij CBYTE bouw ik software voor klanten en zit ik ook bij klantgesprekken, urenschattingen en support. Ik leer snel en praat makkelijk met klanten en collega's. Ik wil groeien als developer-consultant die klanten adviseert en de oplossing zelf mee bouwt.",
+      from: "Bij CBYTE bouw ik software voor klanten en zit ik ook bij klantgesprekken, urenschattingen en support.",
+      to: "Bij CBYTE bouwde ik software voor klanten en zat ik ook bij klantgesprekken, urenschattingen en support." },
+    en: { story: "I started in pre-vocational school and then earned three vocational (MBO) diplomas, all fast-tracked, followed by a Bachelor's in Computer Science (Software Engineering) at Avans. That path took discipline, persistence and a structured way of working. During my graduation internship at Guerrilla I worked in a large AAA codebase for the first time, without prior game dev experience. At CBYTE I build software for clients and join client meetings, effort estimates and support. I learn fast and communicate easily, and I want to grow as a developer consultant who advises clients and builds the solution.",
+      from: "At CBYTE I build software for clients and join client meetings, effort estimates and support.",
+      to: "At CBYTE I built software for clients and also took part in client meetings, effort estimates and support." },
+  };
+  function upgradeStory(text, lang) {
+    const t = String(text || "").trim(), l = LEGACY[lang];
+    if (!t) return text;
+    if (t === l.story) return lang === "en" ? CORE_STORY_EN : CORE_STORY;
+    return t.includes(l.from) ? t.replace(l.from, l.to) : text;
+  }
 
   const BANNED_PHRASES = [
     "gepassioneerd", "passie voor", "dynamische omgeving", "ik ben ervan overtuigd",
@@ -70,6 +91,7 @@
       "- NEVER use: dashes (— or –), semicolons, exclamation marks, or a colon in the middle of a sentence.",
       `- Avoid these words and clichés: ${BANNED_PHRASES.filter((x) => /^[a-z ,'-]+$/.test(x) && !/\b(de|het|een|ik|met|voor|in de)\b/.test(x)).join(", ")}.`,
       "- Use important terms from the vacancy in English, but ONLY if they are really in the CV. Never invent experience.",
+      "- Tense: past jobs, internships and studies in the past tense (\"At CBYTE I built\", not \"I build\"). Use the present tense only for what the core story or CV describes as current. Never present a former employer as your current one.",
       "- No subject line, no date, no address block.",
       `- The letter must be so specific that it can only apply to ${job.company} and the role ${job.title}.`,
       `- End with: ${sign[0]}` + (contact.length ? `, and below it on separate lines: ${contact.join(" and ")}` : ""),
@@ -88,6 +110,7 @@
       "- Gebruik NOOIT: gedachtestreepjes (— of –), puntkomma's, uitroeptekens, of een dubbele punt midden in een zin.",
       `- Vermijd deze woorden en clichés: ${BANNED_PHRASES.join(", ")}.`,
       "- Neem belangrijke vakwoorden uit de vacature letterlijk over, maar ALLEEN als ze echt in het cv staan. Verzin geen ervaring.",
+      "- Tijd: vorige banen, stages en opleidingen in de verleden tijd (\"Bij CBYTE bouwde ik\", niet \"bouw ik\"). Alleen wat het kernverhaal of cv als huidig beschrijft in de tegenwoordige tijd. Presenteer een vorige werkgever nooit als je huidige.",
       "- Geen onderwerpregel, geen datum, geen adresblok.",
       `- De brief moet zo specifiek zijn dat hij alleen voor ${job.company} en de functie ${job.title} kan gelden.`,
       `- Sluit af met: ${sign[0]}` + (contact.length ? `, en zet daaronder op aparte regels: ${contact.join(" en ")}` : ""),
@@ -347,7 +370,7 @@
     }));
   }
 
-  const api = { CORE_STORY, CORE_STORY_EN, BANNED_PHRASES, MAX_WORDS, DEFAULT_MODEL, normalizeModel, buildPrompt, buildRequest, storyFor, dutchWords, detectLang, extractJob, sanitize, problems, wordCount, generate, coverage };
+  const api = { CORE_STORY, CORE_STORY_EN, BANNED_PHRASES, MAX_WORDS, DEFAULT_MODEL, normalizeModel, buildPrompt, buildRequest, storyFor, upgradeStory, dutchWords, detectLang, extractJob, sanitize, problems, wordCount, generate, coverage };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.JTSLetter = api;
 })(typeof window !== "undefined" ? window : globalThis);
