@@ -2,20 +2,46 @@
 (function (root) {
   // Kernverhaal uit het cv-profiel. Komt in elke brief terug, telkens in andere woorden.
   // Overschrijfbaar via het profiel-scherm.
+  // NL en EN zijn zin voor zin dezelfde tekst (8 zinnen). CBYTE en OGD zijn vorige werkgevers: verleden tijd.
   const CORE_STORY =
     "Ik ben begonnen op het vmbo en heb daarna drie mbo-opleidingen gehaald, alle drie versneld. " +
     "Daarna heb ik de hbo-bachelor Informatica (Software Engineering) aan Avans afgerond. " +
     "Die stapeling vroeg discipline, doorzettingsvermogen en een vaste manier van werken. " +
+    "Naast mijn studie werkte ik vier jaar als werkstudent bij OGD ict-diensten, waar ik werkplekken installeerde, devices bijhield in Microsoft Intune en meehielp bij migratie- en Intune-projecten. " +
     "Tijdens mijn afstudeerstage bij Guerrilla werkte ik voor het eerst in een grote AAA-codebase zonder eerdere game-ervaring. " +
-    "Bij CBYTE bouw ik software voor klanten en zit ik ook bij klantgesprekken, urenschattingen en support. " +
-    "Ik leer snel en praat makkelijk met klanten en collega's. Ik wil groeien als developer-consultant die klanten adviseert en de oplossing zelf mee bouwt.";
+    "Bij CBYTE bouwde ik software voor klanten en zat ik ook bij klantgesprekken, urenschattingen en support. " +
+    "Ik leer snel en praat makkelijk met klanten en collega's. " +
+    "Ik wil groeien als developer-consultant die klanten adviseert en de oplossing zelf mee bouwt.";
   const CORE_STORY_EN =
-    "I started in pre-vocational school and then earned three vocational (MBO) diplomas, all fast-tracked, " +
-    "followed by a Bachelor's in Computer Science (Software Engineering) at Avans. " +
+    "I started in pre-vocational school (VMBO) and then earned three vocational (MBO) diplomas, all three fast-tracked. " +
+    "After that I completed a Bachelor's in Computer Science (Software Engineering) at Avans University of Applied Sciences. " +
     "That path took discipline, persistence and a structured way of working. " +
-    "During my graduation internship at Guerrilla I worked in a large AAA codebase for the first time, without prior game dev experience. " +
-    "At CBYTE I build software for clients and join client meetings, effort estimates and support. " +
-    "I learn fast and communicate easily, and I want to grow as a developer consultant who advises clients and builds the solution.";
+    "Alongside my studies I worked for four years as a student employee at OGD ict-diensten, where I installed workplaces, managed devices in Microsoft Intune and supported migration and Intune projects. " +
+    "During my graduation internship at Guerrilla I worked in a large AAA codebase for the first time, without prior game development experience. " +
+    "At CBYTE I built software for clients and also took part in client meetings, effort estimates and support. " +
+    "I learn fast and communicate easily with clients and colleagues. " +
+    "I want to grow as a developer consultant who advises clients and helps build the solution myself.";
+
+  // Oude standaardteksten (CBYTE nog in de tegenwoordige tijd). Staat zo'n tekst nog in je profiel,
+  // dan zet upgradeStory hem om naar de nieuwe versie. Eigen teksten blijven staan; alleen de oude
+  // CBYTE-zin wordt dan vervangen.
+  const LEGACY = {
+    nl: { story: "Ik ben begonnen op het vmbo en heb daarna drie mbo-opleidingen gehaald, alle drie versneld. Daarna heb ik de hbo-bachelor Informatica (Software Engineering) aan Avans afgerond. Die stapeling vroeg discipline, doorzettingsvermogen en een vaste manier van werken. Tijdens mijn afstudeerstage bij Guerrilla werkte ik voor het eerst in een grote AAA-codebase zonder eerdere game-ervaring. Bij CBYTE bouw ik software voor klanten en zit ik ook bij klantgesprekken, urenschattingen en support. Ik leer snel en praat makkelijk met klanten en collega's. Ik wil groeien als developer-consultant die klanten adviseert en de oplossing zelf mee bouwt.",
+      from: "Bij CBYTE bouw ik software voor klanten en zit ik ook bij klantgesprekken, urenschattingen en support.",
+      to: "Bij CBYTE bouwde ik software voor klanten en zat ik ook bij klantgesprekken, urenschattingen en support." },
+    en: { story: "I started in pre-vocational school and then earned three vocational (MBO) diplomas, all fast-tracked, followed by a Bachelor's in Computer Science (Software Engineering) at Avans. That path took discipline, persistence and a structured way of working. During my graduation internship at Guerrilla I worked in a large AAA codebase for the first time, without prior game dev experience. At CBYTE I build software for clients and join client meetings, effort estimates and support. I learn fast and communicate easily, and I want to grow as a developer consultant who advises clients and builds the solution.",
+      from: "At CBYTE I build software for clients and join client meetings, effort estimates and support.",
+      to: "At CBYTE I built software for clients and also took part in client meetings, effort estimates and support." },
+  };
+  // Ook de tussenversie zonder OGD (7 zinnen, CBYTE al in de verleden tijd) telt als oude standaard.
+  LEGACY.nl.older = CORE_STORY.replace(/Naast mijn studie werkte ik vier jaar[^.]*\. /, "");
+  LEGACY.en.older = CORE_STORY_EN.replace(/Alongside my studies I worked for four years[^.]*\. /, "");
+  function upgradeStory(text, lang) {
+    const t = String(text || "").trim(), l = LEGACY[lang];
+    if (!t) return text;
+    if (t === l.story || t === l.older) return lang === "en" ? CORE_STORY_EN : CORE_STORY;
+    return t.includes(l.from) ? t.replace(l.from, l.to) : text;
+  }
 
   const BANNED_PHRASES = [
     "gepassioneerd", "passie voor", "dynamische omgeving", "ik ben ervan overtuigd",
@@ -36,8 +62,19 @@
 
   // Best practice: de instructies staan in DEZELFDE taal als de gewenste brief, in de systemInstruction van Gemini.
   // Cv, kernverhaal en vacature gaan als afgebakend bronmateriaal mee, met de expliciete opdracht om te vertalen.
+  // Welk kernverhaal gaat mee? Je eigen tekst wint altijd van de standaardtekst. Heb je alleen het
+  // Nederlandse verhaal aangepast, dan gebruikt een Engelse brief dat (vertaald) in plaats van de oude Engelse standaard.
+  function storyFor(en, coreStory, coreStoryEn) {
+    const nl = String(coreStory || "").trim() || CORE_STORY;
+    const enS = String(coreStoryEn || "").trim() || CORE_STORY_EN;
+    if (!en) return nl;
+    const enIsDefault = enS === CORE_STORY_EN.trim(), nlIsCustom = nl !== CORE_STORY.trim();
+    return enIsDefault && nlIsCustom ? nl : enS;
+  }
+
   function buildRequest({ job, cv, profile, coreStory, coreStoryEn, extraKeywords }) {
     const en = job.lang === "en";
+    const story = storyFor(en, coreStory, coreStoryEn);
     const sign = [`${en ? "Kind regards" : "Met vriendelijke groet"}, ${profile.name || (en ? "[name]" : "[naam]")}`];
     const contact = [profile.email, profile.phone].filter(Boolean);
     const keywords = (extraKeywords || []).map((k) => keywordFor(k, en));
@@ -47,18 +84,19 @@
       "Never copy a Dutch word or Dutch compound into the letter. Translate it. Examples: koppelingen = integrations, MCP-koppelingen = MCP integrations, " +
         "urenschattingen = effort estimates, klantgesprekken = client meetings, afstudeerstage = graduation internship, werkzaamheden = tasks, " +
         "data-analyse = data analysis, testautomatisering = test automation, vmbo = pre-vocational school, mbo = vocational school (MBO), hbo = university of applied sciences.",
-      "Only proper names stay as they are: company, product, school and technology names (for example Avans, Guerrilla, CBYTE, C#, Azure, MCP).",
+      "Only proper names stay as they are: company, product, school and technology names (for example C#, Azure, MCP).",
       "",
       "RULES (strict):",
       `- Between ${MIN_WORDS} and ${MAX_WORDS} words (half an A4 page). Plain text. No headings, bullet points, tables, emoji or markdown.`,
       `- Structure: greeting (for example "Dear ${job.company} team,"), exactly three paragraphs, closing with the name.`,
       `- Paragraph 1 (motivation): why you want to work at ${job.company} as ${job.title}. Mention at least two concrete things from the vacancy (product, clients, team, tasks or technology) and say what appeals to you. Do NOT start with the core story.`,
-      "- Paragraph 2 (common thread): retell the core story in your own words. Show how the path from pre-vocational school through three fast-tracked vocational diplomas to a Bachelor's in Computer Science proves you are a disciplined engineer, and link that to what THIS vacancy asks. Do not copy it literally, phrase it differently in every letter.",
+      "- Paragraph 2 (common thread): retell the core story from <core_story> in your own words. Use ONLY what is in <core_story> for this paragraph, do not add a different background story. Show what it says about how you work and link that to what THIS vacancy asks. Do not copy it literally, phrase it differently in every letter.",
       "- Paragraph 3 (evidence): two or three concrete experiences or skills from the CV that match the requirements, each with a short sentence on why it helps in this role. End with a sentence about an interview.",
       "- Short sentences. Plain words. No stacks of jargon.",
       "- NEVER use: dashes (— or –), semicolons, exclamation marks, or a colon in the middle of a sentence.",
       `- Avoid these words and clichés: ${BANNED_PHRASES.filter((x) => /^[a-z ,'-]+$/.test(x) && !/\b(de|het|een|ik|met|voor|in de)\b/.test(x)).join(", ")}.`,
       "- Use important terms from the vacancy in English, but ONLY if they are really in the CV. Never invent experience.",
+      "- Tense: past jobs, internships and studies in the past tense (\"At CBYTE I built\", not \"I build\"). Use the present tense only for what the core story or CV describes as current. Never present a former employer as your current one.",
       "- No subject line, no date, no address block.",
       `- The letter must be so specific that it can only apply to ${job.company} and the role ${job.title}.`,
       `- End with: ${sign[0]}` + (contact.length ? `, and below it on separate lines: ${contact.join(" and ")}` : ""),
@@ -71,12 +109,13 @@
       `- Tussen ${MIN_WORDS} en ${MAX_WORDS} woorden (een halve A4). Platte tekst. Geen kopjes, opsommingstekens, tabellen, emoji of markdown.`,
       `- Opbouw: aanhef (bijv. "Beste team van ${job.company},"), precies drie alinea's, afsluiting met naam.`,
       `- Alinea 1 (motivatie): waarom je bij ${job.company} als ${job.title} wilt werken. Noem minstens twee concrete dingen uit de vacaturetekst (product, klanten, team, taken of technologie) en zeg wat je daaraan aanspreekt. Begin NIET met het kernverhaal.`,
-      "- Alinea 2 (rode draad): verwerk het kernverhaal in eigen woorden. Laat zien hoe de stapeling van vmbo via drie versnelde mbo's naar hbo Informatica bewijst dat je een gedisciplineerde engineer bent, en koppel dat aan wat DEZE vacature vraagt. Niet letterlijk kopiëren, elke brief anders formuleren.",
+      "- Alinea 2 (rode draad): vertel het kernverhaal uit <core_story> in eigen woorden. Gebruik voor deze alinea ALLEEN wat in <core_story> staat, voeg geen ander achtergrondverhaal toe. Laat zien wat het zegt over hoe je werkt en koppel dat aan wat DEZE vacature vraagt. Niet letterlijk kopiëren, elke brief anders formuleren.",
       "- Alinea 3 (bewijs): twee of drie concrete ervaringen of skills uit het cv die direct aansluiten op de eisen van de vacature, met een korte zin waarom dat helpt in deze rol. Sluit af met een zin over een gesprek.",
       "- Korte zinnen. Gewone woorden. Geen jargon-stapels.",
       "- Gebruik NOOIT: gedachtestreepjes (— of –), puntkomma's, uitroeptekens, of een dubbele punt midden in een zin.",
       `- Vermijd deze woorden en clichés: ${BANNED_PHRASES.join(", ")}.`,
       "- Neem belangrijke vakwoorden uit de vacature letterlijk over, maar ALLEEN als ze echt in het cv staan. Verzin geen ervaring.",
+      "- Tijd: vorige banen, stages en opleidingen in de verleden tijd (\"Bij CBYTE bouwde ik\", niet \"bouw ik\"). Alleen wat het kernverhaal of cv als huidig beschrijft in de tegenwoordige tijd. Presenteer een vorige werkgever nooit als je huidige.",
       "- Geen onderwerpregel, geen datum, geen adresblok.",
       `- De brief moet zo specifiek zijn dat hij alleen voor ${job.company} en de functie ${job.title} kan gelden.`,
       `- Sluit af met: ${sign[0]}` + (contact.length ? `, en zet daaronder op aparte regels: ${contact.join(" en ")}` : ""),
@@ -85,7 +124,7 @@
       en ? `Write the cover letter in English for: ${job.title} at ${job.company} (${job.location || ""}).`
          : `Schrijf de motivatiebrief in het Nederlands voor: ${job.title} bij ${job.company} (${job.location || ""}).`,
       "",
-      `<core_story>\n${en ? (coreStoryEn || CORE_STORY_EN) : (coreStory || CORE_STORY)}\n</core_story>`,
+      `<core_story>\n${story}\n</core_story>`,
       "",
       `<cv>\n${String(cv || "").slice(0, 8000)}\n</cv>`,
       "",
@@ -336,7 +375,7 @@
     }));
   }
 
-  const api = { CORE_STORY, CORE_STORY_EN, BANNED_PHRASES, MAX_WORDS, DEFAULT_MODEL, normalizeModel, buildPrompt, buildRequest, dutchWords, detectLang, extractJob, sanitize, problems, wordCount, generate, coverage };
+  const api = { CORE_STORY, CORE_STORY_EN, BANNED_PHRASES, MAX_WORDS, DEFAULT_MODEL, normalizeModel, buildPrompt, buildRequest, storyFor, upgradeStory, dutchWords, detectLang, extractJob, sanitize, problems, wordCount, generate, coverage };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.JTSLetter = api;
 })(typeof window !== "undefined" ? window : globalThis);
