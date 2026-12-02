@@ -26,11 +26,15 @@
   // Brief per taal bewaren. De taal van de vacature houdt de oude sleutel, zodat bestaande brieven blijven werken.
   const letterKey = (job) => langOf(job) === (job.lang === "en" ? "en" : "nl") ? job.id : `${job.id}@${langOf(job)}`;
   const ownJobs = store.get("ownJobs", {});
+  const storyMeta = () => ({ nlAt: profile.coreStoryAt, enAt: profile.coreStoryEnAt });
+  // Eenmalig: nog geen tijdstippen bekend. Het Nederlandse verhaal is het verhaal dat in de praktijk wordt bijgewerkt,
+  // dus dat leidt tot je het Engelse weer zelf aanpast.
+  if (profile.coreStoryAt == null && profile.coreStoryEnAt == null) { profile.coreStoryAt = Date.now(); store.set("profile", profile); }
   // Vingerafdruk van wat in de brief gaat (kernverhaal, cv, contactgegevens), per brief bewaard.
   // Verschilt die van nu, dan is je profiel na het schrijven aangepast en bieden we een nieuwe versie aan.
   const letterMeta = store.get("letterMeta", {});
   const templateHash = (lang) => {
-    const src = [L.storyFor(lang === "en", profile.coreStory, profile.coreStoryEn), profile.cv, profile.name, profile.email, profile.phone].join("\u0001");
+    const src = [L.storyFor(lang === "en", profile.coreStory, profile.coreStoryEn, storyMeta()), profile.cv, profile.name, profile.email, profile.phone].join("\u0001");
     let h = 5381; for (let i = 0; i < src.length; i++) h = (h * 33 + src.charCodeAt(i)) | 0;
     return (h >>> 0).toString(36);
   };    // id -> zelf geplakte vacature
@@ -776,7 +780,7 @@
     const lang = langOf(job), key = letterKey(job);
     let res;
     try {
-      res = await L.generate({ job: { ...job, lang }, cv: profile.cv, profile, coreStory: profile.coreStory, coreStoryEn: profile.coreStoryEn,
+      res = await L.generate({ job: { ...job, lang }, cv: profile.cv, profile, coreStory: profile.coreStory, coreStoryEn: profile.coreStoryEn, storyMeta: storyMeta(),
         key: profile.key, model: profile.model, extraKeywords, signal: prog.signal,
         onProgress: (step, info) => {
           if (step === "wait") prog.set(prog.current() || "write", "active", `Gemini is druk, ${info.seconds} s wachten en dan opnieuw (advies van Google)`);
@@ -957,15 +961,31 @@
   if (!profile.ghRepo && location.hostname.endsWith(".github.io")) {
     profile.ghRepo = `${location.hostname.split(".")[0]}/${location.pathname.split("/")[1] || ""}`.replace(/\/$/, "");
   }
+  // Uitleg onder de kernverhalen: welk verhaal Engelse en Nederlandse brieven nu gebruiken.
+  function storyHint() {
+    const el = $("#story-hint"); if (!el) return;
+    const en = L.storySource(true, profile.coreStory, profile.coreStoryEn, storyMeta());
+    const nl = L.storySource(false, profile.coreStory, profile.coreStoryEn, storyMeta());
+    el.textContent = en === "nl"
+      ? "Engelse brieven gebruiken nu je Nederlandse kernverhaal (het meest recent aangepast), automatisch vertaald. Pas je het Engelse aan, dan gebruiken Engelse brieven dat weer."
+      : nl === "en"
+        ? "Nederlandse brieven gebruiken nu je Engelse kernverhaal (het meest recent aangepast), automatisch vertaald."
+        : "Nederlandse brieven gebruiken het Nederlandse verhaal, Engelse brieven het Engelse.";
+  }
   function fillProfile() {
     const f = $("#profile");
     for (const k of ["name", "email", "phone", "cv", "coreStory", "coreStoryEn", "key", "model", "home", "ghRepo", "ghToken", "ghBranch"]) f.elements[k].value = profile[k] || "";
     f.elements.minScore.value = profile.minScore ?? "";
+    storyHint();
   }
   function saveProfile(msg) {
     const f = $("#profile");
+    const prevNl = profile.coreStory, prevEn = profile.coreStoryEn;
     for (const k of ["name", "email", "phone", "cv", "coreStory", "coreStoryEn", "key", "model", "home", "ghRepo", "ghToken", "ghBranch"]) profile[k] = f.elements[k].value.trim();
     profile.minScore = f.elements.minScore.value === "" ? null : Number(f.elements.minScore.value);
+    if (profile.coreStory !== (prevNl || "").trim()) profile.coreStoryAt = Date.now();
+    if (profile.coreStoryEn !== (prevEn || "").trim()) profile.coreStoryEnAt = Date.now();
+    storyHint();
     store.set("profile", profile);
     $("#profile-msg").textContent = msg;
   }

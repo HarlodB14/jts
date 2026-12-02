@@ -62,19 +62,30 @@
 
   // Best practice: de instructies staan in DEZELFDE taal als de gewenste brief, in de systemInstruction van Gemini.
   // Cv, kernverhaal en vacature gaan als afgebakend bronmateriaal mee, met de expliciete opdracht om te vertalen.
-  // Welk kernverhaal gaat mee? Je eigen tekst wint altijd van de standaardtekst. Heb je alleen het
-  // Nederlandse verhaal aangepast, dan gebruikt een Engelse brief dat (vertaald) in plaats van de oude Engelse standaard.
-  function storyFor(en, coreStory, coreStoryEn) {
+  // Welk kernverhaal gaat mee? Altijd het verhaal dat je het LAATST hebt aangepast: een Engelse brief gebruikt het
+  // Nederlandse verhaal (vertaald) als dat nieuwer is, en andersom. Zo blijft een oud Engels verhaal niet hangen als je
+  // alleen het Nederlandse bijwerkt. meta = { nlAt, enAt }: tijdstippen van de laatste wijziging (ms).
+  function storyFor(en, coreStory, coreStoryEn, meta = {}) {
     const nl = String(coreStory || "").trim() || CORE_STORY;
     const enS = String(coreStoryEn || "").trim() || CORE_STORY_EN;
-    if (!en) return nl;
-    const enIsDefault = enS === CORE_STORY_EN.trim(), nlIsCustom = nl !== CORE_STORY.trim();
-    return enIsDefault && nlIsCustom ? nl : enS;
+    const nlCustom = nl !== CORE_STORY.trim(), enCustom = enS !== CORE_STORY_EN.trim();
+    const nlAt = +meta.nlAt || 0, enAt = +meta.enAt || 0;
+    if (en) {
+      if (!enCustom && nlCustom) return nl;     // Engels nog standaard: eigen Nederlandse tekst wint
+      return nlAt > enAt && nlCustom ? nl : enS;
+    }
+    if (!nlCustom && enCustom) return enS;      // Nederlands nog standaard: eigen Engelse tekst wint
+    return enAt > nlAt && enCustom ? enS : nl;
+  }
+  // Welke taalversie leidt er nu (voor de uitleg in Profiel)?
+  function storySource(en, coreStory, coreStoryEn, meta) {
+    const s = storyFor(en, coreStory, coreStoryEn, meta);
+    return s === (String(coreStory || "").trim() || CORE_STORY) ? "nl" : "en";
   }
 
-  function buildRequest({ job, cv, profile, coreStory, coreStoryEn, extraKeywords }) {
+  function buildRequest({ job, cv, profile, coreStory, coreStoryEn, storyMeta, extraKeywords }) {
     const en = job.lang === "en";
-    const story = storyFor(en, coreStory, coreStoryEn);
+    const story = storyFor(en, coreStory, coreStoryEn, storyMeta);
     const sign = [`${en ? "Kind regards" : "Met vriendelijke groet"}, ${profile.name || (en ? "[name]" : "[naam]")}`];
     const contact = [profile.email, profile.phone].filter(Boolean);
     const keywords = (extraKeywords || []).map((k) => keywordFor(k, en));
@@ -375,7 +386,7 @@
     }));
   }
 
-  const api = { CORE_STORY, CORE_STORY_EN, BANNED_PHRASES, MAX_WORDS, DEFAULT_MODEL, normalizeModel, buildPrompt, buildRequest, storyFor, upgradeStory, dutchWords, detectLang, extractJob, sanitize, problems, wordCount, generate, coverage };
+  const api = { CORE_STORY, CORE_STORY_EN, BANNED_PHRASES, MAX_WORDS, DEFAULT_MODEL, normalizeModel, buildPrompt, buildRequest, storyFor, storySource, upgradeStory, dutchWords, detectLang, extractJob, sanitize, problems, wordCount, generate, coverage };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.JTSLetter = api;
 })(typeof window !== "undefined" ? window : globalThis);
