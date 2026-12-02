@@ -36,8 +36,19 @@
 
   // Best practice: de instructies staan in DEZELFDE taal als de gewenste brief, in de systemInstruction van Gemini.
   // Cv, kernverhaal en vacature gaan als afgebakend bronmateriaal mee, met de expliciete opdracht om te vertalen.
+  // Welk kernverhaal gaat mee? Je eigen tekst wint altijd van de standaardtekst. Heb je alleen het
+  // Nederlandse verhaal aangepast, dan gebruikt een Engelse brief dat (vertaald) in plaats van de oude Engelse standaard.
+  function storyFor(en, coreStory, coreStoryEn) {
+    const nl = String(coreStory || "").trim() || CORE_STORY;
+    const enS = String(coreStoryEn || "").trim() || CORE_STORY_EN;
+    if (!en) return nl;
+    const enIsDefault = enS === CORE_STORY_EN.trim(), nlIsCustom = nl !== CORE_STORY.trim();
+    return enIsDefault && nlIsCustom ? nl : enS;
+  }
+
   function buildRequest({ job, cv, profile, coreStory, coreStoryEn, extraKeywords }) {
     const en = job.lang === "en";
+    const story = storyFor(en, coreStory, coreStoryEn);
     const sign = [`${en ? "Kind regards" : "Met vriendelijke groet"}, ${profile.name || (en ? "[name]" : "[naam]")}`];
     const contact = [profile.email, profile.phone].filter(Boolean);
     const keywords = (extraKeywords || []).map((k) => keywordFor(k, en));
@@ -47,13 +58,13 @@
       "Never copy a Dutch word or Dutch compound into the letter. Translate it. Examples: koppelingen = integrations, MCP-koppelingen = MCP integrations, " +
         "urenschattingen = effort estimates, klantgesprekken = client meetings, afstudeerstage = graduation internship, werkzaamheden = tasks, " +
         "data-analyse = data analysis, testautomatisering = test automation, vmbo = pre-vocational school, mbo = vocational school (MBO), hbo = university of applied sciences.",
-      "Only proper names stay as they are: company, product, school and technology names (for example Avans, Guerrilla, CBYTE, C#, Azure, MCP).",
+      "Only proper names stay as they are: company, product, school and technology names (for example C#, Azure, MCP).",
       "",
       "RULES (strict):",
       `- Between ${MIN_WORDS} and ${MAX_WORDS} words (half an A4 page). Plain text. No headings, bullet points, tables, emoji or markdown.`,
       `- Structure: greeting (for example "Dear ${job.company} team,"), exactly three paragraphs, closing with the name.`,
       `- Paragraph 1 (motivation): why you want to work at ${job.company} as ${job.title}. Mention at least two concrete things from the vacancy (product, clients, team, tasks or technology) and say what appeals to you. Do NOT start with the core story.`,
-      "- Paragraph 2 (common thread): retell the core story in your own words. Show how the path from pre-vocational school through three fast-tracked vocational diplomas to a Bachelor's in Computer Science proves you are a disciplined engineer, and link that to what THIS vacancy asks. Do not copy it literally, phrase it differently in every letter.",
+      "- Paragraph 2 (common thread): retell the core story from <core_story> in your own words. Use ONLY what is in <core_story> for this paragraph, do not add a different background story. Show what it says about how you work and link that to what THIS vacancy asks. Do not copy it literally, phrase it differently in every letter.",
       "- Paragraph 3 (evidence): two or three concrete experiences or skills from the CV that match the requirements, each with a short sentence on why it helps in this role. End with a sentence about an interview.",
       "- Short sentences. Plain words. No stacks of jargon.",
       "- NEVER use: dashes (— or –), semicolons, exclamation marks, or a colon in the middle of a sentence.",
@@ -71,7 +82,7 @@
       `- Tussen ${MIN_WORDS} en ${MAX_WORDS} woorden (een halve A4). Platte tekst. Geen kopjes, opsommingstekens, tabellen, emoji of markdown.`,
       `- Opbouw: aanhef (bijv. "Beste team van ${job.company},"), precies drie alinea's, afsluiting met naam.`,
       `- Alinea 1 (motivatie): waarom je bij ${job.company} als ${job.title} wilt werken. Noem minstens twee concrete dingen uit de vacaturetekst (product, klanten, team, taken of technologie) en zeg wat je daaraan aanspreekt. Begin NIET met het kernverhaal.`,
-      "- Alinea 2 (rode draad): verwerk het kernverhaal in eigen woorden. Laat zien hoe de stapeling van vmbo via drie versnelde mbo's naar hbo Informatica bewijst dat je een gedisciplineerde engineer bent, en koppel dat aan wat DEZE vacature vraagt. Niet letterlijk kopiëren, elke brief anders formuleren.",
+      "- Alinea 2 (rode draad): vertel het kernverhaal uit <core_story> in eigen woorden. Gebruik voor deze alinea ALLEEN wat in <core_story> staat, voeg geen ander achtergrondverhaal toe. Laat zien wat het zegt over hoe je werkt en koppel dat aan wat DEZE vacature vraagt. Niet letterlijk kopiëren, elke brief anders formuleren.",
       "- Alinea 3 (bewijs): twee of drie concrete ervaringen of skills uit het cv die direct aansluiten op de eisen van de vacature, met een korte zin waarom dat helpt in deze rol. Sluit af met een zin over een gesprek.",
       "- Korte zinnen. Gewone woorden. Geen jargon-stapels.",
       "- Gebruik NOOIT: gedachtestreepjes (— of –), puntkomma's, uitroeptekens, of een dubbele punt midden in een zin.",
@@ -85,7 +96,7 @@
       en ? `Write the cover letter in English for: ${job.title} at ${job.company} (${job.location || ""}).`
          : `Schrijf de motivatiebrief in het Nederlands voor: ${job.title} bij ${job.company} (${job.location || ""}).`,
       "",
-      `<core_story>\n${en ? (coreStoryEn || CORE_STORY_EN) : (coreStory || CORE_STORY)}\n</core_story>`,
+      `<core_story>\n${story}\n</core_story>`,
       "",
       `<cv>\n${String(cv || "").slice(0, 8000)}\n</cv>`,
       "",
@@ -336,7 +347,7 @@
     }));
   }
 
-  const api = { CORE_STORY, CORE_STORY_EN, BANNED_PHRASES, MAX_WORDS, DEFAULT_MODEL, normalizeModel, buildPrompt, buildRequest, dutchWords, detectLang, extractJob, sanitize, problems, wordCount, generate, coverage };
+  const api = { CORE_STORY, CORE_STORY_EN, BANNED_PHRASES, MAX_WORDS, DEFAULT_MODEL, normalizeModel, buildPrompt, buildRequest, storyFor, dutchWords, detectLang, extractJob, sanitize, problems, wordCount, generate, coverage };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.JTSLetter = api;
 })(typeof window !== "undefined" ? window : globalThis);

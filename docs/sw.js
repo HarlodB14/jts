@@ -1,5 +1,5 @@
 // JTS service worker: altijd eerst vers van het netwerk (zonder browsercache), cache alleen als offline-terugval.
-const CACHE = "jts-v16";
+const CACHE = "jts-v17";
 const SHELL = ["./", "index.html", "style.css", "app.js", "letter.js", "insights.js", "skills.txt", "manifest.json", "icon.svg"];
 
 self.addEventListener("install", (e) => {

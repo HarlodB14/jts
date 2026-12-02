@@ -17,7 +17,15 @@
   const langOf = (job) => letterLang[job.id] || (job.lang === "en" ? "en" : "nl");
   // Brief per taal bewaren. De taal van de vacature houdt de oude sleutel, zodat bestaande brieven blijven werken.
   const letterKey = (job) => langOf(job) === (job.lang === "en" ? "en" : "nl") ? job.id : `${job.id}@${langOf(job)}`;
-  const ownJobs = store.get("ownJobs", {});    // id -> zelf geplakte vacature
+  const ownJobs = store.get("ownJobs", {});
+  // Vingerafdruk van wat in de brief gaat (kernverhaal, cv, contactgegevens), per brief bewaard.
+  // Verschilt die van nu, dan is je profiel na het schrijven aangepast en bieden we een nieuwe versie aan.
+  const letterMeta = store.get("letterMeta", {});
+  const templateHash = (lang) => {
+    const src = [L.storyFor(lang === "en", profile.coreStory, profile.coreStoryEn), profile.cv, profile.name, profile.email, profile.phone].join("\u0001");
+    let h = 5381; for (let i = 0; i < src.length; i++) h = (h * 33 + src.charCodeAt(i)) | 0;
+    return (h >>> 0).toString(36);
+  };    // id -> zelf geplakte vacature
   // Lokale kopie van alle vacatures (7 dagen), zodat niets verdwijnt als jobs.json ververst of offline is.
   const cache = store.get("jobsCache", {});
   let jobs = Object.values(cache), meta = store.get("meta", {}), skillRes = [], lastLoad = 0;
@@ -783,6 +791,7 @@
     }
     // Ook als je intussen bent teruggegaan, bewaren we de brief.
     letters[key] = res.text; store.set("letters2", letters);
+    letterMeta[key] = templateHash(lang); store.set("letterMeta", letterMeta);
     if (!prog.alive()) return;
     prog.set("save", "active");
     prog.set("save", "done", "Bewaard op dit apparaat");
@@ -797,8 +806,11 @@
     const tips = cov.filter((c) => !c.inCv).map((c) => c.keyword);
     const lang = langOf(job), key = letterKey(job);
     const issues = L.problems(text, { ...job, lang });
+    const stale = letterMeta[key] !== templateHash(lang);
     const applied = status[job.id]?.s === "applied";
     sheetShell(job, `
+      ${stale ? `<div class="stale"><div><b>Je profiel is aangepast na deze brief</b><div class="muted">Kernverhaal, cv of contactgegevens zijn veranderd (of de brief komt uit een oudere versie van JTS). Maak een nieuwe versie om je aanpassingen te gebruiken.</div></div>
+        <button class="btn primary" id="regen-stale">↻ Nieuwe versie met je aanpassingen</button></div>` : ""}
       <textarea id="letter" aria-label="Motivatiebrief">${esc(text)}</textarea>
       <div class="muted"><span id="wc">${L.wordCount(text)}</span> woorden ${issues.length ? `<span class="issues">· ${esc(issues.join(", "))}</span>` : "· ATS-clean"}</div>
       <div class="sheet-tools">
@@ -832,6 +844,7 @@
     if ($("#open")) $("#open").onclick = () => { if (!status[job.id]) setStatus(job, "saved"); };
     if (fixable.length) $("#fix").onclick = () => openSheet(job, fixable);
     $("#regen").onclick = () => { delete letters[key]; openSheet(job); };
+    if ($("#regen-stale")) $("#regen-stale").onclick = () => { delete letters[key]; openSheet(job); };
     if ($("#edit-own")) $("#edit-own").onclick = () => openOwnSheet(ownForm(job));
     document.querySelectorAll("#sheet [data-lang]").forEach((b) => b.onclick = () => {
       if (b.dataset.lang === lang) return;

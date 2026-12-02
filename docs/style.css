@@ -353,3 +353,7 @@ body.sheet-open { overflow: hidden; }
   .card-actions .closed-btn { flex: 0 0 48px; padding: 8px 0; }
   .card-actions .closed-btn .lbl { display: none; }
 }
+
+/* ---------- brief gemaakt met een oudere versie van je profiel ---------- */
+.stale { display: grid; gap: 8px; margin-bottom: 10px; padding: 10px 12px; border-radius: 12px; background: var(--warn-soft); border: 1px solid var(--warn); }
+.stale b { color: var(--warn); font-size: 14px; }
