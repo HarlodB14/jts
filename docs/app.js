@@ -9,7 +9,7 @@
     set(k, v) { try { localStorage.setItem("jts." + k, JSON.stringify(v)); } catch { /* privé-modus */ } },
   };
   const profile = Object.assign({ name: "", email: "", phone: "", cv: "", coreStory: L.CORE_STORY, coreStoryEn: L.CORE_STORY_EN,
-    key: "", model: L.DEFAULT_MODEL, minScore: null }, store.get("profile", {}));
+    key: "", model: L.DEFAULT_MODEL, home: "Tilburg", minScore: null }, store.get("profile", {}));
   profile.model = L.normalizeModel(profile.model);   // oude, trage modelkeuze omzetten
   const status = store.get("status", {});      // id -> {s: skip|saved|applied, at, title, company, url}
   const letters = store.get("letters2", {});   // id -> tekst (nieuwe versie: oude, onvolledige brieven niet hergebruiken)
@@ -36,8 +36,11 @@
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const safeUrl = (u) => (/^https?:\/\//i.test(u || "") ? u : "#");
   const hoursOld = (j) => (Date.now() - new Date(j.posted_at || j.first_seen).getTime()) / 36e5;
+  const MAX_AGE_H = 7 * 24;   // alleen vacatures van de afgelopen week
+  const tooOld = (j) => { const h = hoursOld(j); return !(h <= MAX_AGE_H); };   // ook ongeldige datum = weg
   function ago(j) {
     const h = hoursOld(j);
+    if (!j.posted_at) return h < 24 ? "datum onbekend, vandaag gevonden" : `datum onbekend, ${Math.round(h / 24)} dag${h >= 36 ? "en" : ""} geleden gevonden`;
     if (h < 1) return "net geplaatst";
     if (h < 24) return `${Math.round(h)} uur geleden`;
     return `${Math.round(h / 24)} dag${h >= 36 ? "en" : ""} geleden`;
@@ -78,8 +81,8 @@
   }
 
   function saveCache() {
-    const cutoff = Date.now() - 7 * 864e5;
-    for (const [id, j] of Object.entries(cache)) if (new Date(j.first_seen).getTime() < cutoff) delete cache[id];
+    // Opruimen op plaatsingsdatum (of eerste keer gezien als de bron geen datum gaf): niets ouder dan een week.
+    for (const [id, j] of Object.entries(cache)) if (tooOld(j)) delete cache[id];
     try { store.set("jobsCache", cache); } catch { /* opslag vol: alleen in geheugen */ }
   }
 
@@ -232,8 +235,11 @@
     return q.toLowerCase().split(/\s+/).filter(Boolean).every((t) => hay.includes(t));
   }
   // f = filterstand (standaard de huidige); zo kunnen de chips tellen hoeveel er per categorie zijn.
+  // Gesloten = de bron meldt "no longer accepting applications", of je hebt hem zelf als gesloten gemarkeerd.
+  const isClosed = (j) => !!j.closed || status[j.id]?.s === "closed";
   function filtered({ includeDone = false, deck = false, f = F } = {}) {
     return jobs.filter((j) => {
+      if (isClosed(j) || tooOld(j)) return false;
       if (!includeDone && status[j.id] && status[j.id].s !== "saved") return false;
       if ((deck || f.top) && !isVisible(j)) return false;
       if (notJunior(j)) return false;
@@ -292,7 +298,7 @@
     const ignored = m && m.ignored_unrealistic && m.ignored_unrealistic.length
       ? `<div class="ignored">Genegeerd (onrealistisch): ${m.ignored_unrealistic.map((x) => `<s>${esc(x)}</s>`).join(", ")}</div>` : "";
     return `
-      <h3><a class="jlink" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener">${esc(j.title)} <span aria-hidden="true">↗</span></a></h3>
+      <h3><a class="jlink" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener" data-jid="${esc(j.id)}">${esc(j.title)} <span aria-hidden="true">↗</span></a></h3>
       <div class="co">${esc(j.company)} · ${esc(j.location || "")}${j.salary ? " · " + esc(j.salary) : ""}</div>
       <div class="badges">${badges}</div>
       ${m && m.reason ? `<p class="reason">${esc(m.reason)}</p>` : ""}
@@ -376,15 +382,16 @@
   }
 
   function attachSwipe(el) {
-    let x0 = null, y0 = 0, dx = 0;
+    let x0 = null, y0 = 0, dx = 0, moved = 0, t0 = 0, st0 = 0;
     el.addEventListener("pointerdown", (e) => {
       if (e.target.closest("a,button")) return;
-      x0 = e.clientX; y0 = e.clientY; dx = 0; el.classList.add("dragging");
+      x0 = e.clientX; y0 = e.clientY; dx = 0; moved = 0; t0 = Date.now(); st0 = el.scrollTop; el.classList.add("dragging");
     });
     el.addEventListener("pointermove", (e) => {
       if (x0 === null) return;
       if (pulling) { x0 = null; el.classList.remove("dragging"); el.style.transform = ""; return; }  // omlaag trekken = verversen, geen swipe
       dx = e.clientX - x0;
+      moved = Math.max(moved, Math.abs(dx), Math.abs(e.clientY - y0));
       if (Math.abs(dx) < 8 && Math.abs(e.clientY - y0) > 8) return;
       if (Math.abs(dx) > 8) el.setPointerCapture(e.pointerId);
       el.style.transform = `translateX(${dx}px) rotate(${dx / 20}deg)`;
@@ -394,6 +401,13 @@
     const end = () => {
       if (x0 === null) return;
       x0 = null; el.classList.remove("dragging");
+      // Tikken (niet slepen of scrollen) opent de details.
+      if (moved < 8 && Date.now() - t0 < 500 && Math.abs(el.scrollTop - st0) < 4) {
+        el.style.transform = "";
+        const job = jobs.find((j) => j.id === el.dataset.id);
+        if (job) openDetail(job, "swipe");
+        return;
+      }
       if (dx > 100) decide("yes");
       else if (dx < -100) decide("no");
       else { el.style.transform = ""; el.querySelectorAll(".stamp").forEach((s) => (s.style.opacity = 0)); }
@@ -423,7 +437,8 @@
   function renderList() {
     const list = filtered({ includeDone: true });
     const fresh = list.filter(isNewSinceVisit).length;
-    $("#list").innerHTML = `<div class="list-head"><span class="muted">${list.length} vacatures${fresh ? ` · <b>${fresh} nieuw</b> sinds je laatste bezoek` : ""}</span>
+    const closedN = jobs.filter(isClosed).length;
+    $("#list").innerHTML = `<div class="list-head"><span class="muted">${list.length} vacatures${fresh ? ` · <b>${fresh} nieuw</b> sinds je laatste bezoek` : ""}${closedN ? ` · ${closedN} gesloten verborgen` : ""}</span>
       <button class="chip" id="sort">${sortBy === "new" ? "Nieuwste eerst" : "Beste match eerst"} ⇅</button></div>` +
       (list.length ? "" : `<div class="empty">Geen vacatures in deze selectie.</div>`);
     $("#sort").onclick = () => { sortBy = sortBy === "new" ? "match" : "new"; store.set("sort", sortBy); renderList(); };
@@ -433,21 +448,26 @@
       const st = status[j.id] ? `<span class="b">${{ skip: "overgeslagen", saved: "bewaard", applied: "gesolliciteerd" }[status[j.id].s]}</span>` : "";
       el.innerHTML = cardHtml(j) + `<div class="card-actions">
         <button class="btn primary" data-a="letter">Brief maken</button>
-        <a class="btn" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener">Vacature</a>
+        <a class="btn" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener" data-jid="${esc(j.id)}">Vacature</a>
+        <button class="btn closed-btn" data-a="closed" aria-label="Markeer als gesloten" title="Op de vacaturesite staat dat solliciteren niet meer kan">🚫<span class="lbl"> Gesloten</span></button>
         ${st}</div>`;
       $("[data-a=letter]", el).onclick = () => openSheet(j);
+      $("[data-a=closed]", el).onclick = () => markClosed(j);
+      el.classList.add("tappable");
+      el.onclick = (e) => { if (!e.target.closest("a,button")) openDetail(j); };
       $("#list").appendChild(el);
     });
   }
 
   function renderTracker() {
     const rows = Object.entries(status).filter(([, v]) => v.s !== "skip").sort((a, b) => b[1].at.localeCompare(a[1].at));
-    const label = { saved: "bewaard", applied: "gesolliciteerd" };
+    const label = { saved: "bewaard", applied: "gesolliciteerd", closed: "gesloten" };
     $("#tracker").innerHTML = rows.length ? rows.map(([id, v]) => `
       <div class="trow"><div>${v.url ? `<a href="${esc(safeUrl(v.url))}" target="_blank" rel="noopener">${esc(v.title)}</a>` : esc(v.title)}
         <div class="muted">${esc(v.company)}${ownJobs[id] ? " · eigen vacature" : ""}</div></div>
       <div class="st">${label[v.s]}<div class="muted">${new Date(v.at).toLocaleDateString("nl-NL")}</div>
-        ${findJob(id) ? `<button class="btn small" data-letter="${esc(id)}">Brief</button>` : ""}</div></div>`).join("")
+        ${v.s === "closed" ? `<button class="btn small" data-reopen="${esc(id)}">Toch open</button>`
+          : findJob(id) ? `<button class="btn small" data-letter="${esc(id)}">Brief</button>` : ""}</div></div>`).join("")
       : `<div class="empty">Nog niets gesolliciteerd of bewaard.</div>`;
   }
   const findJob = (id) => ownJobs[id] || jobs.find((j) => j.id === id);
@@ -460,6 +480,132 @@
     a.href = URL.createObjectURL(new Blob([lines.join("\n")], { type: "text/csv" }));
     a.download = `jts-sollicitaties-${new Date().toISOString().slice(0, 10)}.csv`;
     a.click();
+  }
+
+  // ---------- gesloten vacatures ----------
+  function markClosed(job) {
+    setStatus(job, "closed");
+    toast("Gemarkeerd als gesloten, verborgen uit de lijst");
+    hideCheck();
+    if ($("#sheet").classList.contains("on")) closeSheet(); else render();
+  }
+  // Na het openen van een vacature (bijv. in de LinkedIn-app) vragen we bij terugkomst of solliciteren nog kon.
+  let pendingCheck = null;
+  const asked = new Set(store.get("askedOpen", []));
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest("a[data-jid]");
+    if (a) pendingCheck = { id: a.dataset.jid, at: Date.now() };
+  }, true);
+  function hideCheck() { $("#check").classList.remove("on"); }
+  function maybeAskOpen() {
+    const p = pendingCheck; pendingCheck = null;
+    if (!p || Date.now() - p.at < 2500 || Date.now() - p.at > 30 * 6e4 || asked.has(p.id)) return;
+    const job = findJob(p.id);
+    if (!job || isClosed(job) || status[job.id]?.s === "applied") return;
+    asked.add(job.id); store.set("askedOpen", [...asked].slice(-500));
+    const box = $("#check");
+    box.innerHTML = `<div class="check-q">Kon je nog solliciteren op <b>${esc(job.title)}</b>?</div>
+      <div class="check-a">
+        <button class="btn" data-c="open">Ja, nog open</button>
+        <button class="btn good" data-c="applied">Gesolliciteerd</button>
+        <button class="btn bad" data-c="closed">🚫 Gesloten</button>
+      </div>`;
+    box.classList.add("on");
+    box.onclick = (e) => {
+      const c = e.target.closest("[data-c]")?.dataset.c; if (!c) return;
+      if (c === "closed") return markClosed(job);
+      if (c === "applied") { setStatus(job, "applied"); toast("Opgeslagen in tracker"); render(); }
+      hideCheck();
+    };
+    clearTimeout(box._t); box._t = setTimeout(hideCheck, 20000);
+  }
+
+  // ---------- detail: salaris, reistijd en cv-match ----------
+  const I = window.JTSInsights;
+  const euro = (n) => "€ " + Math.round(n).toLocaleString("nl-NL");
+  const home = () => profile.home || "Tilburg";
+  function scoreLabel(sc) {
+    if (sc == null) return ["Nog geen score", ""];
+    return sc >= 75 ? ["Sterke match", "hi"] : sc >= 55 ? ["Redelijke match", "mid"] : ["Zwakke match", "lo"];
+  }
+  function openDetail(job, from = "list") {
+    cancelGen();
+    $("#sheet-bg").classList.add("on"); $("#sheet").classList.add("on");
+    document.body.classList.add("sheet-open");
+    const m = I.cvMatch(job, profile.cv, findSkills);
+    const sc = m.ai ?? m.local ?? m.pct;
+    const [label, cls] = scoreLabel(sc);
+    const sal = I.parseSalary(job);
+    const tr = I.travel(home(), job.location, job.remote);
+    const st = status[job.id]?.s;
+    const salSrc = { vacature: "Uit de vacature", tekst: "Gevonden in de vacaturetekst", schatting: "Schatting: geen salaris vermeld" }[sal.source];
+    // Positie van de salarisband op een schaal van € 2.000 tot € 7.000 per maand.
+    const pos = (n) => Math.max(0, Math.min(100, (n - 2000) / 50));
+    const dest = encodeURIComponent(job.location || job.company), orig = encodeURIComponent(home());
+    const salHtml = sal.odd
+      ? `<div class="big">${esc(sal.raw)}</div><div class="muted">Zoals vermeld (uurtarief of vergoeding, niet omgerekend)</div>`
+      : `<div class="salcols">
+           <div><span class="muted">Per maand</span><b>${euro(sal.lo)}${sal.hi > sal.lo ? `<br>– ${euro(sal.hi)}` : ""}</b><small class="muted">bruto</small></div>
+           <div><span class="muted">Per jaar</span><b>${euro(sal.lo * 12.96)}${sal.hi > sal.lo ? `<br>– ${euro(sal.hi * 12.96)}` : ""}</b><small class="muted">incl. 8% vakantiegeld</small></div>
+         </div>
+         <div class="salbar" aria-hidden="true"><i style="left:${pos(sal.lo)}%;width:${Math.max(2, pos(sal.hi) - pos(sal.lo))}%"></i></div>
+         <div class="salscale muted"><span>€ 2.000</span><span>€ 4.500</span><span>€ 7.000</span></div>`;
+    let travelHtml;
+    if (!tr.to) {
+      travelHtml = tr.remote ? `<div class="big">Remote</div><div class="muted">Geen reistijd, check wel of je soms op kantoor moet zijn.</div>`
+        : `<div class="big">${esc(job.location || "Onbekend")}</div><div class="muted">Plaats niet herkend, gebruik de routeknoppen voor de reistijd.</div>`;
+    } else {
+      travelHtml = `<div class="big">${esc(tr.to)} <small>${tr.same ? "in je eigen plaats" : `${tr.km} km hemelsbreed vanaf ${esc(tr.from)}`}</small></div>
+        <div class="trav">
+          <div><span class="ti">🚗</span><b>${I.fmtMin(tr.car.min)}</b><span class="muted">auto · ±${tr.car.km} km</span></div>
+          <div><span class="ti">🚆</span><b>${I.fmtMin(tr.ov.min)}</b><span class="muted">OV${tr.ov.station === 0 ? " · laatste stuk bus" : tr.ov.station === 2 ? " · intercity" : ""}</span></div>
+        </div>
+        <div class="muted">Schatting enkele reis. Exacte tijden via de knoppen hieronder.</div>`;
+    }
+    const chips = (arr, c) => arr.map((x) => `<span class="b ${c}">${esc(x)}</span>`).join("");
+    const desc = esc(job.full_text || job.short_desc || "").replace(/\s*(?:\n|(?<=[.!?])\s+(?=[-•]\s))\s*/g, "\n").replace(/\n{2,}/g, "\n");
+    sheetShell(job, `
+      <div class="dhero">
+        <div class="ring ${cls}" style="--p:${sc ?? 0}"><b>${sc ?? "–"}${sc != null ? "%" : ""}</b></div>
+        <div><div class="dlabel ${cls}">${label}</div>
+          ${m.reason ? `<div class="muted">${esc(m.reason)}</div>` : ""}
+          <div class="badges" style="margin-top:6px">
+            ${job.traineeship ? `<span class="b tr">Traineeship</span>` : ""}
+            ${job.applicants != null ? `<span class="b ${fewApplicants(job) ? "hi" : job.applicants > 100 ? "lo" : "mid"}">${job.applicants} sollicitanten</span>` : ""}
+            <span class="b">${esc(ago(job))}</span><span class="b">${esc(job.publisher || job.source || "")}</span>
+          </div></div>
+      </div>
+      <div class="dgrid">
+        <section class="dcard"><h4>💶 Salaris</h4>${salHtml}<div class="src ${sal.source}">${esc(salSrc)}${sal.note ? ` · ${esc(sal.note)}` : ""}</div></section>
+        <section class="dcard"><h4>📍 Locatie en reistijd</h4>${travelHtml}
+          <div class="row wrap dlinks">
+            <a class="btn small" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&origin=${orig}&destination=${dest}&travelmode=driving">Route auto ↗</a>
+            <a class="btn small" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&origin=${orig}&destination=${dest}&travelmode=transit">Route OV ↗</a>
+            <a class="btn small" target="_blank" rel="noopener" href="https://9292.nl/">9292 ↗</a>
+          </div></section>
+        <section class="dcard wide"><h4>🎯 Match met je cv</h4>
+          <div class="mbars">
+            ${m.ai != null ? `<div><span>AI-beoordeling (cv + vacature)</span><b>${m.ai}%</b><div class="bar"><i class="${cls}" style="width:${m.ai}%"></i></div></div>` : ""}
+            ${m.pct != null ? `<div><span>Skills uit je cv (dit apparaat)</span><b>${m.have.length}/${m.jobSkills.length}</b><div class="bar"><i class="${scoreLabel(m.pct)[1]}" style="width:${m.pct}%"></i></div></div>` : ""}
+          </div>
+          ${!profile.cv ? `<p class="muted">Vul je cv in bij Profiel voor een match op skills.</p>` : ""}
+          ${m.have.length ? `<div class="mlabel">Heb je</div><div class="cov">${chips(m.have, "ok")}</div>` : ""}
+          ${m.miss.length || m.aiMissing.length ? `<div class="mlabel">Mis je nog</div><div class="cov">${chips([...new Set([...m.miss, ...m.aiMissing])], "cv")}</div>` : ""}
+          ${m.ignored.length ? `<div class="mlabel">Genegeerd (onrealistisch voor junior)</div><div class="cov">${chips(m.ignored, "no")}</div>` : ""}
+        </section>
+      </div>
+      ${(job.benefits || []).length ? `<div class="badges" style="margin:10px 0">${chips(job.benefits, "")}</div>` : ""}
+      <details class="covbox"><summary>Volledige vacaturetekst</summary><div class="dtext">${desc}</div></details>`,
+      `<button class="btn primary" id="d-letter">Brief maken</button>
+       ${job.url ? `<a class="btn" href="${esc(safeUrl(job.url))}" target="_blank" rel="noopener" data-jid="${esc(job.id)}">Open vacature ↗</a>` : ""}
+       <button class="btn" id="d-save">${st === "saved" ? "Bewaard ☆" : st === "applied" ? "Gesolliciteerd ✓" : "☆ Bewaar"}</button>
+       <button class="btn bad-outline" id="d-closed" title="Op de vacaturesite staat dat solliciteren niet meer kan">🚫 Gesloten</button>`);
+    $("#d-closed").onclick = () => markClosed(job);
+    $("#d-letter").onclick = () => openSheet(job);
+    $("#d-save").onclick = () => {
+      if (!st) { setStatus(job, "saved"); toast("Bewaard in tracker"); }
+      closeSheet();
+    };
   }
 
   // ---------- brief-sheet ----------
@@ -475,7 +621,7 @@
     $("#sheet-x").onclick = closeSheet;
   }
   function closeSheet() {
-    genSeq++;   // lopende brief niet meer tonen
+    cancelGen();   // lopende brief stoppen
     $("#sheet").classList.remove("on"); $("#sheet-bg").classList.remove("on");
     document.body.classList.remove("sheet-open");
     render();
@@ -483,7 +629,9 @@
 
   // ---------- voortgang tijdens het schrijven ----------
   // Elke stap krijgt een status: todo, active, done (groen vinkje), skip of error. Met balk, tijd, retry en terug-knop.
-  let genSeq = 0;
+  let genSeq = 0, genCtl = null;
+  // Lopende brief stoppen: niet meer tonen én de requests naar Gemini echt afbreken (scheelt quotum en drukte).
+  function cancelGen() { genSeq++; if (genCtl) { genCtl.abort(); genCtl = null; } }
   const isOwn = (job) => String(job.id || "").startsWith("own-");
   // Velden van een eigen vacature terug in het formulier, zodat je ze kunt aanpassen.
   const ownForm = (job) => ({ editId: job.id, text: job.full_text, title: job.title, company: job.company,
@@ -504,7 +652,9 @@
     ];
   }
   function startProgress(job, steps, { title, back, retry }) {
-    const seq = ++genSeq, t0 = Date.now();
+    cancelGen();
+    genCtl = new AbortController();
+    const seq = genSeq, t0 = Date.now(), signal = genCtl.signal;
     const state = Object.fromEntries(steps.map((st) => [st.id, "todo"]));
     sheetShell(job, `
       <div class="prog" aria-live="polite">
@@ -520,8 +670,8 @@
       </div>`,
       `<button class="btn wide" id="prog-back">${esc(back.label)}</button>
        <button class="btn primary" id="prog-retry" hidden>↻ Opnieuw proberen</button>`);
-    const alive = () => seq === genSeq;
-    $("#prog-back").onclick = () => { genSeq++; back.go(); };
+    const alive = () => seq === genSeq && !signal.aborted;
+    $("#prog-back").onclick = () => { cancelGen(); back.go(); };
     $("#prog-retry").onclick = () => retry();
     const timer = setInterval(() => {
       const el = $("#prog-time");
@@ -539,7 +689,7 @@
       $(".prog-bar").classList.toggle("busy", vals.includes("active"));
     };
     const api = {
-      alive,
+      alive, signal,
       set(id, st, detail) {
         if (!alive() || !(id in state)) return;
         // Een nieuwe actieve stap rondt alle eerdere actieve stappen af.
@@ -550,6 +700,7 @@
         if (detail != null) $("[data-detail]", li).textContent = detail;
         paint();
       },
+      current: () => Object.keys(state).find((k) => state[k] === "active"),
       fail(msg) {
         clearInterval(timer);
         if (!alive()) return;
@@ -573,9 +724,10 @@
   }
   function friendlyError(msg) {
     if (/\b(400|401|403)\b|API key/i.test(msg)) return "Je Gemini API-key lijkt niet te kloppen. Controleer hem bij Profiel.";
+    if (/PerDay/i.test(msg)) return "Je daglimiet bij Gemini is op. Morgen werkt het weer, of gebruik een key van een ander Google-project.";
     if (/\b429\b/.test(msg)) return "Gemini is druk of je limiet is bereikt. Wacht even en probeer opnieuw.";
     if (/\b(500|503)\b/.test(msg)) return "Gemini is tijdelijk niet beschikbaar. Probeer het zo opnieuw.";
-    if (/timeout|aborted/i.test(msg)) return "Het duurde te lang. Probeer het opnieuw.";
+    if (/timeout|aborted/i.test(msg)) return "Gemini reageerde te traag (vaak drukte of je limiet per minuut). Wacht een halve minuut en probeer opnieuw.";
     if (/failed to fetch|network/i.test(msg)) return "Geen verbinding. Controleer je internet en probeer opnieuw.";
     return "De brief kon niet worden gemaakt.";
   }
@@ -586,7 +738,7 @@
     document.body.classList.add("sheet-open");
     const openBtn = job.url ? `<a class="btn" href="${esc(safeUrl(job.url))}" target="_blank" rel="noopener">Open vacature ↗</a>` : "";
     if (!profile.cv || !profile.key) {
-      genSeq++;
+      cancelGen();
       sheetShell(job, `<p>Vul eerst je cv en Gemini API-key in bij Profiel.</p>`,
         `<button class="btn primary" id="go-prof">Naar profiel</button>${openBtn}`);
       $("#go-prof").onclick = () => { closeSheet(); show("profile"); };
@@ -596,7 +748,7 @@
     let text = letters[key];
     // Opgeslagen brief in de verkeerde taal (bijv. een eerdere mislukte EN-poging)? Dan opnieuw schrijven.
     if (text && L.wordCount(text) > 40 && L.detectLang(text) !== lang) text = "";
-    if (text && !extraKeywords) { genSeq++; return renderSheet(job, text); }
+    if (text && !extraKeywords) { cancelGen(); return renderSheet(job, text); }
     const prog = startProgress(job, letterSteps(job, lang, extraKeywords), {
       title: `Brief schrijven voor ${job.company}`, back: backTarget(job), retry: () => openSheet(job, extraKeywords),
     });
@@ -609,17 +761,20 @@
     let res;
     try {
       res = await L.generate({ job: { ...job, lang }, cv: profile.cv, profile, coreStory: profile.coreStory, coreStoryEn: profile.coreStoryEn,
-        key: profile.key, model: profile.model, extraKeywords,
+        key: profile.key, model: profile.model, extraKeywords, signal: prog.signal,
         onProgress: (step, info) => {
+          if (step === "wait") prog.set(prog.current() || "write", "active", `Gemini is druk, ${info.seconds} s wachten en dan opnieuw (advies van Google)`);
+          if (step === "fix-failed") prog.set("fix", "done", `Verbeteren lukte niet (${info.reason.slice(0, 60)}), beste versie bewaard`);
           if (step === "prompt") prog.set("prompt", "active");
           if (step === "write") prog.set("write", "active", `Gemini (${info.model}) schrijft de brief, meestal 5 tot 10 seconden`);
-          if (step === "fallback") prog.set("write", "active", `Model is druk, overgestapt op ${info.model}`);
+          if (step === "fallback") prog.set(prog.current() || "write", "active", `Model is druk, overgestapt op ${info.model}`);
           if (step === "check") prog.set("check", "active", `${info.words} woorden ontvangen, regels controleren`);
           if (step === "fix") prog.set("fix", "active", `Poging ${info.attempt} van ${info.of}: ${info.issues.join(", ")}`);
           if (step === "done") {
             prog.set("check", "done", info.issues.length ? `Nog aandachtspunten: ${info.issues.join(", ")}` : `${info.words} woorden, ATS-clean`);
-            if (!$('.step[data-step="fix"]').classList.contains("active")) prog.set("fix", "skip", STEP_SKIPPED.fix);
-            else prog.set("fix", "done", info.issues.length ? "Beste versie gekozen" : "Verbeterd en goedgekeurd");
+            const fixEl = $('.step[data-step="fix"]');
+            if (fixEl.classList.contains("active")) prog.set("fix", "done", info.issues.length ? "Beste versie gekozen" : "Verbeterd en goedgekeurd");
+            else if (!fixEl.classList.contains("done")) prog.set("fix", "skip", STEP_SKIPPED.fix);
           }
         } });
     } catch (e) {
@@ -632,7 +787,7 @@
     prog.set("save", "active");
     prog.set("save", "done", "Bewaard op dit apparaat");
     prog.finish();
-    setTimeout(() => { if (prog.alive()) { genSeq++; renderSheet(job, res.text); } }, 650);
+    setTimeout(() => { if (prog.alive()) { cancelGen(); renderSheet(job, res.text); } }, 650);
   }
 
   function renderSheet(job, text) {
@@ -661,7 +816,7 @@
         ${tips.length ? `<div class="muted">Tip: beheers je ${esc(tips.slice(0, 5).join(", "))}? Zet het dan in je cv en LinkedIn-profiel.</div>` : ""}
       </details>` : ""}`,
       `<button class="btn primary" id="copy">Kopieer brief</button>
-       ${job.url ? `<a class="btn" id="open" href="${esc(safeUrl(job.url))}" target="_blank" rel="noopener">Open vacature ↗</a>` : ""}
+       ${job.url ? `<a class="btn" id="open" href="${esc(safeUrl(job.url))}" target="_blank" rel="noopener" data-jid="${esc(job.id)}">Open vacature ↗</a>` : ""}
        <button class="btn good wide" id="applied">${applied ? "Gesolliciteerd ✓" : "Markeer als gesolliciteerd"}</button>`);
     const ta = $("#letter");
     ta.oninput = () => {
@@ -692,7 +847,7 @@
     (t.match(/\b(de|het|een|en|je|jouw|wij|met|van)\b/gi) || []).length;
 
   function openOwnSheet(pre = {}, msg = "") {
-    genSeq++;
+    cancelGen();
     $("#sheet-bg").classList.add("on"); $("#sheet").classList.add("on");
     document.body.classList.add("sheet-open");
     if (!profile.cv || !profile.key) {
@@ -746,9 +901,10 @@
     prog.set("read", "active");
     if (!f.title || !f.company || !f.location) {
       try {
-        const x = await L.extractJob({ key: profile.key, model: profile.model, text: f.text });
+        const x = await L.extractJob({ key: profile.key, model: profile.model, text: f.text, signal: prog.signal });
         f.title ||= x.title; f.company ||= x.company; f.location ||= x.location; lang = x.lang;
       } catch (e) {
+        if (!prog.alive()) return;
         if (!f.title || !f.company) return prog.fail(e.message || String(e));
       }
     }
@@ -771,7 +927,7 @@
     $(".sheet-title h3").textContent = job.title;
     $(".sheet-title .muted").textContent = [job.company, job.location].filter(Boolean).join(" · ");
     // Terug-knop en retry gaan vanaf nu over de aangemaakte vacature.
-    $("#prog-back").onclick = () => { genSeq++; openOwnSheet(ownForm(job)); };
+    $("#prog-back").onclick = () => { cancelGen(); openOwnSheet(ownForm(job)); };
     $("#prog-retry").onclick = () => openSheet(job);
     await writeLetter(job, undefined, prog);
   }
@@ -782,12 +938,12 @@
   }
   function fillProfile() {
     const f = $("#profile");
-    for (const k of ["name", "email", "phone", "cv", "coreStory", "coreStoryEn", "key", "model", "ghRepo", "ghToken", "ghBranch"]) f.elements[k].value = profile[k] || "";
+    for (const k of ["name", "email", "phone", "cv", "coreStory", "coreStoryEn", "key", "model", "home", "ghRepo", "ghToken", "ghBranch"]) f.elements[k].value = profile[k] || "";
     f.elements.minScore.value = profile.minScore ?? "";
   }
   function saveProfile(msg) {
     const f = $("#profile");
-    for (const k of ["name", "email", "phone", "cv", "coreStory", "coreStoryEn", "key", "model", "ghRepo", "ghToken", "ghBranch"]) profile[k] = f.elements[k].value.trim();
+    for (const k of ["name", "email", "phone", "cv", "coreStory", "coreStoryEn", "key", "model", "home", "ghRepo", "ghToken", "ghBranch"]) profile[k] = f.elements[k].value.trim();
     profile.minScore = f.elements.minScore.value === "" ? null : Number(f.elements.minScore.value);
     store.set("profile", profile);
     $("#profile-msg").textContent = msg;
@@ -922,7 +1078,11 @@
   $("#q").oninput = (e) => { clearTimeout(qTimer); qTimer = setTimeout(() => setFilter({ q: e.target.value.trim() }), 200); };
   $("#btn-refresh").onclick = refreshNow;
   $("#btn-own").onclick = () => openOwnSheet();
-  $("#tracker").onclick = (e) => { const b = e.target.closest("[data-letter]"); if (b) openSheet(findJob(b.dataset.letter)); };
+  $("#tracker").onclick = (e) => {
+    const b = e.target.closest("[data-letter]"); if (b) openSheet(findJob(b.dataset.letter));
+    const r = e.target.closest("[data-reopen]");
+    if (r) { delete status[r.dataset.reopen]; store.set("status", status); toast("Weer zichtbaar in de lijst"); renderTracker(); }
+  };
   $("#btn-no").onclick = () => decide("no");
   $("#btn-yes").onclick = () => decide("yes");
   $("#btn-save").onclick = () => decide("save");
@@ -966,8 +1126,12 @@
   setInterval(() => { load({ quiet: true }); }, 5 * 6e4);
   setInterval(() => updateMeta(), 3e4);
   document.addEventListener("visibilitychange", () => {
-    if (document.visibilityState === "hidden") markSeen();
-    else if (Date.now() - lastLoad > 6e4) load({ quiet: true });
+    if (document.visibilityState === "hidden") return markSeen();
+    maybeAskOpen();
+    if (Date.now() - lastLoad > 6e4) load({ quiet: true });
   });
   window.addEventListener("pagehide", markSeen);
+  addEventListener("focus", () => maybeAskOpen());   // desktop: nieuw tabblad gesloten
+  // Schaduw onder de vaste balk zodra de lijst eronder scrolt.
+  addEventListener("scroll", () => $("#appbar").classList.toggle("scrolled", scrollY > 4), { passive: true });
 })();

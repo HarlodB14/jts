@@ -45,12 +45,20 @@ Jij bent de ATS. JTS haalt elk uur junior IT-vacatures en traineeships op, check
 - **Zoeken en filters**: het zoekveld zoekt in titel, bedrijf, plaats, skills en vacaturetekst. De filters zijn Traineeships, NL, Remote, ≤ 25 sollicitanten (alleen LinkedIn) en Alleen top-match. Het getal op elke filter is het aantal vacatures. *Alles* of *✕ Wis filters* zet alles terug.
   - Let op: filters en zoeken werken op de vacatures die al opgehaald zijn. Ze starten geen nieuwe zoekopdracht.
 - **Verversen**:
-  - De app haalt elke 5 minuten zelf nieuwe data op, en ook meteen als je de app weer opent. Nieuwe vacatures worden toegevoegd, oude blijven 7 dagen staan, ook als ze uit de bron verdwijnen. Offline zie je de laatst opgehaalde lijst.
+  - De app haalt elke 5 minuten zelf nieuwe data op, en ook meteen als je de app weer opent. Nieuwe vacatures worden toegevoegd. Een vacature blijft staan tot 7 dagen na de **plaatsingsdatum**, ook als hij uit de bron verdwijnt. Noemt de tekst een oudere plaatsingsdatum (bijv. bij opnieuw geplaatste vacatures), dan telt die. Is de sluitingsdatum in de tekst voorbij, dan verdwijnt de vacature ook. Offline zie je de laatst opgehaalde lijst.
   - **Trek omlaag** (bovenaan de lijst of op de swipe-kaart) of tik op **↻**: haalt direct de nieuwste lijst op.
   - Zonder GitHub-token ververst dit alleen de lijst (de scraper zelf draait elk uur).
   - **↻ met GitHub-token**: als je bij Profiel een repo en token invult, start ↻ de scraper direct. De app wacht dan tot de nieuwe vacatures binnen zijn (±2 min) en leest ze rechtstreeks uit je repo, zonder de ~10 minuten cache van GitHub Pages.
   - Het token maak je via GitHub → Settings → Developer settings → Fine-grained tokens, met alleen toegang tot je JTS-repo: *Actions: Read and write* en *Contents: Read-only*.
   - Het token blijft alleen op je eigen apparaat.
+- **Details van een vacature**: tik op een vacature (in de lijst of op de swipe-kaart) voor een overzicht met:
+  - **Salaris**: links per maand, rechts per jaar (bruto, incl. 8% vakantiegeld), uit de vacature of de vacaturetekst. Staat er niets, dan zie je een duidelijk gemarkeerde schatting voor junior IT.
+  - **Locatie en reistijd**: afstand en geschatte reistijd met auto en OV vanaf je vertrekplaats (standaard Tilburg, aan te passen bij Profiel). Dit wordt lokaal berekend, er gaat niets naar een externe dienst. Voor exacte tijden zijn er knoppen naar Google Maps en 9292.
+  - **Match met je cv**: de AI-score met uitleg, plus welke skills uit de vacature je volgens je cv al hebt en welke je nog mist.
+- **Gesloten vacatures**: JTS laat alleen vacatures zien waarop je nog kunt solliciteren.
+  - De scraper markeert een vacature als gesloten als de bron dat meegeeft (gesloten-vlag of verlopen datum) of als de tekst bijvoorbeeld "No longer accepting applications" bevat.
+  - LinkedIn zelf kan JTS niet controleren. Zie je in de LinkedIn-app *No longer accepting applications*, tik dan op **🚫 Gesloten** (op de kaart of in de details). Na het openen van een vacature vraagt JTS bij terugkomst ook: *Kon je nog solliciteren?*
+  - Gesloten vacatures verdwijnen uit lijst en swipe. In de tracker kun je ze met *Toch open* terugzetten.
 - **Swipe-overzicht**: boven de kaart staat een scrollbare strook met 10 vacatures per pagina. Tik op een vacature om hem bovenop te leggen, of blader met *‹ Vorige 10* / *Volgende 10 ›* (op desktop ook met pijltje omhoog/omlaag).
 - **Voortgang van de brief**: tijdens het schrijven zie je een balk en elke stap (vacature lezen, gegevens verzamelen, schrijven, ATS-controle, verbeteren, opslaan) met een groen vinkje als hij klaar is. Gaat er iets mis, dan zie je wat er fout ging met een knop *Opnieuw proberen*. Met *← Terug naar formulier* (eigen vacature) of *← Profiel aanpassen* ga je terug om iets aan te passen. Bij een eigen vacature kun je ook na afloop nog *✎ Vacature aanpassen* kiezen.
 - **Swipe rechts** (of ✓ / pijltje rechts): de brief wordt gemaakt. Daarna *Kopieer brief* → *Open vacature* → plakken en zelf versturen → *Markeer als gesolliciteerd*.
