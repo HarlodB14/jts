@@ -232,8 +232,11 @@
     return q.toLowerCase().split(/\s+/).filter(Boolean).every((t) => hay.includes(t));
   }
   // f = filterstand (standaard de huidige); zo kunnen de chips tellen hoeveel er per categorie zijn.
+  // Gesloten = de bron meldt "no longer accepting applications", of je hebt hem zelf als gesloten gemarkeerd.
+  const isClosed = (j) => !!j.closed || status[j.id]?.s === "closed";
   function filtered({ includeDone = false, deck = false, f = F } = {}) {
     return jobs.filter((j) => {
+      if (isClosed(j)) return false;
       if (!includeDone && status[j.id] && status[j.id].s !== "saved") return false;
       if ((deck || f.top) && !isVisible(j)) return false;
       if (notJunior(j)) return false;
@@ -292,7 +295,7 @@
     const ignored = m && m.ignored_unrealistic && m.ignored_unrealistic.length
       ? `<div class="ignored">Genegeerd (onrealistisch): ${m.ignored_unrealistic.map((x) => `<s>${esc(x)}</s>`).join(", ")}</div>` : "";
     return `
-      <h3><a class="jlink" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener">${esc(j.title)} <span aria-hidden="true">↗</span></a></h3>
+      <h3><a class="jlink" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener" data-jid="${esc(j.id)}">${esc(j.title)} <span aria-hidden="true">↗</span></a></h3>
       <div class="co">${esc(j.company)} · ${esc(j.location || "")}${j.salary ? " · " + esc(j.salary) : ""}</div>
       <div class="badges">${badges}</div>
       ${m && m.reason ? `<p class="reason">${esc(m.reason)}</p>` : ""}
@@ -431,7 +434,8 @@
   function renderList() {
     const list = filtered({ includeDone: true });
     const fresh = list.filter(isNewSinceVisit).length;
-    $("#list").innerHTML = `<div class="list-head"><span class="muted">${list.length} vacatures${fresh ? ` · <b>${fresh} nieuw</b> sinds je laatste bezoek` : ""}</span>
+    const closedN = jobs.filter(isClosed).length;
+    $("#list").innerHTML = `<div class="list-head"><span class="muted">${list.length} vacatures${fresh ? ` · <b>${fresh} nieuw</b> sinds je laatste bezoek` : ""}${closedN ? ` · ${closedN} gesloten verborgen` : ""}</span>
       <button class="chip" id="sort">${sortBy === "new" ? "Nieuwste eerst" : "Beste match eerst"} ⇅</button></div>` +
       (list.length ? "" : `<div class="empty">Geen vacatures in deze selectie.</div>`);
     $("#sort").onclick = () => { sortBy = sortBy === "new" ? "match" : "new"; store.set("sort", sortBy); renderList(); };
@@ -441,9 +445,11 @@
       const st = status[j.id] ? `<span class="b">${{ skip: "overgeslagen", saved: "bewaard", applied: "gesolliciteerd" }[status[j.id].s]}</span>` : "";
       el.innerHTML = cardHtml(j) + `<div class="card-actions">
         <button class="btn primary" data-a="letter">Brief maken</button>
-        <a class="btn" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener">Vacature</a>
+        <a class="btn" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener" data-jid="${esc(j.id)}">Vacature</a>
+        <button class="btn closed-btn" data-a="closed" aria-label="Markeer als gesloten" title="Op de vacaturesite staat dat solliciteren niet meer kan">🚫<span class="lbl"> Gesloten</span></button>
         ${st}</div>`;
       $("[data-a=letter]", el).onclick = () => openSheet(j);
+      $("[data-a=closed]", el).onclick = () => markClosed(j);
       el.classList.add("tappable");
       el.onclick = (e) => { if (!e.target.closest("a,button")) openDetail(j); };
       $("#list").appendChild(el);
@@ -452,12 +458,13 @@
 
   function renderTracker() {
     const rows = Object.entries(status).filter(([, v]) => v.s !== "skip").sort((a, b) => b[1].at.localeCompare(a[1].at));
-    const label = { saved: "bewaard", applied: "gesolliciteerd" };
+    const label = { saved: "bewaard", applied: "gesolliciteerd", closed: "gesloten" };
     $("#tracker").innerHTML = rows.length ? rows.map(([id, v]) => `
       <div class="trow"><div>${v.url ? `<a href="${esc(safeUrl(v.url))}" target="_blank" rel="noopener">${esc(v.title)}</a>` : esc(v.title)}
         <div class="muted">${esc(v.company)}${ownJobs[id] ? " · eigen vacature" : ""}</div></div>
       <div class="st">${label[v.s]}<div class="muted">${new Date(v.at).toLocaleDateString("nl-NL")}</div>
-        ${findJob(id) ? `<button class="btn small" data-letter="${esc(id)}">Brief</button>` : ""}</div></div>`).join("")
+        ${v.s === "closed" ? `<button class="btn small" data-reopen="${esc(id)}">Toch open</button>`
+          : findJob(id) ? `<button class="btn small" data-letter="${esc(id)}">Brief</button>` : ""}</div></div>`).join("")
       : `<div class="empty">Nog niets gesolliciteerd of bewaard.</div>`;
   }
   const findJob = (id) => ownJobs[id] || jobs.find((j) => j.id === id);
@@ -470,6 +477,44 @@
     a.href = URL.createObjectURL(new Blob([lines.join("\n")], { type: "text/csv" }));
     a.download = `jts-sollicitaties-${new Date().toISOString().slice(0, 10)}.csv`;
     a.click();
+  }
+
+  // ---------- gesloten vacatures ----------
+  function markClosed(job) {
+    setStatus(job, "closed");
+    toast("Gemarkeerd als gesloten, verborgen uit de lijst");
+    hideCheck();
+    if ($("#sheet").classList.contains("on")) closeSheet(); else render();
+  }
+  // Na het openen van een vacature (bijv. in de LinkedIn-app) vragen we bij terugkomst of solliciteren nog kon.
+  let pendingCheck = null;
+  const asked = new Set(store.get("askedOpen", []));
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest("a[data-jid]");
+    if (a) pendingCheck = { id: a.dataset.jid, at: Date.now() };
+  }, true);
+  function hideCheck() { $("#check").classList.remove("on"); }
+  function maybeAskOpen() {
+    const p = pendingCheck; pendingCheck = null;
+    if (!p || Date.now() - p.at < 2500 || Date.now() - p.at > 30 * 6e4 || asked.has(p.id)) return;
+    const job = findJob(p.id);
+    if (!job || isClosed(job) || status[job.id]?.s === "applied") return;
+    asked.add(job.id); store.set("askedOpen", [...asked].slice(-500));
+    const box = $("#check");
+    box.innerHTML = `<div class="check-q">Kon je nog solliciteren op <b>${esc(job.title)}</b>?</div>
+      <div class="check-a">
+        <button class="btn" data-c="open">Ja, nog open</button>
+        <button class="btn good" data-c="applied">Gesolliciteerd</button>
+        <button class="btn bad" data-c="closed">🚫 Gesloten</button>
+      </div>`;
+    box.classList.add("on");
+    box.onclick = (e) => {
+      const c = e.target.closest("[data-c]")?.dataset.c; if (!c) return;
+      if (c === "closed") return markClosed(job);
+      if (c === "applied") { setStatus(job, "applied"); toast("Opgeslagen in tracker"); render(); }
+      hideCheck();
+    };
+    clearTimeout(box._t); box._t = setTimeout(hideCheck, 20000);
   }
 
   // ---------- detail: salaris, reistijd en cv-match ----------
@@ -496,8 +541,10 @@
     const dest = encodeURIComponent(job.location || job.company), orig = encodeURIComponent(home());
     const salHtml = sal.odd
       ? `<div class="big">${esc(sal.raw)}</div><div class="muted">Zoals vermeld (uurtarief of vergoeding, niet omgerekend)</div>`
-      : `<div class="big">${euro(sal.lo)}${sal.hi > sal.lo ? ` – ${euro(sal.hi)}` : ""} <small>bruto p/m</small></div>
-         <div class="muted">≈ ${euro(sal.lo * 12.96)}${sal.hi > sal.lo ? ` – ${euro(sal.hi * 12.96)}` : ""} per jaar incl. 8% vakantiegeld</div>
+      : `<div class="salcols">
+           <div><span class="muted">Per maand</span><b>${euro(sal.lo)}${sal.hi > sal.lo ? `<br>– ${euro(sal.hi)}` : ""}</b><small class="muted">bruto</small></div>
+           <div><span class="muted">Per jaar</span><b>${euro(sal.lo * 12.96)}${sal.hi > sal.lo ? `<br>– ${euro(sal.hi * 12.96)}` : ""}</b><small class="muted">incl. 8% vakantiegeld</small></div>
+         </div>
          <div class="salbar" aria-hidden="true"><i style="left:${pos(sal.lo)}%;width:${Math.max(2, pos(sal.hi) - pos(sal.lo))}%"></i></div>
          <div class="salscale muted"><span>€ 2.000</span><span>€ 4.500</span><span>€ 7.000</span></div>`;
     let travelHtml;
@@ -547,8 +594,10 @@
       ${(job.benefits || []).length ? `<div class="badges" style="margin:10px 0">${chips(job.benefits, "")}</div>` : ""}
       <details class="covbox"><summary>Volledige vacaturetekst</summary><div class="dtext">${desc}</div></details>`,
       `<button class="btn primary" id="d-letter">Brief maken</button>
-       ${job.url ? `<a class="btn" href="${esc(safeUrl(job.url))}" target="_blank" rel="noopener">Open vacature ↗</a>` : ""}
-       <button class="btn wide" id="d-save">${st === "saved" ? "Bewaard ☆" : st === "applied" ? "Gesolliciteerd ✓" : "☆ Bewaar in tracker"}</button>`);
+       ${job.url ? `<a class="btn" href="${esc(safeUrl(job.url))}" target="_blank" rel="noopener" data-jid="${esc(job.id)}">Open vacature ↗</a>` : ""}
+       <button class="btn" id="d-save">${st === "saved" ? "Bewaard ☆" : st === "applied" ? "Gesolliciteerd ✓" : "☆ Bewaar"}</button>
+       <button class="btn bad-outline" id="d-closed" title="Op de vacaturesite staat dat solliciteren niet meer kan">🚫 Gesloten</button>`);
+    $("#d-closed").onclick = () => markClosed(job);
     $("#d-letter").onclick = () => openSheet(job);
     $("#d-save").onclick = () => {
       if (!st) { setStatus(job, "saved"); toast("Bewaard in tracker"); }
@@ -764,7 +813,7 @@
         ${tips.length ? `<div class="muted">Tip: beheers je ${esc(tips.slice(0, 5).join(", "))}? Zet het dan in je cv en LinkedIn-profiel.</div>` : ""}
       </details>` : ""}`,
       `<button class="btn primary" id="copy">Kopieer brief</button>
-       ${job.url ? `<a class="btn" id="open" href="${esc(safeUrl(job.url))}" target="_blank" rel="noopener">Open vacature ↗</a>` : ""}
+       ${job.url ? `<a class="btn" id="open" href="${esc(safeUrl(job.url))}" target="_blank" rel="noopener" data-jid="${esc(job.id)}">Open vacature ↗</a>` : ""}
        <button class="btn good wide" id="applied">${applied ? "Gesolliciteerd ✓" : "Markeer als gesolliciteerd"}</button>`);
     const ta = $("#letter");
     ta.oninput = () => {
@@ -1026,7 +1075,11 @@
   $("#q").oninput = (e) => { clearTimeout(qTimer); qTimer = setTimeout(() => setFilter({ q: e.target.value.trim() }), 200); };
   $("#btn-refresh").onclick = refreshNow;
   $("#btn-own").onclick = () => openOwnSheet();
-  $("#tracker").onclick = (e) => { const b = e.target.closest("[data-letter]"); if (b) openSheet(findJob(b.dataset.letter)); };
+  $("#tracker").onclick = (e) => {
+    const b = e.target.closest("[data-letter]"); if (b) openSheet(findJob(b.dataset.letter));
+    const r = e.target.closest("[data-reopen]");
+    if (r) { delete status[r.dataset.reopen]; store.set("status", status); toast("Weer zichtbaar in de lijst"); renderTracker(); }
+  };
   $("#btn-no").onclick = () => decide("no");
   $("#btn-yes").onclick = () => decide("yes");
   $("#btn-save").onclick = () => decide("save");
@@ -1070,10 +1123,12 @@
   setInterval(() => { load({ quiet: true }); }, 5 * 6e4);
   setInterval(() => updateMeta(), 3e4);
   document.addEventListener("visibilitychange", () => {
-    if (document.visibilityState === "hidden") markSeen();
-    else if (Date.now() - lastLoad > 6e4) load({ quiet: true });
+    if (document.visibilityState === "hidden") return markSeen();
+    maybeAskOpen();
+    if (Date.now() - lastLoad > 6e4) load({ quiet: true });
   });
   window.addEventListener("pagehide", markSeen);
+  addEventListener("focus", () => maybeAskOpen());   // desktop: nieuw tabblad gesloten
   // Schaduw onder de vaste balk zodra de lijst eronder scrolt.
   addEventListener("scroll", () => $("#appbar").classList.toggle("scrolled", scrollY > 4), { passive: true });
 })();

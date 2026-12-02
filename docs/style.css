@@ -331,3 +331,25 @@ body.sheet-open { overflow: hidden; }
 .mbars .bar i.hi { background: var(--good); } .mbars .bar i.mid { background: var(--warn); } .mbars .bar i.lo { background: var(--bad); }
 .mlabel { font-size: 12px; color: var(--muted); margin-top: 8px; }
 .dtext { white-space: pre-line; font-size: 14px; margin-top: 8px; max-height: none; overflow-wrap: anywhere; }
+
+/* ---------- salaris: per maand links, per jaar rechts ---------- */
+.salcols { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.salcols > div { display: grid; gap: 2px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 8px 10px; }
+.salcols b { font-size: 18px; line-height: 1.25; }
+.salcols small { font-size: 11px; }
+
+/* ---------- gesloten vacatures ---------- */
+.btn.bad { background: var(--bad); color: #fff; border-color: var(--bad); }
+.btn.bad-outline { color: var(--bad); border-color: var(--bad); }
+.check { position: fixed; left: 12px; right: 12px; bottom: calc(80px + env(safe-area-inset-bottom)); z-index: 25; max-width: 560px; margin: 0 auto;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow); padding: 12px 14px;
+  transform: translateY(20px); opacity: 0; pointer-events: none; transition: .2s; }
+.check.on { transform: none; opacity: 1; pointer-events: auto; }
+.check-q { font-size: 14px; margin-bottom: 10px; }
+.check-a { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.check-a .btn { padding: 8px 6px; font-size: 13px; }
+.card-actions a.btn { text-decoration: none; color: var(--text); display: inline-flex; align-items: center; justify-content: center; }
+@media (max-width: 560px) {
+  .card-actions .closed-btn { flex: 0 0 48px; padding: 8px 0; }
+  .card-actions .closed-btn .lbl { display: none; }
+}

@@ -108,7 +108,8 @@ def main():
     results = cache["results"]
     cv_skills = set(find_skills(cv))
 
-    todo = [j for j in jobs if j["id"] not in results][: CFG["max_jobs_ai_per_run"]]
+    # Gesloten vacatures niet meer laten beoordelen: scheelt Gemini-quotum.
+    todo = [j for j in jobs if j["id"] not in results and not j.get("closed")][: CFG["max_jobs_ai_per_run"]]
     if key and todo:
         for i in range(0, len(todo), 8):
             batch = todo[i:i + 8]

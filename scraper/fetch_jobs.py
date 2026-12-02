@@ -136,7 +136,7 @@ def parse_date(v):
 
 
 def make_job(source, title, company, location, text, url, posted, remote=False, salary=None, tags=None,
-             applicants=None, publisher=None):
+             applicants=None, publisher=None, closed=None):
     title = strip_html(title)
     text = strip_html(text)
     company = (company or "Onbekend").strip()
@@ -156,7 +156,37 @@ def make_job(source, title, company, location, text, url, posted, remote=False, 
         "full_text": text[:6000],
         "applicants": applicants,
         "publisher": publisher or source,
+        "closed": bool(closed),
+        "closed_reason": closed or "",
     }
+
+
+# ---------- gesloten vacatures ----------
+# Bronnen geven dit niet eenduidig door, dus we kijken defensief naar velden die ze soms meesturen
+# en naar de tekst. Ontbreekt alles, dan blijft de vacature gewoon open.
+CLOSED_RE = re.compile(
+    r"no longer accepting applications|not accepting applications|applications? (?:are |is )?closed|"
+    r"this job is no longer available|job (?:has )?expired|position has been filled|"
+    r"neemt geen sollicitaties meer aan|accepteert geen sollicitaties meer|"
+    r"(?:solliciteren|reageren) is niet meer mogelijk|deze vacature is (?:gesloten|verlopen|vervuld|niet meer beschikbaar)", re.I)
+
+
+def closed_flag(raw):
+    """Reden als een bron-item aangeeft dat solliciteren niet meer kan, anders None."""
+    for k in ("applicationsClosed", "applicationClosed", "isClosed", "closed", "jobClosed", "expired", "isExpired"):
+        if raw.get(k) is True or str(raw.get(k)).lower() == "true":
+            return "gesloten volgens bron"
+    state = str(raw.get("jobState") or raw.get("state") or raw.get("status") or "").upper()
+    if state in ("CLOSED", "EXPIRED", "INACTIVE", "SUSPENDED", "LISTED_CLOSED"):
+        return "gesloten volgens bron"
+    for k in ("job_offer_expiration_datetime_utc", "job_offer_expiration_timestamp", "expireAt", "expiresAt", "validThrough", "expirationDate"):
+        exp = parse_date(raw.get(k))
+        if exp and exp < NOW:
+            return "verlopen"
+    text = " ".join(str(raw.get(k) or "") for k in ("applyText", "applicationStatus", "jobStatus", "formattedJobStatus"))
+    if CLOSED_RE.search(text):
+        return "gesloten volgens bron"
+    return None
 
 
 # ---------- bronnen ----------
@@ -327,7 +357,8 @@ def src_linkedin_apify():
         out.append(make_job("LinkedIn", j.get("title"), j.get("companyName"), j.get("location"),
                             j.get("descriptionText") or j.get("descriptionHtml"), j.get("link"), posted,
                             salary=sal, tags=[j.get("seniorityLevel"), j.get("industries")],
-                            applicants=parse_applicants(j.get("applicantsCount")), publisher="LinkedIn"))
+                            applicants=parse_applicants(j.get("applicantsCount")), publisher="LinkedIn",
+                            closed=closed_flag(j)))
     return out
 
 
@@ -351,7 +382,7 @@ def src_jsearch():
             sal = f"{int(j['job_min_salary'])} - {int(j.get('job_max_salary') or j['job_min_salary'])} {j.get('job_salary_period') or ''}".strip()
         out.append(make_job("JSearch", j.get("job_title"), j.get("employer_name"), loc, j.get("job_description"),
                             url, parse_date(j.get("job_posted_at_datetime_utc")), remote=j.get("job_is_remote"),
-                            salary=sal, publisher=j.get("job_publisher")))
+                            salary=sal, publisher=j.get("job_publisher"), closed=closed_flag(j)))
     return out
 
 
@@ -397,6 +428,10 @@ def enrich(job):
     job["lang"] = detect_lang(text)
     job["linkedin"] = "linkedin.com" in (job["url"] or "") or job.get("publisher") == "LinkedIn"
     job["unrealistic_hint"] = bool(YEARS_RE.search(text)) and job.get("title_junior", False)
+    if not job.get("closed") and CLOSED_RE.search(text[:800] + " " + text[-800:]):
+        job["closed"], job["closed_reason"] = True, "tekst: geen sollicitaties meer"
+    job.setdefault("closed", False)
+    job.setdefault("closed_reason", "")
     return job
 
 
@@ -437,6 +472,8 @@ def main():
         job["first_seen"] = prev["first_seen"] if prev else NOW.isoformat()
         if prev and prev.get("match"):
             job["match"] = prev["match"]
+        if prev and prev.get("closed") and not job.get("closed"):   # eenmaal gesloten blijft gesloten
+            job["closed"], job["closed_reason"] = True, prev.get("closed_reason") or "gesloten"
         merged[job["id"]] = job
 
     cutoff = NOW - timedelta(days=CFG["history_days"])
@@ -459,7 +496,7 @@ def main():
 
     print(f"Opgehaald per bron: {stats}")
     print(f"Weggefilterd: {reasons}")
-    print(f"In jobs.json: {len(jobs)}")
+    print(f"In jobs.json: {len(jobs)} (waarvan {sum(1 for j in jobs if j.get('closed'))} gesloten, verborgen in de app)")
     hosts = sorted(set(l.split(' ')[1] for l in request_log))
     print(f"Benaderde hosts ({len(request_log)} requests): {', '.join(hosts)}")
 
