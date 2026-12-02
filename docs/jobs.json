@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-02T07:54:09.928670+00:00",
+ "updated_at": "2026-12-02T08:53:09.417615+00:00",
  "sources": {
   "linkedin_apify": 0,
   "jsearch": 0,
-  "jobspy": 507,
+  "jobspy": 513,
   "jobicy": 200,
   "adzuna": 0,
   "jooble": 0,
@@ -1013,57 +1013,6 @@
    }
   },
   {
-   "id": "4d6c31f7ef73",
-   "source": "JobSpy",
-   "title": "Functioneel Beheerder MDO",
-   "company": "VECOZO",
-   "location": "Tilburg, NB, Netherlands",
-   "remote": false,
-   "posted_at": "2026-12-01T00:00:00+00:00",
-   "url": "https://nl.indeed.com/viewjob?jk=9f8807df3f4c496f",
-   "salary": "€3535 - €5654 per maand",
-   "tags": [
-    "",
-    "parttime, fulltime"
-   ],
-   "full_text": "Overzicht: 32 - 40 uur | Maandsalaris: €3.535 - €5.654 | Locatie: Tilburg/Hybride| Afdeling: Functioneel Beheer Wat doe je als functioneel beheerder? Samen met je collega's van team Functioneel Beheer (FB) zorg je dat onze diensten goed werken én steeds beter worden. Je vertaalt wensen van zorgaanbieders, zorgverzekeraars, softwareleveranciers en andere partijen naar oplossingen. Je brengt ontwikkeling en beheer bij elkaar en zorgt ervoor dat verbeteringen echt verder komen. Daarbij zoek je steeds naar een balans tussen snelheid en kwaliteit. De gebruiker staat hierin altijd centraal. Je denkt kritisch mee en stelt belangrijke vragen, zoals: “Hebben we hier wel goed over nagedacht?” en “Wat betekent dit voor de gebruiker ?” In het kort: Je ondersteunt de zorgketen en zorgt dat incidenten en vragen op de juiste plek terechtkomen. Je beheert bestaande diensten en zorgt dat deze goed blijven werken. Je onderzoekt verstoringen en denkt mee over de oplossing. Je verbetert interne en externe processen. Je houdt regie op de processen. Je communiceert over planningen, wijzigingen en nieuwe functionaliteiten. Je bent de vraagbaak voor partijen in de zorgketen. Voor een aantal van onze diensten zijn de openingstijden ruimer. Daarom ben je flexibel inzetbaar tussen 8:00 en 18:00 uur. Hierover maak afspraken met je collega's en krijg je compensatie via onze stand-by regeling. Ook help je eens per 2-4 weken de uitrol buiten kantoortijden (meestal op woensdag). MDO MDO staat voor Multidisciplinair Overleg. Met deze dienst bieden we ziekenhuizen één centraal platform voor samenwerkingen in zorg en netwerkzorg. Zorgprofessionals gebruiken het platform om multidisciplinaire overleggen digitaal voor te bereiden, uit te voeren en af te ronden. Daarnaast kunnen zij via het platform gegevens en beelden tussen regio’s uitwisselen. Als functioneel beheerder MDO ben je het eerste aanspreekpunt voor functionele vragen en verstoringen. Je analyseert meldingen, onderzoekt waar problemen in de keten ontstaan en schakelt met zorginstellingen en leveranciers om deze op te lossen. Je werkt samen met het implementatieteam bij nieuwe implementaties en zorgt voor een goede overgang naar beheer. Daarnaast beheer je de configuratie van de dienst en begeleid en test je wijzigingen en releases. Wat bieden wij? Een goede werksfeer met leuke collega’s. \"We werken echt samen, resultaatgericht en de manier van werken is heel professioneel\" - Marloes. Een bruto maandsalaris tussen de € 3.535,29 en € 5.654,12 (voor 40 uur). Per jaar is dit maximaal € 78.929,22 inclusief vakantiegeld en een dertiende maand. Opleidingen en trainingen die je helpen in je werk vergoeden we volledig. Flexibele werktijden en de mogelijkheid om thuiswerken en werken op kantoor te combineren. We zijn minimaal één keer per week op kantoor. Een thuiswerkvergoeding voor je werkplek en een vast bedrag per maand. Een jaarcontract, met het doel om dit om te zetten naar een contract voor onbepaalde tijd. En misschien wel het belangrijkste: je betekent echt iets in de zorg. \"Iedereen hier heeft het 'VECOZO'-hart en werkt aan hetzelfde doel: kostenbeheersing in de zorg. Het is echt een mooi bedrijf om voor te werken\"- Wendy. Dit breng jij mee: Hbo werk- en denkniveau. Een relevante afgeronde opleiding en/of relevante ervaring. Kennis van en ervaring met IT en de zorg is een pre. BiSL certificaat is een pre. Goede beheersing van de Nederlandse en Engelse taal. Je bent proactief, houdt regie en verbindt partijen. Over VECOZO VECOZO staat voor veilige communicatie in de zorg. We zorgen voor veilige en efficiënte uitwisseling van administratieve gegevens in de zorg. Zo’n 45.000 zorgaanbieders en alle zorgverzekeraars, zorgkantoren en gemeenten zijn bij ons aangesloten. Met slimme IT-systemen maken we voor hen het uitwisselen van gegevens en veilig en makkelijk mogelijk. Solliciteren? Klik op de knop ‘Solliciteer!’ en upload jouw cv en motivatiebrief. Heb je vragen? Neem contact op met onze recruiter Barbara Bechtold via 06 42 38 27 57 of via recruitment@vecozo.nl. Barbara Bechtold Corporate Recruiter Wil je meer weten over deze functie? Neem dan contact op met onze corporate recruiter. 06 42 38 27 57 recruitment@vecozo.nl",
-   "applicants": null,
-   "publisher": "Indeed",
-   "closed": false,
-   "closed_reason": "",
-   "date_known": true,
-   "title_junior": false,
-   "traineeship": false,
-   "short_desc": "Overzicht: 32 - 40 uur Maandsalaris: €3.535 - €5.654 Locatie: Tilburg/Hybride Afdeling: Functioneel Beheer Wat doe je als functioneel beheerder? Samen met je collega's van team Functioneel Beheer (FB) zorg je dat onze diensten goed werken én steeds beter worden. Je vertaalt wensen van...",
-   "benefits": [
-    "Thuiswerken",
-    "Opleidingsbudget",
-    "Vaste baan",
-    "Flexibele uren"
-   ],
-   "skills": [],
-   "lang": "nl",
-   "linkedin": false,
-   "unrealistic_hint": false,
-   "first_seen": "2026-12-01T23:32:54.572377+00:00",
-   "match": {
-    "is_junior": false,
-    "score": 40,
-    "matched_skills": [],
-    "missing_realistic": [
-     "Ervaring als functioneel beheerder"
-    ],
-    "ignored_unrealistic": [
-     "Salaris tot €5.654"
-    ],
-    "reason": "Deze functie is te senior qua salaris en gevraagde ervaring voor een starter.",
-    "local_score": 50,
-    "ai": true,
-    "check": false,
-    "visible": false
-   }
-  },
-  {
    "id": "969a2c6396d1",
    "source": "JobSpy",
    "title": "Functioneel Beheerder",
@@ -1112,6 +1061,57 @@
     "local_score": 100,
     "ai": true,
     "check": true,
+    "visible": false
+   }
+  },
+  {
+   "id": "4d6c31f7ef73",
+   "source": "JobSpy",
+   "title": "Functioneel Beheerder MDO",
+   "company": "VECOZO",
+   "location": "Tilburg, NB, Netherlands",
+   "remote": false,
+   "posted_at": "2026-12-01T00:00:00+00:00",
+   "url": "https://nl.indeed.com/viewjob?jk=9f8807df3f4c496f",
+   "salary": "€3535 - €5654 per maand",
+   "tags": [
+    "",
+    "parttime, fulltime"
+   ],
+   "full_text": "Overzicht: 32 - 40 uur | Maandsalaris: €3.535 - €5.654 | Locatie: Tilburg/Hybride| Afdeling: Functioneel Beheer Wat doe je als functioneel beheerder? Samen met je collega's van team Functioneel Beheer (FB) zorg je dat onze diensten goed werken én steeds beter worden. Je vertaalt wensen van zorgaanbieders, zorgverzekeraars, softwareleveranciers en andere partijen naar oplossingen. Je brengt ontwikkeling en beheer bij elkaar en zorgt ervoor dat verbeteringen echt verder komen. Daarbij zoek je steeds naar een balans tussen snelheid en kwaliteit. De gebruiker staat hierin altijd centraal. Je denkt kritisch mee en stelt belangrijke vragen, zoals: “Hebben we hier wel goed over nagedacht?” en “Wat betekent dit voor de gebruiker ?” In het kort: Je ondersteunt de zorgketen en zorgt dat incidenten en vragen op de juiste plek terechtkomen. Je beheert bestaande diensten en zorgt dat deze goed blijven werken. Je onderzoekt verstoringen en denkt mee over de oplossing. Je verbetert interne en externe processen. Je houdt regie op de processen. Je communiceert over planningen, wijzigingen en nieuwe functionaliteiten. Je bent de vraagbaak voor partijen in de zorgketen. Voor een aantal van onze diensten zijn de openingstijden ruimer. Daarom ben je flexibel inzetbaar tussen 8:00 en 18:00 uur. Hierover maak afspraken met je collega's en krijg je compensatie via onze stand-by regeling. Ook help je eens per 2-4 weken de uitrol buiten kantoortijden (meestal op woensdag). MDO MDO staat voor Multidisciplinair Overleg. Met deze dienst bieden we ziekenhuizen één centraal platform voor samenwerkingen in zorg en netwerkzorg. Zorgprofessionals gebruiken het platform om multidisciplinaire overleggen digitaal voor te bereiden, uit te voeren en af te ronden. Daarnaast kunnen zij via het platform gegevens en beelden tussen regio’s uitwisselen. Als functioneel beheerder MDO ben je het eerste aanspreekpunt voor functionele vragen en verstoringen. Je analyseert meldingen, onderzoekt waar problemen in de keten ontstaan en schakelt met zorginstellingen en leveranciers om deze op te lossen. Je werkt samen met het implementatieteam bij nieuwe implementaties en zorgt voor een goede overgang naar beheer. Daarnaast beheer je de configuratie van de dienst en begeleid en test je wijzigingen en releases. Wat bieden wij? Een goede werksfeer met leuke collega’s. \"We werken echt samen, resultaatgericht en de manier van werken is heel professioneel\" - Marloes. Een bruto maandsalaris tussen de € 3.535,29 en € 5.654,12 (voor 40 uur). Per jaar is dit maximaal € 78.929,22 inclusief vakantiegeld en een dertiende maand. Opleidingen en trainingen die je helpen in je werk vergoeden we volledig. Flexibele werktijden en de mogelijkheid om thuiswerken en werken op kantoor te combineren. We zijn minimaal één keer per week op kantoor. Een thuiswerkvergoeding voor je werkplek en een vast bedrag per maand. Een jaarcontract, met het doel om dit om te zetten naar een contract voor onbepaalde tijd. En misschien wel het belangrijkste: je betekent echt iets in de zorg. \"Iedereen hier heeft het 'VECOZO'-hart en werkt aan hetzelfde doel: kostenbeheersing in de zorg. Het is echt een mooi bedrijf om voor te werken\"- Wendy. Dit breng jij mee: Hbo werk- en denkniveau. Een relevante afgeronde opleiding en/of relevante ervaring. Kennis van en ervaring met IT en de zorg is een pre. BiSL certificaat is een pre. Goede beheersing van de Nederlandse en Engelse taal. Je bent proactief, houdt regie en verbindt partijen. Over VECOZO VECOZO staat voor veilige communicatie in de zorg. We zorgen voor veilige en efficiënte uitwisseling van administratieve gegevens in de zorg. Zo’n 45.000 zorgaanbieders en alle zorgverzekeraars, zorgkantoren en gemeenten zijn bij ons aangesloten. Met slimme IT-systemen maken we voor hen het uitwisselen van gegevens en veilig en makkelijk mogelijk. Solliciteren? Klik op de knop ‘Solliciteer!’ en upload jouw cv en motivatiebrief. Heb je vragen? Neem contact op met onze recruiter Barbara Bechtold via 06 42 38 27 57 of via recruitment@vecozo.nl. Barbara Bechtold Corporate Recruiter Wil je meer weten over deze functie? Neem dan contact op met onze corporate recruiter. 06 42 38 27 57 recruitment@vecozo.nl",
+   "applicants": null,
+   "publisher": "Indeed",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": false,
+   "traineeship": false,
+   "short_desc": "Overzicht: 32 - 40 uur Maandsalaris: €3.535 - €5.654 Locatie: Tilburg/Hybride Afdeling: Functioneel Beheer Wat doe je als functioneel beheerder? Samen met je collega's van team Functioneel Beheer (FB) zorg je dat onze diensten goed werken én steeds beter worden. Je vertaalt wensen van...",
+   "benefits": [
+    "Thuiswerken",
+    "Opleidingsbudget",
+    "Vaste baan",
+    "Flexibele uren"
+   ],
+   "skills": [],
+   "lang": "nl",
+   "linkedin": false,
+   "unrealistic_hint": false,
+   "first_seen": "2026-12-01T23:32:54.572377+00:00",
+   "match": {
+    "is_junior": false,
+    "score": 40,
+    "matched_skills": [],
+    "missing_realistic": [
+     "Ervaring als functioneel beheerder"
+    ],
+    "ignored_unrealistic": [
+     "Salaris tot €5.654"
+    ],
+    "reason": "Deze functie is te senior qua salaris en gevraagde ervaring voor een starter.",
+    "local_score": 50,
+    "ai": true,
+    "check": false,
     "visible": false
    }
   },
@@ -1216,6 +1216,58 @@
     "ai": true,
     "check": false,
     "visible": false
+   }
+  },
+  {
+   "id": "f4f75eebe379",
+   "source": "JobSpy",
+   "title": "IT Medewerker",
+   "company": "Blygold Nederland B.V.",
+   "location": "Houten, UT, Netherlands",
+   "remote": false,
+   "posted_at": "2026-12-01T00:00:00+00:00",
+   "url": "https://nl.indeed.com/viewjob?jk=c88b6d29eb7f49f0",
+   "salary": "€2800 - €3500 per maand",
+   "tags": [
+    "",
+    "parttime"
+   ],
+   "full_text": "Locatie Houten Aantal uur 32 uur Salaris € 2.800 – € 3.500 Opleidingsniveau: MBO 4 Ben jij die IT-collega die graag problemen oplost, snel schakelt en ervoor zorgt dat alles soepel blijft draaien? Bij Blygold ben jij hét aanspreekpunt voor IT-vragen en de verbindende schakel tussen onze collega’s en externe IT-dienstverlener. Met jouw kennis en servicegerichte instelling maak jij elke dag het verschil! Wat is jouw rol? Als IT Medewerker bij Blygold zorg jij dat collega’s op onze vestigingen beschikken over goed werkende laptops, telefoons, applicaties en accounts. Je bent het eerste interne aanspreekpunt voor IT-vragen. Eenvoudige problemen los je zelf op en bij complexere meldingen schakel je met onze externe IT-dienstverlener. Je registreert en coördineert IT-meldingen en tickets, bewaakt de voortgang en houdt collega’s op de hoogte. Je signaleert terugkerende problemen en denkt mee over praktische oplossingen zodat onze IT-ondersteuning steeds beter wordt. Ook regel je de IT-zaken rondom in-, door- en uitdiensttreding. Je vraagt apparatuur en accounts aan, organiseert de uitgifte en inname en houdt de bijbehorende formulieren en overzichten bij. Daarnaast ondersteun je collega’s bij het gebruik van onze bedrijfsapplicaties en help je bij de implementatie en uitrol van nieuwe IT-middelen en systemen. Naast de dagelijkse ondersteuning krijg je de kans om actief mee te werken aan IT-projecten en software-implementaties. Je denkt mee over verbeteringen, ondersteunt bij de introductie van nieuwe systemen en helpt onze IT-processen verder te professionaliseren. Een afwisselende functie waarin je collega’s ondersteunt, meedenkt over verbeteringen en actief bijdraagt aan de verdere ontwikkeling van onze IT-omgeving! Dit wordt jouw team Vanuit ons kantoor in Houten werk je nauw samen met je directe collega’s en onderhoud je contact met medewerkers van onze andere vestigingen. Je werkt onder leiding van de Business Analist en bent de verbindende schakel tussen de organisatie en onze externe IT-dienstverlener. De sfeer is informeel, de lijnen zijn kort en je krijgt volop ruimte om initiatief te nemen en mee te denken over verbeteringen. Wat breng jij mee? We zoeken iemand die graag anderen helpt, makkelijk schakelt tussen verschillende vragen en zorgvuldig te werk gaat. Je kunt zelf eenvoudige IT-problemen oplossen, maar weet ook wanneer je een specialist moet inschakelen. Daarnaast herken jij jezelf in het volgende: Je beschikt over mbo 4 / mbo+ werk- en denkniveau, bij voorkeur in een IT-richting. Je hebt minimaal 2 jaar ervaring in IT-support, servicedesk of werkplekbeheer. Je hebt kennis van Microsoft 365, Windows en gangbare IT-middelen. Je bent bekend met gebruikers- en licentiebeheer en het registreren van tickets. Je werkt gestructureerd en nauwkeurig en houdt overzicht over openstaande meldingen. Je bent servicegericht, communicatief vaardig en denkt in oplossingen. Je neemt initiatief, werkt zelfstandig en gaat zorgvuldig om met vertrouwelijke informatie. Kennis van Syntess en ervaring met AI-toepassingen zijn mooi meegenomen. Wat bieden wij? Een afwisselende functie voor 32 uur per week, waarin je dagelijks collega’s helpt en ruimte krijgt voor eigen initiatief. Een salaris tussen de € 2.800 – € 3.500 bruto per maand op basis van een fulltime dienstverband, afhankelijk van kennis en ervaring. 24 vakantiedagen, aangevuld met gemiddeld 5 à 6 roostervrije dagen per jaar, waaronder de dag na Hemelvaart en de dagen tussen Kerst en Oud & Nieuw. Een goede pensioenregeling, waarbij de werkgever 50% van de pensioenbijdrage voor zijn rekening neemt. Tijd en ruimte voor persoonlijke ontwikkeling. Werken in een snelgroeiend, duurzaam bedrijf met korte lijnen, binnen een warm team met energieke collega’s. Over Blygold Blygold Group B.V. is zowel nationaal als internationaal marktleider met vestigingen in Houten, Beilen, Weert, Schiphol, Miami Florida, USA en Brisbane, Australië. Klimaatinstallaties in topconditie houden en steeds een beetje beter maken: dat is ons doel. Zo verkleinen we de ecologische voetafdruk van onze klanten en dragen we bij aan duurzaam ondernemen. Dat merk je ook op de werkvloer, waar ons team zich gezond en veilig voelt. Hier draagt iedereen bij aan dezelfde missie, en dat brengt onze medewerkers samen.",
+   "applicants": null,
+   "publisher": "Indeed",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": false,
+   "traineeship": false,
+   "short_desc": "Locatie Houten Aantal uur 32 uur Salaris € 2.800 – € 3.500 Opleidingsniveau: MBO 4 Ben jij die IT-collega die graag problemen oplost, snel schakelt en ervoor zorgt dat alles soepel blijft draaien? Bij Blygold ben jij hét aanspreekpunt voor IT-vragen en de verbindende schakel tussen onze collega’s...",
+   "benefits": [
+    "Pensioen",
+    "32-36 uur",
+    "Laptop"
+   ],
+   "skills": [
+    "AI",
+    "Microsoft 365"
+   ],
+   "lang": "nl",
+   "linkedin": false,
+   "unrealistic_hint": false,
+   "first_seen": "2026-12-01T23:32:54.572377+00:00",
+   "match": {
+    "is_junior": true,
+    "score": 85,
+    "matched_skills": [
+     "Windows Server",
+     "Active Directory"
+    ],
+    "missing_realistic": [],
+    "ignored_unrealistic": [],
+    "reason": "Je servicedesk-ervaring bij OGD sluit naadloos aan op deze ondersteunende rol.",
+    "local_score": 65,
+    "ai": true,
+    "check": false,
+    "visible": true
    }
   },
   {
@@ -1336,57 +1388,6 @@
     "check": false,
     "visible": false
    }
-  },
-  {
-   "id": "f4f75eebe379",
-   "source": "JobSpy",
-   "title": "IT Medewerker",
-   "company": "Blygold Nederland B.V.",
-   "location": "Houten, UT, Netherlands",
-   "remote": false,
-   "posted_at": "2026-12-01T00:00:00+00:00",
-   "url": "https://nl.indeed.com/viewjob?jk=c88b6d29eb7f49f0",
-   "salary": "€2800 - €3500 per maand",
-   "tags": [
-    "",
-    "parttime"
-   ],
-   "full_text": "Locatie Houten Aantal uur 32 uur Salaris € 2.800 – € 3.500 Opleidingsniveau: MBO 4 Ben jij die IT-collega die graag problemen oplost, snel schakelt en ervoor zorgt dat alles soepel blijft draaien? Bij Blygold ben jij hét aanspreekpunt voor IT-vragen en de verbindende schakel tussen onze collega’s en externe IT-dienstverlener. Met jouw kennis en servicegerichte instelling maak jij elke dag het verschil! Wat is jouw rol? Als IT Medewerker bij Blygold zorg jij dat collega’s op onze vestigingen beschikken over goed werkende laptops, telefoons, applicaties en accounts. Je bent het eerste interne aanspreekpunt voor IT-vragen. Eenvoudige problemen los je zelf op en bij complexere meldingen schakel je met onze externe IT-dienstverlener. Je registreert en coördineert IT-meldingen en tickets, bewaakt de voortgang en houdt collega’s op de hoogte. Je signaleert terugkerende problemen en denkt mee over praktische oplossingen zodat onze IT-ondersteuning steeds beter wordt. Ook regel je de IT-zaken rondom in-, door- en uitdiensttreding. Je vraagt apparatuur en accounts aan, organiseert de uitgifte en inname en houdt de bijbehorende formulieren en overzichten bij. Daarnaast ondersteun je collega’s bij het gebruik van onze bedrijfsapplicaties en help je bij de implementatie en uitrol van nieuwe IT-middelen en systemen. Naast de dagelijkse ondersteuning krijg je de kans om actief mee te werken aan IT-projecten en software-implementaties. Je denkt mee over verbeteringen, ondersteunt bij de introductie van nieuwe systemen en helpt onze IT-processen verder te professionaliseren. Een afwisselende functie waarin je collega’s ondersteunt, meedenkt over verbeteringen en actief bijdraagt aan de verdere ontwikkeling van onze IT-omgeving! Dit wordt jouw team Vanuit ons kantoor in Houten werk je nauw samen met je directe collega’s en onderhoud je contact met medewerkers van onze andere vestigingen. Je werkt onder leiding van de Business Analist en bent de verbindende schakel tussen de organisatie en onze externe IT-dienstverlener. De sfeer is informeel, de lijnen zijn kort en je krijgt volop ruimte om initiatief te nemen en mee te denken over verbeteringen. Wat breng jij mee? We zoeken iemand die graag anderen helpt, makkelijk schakelt tussen verschillende vragen en zorgvuldig te werk gaat. Je kunt zelf eenvoudige IT-problemen oplossen, maar weet ook wanneer je een specialist moet inschakelen. Daarnaast herken jij jezelf in het volgende: Je beschikt over mbo 4 / mbo+ werk- en denkniveau, bij voorkeur in een IT-richting. Je hebt minimaal 2 jaar ervaring in IT-support, servicedesk of werkplekbeheer. Je hebt kennis van Microsoft 365, Windows en gangbare IT-middelen. Je bent bekend met gebruikers- en licentiebeheer en het registreren van tickets. Je werkt gestructureerd en nauwkeurig en houdt overzicht over openstaande meldingen. Je bent servicegericht, communicatief vaardig en denkt in oplossingen. Je neemt initiatief, werkt zelfstandig en gaat zorgvuldig om met vertrouwelijke informatie. Kennis van Syntess en ervaring met AI-toepassingen zijn mooi meegenomen. Wat bieden wij? Een afwisselende functie voor 32 uur per week, waarin je dagelijks collega’s helpt en ruimte krijgt voor eigen initiatief. Een salaris tussen de € 2.800 – € 3.500 bruto per maand op basis van een fulltime dienstverband, afhankelijk van kennis en ervaring. 24 vakantiedagen, aangevuld met gemiddeld 5 à 6 roostervrije dagen per jaar, waaronder de dag na Hemelvaart en de dagen tussen Kerst en Oud & Nieuw. Een goede pensioenregeling, waarbij de werkgever 50% van de pensioenbijdrage voor zijn rekening neemt. Tijd en ruimte voor persoonlijke ontwikkeling. Werken in een snelgroeiend, duurzaam bedrijf met korte lijnen, binnen een warm team met energieke collega’s. Over Blygold Blygold Group B.V. is zowel nationaal als internationaal marktleider met vestigingen in Houten, Beilen, Weert, Schiphol, Miami Florida, USA en Brisbane, Australië. Klimaatinstallaties in topconditie houden en steeds een beetje beter maken: dat is ons doel. Zo verkleinen we de ecologische voetafdruk van onze klanten en dragen we bij aan duurzaam ondernemen. Dat merk je ook op de werkvloer, waar ons team zich gezond en veilig voelt. Hier draagt iedereen bij aan dezelfde missie, en dat brengt onze medewerkers samen.",
-   "applicants": null,
-   "publisher": "Indeed",
-   "title_junior": false,
-   "traineeship": false,
-   "short_desc": "Locatie Houten Aantal uur 32 uur Salaris € 2.800 – € 3.500 Opleidingsniveau: MBO 4 Ben jij die IT-collega die graag problemen oplost, snel schakelt en ervoor zorgt dat alles soepel blijft draaien? Bij Blygold ben jij hét aanspreekpunt voor IT-vragen en de verbindende schakel tussen onze collega’s...",
-   "benefits": [
-    "Pensioen",
-    "32-36 uur",
-    "Laptop"
-   ],
-   "skills": [
-    "AI",
-    "Microsoft 365"
-   ],
-   "lang": "nl",
-   "linkedin": false,
-   "unrealistic_hint": false,
-   "first_seen": "2026-12-01T23:32:54.572377+00:00",
-   "match": {
-    "is_junior": true,
-    "score": 85,
-    "matched_skills": [
-     "Windows Server",
-     "Active Directory"
-    ],
-    "missing_realistic": [],
-    "ignored_unrealistic": [],
-    "reason": "Je servicedesk-ervaring bij OGD sluit naadloos aan op deze ondersteunende rol.",
-    "local_score": 65,
-    "ai": true,
-    "check": false,
-    "visible": true
-   },
-   "closed": false,
-   "closed_reason": ""
   },
   {
    "id": "71276b1c00ed",
@@ -1729,70 +1730,6 @@
    }
   },
   {
-   "id": "1bd3500d3ade",
-   "source": "JobSpy",
-   "title": ".NET Developer",
-   "company": "Framna",
-   "location": "Zwolle, OV, Netherlands",
-   "remote": false,
-   "posted_at": "2026-11-30T00:00:00+00:00",
-   "url": "https://nl.indeed.com/viewjob?jk=b28abe8c8bcc8602",
-   "salary": "€4000 - €5500 per maand",
-   "tags": [
-    "",
-    "fulltime"
-   ],
-   "full_text": "Als .NET Developer verbeter je bestaande applicaties en maak je daarin zelf de technische keuzes. Je werkt aan backends waar de bedrijfsprocessen van onze partners op draaien. Je neemt eigenaarschap over de kwaliteit van je werk en denkt met partners mee over de beste oplossing. Word onderdeel van ons team De producten die we bij Framna bouwen worden dagelijks gebruikt. Wat gebruikers niet zien, is de backend erachter: de businesslogica, de koppelingen met andere systemen en de technische keuzes die ervoor zorgen dat alles blijft werken. Daar ligt jouw werk. In Zwolle bouwen we onze .NET-expertise verder uit. Daarin speel jij een belangrijke rol. Naast je werk aan producten voor onze partners breng je ervaring mee. Je krijgt veel vrijheid en de verantwoordelijkheid die daarbij hoort. Wat je gaat doen Je werkt met C# en modern .NET aan backends, API's en koppelingen. Vaak begin je in een bestaande applicatie met complexe logica en moderniseer je die stap voor stap. Op termijn bouw je ook nieuwe oplossingen vanaf nul. Je ziet zelf wanneer iets beter kan, wanneer het opnieuw moet en wanneer je het juist moet laten zoals het is. Jouw belangrijkste taken zijn: Backends, API's en koppelingen bouwen, onderhouden en moderniseren. Bestaande applicaties verbeteren met gerichte refactoring en upgrades. Eigenaar zijn van wat je bouwt, van architectuurkeuzes tot codekwaliteit. Partners adviseren over wat technisch haalbaar en verstandig is. Collega's helpen groeien met code reviews en pair programming. Werken met AI Bij Framna werken we dagelijks met AI. We kijken steeds hoe we software slimmer en sneller kunnen ontwikkelen, zonder in te leveren op kwaliteit. Daarom zoeken we iemand die daar graag in meegaat. Je gebruikt het bij het analyseren en bij het schrijven van nieuwe code. Ook bij testen en refactoren is AI voor jou een vanzelfsprekend hulpmiddel. Daarbij blijf je kritisch, want sneller ontwikkelen betekent niet automatisch betere software. Wat AI oplevert, controleer je net zo zorgvuldig als code van een collega. Jij bewaakt de kwaliteit, veiligheid en onderhoudbaarheid van de code en blijft verantwoordelijk voor wat er live gaat. Wie jij bent Klaar om deze rol helemaal eigen te maken? Wij denken dat je goed bij ons past als je: C# en .NET door en door kent. Vertrouwd bent met ASP.NET Core, REST API's, SQL en Entity Framework. Aan complexe backends hebt gewerkt. Testen, code reviews en CI/CD vanzelfsprekend vindt. Ervaring hebt met cloud native ontwikkeling (AWS of Azure). Zelf keuzes maakt en collega's en partners kunt uitleggen waarom. Pragmatisch en nieuwsgierig bent en graag kennis deelt. Over Framna Framna betekent vooruitbrengen. En dat is precies wat we doen. We werken samen met marktleiders en met organisaties die dat willen worden om digitale producten te creëren die markten definiëren, industrieën vernieuwen en betekenisvolle groei realiseren. Vanuit een sterke productgedreven cultuur bouwen we met honderden collega's aan de toekomst, verspreid over meerdere studio's in Europa en daarbuiten. Dagelijks vertrouwen miljoenen gebruikers wereldwijd op de producten die wij maken. Van soepele betaalervaringen tot dagelijkse mobiliteit, en van gezondheidsbeheer tot slimmer winkelen. Samen met ambitieuze partners bouwen we digitale producten die markten leiden en grenzen verleggen. Want wanneer producten winnen, winnen bedrijven ook. Wij noemen dat: win by product. Wat je krijgt Een bruto maandsalaris tussen €4.000. - €5.500 afhankelijk van je ervaring. Pensioenbijdrage van 67% vanuit Framna. 27 vakantiedagen per jaar, met de mogelijkheid om extra dagen bij te kopen. Vergoeding voor woon-werkverkeer en thuiswerken. Een Macbook en telefoon in bruikleen. Dagelijkse lunch in de studio. Goed om te weten Voor deze rol zijn we op naar een vloeiend Nederlands sprekende collega. Acquisitie naar aanleiding van deze vacature stellen we niet op prijs. Salaris: €4.000,00 - €5.500,00 per maand Arbeidsvoorwaarden: Bedrijfsfeesten Dienstreizen vergoeding Kerstpakket Kosteloos parkeren Reiskostenvergoeding Telefoon van de zaak Vrijdagmiddagborrel Werk vanuit huis Werklocatie: Fysiek",
-   "applicants": null,
-   "publisher": "Indeed",
-   "closed": false,
-   "closed_reason": "",
-   "date_known": true,
-   "title_junior": false,
-   "traineeship": false,
-   "short_desc": "Als .NET Developer verbeter je bestaande applicaties en maak je daarin zelf de technische keuzes. Je werkt aan backends waar de bedrijfsprocessen van onze partners op draaien. Je neemt eigenaarschap over de kwaliteit van je werk en denkt met partners mee over de beste oplossing. Word onderdeel van...",
-   "benefits": [
-    "Thuiswerken",
-    "Pensioen",
-    "Laptop",
-    "Reiskosten"
-   ],
-   "skills": [
-    "C#",
-    ".NET",
-    "SQL",
-    "REST",
-    "CI/CD",
-    "Azure",
-    "AWS",
-    "AI",
-    "API",
-    "Nederlands"
-   ],
-   "lang": "nl",
-   "linkedin": false,
-   "unrealistic_hint": false,
-   "first_seen": "2026-11-30T21:18:18.380871+00:00",
-   "match": {
-    "is_junior": false,
-    "score": 40,
-    "matched_skills": [
-     "C#",
-     ".NET"
-    ],
-    "missing_realistic": [
-     "Medior/senior niveau",
-     "Zelfstandige architectuurkeuzes"
-    ],
-    "ignored_unrealistic": [],
-    "reason": "Deze rol vraagt expliciet om een ervaren .NET developer die zelfstandig zware technische keuzes maakt, wat nog te vroeg is.",
-    "local_score": 100,
-    "ai": true,
-    "check": true,
-    "visible": false
-   }
-  },
-  {
    "id": "4195e1ffdd51",
    "source": "JobSpy",
    "title": "Exact Globe Business Consultant",
@@ -1846,6 +1783,65 @@
     "ai": true,
     "check": false,
     "visible": true
+   }
+  },
+  {
+   "id": "867c7ce51f2d",
+   "source": "JobSpy",
+   "title": "Cloud Security & IT Risk Consultant",
+   "company": "ITSync",
+   "location": "Amsterdam, NH, Netherlands",
+   "remote": false,
+   "posted_at": "2026-11-30T00:00:00+00:00",
+   "url": "https://nl.indeed.com/viewjob?jk=61f2515eae4a3708",
+   "salary": "€6500 - €8000 per maand",
+   "tags": [
+    "",
+    "fulltime"
+   ],
+   "full_text": "Job Information Date Opened 30/11/2026 Industry Travel and Tourism Salary €6,500 to €8,000 Job Type Full time Work Experience 6-8 years City Amsterdam Province Noord-Holland Country Netherlands Postal Code 1011 Job Description Are you passionate about cloud security, IT risk and governance? Do you enjoy translating complex security and regulatory requirements into practical solutions that support secure and compliant cloud adoption? For a leading international organisation, we are looking for a Cloud Security & IT Risk Consultant who can bridge the gap between technology, cybersecurity, risk management and regulatory compliance. In this role, you will advise platform owners, development teams and business stakeholders on managing cloud-related risks and designing effective, sustainable and scalable security controls. What will you do? Advise platform owners, development teams and business functions on cybersecurity, IT risk and regulatory compliance, supporting secure and compliant cloud adoption. Perform IT risk assessments for new platforms and significant platform changes, identify key risks, evaluate control effectiveness and recommend remediation actions. Advise stakeholders on designing sustainable, proportionate and scalable security controls across IAM, logging, encryption, network security and configuration governance. Develop and enhance cloud guardrails, standards and control requirements in line with internal governance and regulatory expectations. Drive continuous improvement and harmonisation of cloud controls across platforms to simplify compliance and ensure consistency. Collaborate with Security, Risk & Controls, Internal and External Audit, Business Continuity, IT Disaster Recovery and Service Continuity teams. Support audit evidence requests where required. Requirements What do you bring? A solid understanding of cloud security, IT risk and control domains, including IAM, logging and monitoring, encryption, network security and configuration governance. Proven experience in assessing risks, evaluating controls and providing practical and proportionate recommendations. Familiarity with relevant frameworks and standards, such as NIST, SOX and PCI-DSS. Strong communication and stakeholder management skills, with the ability to collaborate effectively across technology, risk, audit and business teams. The ability to communicate complex security and risk topics to both technical and non-technical stakeholders. Nice to have: AWS certifications. ISC2 certifications, such as CCSP. CSA Certificate of Cloud Security Knowledge (CCSK). You do not necessarily need a traditional Governance, Risk & Compliance (GRC) background. We also welcome applications from security architects, security consultants and risk managers with relevant cloud security and IT risk knowledge. Benefits What do we offer? An initial assignment of up to six months. A 40-hour working week, with flexibility to discuss working hours. A gross monthly base salary ranging from €6,500 to €8,000, based on a 40-hour working week and depending on your experience. 8% holiday allowance on top of your base salary. A pension scheme. Interested? Would you like to contribute to secure and compliant cloud adoption within an international organisation while working at the intersection of technology, cybersecurity and risk management? We would love to hear from you!",
+   "applicants": null,
+   "publisher": "Indeed",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": false,
+   "traineeship": false,
+   "short_desc": "Job Information Date Opened 30/11/2026 Industry Travel and Tourism Salary €6,500 to €8,000 Job Type Full time Work Experience 6-8 years City Amsterdam Province Noord-Holland Country Netherlands Postal Code 1011 Job Description Are you passionate about cloud security, IT risk and governance? Do you...",
+   "benefits": [
+    "Pensioen"
+   ],
+   "skills": [
+    "AWS",
+    "Security",
+    "Requirements",
+    "Stakeholdermanagement"
+   ],
+   "lang": "en",
+   "linkedin": false,
+   "unrealistic_hint": false,
+   "first_seen": "2026-12-01T10:46:26.852376+00:00",
+   "match": {
+    "is_junior": false,
+    "score": 30,
+    "matched_skills": [
+     "AWS",
+     "Azure",
+     "Cloud"
+    ],
+    "missing_realistic": [
+     "consultancy en risk management",
+     "regulatory compliance ervaring"
+    ],
+    "ignored_unrealistic": [
+     "salaris €6,500 tot €8,000",
+     "uitgebreide senior consultancy eisen"
+    ],
+    "reason": "Je hebt weliswaar basiskennis van cloud en security, maar deze rol vraagt senior consultancy- en risicobeheerervaring die niet past bij jouw junior profiel.",
+    "local_score": 65,
+    "ai": true,
+    "check": false,
+    "visible": false
    }
   },
   {
@@ -2344,62 +2340,68 @@
    }
   },
   {
-   "id": "867c7ce51f2d",
+   "id": "1bd3500d3ade",
    "source": "JobSpy",
-   "title": "Cloud Security & IT Risk Consultant",
-   "company": "ITSync",
-   "location": "Amsterdam, NH, Netherlands",
+   "title": ".NET Developer",
+   "company": "Framna",
+   "location": "Zwolle, OV, Netherlands",
    "remote": false,
    "posted_at": "2026-11-30T00:00:00+00:00",
-   "url": "https://nl.indeed.com/viewjob?jk=61f2515eae4a3708",
-   "salary": "€6500 - €8000 per maand",
+   "url": "https://nl.indeed.com/viewjob?jk=b28abe8c8bcc8602",
+   "salary": "€4000 - €5500 per maand",
    "tags": [
     "",
     "fulltime"
    ],
-   "full_text": "Job Information Date Opened 30/11/2026 Industry Travel and Tourism Salary €6,500 to €8,000 Job Type Full time Work Experience 6-8 years City Amsterdam Province Noord-Holland Country Netherlands Postal Code 1011 Job Description Are you passionate about cloud security, IT risk and governance? Do you enjoy translating complex security and regulatory requirements into practical solutions that support secure and compliant cloud adoption? For a leading international organisation, we are looking for a Cloud Security & IT Risk Consultant who can bridge the gap between technology, cybersecurity, risk management and regulatory compliance. In this role, you will advise platform owners, development teams and business stakeholders on managing cloud-related risks and designing effective, sustainable and scalable security controls. What will you do? Advise platform owners, development teams and business functions on cybersecurity, IT risk and regulatory compliance, supporting secure and compliant cloud adoption. Perform IT risk assessments for new platforms and significant platform changes, identify key risks, evaluate control effectiveness and recommend remediation actions. Advise stakeholders on designing sustainable, proportionate and scalable security controls across IAM, logging, encryption, network security and configuration governance. Develop and enhance cloud guardrails, standards and control requirements in line with internal governance and regulatory expectations. Drive continuous improvement and harmonisation of cloud controls across platforms to simplify compliance and ensure consistency. Collaborate with Security, Risk & Controls, Internal and External Audit, Business Continuity, IT Disaster Recovery and Service Continuity teams. Support audit evidence requests where required. Requirements What do you bring? A solid understanding of cloud security, IT risk and control domains, including IAM, logging and monitoring, encryption, network security and configuration governance. Proven experience in assessing risks, evaluating controls and providing practical and proportionate recommendations. Familiarity with relevant frameworks and standards, such as NIST, SOX and PCI-DSS. Strong communication and stakeholder management skills, with the ability to collaborate effectively across technology, risk, audit and business teams. The ability to communicate complex security and risk topics to both technical and non-technical stakeholders. Nice to have: AWS certifications. ISC2 certifications, such as CCSP. CSA Certificate of Cloud Security Knowledge (CCSK). You do not necessarily need a traditional Governance, Risk & Compliance (GRC) background. We also welcome applications from security architects, security consultants and risk managers with relevant cloud security and IT risk knowledge. Benefits What do we offer? An initial assignment of up to six months. A 40-hour working week, with flexibility to discuss working hours. A gross monthly base salary ranging from €6,500 to €8,000, based on a 40-hour working week and depending on your experience. 8% holiday allowance on top of your base salary. A pension scheme. Interested? Would you like to contribute to secure and compliant cloud adoption within an international organisation while working at the intersection of technology, cybersecurity and risk management? We would love to hear from you!",
+   "full_text": "Als .NET Developer verbeter je bestaande applicaties en maak je daarin zelf de technische keuzes. Je werkt aan backends waar de bedrijfsprocessen van onze partners op draaien. Je neemt eigenaarschap over de kwaliteit van je werk en denkt met partners mee over de beste oplossing. Word onderdeel van ons team De producten die we bij Framna bouwen worden dagelijks gebruikt. Wat gebruikers niet zien, is de backend erachter: de businesslogica, de koppelingen met andere systemen en de technische keuzes die ervoor zorgen dat alles blijft werken. Daar ligt jouw werk. In Zwolle bouwen we onze .NET-expertise verder uit. Daarin speel jij een belangrijke rol. Naast je werk aan producten voor onze partners breng je ervaring mee. Je krijgt veel vrijheid en de verantwoordelijkheid die daarbij hoort. Wat je gaat doen Je werkt met C# en modern .NET aan backends, API's en koppelingen. Vaak begin je in een bestaande applicatie met complexe logica en moderniseer je die stap voor stap. Op termijn bouw je ook nieuwe oplossingen vanaf nul. Je ziet zelf wanneer iets beter kan, wanneer het opnieuw moet en wanneer je het juist moet laten zoals het is. Jouw belangrijkste taken zijn: Backends, API's en koppelingen bouwen, onderhouden en moderniseren. Bestaande applicaties verbeteren met gerichte refactoring en upgrades. Eigenaar zijn van wat je bouwt, van architectuurkeuzes tot codekwaliteit. Partners adviseren over wat technisch haalbaar en verstandig is. Collega's helpen groeien met code reviews en pair programming. Werken met AI Bij Framna werken we dagelijks met AI. We kijken steeds hoe we software slimmer en sneller kunnen ontwikkelen, zonder in te leveren op kwaliteit. Daarom zoeken we iemand die daar graag in meegaat. Je gebruikt het bij het analyseren en bij het schrijven van nieuwe code. Ook bij testen en refactoren is AI voor jou een vanzelfsprekend hulpmiddel. Daarbij blijf je kritisch, want sneller ontwikkelen betekent niet automatisch betere software. Wat AI oplevert, controleer je net zo zorgvuldig als code van een collega. Jij bewaakt de kwaliteit, veiligheid en onderhoudbaarheid van de code en blijft verantwoordelijk voor wat er live gaat. Wie jij bent Klaar om deze rol helemaal eigen te maken? Wij denken dat je goed bij ons past als je: C# en .NET door en door kent. Vertrouwd bent met ASP.NET Core, REST API's, SQL en Entity Framework. Aan complexe backends hebt gewerkt. Testen, code reviews en CI/CD vanzelfsprekend vindt. Ervaring hebt met cloud native ontwikkeling (AWS of Azure). Zelf keuzes maakt en collega's en partners kunt uitleggen waarom. Pragmatisch en nieuwsgierig bent en graag kennis deelt. Over Framna Framna betekent vooruitbrengen. En dat is precies wat we doen. We werken samen met marktleiders en met organisaties die dat willen worden om digitale producten te creëren die markten definiëren, industrieën vernieuwen en betekenisvolle groei realiseren. Vanuit een sterke productgedreven cultuur bouwen we met honderden collega's aan de toekomst, verspreid over meerdere studio's in Europa en daarbuiten. Dagelijks vertrouwen miljoenen gebruikers wereldwijd op de producten die wij maken. Van soepele betaalervaringen tot dagelijkse mobiliteit, en van gezondheidsbeheer tot slimmer winkelen. Samen met ambitieuze partners bouwen we digitale producten die markten leiden en grenzen verleggen. Want wanneer producten winnen, winnen bedrijven ook. Wij noemen dat: win by product. Wat je krijgt Een bruto maandsalaris tussen €4.000. - €5.500 afhankelijk van je ervaring. Pensioenbijdrage van 67% vanuit Framna. 27 vakantiedagen per jaar, met de mogelijkheid om extra dagen bij te kopen. Vergoeding voor woon-werkverkeer en thuiswerken. Een Macbook en telefoon in bruikleen. Dagelijkse lunch in de studio. Goed om te weten Voor deze rol zijn we op naar een vloeiend Nederlands sprekende collega. Acquisitie naar aanleiding van deze vacature stellen we niet op prijs. Salaris: €4.000,00 - €5.500,00 per maand Arbeidsvoorwaarden: Bedrijfsfeesten Dienstreizen vergoeding Kerstpakket Kosteloos parkeren Reiskostenvergoeding Telefoon van de zaak Vrijdagmiddagborrel Werk vanuit huis Werklocatie: Fysiek",
    "applicants": null,
    "publisher": "Indeed",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
    "title_junior": false,
    "traineeship": false,
-   "short_desc": "Job Information Date Opened 30/11/2026 Industry Travel and Tourism Salary €6,500 to €8,000 Job Type Full time Work Experience 6-8 years City Amsterdam Province Noord-Holland Country Netherlands Postal Code 1011 Job Description Are you passionate about cloud security, IT risk and governance? Do you...",
+   "short_desc": "Als .NET Developer verbeter je bestaande applicaties en maak je daarin zelf de technische keuzes. Je werkt aan backends waar de bedrijfsprocessen van onze partners op draaien. Je neemt eigenaarschap over de kwaliteit van je werk en denkt met partners mee over de beste oplossing. Word onderdeel van...",
    "benefits": [
-    "Pensioen"
+    "Thuiswerken",
+    "Pensioen",
+    "Laptop",
+    "Reiskosten"
    ],
    "skills": [
+    "C#",
+    ".NET",
+    "SQL",
+    "REST",
+    "CI/CD",
+    "Azure",
     "AWS",
-    "Security",
-    "Requirements",
-    "Stakeholdermanagement"
+    "AI",
+    "API",
+    "Nederlands"
    ],
-   "lang": "en",
+   "lang": "nl",
    "linkedin": false,
    "unrealistic_hint": false,
-   "first_seen": "2026-12-01T10:46:26.852376+00:00",
+   "first_seen": "2026-11-30T21:18:18.380871+00:00",
    "match": {
     "is_junior": false,
-    "score": 30,
+    "score": 40,
     "matched_skills": [
-     "AWS",
-     "Azure",
-     "Cloud"
+     "C#",
+     ".NET"
     ],
     "missing_realistic": [
-     "consultancy en risk management",
-     "regulatory compliance ervaring"
+     "Medior/senior niveau",
+     "Zelfstandige architectuurkeuzes"
     ],
-    "ignored_unrealistic": [
-     "salaris €6,500 tot €8,000",
-     "uitgebreide senior consultancy eisen"
-    ],
-    "reason": "Je hebt weliswaar basiskennis van cloud en security, maar deze rol vraagt senior consultancy- en risicobeheerervaring die niet past bij jouw junior profiel.",
-    "local_score": 65,
+    "ignored_unrealistic": [],
+    "reason": "Deze rol vraagt expliciet om een ervaren .NET developer die zelfstandig zware technische keuzes maakt, wat nog te vroeg is.",
+    "local_score": 100,
     "ai": true,
-    "check": false,
+    "check": true,
     "visible": false
-   },
-   "closed": false,
-   "closed_reason": ""
+   }
   },
   {
    "id": "249266c5f96c",
@@ -5162,6 +5164,112 @@
    }
   },
   {
+   "id": "5126d38249e8",
+   "source": "JobSpy",
+   "title": "Junior Data Analist",
+   "company": "square dranken",
+   "location": "Groningen, GR, Netherlands",
+   "remote": false,
+   "posted_at": "2026-11-27T00:00:00+00:00",
+   "url": "https://nl.indeed.com/viewjob?jk=4dd3ff306662dc41",
+   "salary": "€2700 - €3300 per maand",
+   "tags": [
+    "",
+    "parttime, fulltime"
+   ],
+   "full_text": "Bedrijfsomschrijving Dit is B&S Liquors Het Liquors segment van B&S richt zich op de wereldwijde distributie van premium sterke dranken en is georganiseerd in twee complementaire subsegmenten: Liquors Wholesale Europe en Liquors Trade. Beide subsegmenten maken gebruik van een gedeelde logistieke infrastructuur, met een centraal warehouse in Veendam. Binnen deze structuur combineert het Liquors segment handel, logistiek en marktkennis om verschillende markten en klanttypes effectief te bedienen. Liquors Wholesale Europe is gericht op de Europese markt en bedient voornamelijk groothandels, retailers en e-commerce partijen via een stabiel en lokaal verankerd distributiemodel. Deze activiteiten worden ondersteund vanuit een netwerk van kantoren in Amsterdam, Groningen, Hamburg en Archamps, waarmee lokale marktbewerking en klantrelaties in Europa worden gefaciliteerd. Dit subsegment kenmerkt zich door langdurige klantrelaties en voorspelbare distributiestromen binnen Europa. Liquors Trade daarentegen opereert wereldwijd en richt zich op internationale handel. Hierbij worden vraag en aanbod van A-merken sterke drank met elkaar verbonden in regio’s zoals Europa, Amerika, Azië en het Midden-Oosten. Dit subsegment is georganiseerd vanuit Delfzijl en bedient met name internationale handelspartijen, distributeurs en e-commerce resellers, waarbij snelheid en flexibiliteit centraal staan. Liquors Trade is daarmee ingericht op dynamische en opportunistische handelsstromen op wereldwijde schaal. De combinatie van deze twee subsegmenten zorgt ervoor dat het Liquors segment enerzijds continuïteit en stabiliteit biedt aan Europese klanten en anderzijds wereldwijd kan inspelen op prijsverschillen en beschikbaarheid. Hiermee bedient B&S een breed scala aan klanten via zowel B2B, e-commerce als direct-to-consumer kanalen. Vacatureomschrijving Ben jij nauwkeurig, houd je van structuur en krijg je energie van data die kloppen? Heb je al een eerste stap gezet in de wereld van data, processen of e-commerce? Dan is dit jouw kans om je te ontwikkelen tot een specialist die het fundament legt onder onze commerciële teams. Als Junior Specialist Productdata & Orderautomatisering word je onderdeel van een klein, hecht team dat zorgt dat de operationele processen van onze bedrijven soepel blijven draaien. Je krijgt vanaf het begin verantwoordelijkheid over jouw werk, maar je hoeft nog niet alles te kunnen. Samen met ervaren collega’s leer je hoe goede data, slimme processen en automatisering bijdragen aan betere commerciële resultaten en hoe je dit slim kan toepassen. Je werkt in een internationale omgeving en schakelt regelmatig met collega’s van verschillende afdelingen. Zo leer je de organisatie en de markt van binnenuit kennen en groei je stap voor stap door op operationeel en analytisch vlak. In deze rol zorg jij dat productdata, prijzen en orderprocessen op orde zijn en blijven. Je bent de verbindende schakel tussen data, systemen en commerciële teams. Concreet ga je: productdata (PDM) beheren en de kwaliteit ervan bewaken; aan de slag met GS1 en zorgen dat productinformatie correct wordt aangemaakt en gedeeld; bijdragen aan het prijsbeheer voor onze wholesalebedrijven; meewerken aan de ontwikkeling van onze online kanalen, zoals Alibaba en e-commerce B2B; ondersteunen bij orderautomatisering en het verbeteren van orderprocessen; ondersteunende en data-gerelateerde werkzaamheden uitvoeren voor de verschillende wholesalebedrijven; steeds meer verantwoordelijkheid krijgen voor jouw eigen processen, kanalen of bedrijven. Je hoeft dus niet binnen te komen als ervaren data-specialist. We vinden het vooral belangrijk dat je nieuwsgierig bent, initiatief toont en jezelf wilt ontwikkelen binnen een internationale handelsomgeving. Functie-eisen Je bent een zelfstandige doener die het leuk vindt om structuur aan te brengen en processen slimmer te maken. Je werkt graag met data, maar begrijpt ook dat goede samenwerking met collega’s net zo belangrijk is voor een goed resultaat. Daarnaast: heb je een mbo-4- of hbo-opleiding afgerond en werk en denk je op hbo-niveau; heb je 0 tot 2 jaar werkervaring, bijvoorbeeld via een stage, bijbaan of eerste functie op het gebied van data, e-commerce, orderverwerking, planning of administratie; ben je analytisch en nauwkeurig, ook als je met grote hoeveelheden data werkt; ben je goed met Excel en heb je affiniteit met systemen en automatisering; neem je initiatief en pak je verantwoordelijkheid voor je eigen werkzaamheden; kun je meerdere werkzaamheden naast elkaar organiseren en prioriteiten stellen; ben je communicatief sterk en durf je vragen te stellen; beheers je de Nederlandse en Engelse taal goed, zowel mondeling als schriftelijk; heb je affiniteit met spirits, FMCG, e-commerce of internationale handel. Nog niet overal ervaring mee? Geen probleem. Als jij nieuwsgierig bent, snel leert en wilt groeien, nodigen we je graag uit om te reageren. Aanvullende informatie Een passend fulltime salaris in de range van €2.700 - € 3.300 obv jouw ervaring en opleidingsniveau, plus een jaarlijkse vaste kerstbonus en een prestatieafhankelijke bonus Een fulltime dienstverband voor een jaar met de intentie deze te verlengen 25 vakantiedagen en de mogelijkheid om extra dagen erbij te kopen en te verdienen Een reiskostenvergoeding voor maximaal 75 km enkele reis woon-werkverkeer of een thuiswerkvergoeding als je thuis werk Een pensioenregeling waarbij 2/3e van de pensioenpremie door ons wordt betaald De mogelijkheid om trainingen en opleidingen te volgen passend bij jouw functie en groeiambities De mogelijkheid om deel te nemen aan coaching programma’s voor jouw mentale gezondheid Deelname aan collectieve verzekeringen zoals een arbeidsongeschiktheidsverzekering en een nabestaandenverzekering Fietsplan waarbij jij van een flinke korting kunt profiteren",
+   "applicants": null,
+   "publisher": "Indeed",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": true,
+   "traineeship": false,
+   "short_desc": "Bedrijfsomschrijving Dit is B&S Liquors Het Liquors segment van B&S richt zich op de wereldwijde distributie van premium sterke dranken en is georganiseerd in twee complementaire subsegmenten: Liquors Wholesale Europe en Liquors Trade. Beide subsegmenten maken gebruik van een gedeelde logistieke...",
+   "benefits": [
+    "Thuiswerken",
+    "Opleidingsbudget",
+    "Pensioen",
+    "Bonus",
+    "Reiskosten",
+    "Coaching"
+   ],
+   "skills": [
+    "Excel"
+   ],
+   "lang": "nl",
+   "linkedin": false,
+   "unrealistic_hint": false,
+   "first_seen": "2026-11-27T18:53:22.287373+00:00",
+   "match": {
+    "is_junior": true,
+    "score": 40,
+    "matched_skills": [
+     "SQL"
+    ],
+    "missing_realistic": [
+     "Data-analyse",
+     "Supply chain logistiek"
+    ],
+    "ignored_unrealistic": [],
+    "reason": "Je hebt wel wat SQL-kennis, maar de rol vraagt echte data-analist ervaring die niet direct aansluit bij jouw software engineering achtergrond.",
+    "local_score": 30,
+    "ai": true,
+    "check": false,
+    "visible": false
+   }
+  },
+  {
+   "id": "19aeaaae7adf",
+   "source": "JobSpy",
+   "title": "Junior FP&A Analyst - Head Office",
+   "company": "Corendon Hotels & Resorts Netherlands",
+   "location": "Lijnden, NH, Netherlands",
+   "remote": false,
+   "posted_at": "2026-11-27T00:00:00+00:00",
+   "url": "https://nl.indeed.com/viewjob?jk=87daedbaf28eec1f",
+   "salary": "€2645 - €3290 per maand",
+   "tags": [
+    "",
+    "fulltime"
+   ],
+   "full_text": "Bij Corendon stap je binnen in een dynamische, internationale werkomgeving waar energie, stijl en een sterk gevoel van verbondenheid samenkomen. Hier ben je niet zomaar een collega je wordt onderdeel van een hechte familie die gedreven wordt door passie, ambitie en gastvrijheid. Dit is de kern van onze cultuur en de essentie van het Corendon DNA. Wij geloven dat werk meer is dan een baan. Het is een plek waar je jezelf kunt zijn, waar je samen met collega’s iets waardevols opbouwt en waar jouw inzet écht wordt gewaardeerd. Dit ervaar je niet alleen in de sfeer, maar ook in alles wat we jou bieden. Wat is het voordeel voor mij? Een competitief en marktconform salaris Een stijlvolle, dynamische, internationale werkomgeving; Een unieke kans om deel uit te maken van een leuk, gezellig en enthousiast team; Speciale kortingstarieven voor meer dan 9000 Marriott-hotels wereldwijd voor jou, jouw familie en vrienden! Persoonlijke coaching & training om je te ondersteunen in je dagelijkse werk Een weet waar je werkt dag , zodat je kunt ervaren hoe het is om in het hotel te verblijven, inclusief een overheerlijk diner. We organiseren veel sociale activiteiten , zoals onze Associate Appreciation Week, een jaarlijks Personeelsfeest, vrijdagmiddagborrels en teamuitjes, SPECIALE kortingen bij touroperator Corendon Speciale kortingen . Niet alleen voor jou, maar ook voor je vrienden en familie! Eén van onze Mondi restaurants uitproberen? Wij geven je 25% korting op uw totale factuur. Even tijd nodig om op te laden? Wij beschikken over een eigen spa en wellness waar je met flinke korting van kunt genieten. Daarnaast krijg je bij ons 2 GRATIS massages per jaar. Sluit je aan bij de Corendon-familie als onze nieuwe Junior FP&A Analyst Ben jij analytisch sterk, nieuwsgierig naar financiële resultaten en wil je jouw carrière binnen Finance starten of verder ontwikkelen? Dan zijn wij op zoek naar jou. Als Junior FP&A Analyst ondersteun je het Financial Planning & Analysis team van Corendon Hotels & Resorts voor onze hotelportfolio in Nederland, Curaçao en Miami. In deze rol lever je een belangrijke bijdrage aan budgettering, forecasting, managementrapportages en financiële analyses. Je werkt nauw samen met verschillende afdelingen en helpt het management bij het maken van datagedreven beslissingen. Dit is een uitstekende kans om brede ervaring op te doen binnen een internationale hospitalityorganisatie en jezelf verder te ontwikkelen binnen Financial Planning & Analysis. Wat houdt de functie in? Je: Ondersteunt bij het jaarlijkse budgetterings-, forecast- en financiële planningsproces; Stelt maandelijkse winst- en verliesanalyses (P&L) en variantieanalyses op; Ondersteunt bij cashflow forecasting en liquiditeitsrapportages; Bereidt periodieke bank- en managementrapportages voor; Assisteert bij betalingsvoorbereidingen en consolidatie van bancaire gegevens; Analyseert hotelprestaties, KPI’s, kosten en financiële resultaten; Ondersteunt bij financiële modellen, benchmarkanalyses en ad-hoc analyses; Signaleert mogelijkheden om financiële processen, rapportages en datakwaliteit te verbeteren; Werkt nauw samen met Finance en andere afdelingen om financiële informatie te verzamelen en interpreteren; Levert analytische ondersteuning aan het Finance-team en het management. Wie ben jij? Je bent een ambitieuze financiële professional met een sterk analytisch vermogen en oog voor detail. Je vindt het leuk om met cijfers te werken, inzichten te creëren en verbeteringen voor te stellen. Daarnaast ben je leergierig en wil je jezelf ontwikkelen binnen een professionele finance omgeving. HBO werk- en denkniveau; Een afgeronde opleiding in een financiële, bedrijfskundige, economische of vergelijkbare richting is een pré; Relevante werkervaring of stage-ervaring binnen een professionele kantooromgeving; Affiniteit met cijfers, data, rapportages en analyses; Goede kennis van Microsoft Office, met name Excel; Goede beheersing van de Engelse taal, zowel mondeling als schriftelijk; Analytisch sterk en nauwkeurig in het uitvoeren van werkzaamheden; Proactieve en leergierige instelling; Goede communicatieve vaardigheden; In staat om zowel zelfstandig als in teamverband te werken; Gestructureerde en georganiseerde werkwijze; Resultaatgericht met oog voor kwaliteit en detail; Ervaring binnen een internationale organisatie is een plus; Ambitie om jezelf verder te ontwikkelen binnen Finance en Business Analysis.",
+   "applicants": null,
+   "publisher": "Indeed",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": true,
+   "traineeship": false,
+   "short_desc": "Bij Corendon stap je binnen in een dynamische, internationale werkomgeving waar energie, stijl en een sterk gevoel van verbondenheid samenkomen. Hier ben je niet zomaar een collega je wordt onderdeel van een hechte familie die gedreven wordt door passie, ambitie en gastvrijheid. Dit is de kern van...",
+   "benefits": [
+    "Coaching"
+   ],
+   "skills": [
+    "Excel"
+   ],
+   "lang": "nl",
+   "linkedin": false,
+   "unrealistic_hint": false,
+   "first_seen": "2026-11-27T18:53:22.287373+00:00",
+   "match": {
+    "is_junior": false,
+    "score": 10,
+    "matched_skills": [],
+    "missing_realistic": [
+     "Financial planning",
+     "Excel",
+     "Finance achtergrond"
+    ],
+    "ignored_unrealistic": [],
+    "reason": "Deze financiële analyse-rol sluit niet aan bij jouw technische IT-achtergrond en opleiding.",
+    "local_score": 30,
+    "ai": true,
+    "check": false,
+    "visible": false
+   }
+  },
+  {
    "id": "1ef375d2123d",
    "source": "JobSpy",
    "title": "Junior FP&A Analyst - Head Office",
@@ -5730,62 +5838,6 @@
    }
   },
   {
-   "id": "5126d38249e8",
-   "source": "JobSpy",
-   "title": "Junior Data Analist",
-   "company": "square dranken",
-   "location": "Groningen, GR, Netherlands",
-   "remote": false,
-   "posted_at": "2026-11-27T00:00:00+00:00",
-   "url": "https://nl.indeed.com/viewjob?jk=4dd3ff306662dc41",
-   "salary": "€2700 - €3300 per maand",
-   "tags": [
-    "",
-    "parttime, fulltime"
-   ],
-   "full_text": "Bedrijfsomschrijving Dit is B&S Liquors Het Liquors segment van B&S richt zich op de wereldwijde distributie van premium sterke dranken en is georganiseerd in twee complementaire subsegmenten: Liquors Wholesale Europe en Liquors Trade. Beide subsegmenten maken gebruik van een gedeelde logistieke infrastructuur, met een centraal warehouse in Veendam. Binnen deze structuur combineert het Liquors segment handel, logistiek en marktkennis om verschillende markten en klanttypes effectief te bedienen. Liquors Wholesale Europe is gericht op de Europese markt en bedient voornamelijk groothandels, retailers en e-commerce partijen via een stabiel en lokaal verankerd distributiemodel. Deze activiteiten worden ondersteund vanuit een netwerk van kantoren in Amsterdam, Groningen, Hamburg en Archamps, waarmee lokale marktbewerking en klantrelaties in Europa worden gefaciliteerd. Dit subsegment kenmerkt zich door langdurige klantrelaties en voorspelbare distributiestromen binnen Europa. Liquors Trade daarentegen opereert wereldwijd en richt zich op internationale handel. Hierbij worden vraag en aanbod van A-merken sterke drank met elkaar verbonden in regio’s zoals Europa, Amerika, Azië en het Midden-Oosten. Dit subsegment is georganiseerd vanuit Delfzijl en bedient met name internationale handelspartijen, distributeurs en e-commerce resellers, waarbij snelheid en flexibiliteit centraal staan. Liquors Trade is daarmee ingericht op dynamische en opportunistische handelsstromen op wereldwijde schaal. De combinatie van deze twee subsegmenten zorgt ervoor dat het Liquors segment enerzijds continuïteit en stabiliteit biedt aan Europese klanten en anderzijds wereldwijd kan inspelen op prijsverschillen en beschikbaarheid. Hiermee bedient B&S een breed scala aan klanten via zowel B2B, e-commerce als direct-to-consumer kanalen. Vacatureomschrijving Ben jij nauwkeurig, houd je van structuur en krijg je energie van data die kloppen? Heb je al een eerste stap gezet in de wereld van data, processen of e-commerce? Dan is dit jouw kans om je te ontwikkelen tot een specialist die het fundament legt onder onze commerciële teams. Als Junior Specialist Productdata & Orderautomatisering word je onderdeel van een klein, hecht team dat zorgt dat de operationele processen van onze bedrijven soepel blijven draaien. Je krijgt vanaf het begin verantwoordelijkheid over jouw werk, maar je hoeft nog niet alles te kunnen. Samen met ervaren collega’s leer je hoe goede data, slimme processen en automatisering bijdragen aan betere commerciële resultaten en hoe je dit slim kan toepassen. Je werkt in een internationale omgeving en schakelt regelmatig met collega’s van verschillende afdelingen. Zo leer je de organisatie en de markt van binnenuit kennen en groei je stap voor stap door op operationeel en analytisch vlak. In deze rol zorg jij dat productdata, prijzen en orderprocessen op orde zijn en blijven. Je bent de verbindende schakel tussen data, systemen en commerciële teams. Concreet ga je: productdata (PDM) beheren en de kwaliteit ervan bewaken; aan de slag met GS1 en zorgen dat productinformatie correct wordt aangemaakt en gedeeld; bijdragen aan het prijsbeheer voor onze wholesalebedrijven; meewerken aan de ontwikkeling van onze online kanalen, zoals Alibaba en e-commerce B2B; ondersteunen bij orderautomatisering en het verbeteren van orderprocessen; ondersteunende en data-gerelateerde werkzaamheden uitvoeren voor de verschillende wholesalebedrijven; steeds meer verantwoordelijkheid krijgen voor jouw eigen processen, kanalen of bedrijven. Je hoeft dus niet binnen te komen als ervaren data-specialist. We vinden het vooral belangrijk dat je nieuwsgierig bent, initiatief toont en jezelf wilt ontwikkelen binnen een internationale handelsomgeving. Functie-eisen Je bent een zelfstandige doener die het leuk vindt om structuur aan te brengen en processen slimmer te maken. Je werkt graag met data, maar begrijpt ook dat goede samenwerking met collega’s net zo belangrijk is voor een goed resultaat. Daarnaast: heb je een mbo-4- of hbo-opleiding afgerond en werk en denk je op hbo-niveau; heb je 0 tot 2 jaar werkervaring, bijvoorbeeld via een stage, bijbaan of eerste functie op het gebied van data, e-commerce, orderverwerking, planning of administratie; ben je analytisch en nauwkeurig, ook als je met grote hoeveelheden data werkt; ben je goed met Excel en heb je affiniteit met systemen en automatisering; neem je initiatief en pak je verantwoordelijkheid voor je eigen werkzaamheden; kun je meerdere werkzaamheden naast elkaar organiseren en prioriteiten stellen; ben je communicatief sterk en durf je vragen te stellen; beheers je de Nederlandse en Engelse taal goed, zowel mondeling als schriftelijk; heb je affiniteit met spirits, FMCG, e-commerce of internationale handel. Nog niet overal ervaring mee? Geen probleem. Als jij nieuwsgierig bent, snel leert en wilt groeien, nodigen we je graag uit om te reageren. Aanvullende informatie Een passend fulltime salaris in de range van €2.700 - € 3.300 obv jouw ervaring en opleidingsniveau, plus een jaarlijkse vaste kerstbonus en een prestatieafhankelijke bonus Een fulltime dienstverband voor een jaar met de intentie deze te verlengen 25 vakantiedagen en de mogelijkheid om extra dagen erbij te kopen en te verdienen Een reiskostenvergoeding voor maximaal 75 km enkele reis woon-werkverkeer of een thuiswerkvergoeding als je thuis werk Een pensioenregeling waarbij 2/3e van de pensioenpremie door ons wordt betaald De mogelijkheid om trainingen en opleidingen te volgen passend bij jouw functie en groeiambities De mogelijkheid om deel te nemen aan coaching programma’s voor jouw mentale gezondheid Deelname aan collectieve verzekeringen zoals een arbeidsongeschiktheidsverzekering en een nabestaandenverzekering Fietsplan waarbij jij van een flinke korting kunt profiteren",
-   "applicants": null,
-   "publisher": "Indeed",
-   "closed": false,
-   "closed_reason": "",
-   "date_known": true,
-   "title_junior": true,
-   "traineeship": false,
-   "short_desc": "Bedrijfsomschrijving Dit is B&S Liquors Het Liquors segment van B&S richt zich op de wereldwijde distributie van premium sterke dranken en is georganiseerd in twee complementaire subsegmenten: Liquors Wholesale Europe en Liquors Trade. Beide subsegmenten maken gebruik van een gedeelde logistieke...",
-   "benefits": [
-    "Thuiswerken",
-    "Opleidingsbudget",
-    "Pensioen",
-    "Bonus",
-    "Reiskosten",
-    "Coaching"
-   ],
-   "skills": [
-    "Excel"
-   ],
-   "lang": "nl",
-   "linkedin": false,
-   "unrealistic_hint": false,
-   "first_seen": "2026-11-27T18:53:22.287373+00:00",
-   "match": {
-    "is_junior": true,
-    "score": 40,
-    "matched_skills": [
-     "SQL"
-    ],
-    "missing_realistic": [
-     "Data-analyse",
-     "Supply chain logistiek"
-    ],
-    "ignored_unrealistic": [],
-    "reason": "Je hebt wel wat SQL-kennis, maar de rol vraagt echte data-analist ervaring die niet direct aansluit bij jouw software engineering achtergrond.",
-    "local_score": 30,
-    "ai": true,
-    "check": false,
-    "visible": false
-   }
-  },
-  {
    "id": "db17848c1a66",
    "source": "JobSpy",
    "title": "Data Analyst",
@@ -5891,55 +5943,6 @@
     "ai": true,
     "check": false,
     "visible": true
-   },
-   "closed": false,
-   "closed_reason": ""
-  },
-  {
-   "id": "19aeaaae7adf",
-   "source": "JobSpy",
-   "title": "Junior FP&A Analyst - Head Office",
-   "company": "Corendon Hotels & Resorts Netherlands",
-   "location": "Lijnden, NH, Netherlands",
-   "remote": false,
-   "posted_at": "2026-11-27T00:00:00+00:00",
-   "url": "https://nl.indeed.com/viewjob?jk=87daedbaf28eec1f",
-   "salary": "€2645 - €3290 per maand",
-   "tags": [
-    "",
-    "fulltime"
-   ],
-   "full_text": "Bij Corendon stap je binnen in een dynamische, internationale werkomgeving waar energie, stijl en een sterk gevoel van verbondenheid samenkomen. Hier ben je niet zomaar een collega je wordt onderdeel van een hechte familie die gedreven wordt door passie, ambitie en gastvrijheid. Dit is de kern van onze cultuur en de essentie van het Corendon DNA. Wij geloven dat werk meer is dan een baan. Het is een plek waar je jezelf kunt zijn, waar je samen met collega’s iets waardevols opbouwt en waar jouw inzet écht wordt gewaardeerd. Dit ervaar je niet alleen in de sfeer, maar ook in alles wat we jou bieden. Wat is het voordeel voor mij? Een competitief en marktconform salaris Een stijlvolle, dynamische, internationale werkomgeving; Een unieke kans om deel uit te maken van een leuk, gezellig en enthousiast team; Speciale kortingstarieven voor meer dan 9000 Marriott-hotels wereldwijd voor jou, jouw familie en vrienden! Persoonlijke coaching & training om je te ondersteunen in je dagelijkse werk Een weet waar je werkt dag , zodat je kunt ervaren hoe het is om in het hotel te verblijven, inclusief een overheerlijk diner. We organiseren veel sociale activiteiten , zoals onze Associate Appreciation Week, een jaarlijks Personeelsfeest, vrijdagmiddagborrels en teamuitjes, SPECIALE kortingen bij touroperator Corendon Speciale kortingen . Niet alleen voor jou, maar ook voor je vrienden en familie! Eén van onze Mondi restaurants uitproberen? Wij geven je 25% korting op uw totale factuur. Even tijd nodig om op te laden? Wij beschikken over een eigen spa en wellness waar je met flinke korting van kunt genieten. Daarnaast krijg je bij ons 2 GRATIS massages per jaar. Sluit je aan bij de Corendon-familie als onze nieuwe Junior FP&A Analyst Ben jij analytisch sterk, nieuwsgierig naar financiële resultaten en wil je jouw carrière binnen Finance starten of verder ontwikkelen? Dan zijn wij op zoek naar jou. Als Junior FP&A Analyst ondersteun je het Financial Planning & Analysis team van Corendon Hotels & Resorts voor onze hotelportfolio in Nederland, Curaçao en Miami. In deze rol lever je een belangrijke bijdrage aan budgettering, forecasting, managementrapportages en financiële analyses. Je werkt nauw samen met verschillende afdelingen en helpt het management bij het maken van datagedreven beslissingen. Dit is een uitstekende kans om brede ervaring op te doen binnen een internationale hospitalityorganisatie en jezelf verder te ontwikkelen binnen Financial Planning & Analysis. Wat houdt de functie in? Je: Ondersteunt bij het jaarlijkse budgetterings-, forecast- en financiële planningsproces; Stelt maandelijkse winst- en verliesanalyses (P&L) en variantieanalyses op; Ondersteunt bij cashflow forecasting en liquiditeitsrapportages; Bereidt periodieke bank- en managementrapportages voor; Assisteert bij betalingsvoorbereidingen en consolidatie van bancaire gegevens; Analyseert hotelprestaties, KPI’s, kosten en financiële resultaten; Ondersteunt bij financiële modellen, benchmarkanalyses en ad-hoc analyses; Signaleert mogelijkheden om financiële processen, rapportages en datakwaliteit te verbeteren; Werkt nauw samen met Finance en andere afdelingen om financiële informatie te verzamelen en interpreteren; Levert analytische ondersteuning aan het Finance-team en het management. Wie ben jij? Je bent een ambitieuze financiële professional met een sterk analytisch vermogen en oog voor detail. Je vindt het leuk om met cijfers te werken, inzichten te creëren en verbeteringen voor te stellen. Daarnaast ben je leergierig en wil je jezelf ontwikkelen binnen een professionele finance omgeving. HBO werk- en denkniveau; Een afgeronde opleiding in een financiële, bedrijfskundige, economische of vergelijkbare richting is een pré; Relevante werkervaring of stage-ervaring binnen een professionele kantooromgeving; Affiniteit met cijfers, data, rapportages en analyses; Goede kennis van Microsoft Office, met name Excel; Goede beheersing van de Engelse taal, zowel mondeling als schriftelijk; Analytisch sterk en nauwkeurig in het uitvoeren van werkzaamheden; Proactieve en leergierige instelling; Goede communicatieve vaardigheden; In staat om zowel zelfstandig als in teamverband te werken; Gestructureerde en georganiseerde werkwijze; Resultaatgericht met oog voor kwaliteit en detail; Ervaring binnen een internationale organisatie is een plus; Ambitie om jezelf verder te ontwikkelen binnen Finance en Business Analysis.",
-   "applicants": null,
-   "publisher": "Indeed",
-   "title_junior": true,
-   "traineeship": false,
-   "short_desc": "Bij Corendon stap je binnen in een dynamische, internationale werkomgeving waar energie, stijl en een sterk gevoel van verbondenheid samenkomen. Hier ben je niet zomaar een collega je wordt onderdeel van een hechte familie die gedreven wordt door passie, ambitie en gastvrijheid. Dit is de kern van...",
-   "benefits": [
-    "Coaching"
-   ],
-   "skills": [
-    "Excel"
-   ],
-   "lang": "nl",
-   "linkedin": false,
-   "unrealistic_hint": false,
-   "first_seen": "2026-11-27T18:53:22.287373+00:00",
-   "match": {
-    "is_junior": false,
-    "score": 10,
-    "matched_skills": [],
-    "missing_realistic": [
-     "Financial planning",
-     "Excel",
-     "Finance achtergrond"
-    ],
-    "ignored_unrealistic": [],
-    "reason": "Deze financiële analyse-rol sluit niet aan bij jouw technische IT-achtergrond en opleiding.",
-    "local_score": 30,
-    "ai": true,
-    "check": false,
-    "visible": false
    },
    "closed": false,
    "closed_reason": ""
@@ -9227,6 +9230,117 @@
    }
   },
   {
+   "id": "c26e7146c657",
+   "source": "JobSpy",
+   "title": "E-Learning Developer",
+   "company": "Electude International BV",
+   "location": "Nuenen, NB, Netherlands",
+   "remote": false,
+   "posted_at": "2026-11-26T00:00:00+00:00",
+   "url": "https://nl.indeed.com/viewjob?jk=ab2f5fdb1a8d6e82",
+   "salary": null,
+   "tags": [
+    "",
+    "fulltime"
+   ],
+   "full_text": "Electude (www.electude.com) is 's werelds meest toonaangevende e-learningbedrijf in autotechniek en systems technologies met vestigingen in Nederland, de Verenigde Staten en Duitsland. Gebouwd op een kwart eeuw ervaring om studenten de meest effectieve, boeiende en plezierige leermethode te bieden. Met gebruikers in meer dan 70 landen verspreid over 6 continenten en beschikbaar in meer dan 35 talen, is Electude een snelgroeiend wereldwijd bedrijf. We hebben medewerkers op de payroll in Nederland, België, Duitsland, de Verenigde Staten en diverse andere landen. Wat ga je doen? Electude is bekend om zijn lesmateriaal voor autotechniek. Nu breiden we uit naar andere technische vakgebieden, zoals elektrotechniek, installatietechniek en werktuigbouwkunde. Jij helpt om die nieuwe onderwerpen op te zetten. Jij ontwerpt en ontwikkelt e-learningmodules voor technisch onderwijs. Je formuleert zelf de leerdoelen en bepaalt de opbouw van de module. Daarbij kies je de werkvormen die passen bij het onderwerp en bij de student. Je technische kennis is daarbij je belangrijkste gereedschap. Denk aan een student die met een multimeter een storing zoekt in een verlichtingscircuit. Of aan een student die stap voor stap een onderdeel afstelt en direct ziet wat het effect is. Jij bedenkt hoe zo’n opdracht eruitziet en zet hem op! Je weet dat techniek niet voor iedere student vanzelf duidelijk is. Daarom maak je opdrachten die uitdagen en motiveren, en die soms aanvoelen als een game. Je zorgt ervoor dat de opdracht inhoudelijk klopt en didactisch werkt Je werkt in een multidisciplinair team van auteurs, vormgevers en developers. Samen bespreek je wat een student moet weten en kunnen. Jij komt met ideeën voor de opdracht. Daarbij houd je rekening met wat technisch haalbaar is. Je werkt je idee eerst uit in een storyboard. Zo zie je al vroeg of de opdracht de leerdoelen haalt. Daarna werk je de opdracht interactief uit, samen met de beelden van onze vormgevers. AI gebruik je daarbij als hulpmiddel om sneller en slimmer te ontwikkelen. Je plant je eigen werk en bewaakt de kwaliteit van je modules. Scope, planning en oplevermomenten stem je af met de development manager. Je krijgt ook de ruimte om te groeien. Wil je op termijn complete topics ontwerpen, nieuwe werkwijzen invoeren en collega’s begeleiden? Dan kun je bij ons doorgroeien naar een seniorrol. Het gaat om een fulltime functie met een marktconform salaris. Je werkt op ons hoofdkantoor in Nuenen en deels vanuit huis (2 dagen per week op kantoor). Jouw profiel Je hebt een brede technische achtergrond, bijvoorbeeld in elektrotechniek, installatietechniek, werktuigbouwkunde, mechatronica of autotechniek. Je weet hoe technische systemen werken en hoe vakmensen er in de praktijk mee omgaan. Daardoor voel je goed aan wat een student moet leren, en hoe. Je hebt ervaring met het ontwikkelen van e-learning of ander lesmateriaal, en je bedenkt graag interactieve opdrachten. Dat laat je zien met je portfolio. Heb je geen portfolio? Dan vragen we je om een korte proefopdracht uit te voeren. Je bent bekend met het werken met AI-tools. Je beheerst de Nederlandse taal goed. Je pakt je werk zelfstandig op. Je neemt verantwoordelijkheid voor je modules en komt zelf met initiatieven. Je bent proactief en communiceert goed met je teamleden. Je werkt gestructureerd en oplossingsgericht. Je hebt HBO werk- en denkniveau. Je bent woonachtig in Nederland (regio Brabant). Wat kun je van ons verwachten? Een goed salaris en prima secundaire arbeidsvoorwaarden. Volop ruimte voor je eigen ontwikkeling en de mogelijkheid om mee te groeien met het bedrijf. Een platte, informele organisatie met korte communicatielijnen, met collega’s van verschillende nationaliteiten. 30 vakantiedagen op basis van 40 uur en 8% vakantiegeld. OV kostenvergoeding of €0,25 woon-werk verkeer. Pensioenregeling, bedrijfsfitnessplan en opleidingsmogelijkheden. De mogelijkheid om flexibel en deels vanuit huis te werken (2 dagen per week op kantoor). Gezellige activiteiten zoals een zomer BBQ, kerst borrel en verschillende Electude uitjes! Samen veranderen we de manier waarop technische studenten en docenten wereldwijd leren en lesgeven. Jij speelt daarin een belangrijke rol. Klinkt dit als jouw uitdaging? Solliciteer dan nu! 2 keer per week naar kantoor Goede beheersing Nederlandse taal Woonachtig in de regio (Nuenen/Eindhoven)",
+   "applicants": null,
+   "publisher": "Indeed",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": false,
+   "traineeship": false,
+   "short_desc": "Electude (www.electude.com) is 's werelds meest toonaangevende e-learningbedrijf in autotechniek en systems technologies met vestigingen in Nederland, de Verenigde Staten en Duitsland. Gebouwd op een kwart eeuw ervaring om studenten de meest effectieve, boeiende en plezierige leermethode te bieden....",
+   "benefits": [
+    "Pensioen"
+   ],
+   "skills": [
+    "AI"
+   ],
+   "lang": "nl",
+   "linkedin": false,
+   "unrealistic_hint": false,
+   "first_seen": "2026-11-26T23:46:24.321236+00:00",
+   "match": {
+    "is_junior": true,
+    "score": 50,
+    "matched_skills": [
+     "JavaScript",
+     "Python"
+    ],
+    "missing_realistic": [
+     "Autotechniek"
+    ],
+    "ignored_unrealistic": [],
+    "reason": "Je hebt goede programmeerskills, maar mist de specifieke technische achtergrond in autotechniek voor deze e-learning.",
+    "local_score": 100,
+    "ai": true,
+    "check": true,
+    "visible": false
+   }
+  },
+  {
+   "id": "297a1cc34611",
+   "source": "JobSpy",
+   "title": "Docent Software Developer",
+   "company": "Landstede",
+   "location": "Harderwijk, GE, Netherlands",
+   "remote": false,
+   "posted_at": "2026-11-26T00:00:00+00:00",
+   "url": "https://nl.indeed.com/viewjob?jk=eb165a615f1a91b7",
+   "salary": "€3977 - €5886 per maand",
+   "tags": [
+    "",
+    "parttime, fulltime"
+   ],
+   "full_text": "Aanvang Zo spoedig mogelijk Omvang functie 0,8 - 1,0 fte Reden van vacature Vertrek collega Einddatum Jaarcontract, met mogelijkheid tot verlenging bij wederzijdse tevredenheid en voldoende studentenaantallen Locatie Sypel 2, Harderwijk Landstede MBO Westeinde Harderwijk Op de verschillende locaties van Landstede MBO wordt het onderwijs aangeboden in Landschappen. Dit zijn interessegebieden waarbinnen studenten kennismaken met hun toekomstige beroep en het werkveld. De student kan de opleiding persoonlijk invullen en bij interessante samenwerkingspartners praktijkervaring opdoen. Over deze functie De technologie van morgen vraagt om professionals die vandaag nog midden in het vak staan. Werk jij als software developer en wil je jouw kennis en praktijkervaring inzetten voor de volgende generatie developers? Bij Landstede MBO Harderwijk krijg je de kans om studenten voor te bereiden op een werkveld dat continu in beweging is. Je hoeft geen docent te zijn. Als jij de vakinhoud meebrengt, begeleiden wij je naar het onderwijs. Waar ga je werken? Je gaat werken bij team ICT en Techniek, een klein, betrokken en gezellig team van ca. 20 collega’s, informeel en no-nonsense met veel aandacht voor de student en het onderwijs. De docenten hebben korte lijntjes met elkaar en passie voor het vak. Het onderwijs laten aansluiten bij de praktijk is erg belangrijk in dit team, we leren onze studenten plannen, organiseren en samenwerken met de scrum methodiek. Onze opleidingen kenmerken zich door een combinatie van theorie en praktijkleren. De manier waarop wij ons onderwijs vormgeven, noemen we Talentvol Ontwikkelen. In dit onderwijsconcept staat de persoonlijke leeromgeving van de student en de pedagogische relatie met de student centraal. Je gaat werken op locatie Sypel (tijdelijke huisvesting) en uiteindelijk Westeinde (nieuwbouw vanaf april) van Landstede MBO in Harderwijk. Voor meer informatie over onze visie Onderwijvisie mbo_Talentvol Ontwikkelen! Onze school wordt prachtig verbouwd, een kijkje nemen? www.samenbouwenaanjouwonderwijs.nl. Wat ga je doen? Jij brengt de praktijk van software development naar het klaslokaal. Je verzorgt onderwijs, begeleidt studenten en helpt ons onderwijs actueel en toekomstgericht te houden. Je levert een bijdrage aan één of meerdere van de volgende vakgebieden: PHP, Laravel, Inertia, NextJS, Unity, Python Werk je met andere moderne programmeertalen, frameworks of ontwikkelomgevingen die veel worden toegepast in de beroepspraktijk? Dan brengen we die expertise graag binnen onze opleiding. Daarnaast: begeleid je studenten bij het ontwikkelen van websites, apps en games; begeleid je praktijkgerichte examenprojecten voor externe opdrachtgevers; coach je studenten tijdens hun opleiding en stage; ontwikkel en verbeter je samen met collega's het curriculum; draag je bij aan de verdere integratie van AI binnen het onderwijs. Daarbij zoeken we iemand met aantoonbare praktijkervaring op het gebied van AI, bijvoorbeeld met AI-agents, curriculumontwikkeling, software-uitrol, server- en netwerkomgevingen en andere toepassingen die vandaag al in de beroepspraktijk worden gebruikt. Wat breng je mee? Je bent in de eerste plaats een software developer. Daarnaast: heb je hbo-werk- en denkniveau; werk je momenteel als software developer, software engineer of in een vergelijkbare technische rol; heb je actuele kennis van moderne programmeertalen, frameworks en ontwikkelmethodieken; heb je aantoonbare ervaring met AI-toepassingen binnen softwareontwikkeling; vind je het leuk om kennis over te dragen en anderen verder te helpen; neem je initiatief en denk je graag mee over vernieuwing. Een onderwijsbevoegdheid is geen vereiste. Die kun je bij ons behalen. Wat bieden we jou? Een functie waarin je jouw technische expertise combineert met maatschappelijke impact. Je helpt studenten uitgroeien tot de software developers van morgen, terwijl je zelf onderdeel blijft van een vakgebied dat continu in ontwikkeling is. Werken in een enthousiast team met collega's die net zo gedreven zijn in software development als jij. Je krijgt veel vrijheid, eigenaarschap en ruimte voor eigen ideeën en de mogelijkheid om mee te bouwen aan vernieuwend onderwijs. Daarnaast kun je rekenen op: een jaarcontract voor 0,8 tot 1,0 fte met uitzicht op verlenging bij goed functioneren en voldoende studentenaantallen; een salaris volgens cao mbo, schaal LB (€ 3.977 tot maximaal € 5.886 bruto per maand bij een fulltime dienstverband); 8% vakantiegeld en 8,33% eindejaarsuitkering; een aantrekkelijke regeling voor duurzaamheid en vitaliteit; een goede pensioenregeling bij ABP; volop mogelijkheden voor persoonlijke en professionele ontwikkeling. Voor meer info zie Cao mbo | MBO Raad ! De sollicitatieprocedure De sollicitatieprocedure Ben je nieuwsgierig geworden en wil je meer weten? Neem dan contact op met Thomas Yates (docent software ), via telefoonnummer 06 43 54 64 45 of via mail tyates@landstede.nl. Wil je eerst sfeer komen proeven of een dagje meedraaien? Natuurlijk kan dat! Ook hiervoor kun je contact opnemen met Thomas. Heb je zin om bij ons aan de slag te gaan? Stuur dan jouw motivatiebrief met cv . We laten de vacature openstaan totdat we de ideale kandidaat gevonden hebben, wacht dus niet te lang! Deze vacature wordt tegelijk intern en extern gepubliceerd, waarbij interne kandidaten voorrang hebben. Acquisitie naar aanleiding van deze advertentie wordt niet op prijs gesteld.",
+   "applicants": null,
+   "publisher": "Indeed",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": false,
+   "traineeship": false,
+   "short_desc": "Aanvang Zo spoedig mogelijk Omvang functie 0,8 - 1,0 fte Reden van vacature Vertrek collega Einddatum Jaarcontract, met mogelijkheid tot verlenging bij wederzijdse tevredenheid en voldoende studentenaantallen Locatie Sypel 2, Harderwijk Landstede MBO Westeinde Harderwijk Op de verschillende...",
+   "benefits": [
+    "Opleidingsbudget",
+    "Pensioen",
+    "Coaching"
+   ],
+   "skills": [
+    "Python",
+    "PHP",
+    "Next.js",
+    "Laravel",
+    "Agile",
+    "AI"
+   ],
+   "lang": "nl",
+   "linkedin": false,
+   "unrealistic_hint": false,
+   "first_seen": "2026-11-26T23:46:24.321236+00:00",
+   "match": {
+    "is_junior": true,
+    "score": 85,
+    "matched_skills": [
+     "PHP",
+     "JavaScript",
+     "Java",
+     "Python",
+     "SQL",
+     "Git"
+    ],
+    "missing_realistic": [],
+    "ignored_unrealistic": [],
+    "reason": "Je brede programmeerervaring en hbo-opleiding sluiten heel goed aan bij het opleiden van nieuwe developers.",
+    "local_score": 88,
+    "ai": true,
+    "check": false,
+    "visible": true
+   }
+  },
+  {
    "id": "b904cce9bf9d",
    "source": "JobSpy",
    "title": "Service software engineer",
@@ -10175,115 +10289,6 @@
     "check": true,
     "visible": false
    }
-  },
-  {
-   "id": "c26e7146c657",
-   "source": "JobSpy",
-   "title": "E-Learning Developer",
-   "company": "Electude International BV",
-   "location": "Nuenen, NB, Netherlands",
-   "remote": false,
-   "posted_at": "2026-11-26T00:00:00+00:00",
-   "url": "https://nl.indeed.com/viewjob?jk=ab2f5fdb1a8d6e82",
-   "salary": null,
-   "tags": [
-    "",
-    "fulltime"
-   ],
-   "full_text": "Electude (www.electude.com) is 's werelds meest toonaangevende e-learningbedrijf in autotechniek en systems technologies met vestigingen in Nederland, de Verenigde Staten en Duitsland. Gebouwd op een kwart eeuw ervaring om studenten de meest effectieve, boeiende en plezierige leermethode te bieden. Met gebruikers in meer dan 70 landen verspreid over 6 continenten en beschikbaar in meer dan 35 talen, is Electude een snelgroeiend wereldwijd bedrijf. We hebben medewerkers op de payroll in Nederland, België, Duitsland, de Verenigde Staten en diverse andere landen. Wat ga je doen? Electude is bekend om zijn lesmateriaal voor autotechniek. Nu breiden we uit naar andere technische vakgebieden, zoals elektrotechniek, installatietechniek en werktuigbouwkunde. Jij helpt om die nieuwe onderwerpen op te zetten. Jij ontwerpt en ontwikkelt e-learningmodules voor technisch onderwijs. Je formuleert zelf de leerdoelen en bepaalt de opbouw van de module. Daarbij kies je de werkvormen die passen bij het onderwerp en bij de student. Je technische kennis is daarbij je belangrijkste gereedschap. Denk aan een student die met een multimeter een storing zoekt in een verlichtingscircuit. Of aan een student die stap voor stap een onderdeel afstelt en direct ziet wat het effect is. Jij bedenkt hoe zo’n opdracht eruitziet en zet hem op! Je weet dat techniek niet voor iedere student vanzelf duidelijk is. Daarom maak je opdrachten die uitdagen en motiveren, en die soms aanvoelen als een game. Je zorgt ervoor dat de opdracht inhoudelijk klopt en didactisch werkt Je werkt in een multidisciplinair team van auteurs, vormgevers en developers. Samen bespreek je wat een student moet weten en kunnen. Jij komt met ideeën voor de opdracht. Daarbij houd je rekening met wat technisch haalbaar is. Je werkt je idee eerst uit in een storyboard. Zo zie je al vroeg of de opdracht de leerdoelen haalt. Daarna werk je de opdracht interactief uit, samen met de beelden van onze vormgevers. AI gebruik je daarbij als hulpmiddel om sneller en slimmer te ontwikkelen. Je plant je eigen werk en bewaakt de kwaliteit van je modules. Scope, planning en oplevermomenten stem je af met de development manager. Je krijgt ook de ruimte om te groeien. Wil je op termijn complete topics ontwerpen, nieuwe werkwijzen invoeren en collega’s begeleiden? Dan kun je bij ons doorgroeien naar een seniorrol. Het gaat om een fulltime functie met een marktconform salaris. Je werkt op ons hoofdkantoor in Nuenen en deels vanuit huis (2 dagen per week op kantoor). Jouw profiel Je hebt een brede technische achtergrond, bijvoorbeeld in elektrotechniek, installatietechniek, werktuigbouwkunde, mechatronica of autotechniek. Je weet hoe technische systemen werken en hoe vakmensen er in de praktijk mee omgaan. Daardoor voel je goed aan wat een student moet leren, en hoe. Je hebt ervaring met het ontwikkelen van e-learning of ander lesmateriaal, en je bedenkt graag interactieve opdrachten. Dat laat je zien met je portfolio. Heb je geen portfolio? Dan vragen we je om een korte proefopdracht uit te voeren. Je bent bekend met het werken met AI-tools. Je beheerst de Nederlandse taal goed. Je pakt je werk zelfstandig op. Je neemt verantwoordelijkheid voor je modules en komt zelf met initiatieven. Je bent proactief en communiceert goed met je teamleden. Je werkt gestructureerd en oplossingsgericht. Je hebt HBO werk- en denkniveau. Je bent woonachtig in Nederland (regio Brabant). Wat kun je van ons verwachten? Een goed salaris en prima secundaire arbeidsvoorwaarden. Volop ruimte voor je eigen ontwikkeling en de mogelijkheid om mee te groeien met het bedrijf. Een platte, informele organisatie met korte communicatielijnen, met collega’s van verschillende nationaliteiten. 30 vakantiedagen op basis van 40 uur en 8% vakantiegeld. OV kostenvergoeding of €0,25 woon-werk verkeer. Pensioenregeling, bedrijfsfitnessplan en opleidingsmogelijkheden. De mogelijkheid om flexibel en deels vanuit huis te werken (2 dagen per week op kantoor). Gezellige activiteiten zoals een zomer BBQ, kerst borrel en verschillende Electude uitjes! Samen veranderen we de manier waarop technische studenten en docenten wereldwijd leren en lesgeven. Jij speelt daarin een belangrijke rol. Klinkt dit als jouw uitdaging? Solliciteer dan nu! 2 keer per week naar kantoor Goede beheersing Nederlandse taal Woonachtig in de regio (Nuenen/Eindhoven)",
-   "applicants": null,
-   "publisher": "Indeed",
-   "title_junior": false,
-   "traineeship": false,
-   "short_desc": "Electude (www.electude.com) is 's werelds meest toonaangevende e-learningbedrijf in autotechniek en systems technologies met vestigingen in Nederland, de Verenigde Staten en Duitsland. Gebouwd op een kwart eeuw ervaring om studenten de meest effectieve, boeiende en plezierige leermethode te bieden....",
-   "benefits": [
-    "Pensioen"
-   ],
-   "skills": [
-    "AI"
-   ],
-   "lang": "nl",
-   "linkedin": false,
-   "unrealistic_hint": false,
-   "first_seen": "2026-11-26T23:46:24.321236+00:00",
-   "match": {
-    "is_junior": true,
-    "score": 50,
-    "matched_skills": [
-     "JavaScript",
-     "Python"
-    ],
-    "missing_realistic": [
-     "Autotechniek"
-    ],
-    "ignored_unrealistic": [],
-    "reason": "Je hebt goede programmeerskills, maar mist de specifieke technische achtergrond in autotechniek voor deze e-learning.",
-    "local_score": 100,
-    "ai": true,
-    "check": true,
-    "visible": false
-   },
-   "closed": false,
-   "closed_reason": ""
-  },
-  {
-   "id": "297a1cc34611",
-   "source": "JobSpy",
-   "title": "Docent Software Developer",
-   "company": "Landstede",
-   "location": "Harderwijk, GE, Netherlands",
-   "remote": false,
-   "posted_at": "2026-11-26T00:00:00+00:00",
-   "url": "https://nl.indeed.com/viewjob?jk=eb165a615f1a91b7",
-   "salary": "€3977 - €5886 per maand",
-   "tags": [
-    "",
-    "parttime, fulltime"
-   ],
-   "full_text": "Aanvang Zo spoedig mogelijk Omvang functie 0,8 - 1,0 fte Reden van vacature Vertrek collega Einddatum Jaarcontract, met mogelijkheid tot verlenging bij wederzijdse tevredenheid en voldoende studentenaantallen Locatie Sypel 2, Harderwijk Landstede MBO Westeinde Harderwijk Op de verschillende locaties van Landstede MBO wordt het onderwijs aangeboden in Landschappen. Dit zijn interessegebieden waarbinnen studenten kennismaken met hun toekomstige beroep en het werkveld. De student kan de opleiding persoonlijk invullen en bij interessante samenwerkingspartners praktijkervaring opdoen. Over deze functie De technologie van morgen vraagt om professionals die vandaag nog midden in het vak staan. Werk jij als software developer en wil je jouw kennis en praktijkervaring inzetten voor de volgende generatie developers? Bij Landstede MBO Harderwijk krijg je de kans om studenten voor te bereiden op een werkveld dat continu in beweging is. Je hoeft geen docent te zijn. Als jij de vakinhoud meebrengt, begeleiden wij je naar het onderwijs. Waar ga je werken? Je gaat werken bij team ICT en Techniek, een klein, betrokken en gezellig team van ca. 20 collega’s, informeel en no-nonsense met veel aandacht voor de student en het onderwijs. De docenten hebben korte lijntjes met elkaar en passie voor het vak. Het onderwijs laten aansluiten bij de praktijk is erg belangrijk in dit team, we leren onze studenten plannen, organiseren en samenwerken met de scrum methodiek. Onze opleidingen kenmerken zich door een combinatie van theorie en praktijkleren. De manier waarop wij ons onderwijs vormgeven, noemen we Talentvol Ontwikkelen. In dit onderwijsconcept staat de persoonlijke leeromgeving van de student en de pedagogische relatie met de student centraal. Je gaat werken op locatie Sypel (tijdelijke huisvesting) en uiteindelijk Westeinde (nieuwbouw vanaf april) van Landstede MBO in Harderwijk. Voor meer informatie over onze visie Onderwijvisie mbo_Talentvol Ontwikkelen! Onze school wordt prachtig verbouwd, een kijkje nemen? www.samenbouwenaanjouwonderwijs.nl. Wat ga je doen? Jij brengt de praktijk van software development naar het klaslokaal. Je verzorgt onderwijs, begeleidt studenten en helpt ons onderwijs actueel en toekomstgericht te houden. Je levert een bijdrage aan één of meerdere van de volgende vakgebieden: PHP, Laravel, Inertia, NextJS, Unity, Python Werk je met andere moderne programmeertalen, frameworks of ontwikkelomgevingen die veel worden toegepast in de beroepspraktijk? Dan brengen we die expertise graag binnen onze opleiding. Daarnaast: begeleid je studenten bij het ontwikkelen van websites, apps en games; begeleid je praktijkgerichte examenprojecten voor externe opdrachtgevers; coach je studenten tijdens hun opleiding en stage; ontwikkel en verbeter je samen met collega's het curriculum; draag je bij aan de verdere integratie van AI binnen het onderwijs. Daarbij zoeken we iemand met aantoonbare praktijkervaring op het gebied van AI, bijvoorbeeld met AI-agents, curriculumontwikkeling, software-uitrol, server- en netwerkomgevingen en andere toepassingen die vandaag al in de beroepspraktijk worden gebruikt. Wat breng je mee? Je bent in de eerste plaats een software developer. Daarnaast: heb je hbo-werk- en denkniveau; werk je momenteel als software developer, software engineer of in een vergelijkbare technische rol; heb je actuele kennis van moderne programmeertalen, frameworks en ontwikkelmethodieken; heb je aantoonbare ervaring met AI-toepassingen binnen softwareontwikkeling; vind je het leuk om kennis over te dragen en anderen verder te helpen; neem je initiatief en denk je graag mee over vernieuwing. Een onderwijsbevoegdheid is geen vereiste. Die kun je bij ons behalen. Wat bieden we jou? Een functie waarin je jouw technische expertise combineert met maatschappelijke impact. Je helpt studenten uitgroeien tot de software developers van morgen, terwijl je zelf onderdeel blijft van een vakgebied dat continu in ontwikkeling is. Werken in een enthousiast team met collega's die net zo gedreven zijn in software development als jij. Je krijgt veel vrijheid, eigenaarschap en ruimte voor eigen ideeën en de mogelijkheid om mee te bouwen aan vernieuwend onderwijs. Daarnaast kun je rekenen op: een jaarcontract voor 0,8 tot 1,0 fte met uitzicht op verlenging bij goed functioneren en voldoende studentenaantallen; een salaris volgens cao mbo, schaal LB (€ 3.977 tot maximaal € 5.886 bruto per maand bij een fulltime dienstverband); 8% vakantiegeld en 8,33% eindejaarsuitkering; een aantrekkelijke regeling voor duurzaamheid en vitaliteit; een goede pensioenregeling bij ABP; volop mogelijkheden voor persoonlijke en professionele ontwikkeling. Voor meer info zie Cao mbo | MBO Raad ! De sollicitatieprocedure De sollicitatieprocedure Ben je nieuwsgierig geworden en wil je meer weten? Neem dan contact op met Thomas Yates (docent software ), via telefoonnummer 06 43 54 64 45 of via mail tyates@landstede.nl. Wil je eerst sfeer komen proeven of een dagje meedraaien? Natuurlijk kan dat! Ook hiervoor kun je contact opnemen met Thomas. Heb je zin om bij ons aan de slag te gaan? Stuur dan jouw motivatiebrief met cv . We laten de vacature openstaan totdat we de ideale kandidaat gevonden hebben, wacht dus niet te lang! Deze vacature wordt tegelijk intern en extern gepubliceerd, waarbij interne kandidaten voorrang hebben. Acquisitie naar aanleiding van deze advertentie wordt niet op prijs gesteld.",
-   "applicants": null,
-   "publisher": "Indeed",
-   "title_junior": false,
-   "traineeship": false,
-   "short_desc": "Aanvang Zo spoedig mogelijk Omvang functie 0,8 - 1,0 fte Reden van vacature Vertrek collega Einddatum Jaarcontract, met mogelijkheid tot verlenging bij wederzijdse tevredenheid en voldoende studentenaantallen Locatie Sypel 2, Harderwijk Landstede MBO Westeinde Harderwijk Op de verschillende...",
-   "benefits": [
-    "Opleidingsbudget",
-    "Pensioen",
-    "Coaching"
-   ],
-   "skills": [
-    "Python",
-    "PHP",
-    "Next.js",
-    "Laravel",
-    "Agile",
-    "AI"
-   ],
-   "lang": "nl",
-   "linkedin": false,
-   "unrealistic_hint": false,
-   "first_seen": "2026-11-26T23:46:24.321236+00:00",
-   "match": {
-    "is_junior": true,
-    "score": 85,
-    "matched_skills": [
-     "PHP",
-     "JavaScript",
-     "Java",
-     "Python",
-     "SQL",
-     "Git"
-    ],
-    "missing_realistic": [],
-    "ignored_unrealistic": [],
-    "reason": "Je brede programmeerervaring en hbo-opleiding sluiten heel goed aan bij het opleiden van nieuwe developers.",
-    "local_score": 88,
-    "ai": true,
-    "check": false,
-    "visible": true
-   },
-   "closed": false,
-   "closed_reason": ""
   },
   {
    "id": "847055cdb919",
