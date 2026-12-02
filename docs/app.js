@@ -16,7 +16,7 @@
     const nl = L.upgradeStory(profile.coreStory, "nl"), en = L.upgradeStory(profile.coreStoryEn, "en");
     if (nl !== profile.coreStory || en !== profile.coreStoryEn) {
       profile.coreStory = nl; profile.coreStoryEn = en; store.set("profile", profile);
-      setTimeout(() => toast("Kernverhaal bijgewerkt: CBYTE staat nu in de verleden tijd"), 1500);
+      setTimeout(() => toast("Kernverhaal bijgewerkt: OGD toegevoegd en CBYTE in de verleden tijd"), 1500);
     }
   }
   const status = store.get("status", {});      // id -> {s: skip|saved|applied, at, title, company, url}

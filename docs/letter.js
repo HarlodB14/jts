@@ -2,11 +2,12 @@
 (function (root) {
   // Kernverhaal uit het cv-profiel. Komt in elke brief terug, telkens in andere woorden.
   // Overschrijfbaar via het profiel-scherm.
-  // NL en EN zijn zin voor zin dezelfde tekst (7 zinnen). CBYTE is een vorige werkgever: verleden tijd.
+  // NL en EN zijn zin voor zin dezelfde tekst (8 zinnen). CBYTE en OGD zijn vorige werkgevers: verleden tijd.
   const CORE_STORY =
     "Ik ben begonnen op het vmbo en heb daarna drie mbo-opleidingen gehaald, alle drie versneld. " +
     "Daarna heb ik de hbo-bachelor Informatica (Software Engineering) aan Avans afgerond. " +
     "Die stapeling vroeg discipline, doorzettingsvermogen en een vaste manier van werken. " +
+    "Naast mijn studie werkte ik vier jaar als werkstudent bij OGD ict-diensten, waar ik werkplekken installeerde, devices bijhield in Microsoft Intune en meehielp bij migratie- en Intune-projecten. " +
     "Tijdens mijn afstudeerstage bij Guerrilla werkte ik voor het eerst in een grote AAA-codebase zonder eerdere game-ervaring. " +
     "Bij CBYTE bouwde ik software voor klanten en zat ik ook bij klantgesprekken, urenschattingen en support. " +
     "Ik leer snel en praat makkelijk met klanten en collega's. " +
@@ -15,6 +16,7 @@
     "I started in pre-vocational school (VMBO) and then earned three vocational (MBO) diplomas, all three fast-tracked. " +
     "After that I completed a Bachelor's in Computer Science (Software Engineering) at Avans University of Applied Sciences. " +
     "That path took discipline, persistence and a structured way of working. " +
+    "Alongside my studies I worked for four years as a student employee at OGD ict-diensten, where I installed workplaces, managed devices in Microsoft Intune and supported migration and Intune projects. " +
     "During my graduation internship at Guerrilla I worked in a large AAA codebase for the first time, without prior game development experience. " +
     "At CBYTE I built software for clients and also took part in client meetings, effort estimates and support. " +
     "I learn fast and communicate easily with clients and colleagues. " +
@@ -31,10 +33,13 @@
       from: "At CBYTE I build software for clients and join client meetings, effort estimates and support.",
       to: "At CBYTE I built software for clients and also took part in client meetings, effort estimates and support." },
   };
+  // Ook de tussenversie zonder OGD (7 zinnen, CBYTE al in de verleden tijd) telt als oude standaard.
+  LEGACY.nl.older = CORE_STORY.replace(/Naast mijn studie werkte ik vier jaar[^.]*\. /, "");
+  LEGACY.en.older = CORE_STORY_EN.replace(/Alongside my studies I worked for four years[^.]*\. /, "");
   function upgradeStory(text, lang) {
     const t = String(text || "").trim(), l = LEGACY[lang];
     if (!t) return text;
-    if (t === l.story) return lang === "en" ? CORE_STORY_EN : CORE_STORY;
+    if (t === l.story || t === l.older) return lang === "en" ? CORE_STORY_EN : CORE_STORY;
     return t.includes(l.from) ? t.replace(l.from, l.to) : text;
   }
 
