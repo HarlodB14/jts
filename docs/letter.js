@@ -256,11 +256,11 @@
   // - 429/503 met korte retryDelay: wachten en hetzelfde model nog één keer.
   // - Dagquotum op of nog steeds druk: terugvallen op het lite-model (eigen quotum per model).
   // - Afgebroken door de gebruiker: direct stoppen, geen nieuwe requests meer.
-  async function callGemini({ key, model, prompt, system, signal, deadline, onFallback, onWait }) {
+  async function callGemini({ key, model, prompt, system, signal, deadline, onFallback, onWait, json }) {
     const left = () => (deadline ? deadline - Date.now() : Infinity);
     const call = (m) => {
       if (left() < 5000) { const e = new Error("timeout (tijdsbudget op)"); e.budget = true; throw e; }
-      return callModelRaw({ key, model: m, prompt, system, signal, timeout: Math.min(REQUEST_TIMEOUT, left()) });
+      return callModelRaw({ key, model: m, prompt, system, signal, json, timeout: Math.min(REQUEST_TIMEOUT, left()) });
     };
     try {
       return await call(model);
@@ -279,11 +279,12 @@
     }
   }
 
-  async function callModelRaw({ key, model, prompt, system, signal, timeout = REQUEST_TIMEOUT }) {
+  async function callModelRaw({ key, model, prompt, system, signal, json, timeout = REQUEST_TIMEOUT }) {
     const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`;
     const generationConfig = { temperature: 0.8, maxOutputTokens: 3000 };
     // Minimaal denken: ~4 s per brief. "low" of hoger duurt bij drukte soms meer dan een minuut.
     if (!/lite/.test(model)) generationConfig.thinkingConfig = { thinkingLevel: "minimal" };
+    if (json) generationConfig.responseMimeType = "application/json";
     const body = { contents: [{ role: "user", parts: [{ text: prompt }] }], generationConfig };
     if (system) body.systemInstruction = { parts: [{ text: system }] };
     const link = linkedSignal(signal, timeout);
@@ -375,6 +376,119 @@
     return { title: s(out.title), company: s(out.company), location: s(out.location), lang: out.lang === "en" ? "en" : "nl" };
   }
 
+
+  // ---------- vragen uit sollicitatieformulieren ----------
+  // Korte, ATS-veilige antwoorden op formuliervragen ("Waarom solliciteer je?", "Hoe werk je?"), op basis van
+  // cv, kernverhaal, vaste antwoorden en de vacature. Feiten die nergens staan (salaris, startdatum) worden NIET verzonnen.
+  const FILL_RE = /^\[(zelf invullen|fill in yourself)[^\]]*\]$/i;
+
+  // Inkorten tot de limiet, bij voorkeur op een zinseinde.
+  function fitLimit(t, limit) {
+    t = String(t || "").trim();
+    if (!limit || t.length <= limit) return t;
+    const cut = t.slice(0, limit);
+    const end = Math.max(cut.lastIndexOf(". "), cut.lastIndexOf("? "), cut.endsWith(".") ? cut.length - 1 : -1);
+    if (end > limit * 0.35) return cut.slice(0, end + 1).trim();
+    return cut.slice(0, cut.lastIndexOf(" ")).replace(/[,\s]+$/, "") + ".";
+  }
+
+  function answerIssues(a, lang, job, limit) {
+    const out = [];
+    if (FILL_RE.test(a)) return out;
+    if (limit && a.length > limit) out.push(`te lang (${a.length}/${limit} tekens)`);
+    if (/[—–;!•*#]|^\s*[-•]/m.test(a)) out.push("verboden teken");
+    const low = a.toLowerCase();
+    const hits = BANNED_PHRASES.filter((p) => low.includes(p));
+    if (hits.length) out.push("cliché: " + hits.join(", "));
+    if (lang === "en") { const nl = dutchWords(a, job); if (nl.length) out.push("Nederlandse woorden: " + nl.slice(0, 4).join(", ")); }
+    return out;
+  }
+
+  function buildAnswerRequest({ job, cv, profile, coreStory, coreStoryEn, storyMeta, questions, lang, maxChars, facts, variant }) {
+    const en = lang === "en" || (lang !== "nl" && job.lang === "en");
+    const langRule = lang === "nl" ? "Write every answer in Dutch (B2 level)."
+      : lang === "en" ? "Write every answer in English (B2 level). Translate Dutch source material, never copy Dutch words."
+      : "Answer each question in the language the question is written in (Dutch or English, B2 level). In English answers never copy Dutch words: translate them.";
+    const system = [
+      "You fill in the open questions of a job application form for the candidate below. Write as the candidate, in the first person.",
+      langRule,
+      "",
+      "RULES (strict):",
+      "- First split the pasted text into the separate questions. Ignore field labels that are not questions you can answer with text (name, e-mail, phone, upload cv, checkboxes) unless they ask for text.",
+      "- If the text mentions a character or word limit for a question (for example \"max. 500 tekens\", \"(250 characters)\", \"max 100 woorden\"), put that limit in characters in \"limit\" and stay below it.",
+      `- Without a stated limit: ${maxChars ? `at most ${maxChars} characters per answer.` : "2 to 5 short sentences, at most 600 characters."}`,
+      "- The first sentence answers the question directly. Then give one or two concrete examples from the CV or core story, with the exact tool or skill names from the vacancy that are really in the CV. End with what this means for the role, without a sales pitch.",
+      "- Plain text only: no bullet points, numbering, markdown, emoji, headings, quotation marks around the answer, greeting or sign-off. One paragraph.",
+      "- NEVER use dashes (— or –), semicolons, exclamation marks or a colon in the middle of a sentence.",
+      `- Avoid these clichés: ${BANNED_PHRASES.join(", ")}.`,
+      "- Never invent experience, numbers, dates or names. Past jobs, internships and studies in the past tense.",
+      "- Factual questions (salary, start date, notice period, availability, hours, work permit, driving licence, willingness to travel): answer only from FACTS below. If the fact is not there, the answer is exactly \"[Zelf invullen: <wat er gevraagd wordt>]\" (or \"[Fill in yourself: ...]\" for an English question).",
+      "- Yes/no questions: start with Ja/Yes or Nee/No when the CV or FACTS support it, then one sentence of evidence.",
+      variant ? "- Write a clearly different version than before: other examples, other wording." : "",
+      "",
+      "Return ONLY JSON: {\"answers\": [{\"question\": \"the question as written\", \"limit\": number or null, \"answer\": \"the answer\"}]} in the order of the form.",
+    ].filter((l) => l !== "").join("\n");
+    const user = [
+      `VACANCY: ${job.title} at ${job.company} (${job.location || ""})`,
+      `<vacancy>\n${String(job.full_text || "").slice(0, 4500)}\n</vacancy>`,
+      `<core_story>\n${storyFor(en, coreStory, coreStoryEn, storyMeta)}\n</core_story>`,
+      `<cv>\n${String(cv || "").slice(0, 7000)}\n</cv>`,
+      `<facts>\n${String(facts || "").trim() || "(none)"}\n</facts>`,
+      `Candidate name: ${profile.name || ""}`,
+      "",
+      `<form_questions>\n${String(questions).slice(0, 4000)}\n</form_questions>`,
+    ].join("\n");
+    return { system, user };
+  }
+
+  function parseAnswers(raw) {
+    let data = null;
+    try { data = JSON.parse(raw); } catch { try { data = JSON.parse((String(raw).match(/\{[\s\S]*\}/) || ["{}"])[0]); } catch { data = {}; } }
+    const list = Array.isArray(data) ? data : data.answers || [];
+    return list.map((x) => ({
+      question: String(x.question || "").trim().slice(0, 400),
+      limit: Number.isFinite(+x.limit) && +x.limit > 20 ? Math.round(+x.limit) : null,
+      answer: String(x.answer || "").trim(),
+    })).filter((x) => x.question && x.answer);
+  }
+
+  // opts: { job, cv, profile, coreStory, coreStoryEn, storyMeta, questions, lang: "auto"|"nl"|"en", maxChars, facts, key, model, signal, onProgress }
+  async function answerQuestions(opts) {
+    const progress = opts.onProgress || (() => {});
+    const { system, user } = buildAnswerRequest(opts);
+    const model = normalizeModel(opts.model);
+    const base = { key: opts.key, system, signal: opts.signal, deadline: Date.now() + 70000, json: true,
+      onFallback: (m) => progress("fallback", { model: m }), onWait: (sec) => progress("wait", { seconds: sec }) };
+    progress("write", { model });
+    let items = parseAnswers(await callGemini({ ...base, model, prompt: user }));
+    if (!items.length) throw new Error("Geen vragen herkend. Zet elke vraag op een eigen regel en probeer opnieuw.");
+    const langOf = (q) => (opts.lang === "nl" || opts.lang === "en" ? opts.lang : detectLang(q) === "en" ? "en" : "nl");
+    const clean = (it) => {
+      const limit = it.limit || opts.maxChars || null;
+      let a = FILL_RE.test(it.answer) ? it.answer : sanitize(it.answer).replace(/\n+/g, " ").replace(/^["'“]|["'”]$/g, "");
+      return { ...it, limit, lang: langOf(it.question), answer: a };
+    };
+    items = items.map(clean);
+    progress("check", { count: items.length });
+    // Eén verbeterronde voor antwoorden die niet door de controle komen (te lang, cliché, NL-woorden in EN).
+    const bad = items.map((it, i) => ({ i, issues: answerIssues(it.answer, it.lang, opts.job, it.limit) })).filter((x) => x.issues.length);
+    if (bad.length) {
+      progress("fix", { count: bad.length });
+      const retryQ = bad.map((b) => `${items[b.i].question}${items[b.i].limit ? ` (max. ${items[b.i].limit} tekens)` : ""}\n[Vorige versie afgekeurd: ${b.issues.join(", ")}]`).join("\n\n");
+      try {
+        const again = parseAnswers(await callGemini({ ...base, model, prompt: buildAnswerRequest({ ...opts, questions: retryQ }).user })).map(clean);
+        bad.forEach((b, k) => {
+          const alt = again[k];
+          if (alt && answerIssues(alt.answer, items[b.i].lang, opts.job, items[b.i].limit).length < b.issues.length) items[b.i].answer = alt.answer;
+        });
+      } catch (e) { if (opts.signal && opts.signal.aborted) throw e; }
+    }
+    // Harde limiet als laatste vangnet.
+    items = items.map((it) => ({ ...it, answer: FILL_RE.test(it.answer) ? it.answer : fitLimit(it.answer, it.limit) }));
+    progress("done", { count: items.length });
+    return items;
+  }
+
   // Keyword-dekking: welke vacature-kernwoorden staan in brief / cv.
   function coverage({ jobKeywords, cv, letter }, skillMatcher) {
     const cvSet = new Set(skillMatcher(cv));
@@ -386,7 +500,7 @@
     }));
   }
 
-  const api = { CORE_STORY, CORE_STORY_EN, BANNED_PHRASES, MAX_WORDS, DEFAULT_MODEL, normalizeModel, buildPrompt, buildRequest, storyFor, storySource, upgradeStory, dutchWords, detectLang, extractJob, sanitize, problems, wordCount, generate, coverage };
+  const api = { CORE_STORY, CORE_STORY_EN, BANNED_PHRASES, MAX_WORDS, DEFAULT_MODEL, normalizeModel, buildPrompt, buildRequest, storyFor, storySource, upgradeStory, dutchWords, detectLang, extractJob, sanitize, problems, wordCount, generate, coverage, answerQuestions, parseAnswers, fitLimit, answerIssues, buildAnswerRequest };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.JTSLetter = api;
 })(typeof window !== "undefined" ? window : globalThis);

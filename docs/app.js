@@ -20,6 +20,7 @@
     }
   }
   const status = store.get("status", {});      // id -> {s: skip|saved|applied, at, title, company, url}
+  const answers = store.get("answers", {});    // id -> { q, lang, maxChars, items: [{question, limit, lang, answer}], at }
   const letters = store.get("letters2", {});   // id -> tekst (nieuwe versie: oude, onvolledige brieven niet hergebruiken)
   const letterLang = store.get("letterLang", {}); // id -> "nl" | "en": gekozen brieftaal (anders de taal van de vacature)
   const langOf = (job) => letterLang[job.id] || (job.lang === "en" ? "en" : "nl");
@@ -619,8 +620,10 @@
       `<button class="btn primary" id="d-letter">Brief maken</button>
        ${job.url ? `<a class="btn" href="${esc(safeUrl(job.url))}" target="_blank" rel="noopener" data-jid="${esc(job.id)}">Open vacature ↗</a>` : ""}
        <button class="btn" id="d-save">${st === "saved" ? "Bewaard ☆" : st === "applied" ? "Gesolliciteerd ✓" : "☆ Bewaar"}</button>
-       <button class="btn bad-outline" id="d-closed" title="Op de vacaturesite staat dat solliciteren niet meer kan">🚫 Gesloten</button>`);
+       <button class="btn bad-outline" id="d-closed" title="Op de vacaturesite staat dat solliciteren niet meer kan">🚫 Gesloten</button>
+       <button class="btn wide" id="d-qa">📝 Formuliervragen beantwoorden${answers[job.id]?.items?.length ? ` (${answers[job.id].items.length})` : ""}</button>`);
     $("#d-closed").onclick = () => markClosed(job);
+    $("#d-qa").onclick = () => openQuestions(job);
     $("#d-letter").onclick = () => openSheet(job);
     $("#d-save").onclick = () => {
       if (!st) { setStatus(job, "saved"); toast("Bewaard in tracker"); }
@@ -832,6 +835,7 @@
         </div>
         <button class="btn" id="regen">↻ Nieuwe versie</button>
         ${isOwn(job) ? `<button class="btn" id="edit-own">✎ Vacature aanpassen</button>` : ""}
+        <button class="btn" id="qa">📝 Vragen formulier${answers[job.id]?.items?.length ? ` (${answers[job.id].items.length})` : ""}</button>
         ${fixable.length ? `<button class="btn" id="fix">+ Verwerk ontbrekende (${fixable.length})</button>` : ""}
       </div>
       ${cov.length ? `<details class="covbox"><summary>Keyword-dekking (${cov.filter((c) => c.inLetter).length}/${cov.length} in brief)</summary>
@@ -858,12 +862,137 @@
     $("#regen").onclick = () => { delete letters[key]; openSheet(job); };
     if ($("#regen-stale")) $("#regen-stale").onclick = () => { delete letters[key]; openSheet(job); };
     if ($("#edit-own")) $("#edit-own").onclick = () => openOwnSheet(ownForm(job));
+    $("#qa").onclick = () => openQuestions(job);
     document.querySelectorAll("#sheet [data-lang]").forEach((b) => b.onclick = () => {
       if (b.dataset.lang === lang) return;
       letterLang[job.id] = b.dataset.lang; store.set("letterLang", letterLang);
       openSheet(job);   // bestaande brief in die taal wordt hergebruikt, anders nieuw genereren
     });
     $("#applied").onclick = () => { setStatus(job, "applied"); toast("Opgeslagen in tracker"); closeSheet(); };
+  }
+
+
+  // ---------- vragen uit sollicitatieformulieren ----------
+  // Plak de vragen (of het hele formulier); JTS schrijft per vraag een kort, ATS-veilig antwoord om te kopiëren.
+  const QA_LIMITS = [["", "Auto"], ["300", "300"], ["500", "500"], ["1000", "1000"]];
+  function openQuestions(job, draft) {
+    cancelGen();
+    $("#sheet-bg").classList.add("on"); $("#sheet").classList.add("on"); document.body.classList.add("sheet-open");
+    const saved = answers[job.id];
+    if (!draft && saved?.items?.length) return renderAnswers(job);
+    const d = draft || saved || { q: "", lang: "auto", maxChars: "" };
+    sheetShell(job, `
+      <p class="muted">Plak de vragen uit het sollicitatieformulier. Eén per regel, of het hele formulier met labels zoals "(max. 500 tekens)": JTS haalt de vragen eruit en houdt zich aan de limieten.</p>
+      <textarea id="qa-text" aria-label="Vragen uit het formulier" placeholder="Waarom solliciteer je bij ons?&#10;Hoe ziet jouw werkwijze eruit? (max. 500 tekens)&#10;Wanneer kun je beginnen?">${esc(d.q || "")}</textarea>
+      <div class="sheet-tools">
+        ${navigator.clipboard?.readText ? `<button class="btn" id="qa-paste">Plak van klembord</button>` : ""}
+        <div class="seg" role="group" aria-label="Taal van de antwoorden">${[["auto", "Auto"], ["nl", "NL"], ["en", "EN"]].map(([v, t]) =>
+          `<button class="chip ${d.lang === v ? "on" : ""}" data-qlang="${v}" aria-pressed="${d.lang === v}">${t}</button>`).join("")}</div>
+        <div class="seg" role="group" aria-label="Maximale lengte per antwoord"><span class="muted">Max. tekens</span>${QA_LIMITS.map(([v, t]) =>
+          `<button class="chip ${String(d.maxChars || "") === v ? "on" : ""}" data-qmax="${v}" aria-pressed="${String(d.maxChars || "") === v}">${t}</button>`).join("")}</div>
+      </div>
+      ${profile.facts ? "" : `<p class="muted">Tip: vul bij Profiel "Vaste antwoorden" in (beschikbaarheid, salarisindicatie, rijbewijs). Anders zet JTS bij zulke vragen "[Zelf invullen]".</p>`}`,
+      `${saved?.items?.length ? `<button class="btn" id="qa-cancel">← Terug naar antwoorden</button>` : `<button class="btn" id="qa-letter">← Terug naar brief</button>`}
+       <button class="btn primary" id="qa-go">Beantwoord vragen</button>`);
+    let lang = d.lang || "auto", maxChars = String(d.maxChars || "");
+    const pick = (attr, set) => document.querySelectorAll(`#sheet [${attr}]`).forEach((b) => b.onclick = () => {
+      set(b.getAttribute(attr));
+      document.querySelectorAll(`#sheet [${attr}]`).forEach((x) => { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", x === b); });
+    });
+    pick("data-qlang", (v) => (lang = v)); pick("data-qmax", (v) => (maxChars = v));
+    if ($("#qa-paste")) $("#qa-paste").onclick = async () => {
+      try { $("#qa-text").value = await navigator.clipboard.readText(); } catch { toast("Plakken niet toegestaan, houd het veld ingedrukt en kies Plakken"); }
+    };
+    if ($("#qa-cancel")) $("#qa-cancel").onclick = () => renderAnswers(job);
+    if ($("#qa-letter")) $("#qa-letter").onclick = () => openSheet(job);
+    $("#qa-go").onclick = () => {
+      const q = $("#qa-text").value.trim();
+      if (q.length < 5) return toast("Plak eerst de vragen");
+      writeAnswers(job, { q, lang, maxChars });
+    };
+  }
+
+  async function writeAnswers(job, d, only) {
+    if (!profile.cv || !profile.key) return toast("Vul eerst je cv en Gemini API-key in bij Profiel");
+    const steps = [
+      { id: "write", label: only ? "Nieuwe versie schrijven" : "Vragen herkennen en beantwoorden", detail: "Met je cv, kernverhaal, vaste antwoorden en de vacature" },
+      { id: "check", label: "ATS-controle", detail: "Tekenlimiet, platte tekst, geen clichés of verzonnen feiten" },
+      { id: "fix", label: "Verbeteren", detail: "Alleen voor antwoorden die niet door de controle komen" },
+      { id: "save", label: "Opslaan", detail: "Antwoorden bewaren bij deze vacature" },
+    ];
+    const prog = startProgress(job, steps, { title: only ? "Antwoord opnieuw schrijven" : "Formuliervragen beantwoorden",
+      back: { label: "← Vragen aanpassen", go: () => openQuestions(job, d) }, retry: () => writeAnswers(job, d, only) });
+    let items;
+    try {
+      items = await L.answerQuestions({ job, cv: profile.cv, profile, coreStory: profile.coreStory, coreStoryEn: profile.coreStoryEn, storyMeta: storyMeta(),
+        questions: only ? `${only.question}${only.limit ? ` (max. ${only.limit} tekens)` : ""}` : d.q, lang: d.lang, maxChars: +d.maxChars || null,
+        facts: profile.facts, key: profile.key, model: profile.model, signal: prog.signal, variant: !!only,
+        onProgress: (step, info) => {
+          if (step === "write") prog.set("write", "active");
+          if (step === "fallback") prog.set(prog.current() || "write", "active", `Model is druk, overgestapt op ${info.model}`);
+          if (step === "wait") prog.set(prog.current() || "write", "active", `Gemini is druk, ${info.seconds} s wachten`);
+          if (step === "check") prog.set("check", "active", `${info.count} ${info.count === 1 ? "vraag" : "vragen"} herkend, antwoorden controleren`);
+          if (step === "fix") prog.set("fix", "active", `${info.count} antwoord${info.count === 1 ? "" : "en"} verbeteren`);
+          if (step === "done") {
+            prog.set("check", "done", `${info.count} antwoord${info.count === 1 ? "" : "en"} ATS-veilig`);
+            if (!$('.step[data-step="fix"]').classList.contains("active")) prog.set("fix", "skip", "Niet nodig");
+          }
+        } });
+    } catch (e) { prog.fail(e.message || String(e)); return; }
+    const prev = answers[job.id] || {};
+    if (only) {
+      const list = (prev.items || []).slice();
+      list[only.index] = { ...list[only.index], answer: items[0].answer };
+      answers[job.id] = { ...prev, items: list, at: new Date().toISOString() };
+    } else {
+      answers[job.id] = { q: d.q, lang: d.lang, maxChars: d.maxChars, items, at: new Date().toISOString() };
+    }
+    store.set("answers", answers);
+    if (!prog.alive()) return;
+    prog.set("save", "done", "Bewaard bij deze vacature"); prog.finish();
+    setTimeout(() => { if (prog.alive()) { cancelGen(); renderAnswers(job); } }, 500);
+  }
+
+  function renderAnswers(job) {
+    const a = answers[job.id]; if (!a?.items?.length) return openQuestions(job, { q: "", lang: "auto", maxChars: "" });
+    const count = (t, l) => `${t.length}${l ? `/${l}` : ""} tekens`;
+    sheetShell(job, `
+      <p class="muted">Tik op Kopieer en plak het antwoord in het formulier. Je kunt elk antwoord hier ook aanpassen.</p>
+      ${a.items.map((it, i) => {
+        const todo = /^\[(zelf invullen|fill in yourself)/i.test(it.answer);
+        return `<div class="qa${todo ? " todo" : ""}" data-i="${i}">
+          <div class="qa-q">${esc(it.question)}</div>
+          <textarea class="qa-a" rows="2" aria-label="Antwoord">${esc(it.answer)}</textarea>
+          <div class="qa-bar"><span class="muted qa-n ${it.limit && it.answer.length > it.limit ? "over" : ""}">${count(it.answer, it.limit)}</span>
+            <button class="btn small" data-act="redo">↻ Andere versie</button>
+            <button class="btn small primary" data-act="copy">Kopieer</button></div>
+        </div>`; }).join("")}`,
+      `<button class="btn" id="qa-edit">← Vragen aanpassen</button>
+       <button class="btn primary" id="qa-all">Kopieer alles</button>
+       <button class="btn wide" id="qa-letter">Naar de brief</button>`);
+    const copy = async (t) => { try { await navigator.clipboard.writeText(t); } catch { prompt("Kopieer:", t); } };
+    // Antwoordvak groeit mee met de tekst, zodat je het hele antwoord ziet (ook op een smal scherm).
+    const fit = (ta) => { ta.style.height = "auto"; ta.style.height = ta.scrollHeight + 2 + "px"; };
+    document.querySelectorAll("#sheet .qa").forEach((box) => {
+      const i = +box.dataset.i, ta = $(".qa-a", box), n = $(".qa-n", box), it = a.items[i];
+      requestAnimationFrame(() => fit(ta));
+      ta.oninput = () => {
+        fit(ta);
+        it.answer = ta.value; store.set("answers", answers);
+        n.textContent = count(ta.value, it.limit); n.classList.toggle("over", !!it.limit && ta.value.length > it.limit);
+        box.classList.toggle("todo", /^\[(zelf invullen|fill in yourself)/i.test(ta.value));
+      };
+      $('[data-act="copy"]', box).onclick = async () => {
+        if (/^\[(zelf invullen|fill in yourself)/i.test(ta.value)) return toast("Vul dit antwoord eerst zelf in");
+        await copy(L.sanitize(ta.value).replace(/\n+/g, " ")); toast("Antwoord gekopieerd");
+      };
+      $('[data-act="redo"]', box).onclick = () => writeAnswers(job, a, { index: i, question: it.question, limit: it.limit });
+    });
+    $("#qa-all").onclick = async () => {
+      await copy(a.items.map((it) => `${it.question}\n${it.answer}`).join("\n\n")); toast("Alle vragen en antwoorden gekopieerd");
+    };
+    $("#qa-edit").onclick = () => openQuestions(job, a);
+    $("#qa-letter").onclick = () => openSheet(job);
   }
 
   // ---------- eigen vacature: tekst plakken, JTS leest hem uit en schrijft direct de brief ----------
@@ -974,14 +1103,14 @@
   }
   function fillProfile() {
     const f = $("#profile");
-    for (const k of ["name", "email", "phone", "cv", "coreStory", "coreStoryEn", "key", "model", "home", "ghRepo", "ghToken", "ghBranch"]) f.elements[k].value = profile[k] || "";
+    for (const k of ["name", "email", "phone", "cv", "coreStory", "coreStoryEn", "facts", "key", "model", "home", "ghRepo", "ghToken", "ghBranch"]) f.elements[k].value = profile[k] || "";
     f.elements.minScore.value = profile.minScore ?? "";
     storyHint();
   }
   function saveProfile(msg) {
     const f = $("#profile");
     const prevNl = profile.coreStory, prevEn = profile.coreStoryEn;
-    for (const k of ["name", "email", "phone", "cv", "coreStory", "coreStoryEn", "key", "model", "home", "ghRepo", "ghToken", "ghBranch"]) profile[k] = f.elements[k].value.trim();
+    for (const k of ["name", "email", "phone", "cv", "coreStory", "coreStoryEn", "facts", "key", "model", "home", "ghRepo", "ghToken", "ghBranch"]) profile[k] = f.elements[k].value.trim();
     profile.minScore = f.elements.minScore.value === "" ? null : Number(f.elements.minScore.value);
     if (profile.coreStory !== (prevNl || "").trim()) profile.coreStoryAt = Date.now();
     if (profile.coreStoryEn !== (prevEn || "").trim()) profile.coreStoryEnAt = Date.now();
