@@ -882,7 +882,16 @@
     if (!draft && saved?.items?.length) return renderAnswers(job);
     const d = draft || saved || { q: "", lang: "auto", maxChars: "" };
     sheetShell(job, `
-      <p class="muted">Plak de vragen uit het sollicitatieformulier. Eén per regel, of het hele formulier met labels zoals "(max. 500 tekens)": JTS haalt de vragen eruit en houdt zich aan de limieten.</p>
+      <p class="muted">Voeg screenshots van het formulier toe of plak de vragen als tekst. JTS haalt de vragen eruit en houdt zich aan limieten zoals "(max. 500 tekens)".</p>
+      <div class="shots" id="qa-shots">
+        <label class="drop" id="qa-drop">
+          <input type="file" id="qa-file" accept="image/*" multiple hidden>
+          <span class="drop-i">📷</span>
+          <span><b>Screenshots van het formulier</b><span class="muted">Kies of sleep ze hierheen, of plak met Ctrl+V. JTS leest de vragen en limieten eruit.</span></span>
+        </label>
+        <div class="thumbs" id="qa-thumbs"></div>
+      </div>
+      <p class="muted or">of typ / plak de vragen als tekst</p>
       <textarea id="qa-text" aria-label="Vragen uit het formulier" placeholder="Waarom solliciteer je bij ons?&#10;Hoe ziet jouw werkwijze eruit? (max. 500 tekens)&#10;Wanneer kun je beginnen?">${esc(d.q || "")}</textarea>
       <div class="sheet-tools">
         ${navigator.clipboard?.readText ? `<button class="btn" id="qa-paste">Plak van klembord</button>` : ""}
@@ -903,18 +912,54 @@
     if ($("#qa-paste")) $("#qa-paste").onclick = async () => {
       try { $("#qa-text").value = await navigator.clipboard.readText(); } catch { toast("Plakken niet toegestaan, houd het veld ingedrukt en kies Plakken"); }
     };
+    const shots = [];   // { mime, data, url } — alleen in het geheugen, niet opgeslagen
+    const showThumbs = () => {
+      $("#qa-thumbs").innerHTML = shots.map((sh, i) => `<div class="thumb"><img src="${sh.url}" alt="Screenshot ${i + 1}"><button type="button" data-rm="${i}" aria-label="Verwijder screenshot">✕</button></div>`).join("");
+      document.querySelectorAll("#qa-thumbs [data-rm]").forEach((b) => b.onclick = () => { shots.splice(+b.dataset.rm, 1); showThumbs(); });
+      $("#qa-go").textContent = shots.length ? `Lees ${shots.length} screenshot${shots.length > 1 ? "s" : ""} en beantwoord` : "Beantwoord vragen";
+    };
+    const addFiles = async (files) => {
+      for (const f of [...files].filter((x) => /^image\//.test(x.type))) {
+        if (shots.length >= 8) { toast("Maximaal 8 screenshots tegelijk"); break; }
+        try { shots.push(await shrinkImage(f)); } catch { toast("Kon een afbeelding niet lezen"); }
+      }
+      showThumbs();
+    };
+    $("#qa-file").onchange = (e) => addFiles(e.target.files);
+    const drop = $("#qa-drop");
+    drop.ondragover = (e) => { e.preventDefault(); drop.classList.add("over"); };
+    drop.ondragleave = () => drop.classList.remove("over");
+    drop.ondrop = (e) => { e.preventDefault(); drop.classList.remove("over"); addFiles(e.dataTransfer.files); };
+    $("#sheet").onpaste = (e) => {
+      const imgs = [...(e.clipboardData?.files || [])].filter((f) => /^image\//.test(f.type));
+      if (imgs.length) { e.preventDefault(); addFiles(imgs); }
+    };
     if ($("#qa-cancel")) $("#qa-cancel").onclick = () => renderAnswers(job);
     if ($("#qa-letter")) $("#qa-letter").onclick = () => openSheet(job);
     $("#qa-go").onclick = () => {
       const q = $("#qa-text").value.trim();
-      if (q.length < 5) return toast("Plak eerst de vragen");
-      writeAnswers(job, { q, lang, maxChars });
+      if (q.length < 5 && !shots.length) return toast("Voeg screenshots toe of plak de vragen");
+      $("#sheet").onpaste = null;
+      writeAnswers(job, { q, lang, maxChars, images: shots.map(({ mime, data }) => ({ mime, data })) });
     };
+  }
+
+  // Screenshot verkleinen (max. 1600 px, JPEG) zodat het verzenden snel gaat en onder de limiet van Gemini blijft.
+  async function shrinkImage(file) {
+    const bmp = await createImageBitmap(file);
+    const k = Math.min(1, 1600 / Math.max(bmp.width, bmp.height));
+    const c = document.createElement("canvas");
+    c.width = Math.round(bmp.width * k); c.height = Math.round(bmp.height * k);
+    const g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height); g.drawImage(bmp, 0, 0, c.width, c.height);
+    const url = c.toDataURL("image/jpeg", 0.85);
+    return { mime: "image/jpeg", data: url.split(",")[1], url };
   }
 
   async function writeAnswers(job, d, only) {
     if (!profile.cv || !profile.key) return toast("Vul eerst je cv en Gemini API-key in bij Profiel");
+    const shots = !only && d.images?.length ? d.images : null;
     const steps = [
+      ...(shots ? [{ id: "read", label: `${shots.length} screenshot${shots.length > 1 ? "s" : ""} lezen`, detail: "Vragen en tekenlimieten uit de afbeeldingen halen" }] : []),
       { id: "write", label: only ? "Nieuwe versie schrijven" : "Vragen herkennen en beantwoorden", detail: "Met je cv, kernverhaal, vaste antwoorden en de vacature" },
       { id: "check", label: "ATS-controle", detail: "Tekenlimiet, platte tekst, geen clichés of verzonnen feiten" },
       { id: "fix", label: "Verbeteren", detail: "Alleen voor antwoorden die niet door de controle komen" },
@@ -924,6 +969,14 @@
       back: { label: "← Vragen aanpassen", go: () => openQuestions(job, d) }, retry: () => writeAnswers(job, d, only) });
     let items;
     try {
+      if (shots) {
+        prog.set("read", "active");
+        const found = await L.questionsFromImages({ key: profile.key, model: profile.model, images: shots, signal: prog.signal });
+        d = { ...d, q: [d.q, found].filter(Boolean).join("\n"), images: null };   // tekst bewaren, afbeeldingen niet
+        prog.set("read", "done", `${found.split("\n").length} vragen gevonden`);
+        $("#prog-back").onclick = () => { cancelGen(); openQuestions(job, d); };
+        $("#prog-retry").onclick = () => writeAnswers(job, d);
+      }
       items = await L.answerQuestions({ job, cv: profile.cv, profile, coreStory: profile.coreStory, coreStoryEn: profile.coreStoryEn, storyMeta: storyMeta(),
         questions: only ? `${only.question}${only.limit ? ` (max. ${only.limit} tekens)` : ""}` : d.q, lang: d.lang, maxChars: +d.maxChars || null,
         facts: profile.facts, key: profile.key, model: profile.model, signal: prog.signal, variant: !!only,

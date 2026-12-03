@@ -256,11 +256,11 @@
   // - 429/503 met korte retryDelay: wachten en hetzelfde model nog één keer.
   // - Dagquotum op of nog steeds druk: terugvallen op het lite-model (eigen quotum per model).
   // - Afgebroken door de gebruiker: direct stoppen, geen nieuwe requests meer.
-  async function callGemini({ key, model, prompt, system, signal, deadline, onFallback, onWait, json }) {
+  async function callGemini({ key, model, prompt, system, signal, deadline, onFallback, onWait, json, images }) {
     const left = () => (deadline ? deadline - Date.now() : Infinity);
     const call = (m) => {
       if (left() < 5000) { const e = new Error("timeout (tijdsbudget op)"); e.budget = true; throw e; }
-      return callModelRaw({ key, model: m, prompt, system, signal, json, timeout: Math.min(REQUEST_TIMEOUT, left()) });
+      return callModelRaw({ key, model: m, prompt, system, signal, json, images, timeout: Math.min(images ? 45000 : REQUEST_TIMEOUT, left()) });
     };
     try {
       return await call(model);
@@ -279,13 +279,15 @@
     }
   }
 
-  async function callModelRaw({ key, model, prompt, system, signal, json, timeout = REQUEST_TIMEOUT }) {
+  async function callModelRaw({ key, model, prompt, system, signal, json, images, timeout = REQUEST_TIMEOUT }) {
     const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`;
     const generationConfig = { temperature: 0.8, maxOutputTokens: 3000 };
     // Minimaal denken: ~4 s per brief. "low" of hoger duurt bij drukte soms meer dan een minuut.
     if (!/lite/.test(model)) generationConfig.thinkingConfig = { thinkingLevel: "minimal" };
     if (json) generationConfig.responseMimeType = "application/json";
-    const body = { contents: [{ role: "user", parts: [{ text: prompt }] }], generationConfig };
+    // images: [{ mime, data }] (base64 zonder data:-prefix), bijvoorbeeld screenshots van een sollicitatieformulier.
+    const parts = [...(images || []).map((im) => ({ inline_data: { mime_type: im.mime, data: im.data } })), { text: prompt }];
+    const body = { contents: [{ role: "user", parts }], generationConfig };
     if (system) body.systemInstruction = { parts: [{ text: system }] };
     const link = linkedSignal(signal, timeout);
     try {
@@ -452,6 +454,26 @@
     })).filter((x) => x.question && x.answer);
   }
 
+
+  // Screenshots van een formulier: haal de vragen en eventuele tekenlimieten eruit, als tekst (één vraag per regel).
+  async function questionsFromImages({ key, model, images, signal }) {
+    const prompt = [
+      "These are screenshots of an online job application form. Extract every open question or text field the applicant must answer in their own words,",
+      "in the order shown, exactly as written (keep the original language). Skip fields for name, e-mail, phone, address, file uploads, checkboxes and buttons.",
+      "Include a character or word limit if the screenshot shows one (for example \"max. 500 tekens\", \"0/250\", \"250 characters\"); convert words to characters (x6).",
+      "If several screenshots overlap, list each question only once.",
+      'Return ONLY JSON: {"questions": [{"question": "...", "limit": number or null}]}',
+    ].join("\n");
+    const raw = await callGemini({ key, model: normalizeModel(model), prompt, images, signal, json: true, deadline: Date.now() + 60000 });
+    let data = {};
+    try { data = JSON.parse(raw); } catch { try { data = JSON.parse((String(raw).match(/\{[\s\S]*\}/) || ["{}"])[0]); } catch { data = {}; } }
+    const seen = new Set();
+    const qs = (data.questions || []).map((q) => ({ question: String(q.question || "").replace(/\s+/g, " ").trim(), limit: +q.limit > 20 ? Math.round(+q.limit) : null }))
+      .filter((q) => q.question && !seen.has(q.question.toLowerCase()) && seen.add(q.question.toLowerCase()));
+    if (!qs.length) throw new Error("Geen vragen gevonden op de screenshots. Zorg dat de vragen goed leesbaar in beeld staan.");
+    return qs.map((q) => q.question + (q.limit ? ` (max. ${q.limit} tekens)` : "")).join("\n");
+  }
+
   // opts: { job, cv, profile, coreStory, coreStoryEn, storyMeta, questions, lang: "auto"|"nl"|"en", maxChars, facts, key, model, signal, onProgress }
   async function answerQuestions(opts) {
     const progress = opts.onProgress || (() => {});
@@ -500,7 +522,7 @@
     }));
   }
 
-  const api = { CORE_STORY, CORE_STORY_EN, BANNED_PHRASES, MAX_WORDS, DEFAULT_MODEL, normalizeModel, buildPrompt, buildRequest, storyFor, storySource, upgradeStory, dutchWords, detectLang, extractJob, sanitize, problems, wordCount, generate, coverage, answerQuestions, parseAnswers, fitLimit, answerIssues, buildAnswerRequest };
+  const api = { CORE_STORY, CORE_STORY_EN, BANNED_PHRASES, MAX_WORDS, DEFAULT_MODEL, normalizeModel, buildPrompt, buildRequest, storyFor, storySource, upgradeStory, dutchWords, detectLang, extractJob, sanitize, problems, wordCount, generate, coverage, answerQuestions, questionsFromImages, parseAnswers, fitLimit, answerIssues, buildAnswerRequest };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.JTSLetter = api;
 })(typeof window !== "undefined" ? window : globalThis);
