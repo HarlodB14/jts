@@ -2254,6 +2254,64 @@
    ],
    "ignored_unrealistic": [],
    "reason": "Je hebt goede communicatieve vaardigheden, maar mist specifieke ervaring met ERP-systemen en PrintVis."
+  },
+  "a433146ffc74": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "Windows Server",
+    "Active Directory",
+    "Microsoft Azure"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je achtergrond in ICT-beheer en ervaring met Windows Server en Active Directory sluiten goed aan bij deze beheerrol."
+  },
+  "cfe052604913": {
+   "is_junior": true,
+   "score": 60,
+   "matched_skills": [],
+   "missing_realistic": [
+    "ervaring met functioneel beheer"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je IT-opleiding en communicatieve vaardigheden passen bij een rol als schakel tussen gebruikers en systemen."
+  },
+  "b2dc8b6b5cd4": {
+   "is_junior": true,
+   "score": 70,
+   "matched_skills": [
+    "SQL"
+   ],
+   "missing_realistic": [
+    "Power BI",
+    "Power Automate"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je technische affiniteit en basis in SQL sluiten goed aan bij deze data- en digitaliseringsrol."
+  },
+  "a2f9359e2e85": {
+   "is_junior": false,
+   "score": 0,
+   "matched_skills": [],
+   "missing_realistic": [
+    "financiële achtergrond",
+    "FP&A ervaring"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Deze rol vraagt specifieke financiële en bedrijfsanalytische kennis die niet in jouw IT-cv voorkomt."
+  },
+  "78fba91a2cec": {
+   "is_junior": true,
+   "score": 75,
+   "matched_skills": [
+    "Microsoft Azure"
+   ],
+   "missing_realistic": [
+    "VoIP ervaring"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je servicedesk- en supportervaring vormen een sterke basis voor deze technische support- en implementatierol."
   }
  }
 }
