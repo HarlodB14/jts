@@ -2974,6 +2974,17 @@
    "missing_realistic": [],
    "ignored_unrealistic": [],
    "reason": "Je hebt ruime ervaring als IT-medewerker en beheerder, waardoor je deze systeembeheerdersrol prima aankunt."
+  },
+  "b954c5d28d94": {
+   "is_junior": false,
+   "score": 10,
+   "matched_skills": [],
+   "missing_realistic": [
+    "Psychology based degree",
+    "Passion for science and technology"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt een IT-achtergrond en geen psychologiediploma, waardoor deze recruitment- en talentanalysefunctie niet aansluit bij jouw profiel."
   }
  }
 }
