@@ -2701,6 +2701,20 @@
    ],
    "ignored_unrealistic": [],
    "reason": "Je hebt een IT-achtergrond en geen psychologiediploma, waardoor deze recruitment- en talentanalysefunctie niet aansluit bij jouw profiel."
+  },
+  "93d7d8fed383": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "REST API’s",
+    "Klantgesprekken",
+    "Adviseren"
+   ],
+   "missing_realistic": [
+    "Ervaring met onderwijsfinanciën of begrotingen"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je adviesvaardigheden en technische achtergrond sluiten erg goed aan bij deze consultancyrol."
   }
  }
 }
