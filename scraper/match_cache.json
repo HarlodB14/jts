@@ -26,21 +26,6 @@
    "ignored_unrealistic": [],
    "reason": "Je hebt een relevante hbo-achtergrond en programmeer ervaring, maar de rol vraagt specifieke affiniteit met trading en marktrisico's die niet direct uit je cv blijkt."
   },
-  "a158a94e316f": {
-   "is_junior": true,
-   "score": 75,
-   "matched_skills": [
-    "Python",
-    "Java"
-   ],
-   "missing_realistic": [
-    "Diepgaande C++ ervaring"
-   ],
-   "ignored_unrealistic": [
-    "Vereiste laatste jaar van studie in 2027"
-   ],
-   "reason": "Je hebt een sterke basis in Python en Java en een goede opleiding Informatica, wat goed past bij dit graduateship."
-  },
   "f4f75eebe379": {
    "is_junior": true,
    "score": 85,
@@ -2960,6 +2945,135 @@
     "salaris tot 6500 euro"
    ],
    "reason": "Dit is een medior/senior adviesrol en past nog niet bij je huidige ervaringsniveau."
+  },
+  "0fbe74219c59": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "Agile/Scrum",
+    "Klantgesprekken"
+   ],
+   "missing_realistic": [
+    "Odoo"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt al ervaring met klantgesprekken en softwareconfiguratie, waardoor deze junior ERP-consultantrol goed bij je past."
+  },
+  "c5ea2b3de090": {
+   "is_junior": false,
+   "score": 0,
+   "matched_skills": [],
+   "missing_realistic": [
+    "Fiscale achtergrond",
+    "Belastingrecht"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Deze rol is specifiek gericht op fiscaliteit, wat niet aansluit bij je achtergrond in software engineering."
+  },
+  "5728720b72cf": {
+   "is_junior": true,
+   "score": 90,
+   "matched_skills": [
+    "JavaScript",
+    "Vue / Nuxt",
+    "Security"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je frontend- en security-kennis sluiten naadloos aan bij de wensen voor deze rol als developer en product owner."
+  },
+  "4d3f44aa1efa": {
+   "is_junior": true,
+   "score": 95,
+   "matched_skills": [
+    "Windows Server",
+    "Active Directory",
+    "Hardware",
+    "Servicedesk"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je uitgebreide achtergrond als ICT-medewerker en beheerder maakt je direct inzetbaar voor deze supportfunctie."
+  },
+  "679bfaa979cc": {
+   "is_junior": true,
+   "score": 80,
+   "matched_skills": [
+    "Windows Server",
+    "Active Directory"
+   ],
+   "missing_realistic": [
+    "SharePoint Online"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je achtergrond in systeembeheer past goed bij de taken van een functioneel beheerder voor Microsoft-omgevingen."
+  },
+  "5a3a33d21df7": {
+   "is_junior": false,
+   "score": 40,
+   "matched_skills": [
+    "Klantgesprekken",
+    "Projectbegeleiding"
+   ],
+   "missing_realistic": [
+    "Ervaring als coördinator"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Deze coördinerende functie vraagt meer algemene managementervaring dan je als starter meebrengt."
+  },
+  "a0af33085e65": {
+   "is_junior": false,
+   "score": 30,
+   "matched_skills": [
+    "Software Engineering"
+   ],
+   "missing_realistic": [
+    "Minimaal 2 jaar ervaring met procesverbetering",
+    "Dassault 3DX"
+   ],
+   "ignored_unrealistic": [
+    "Minimaal 2 jaar ervaring in complexe omgeving"
+   ],
+   "reason": "De eis van meerdere jaren specifieke proceservaring en PLM-systemen maakt deze medior/senior rol te hoog gegrepen."
+  },
+  "978a7157c6c3": {
+   "is_junior": false,
+   "score": 20,
+   "matched_skills": [
+    "SQL"
+   ],
+   "missing_realistic": [
+    "Data-analyse achtergrond",
+    "Business control ervaring"
+   ],
+   "ignored_unrealistic": [
+    "Hoge salarisschaal die duidt op senior niveau"
+   ],
+   "reason": "Deze functie is te hoog ingeschaald en vraagt specifieke ervaring met business control die niet in je cv staat."
+  },
+  "fbb11e0ae6db": {
+   "is_junior": false,
+   "score": 0,
+   "matched_skills": [],
+   "missing_realistic": [
+    "Laboratoriumervaring",
+    "LC-MS/MS kennis"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt een ICT-achtergrond en deze laboratoriumfunctie vereist een andere studierichting."
+  },
+  "4a1bdda663bd": {
+   "is_junior": false,
+   "score": 0,
+   "matched_skills": [],
+   "missing_realistic": [
+    "MLO-opleiding",
+    "Laboratoriumervaring"
+   ],
+   "ignored_unrealistic": [
+    "Minimaal 2 jaar werkervaring"
+   ],
+   "reason": "Je hebt geen chemische of laboratoriumachtergrond die voor deze QC-functie gevraagd wordt."
   }
  }
 }
