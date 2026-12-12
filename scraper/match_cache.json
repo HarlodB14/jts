@@ -1,33 +1,6 @@
 {
  "cv_hash": "2ee06dbb22b325d1",
  "results": {
-  "bb2f0d9c6718": {
-   "is_junior": false,
-   "score": 40,
-   "matched_skills": [
-    "Python"
-   ],
-   "missing_realistic": [
-    "embedded systems",
-    "robotica ervaring"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt Python-ervaring opgedaan tijdens je stage bij Guerrilla, maar mist de specifieke embedded software en roboticakennis voor deze rol."
-  },
-  "b18d0bef94f7": {
-   "is_junior": false,
-   "score": 40,
-   "matched_skills": [
-    "SQL"
-   ],
-   "missing_realistic": [
-    "Managementinformatie",
-    "Onderwijsprocessen",
-    "Dashboarding"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je kunt goed overweg met data en systemen, maar de nadruk ligt te veel op onderwijskundig advies en managementinformatie in plaats van techniek."
-  },
   "82ecb5a5352b": {
    "is_junior": true,
    "score": 65,
@@ -39,44 +12,6 @@
    ],
    "ignored_unrealistic": [],
    "reason": "Je technische achtergrond en analytisch vermogen bieden een goede basis voor een startersfunctie."
-  },
-  "5bed55d0c522": {
-   "is_junior": true,
-   "score": 60,
-   "matched_skills": [
-    "Python",
-    "SQL",
-    "REST API’s"
-   ],
-   "missing_realistic": [
-    "bio-informatica of laboratoriumervaring"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt sterke Python- en data-vaardigheden uit je studie, maar mist specifieke laboratoriumervaring voor deze functie."
-  },
-  "37aa23d26160": {
-   "is_junior": false,
-   "score": 25,
-   "matched_skills": [
-    "SQL"
-   ],
-   "missing_realistic": [
-    "Power BI",
-    "business analyse ervaring"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Deze rol vraagt specifieke business analyse en Power BI vaardigheden die niet de kern van jouw achtergrond vormen."
-  },
-  "b954c5d28d94": {
-   "is_junior": false,
-   "score": 10,
-   "matched_skills": [],
-   "missing_realistic": [
-    "Psychology based degree",
-    "Passion for science and technology"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt een IT-achtergrond en geen psychologiediploma, waardoor deze recruitment- en talentanalysefunctie niet aansluit bij jouw profiel."
   },
   "93d7d8fed383": {
    "is_junior": true,
@@ -141,14 +76,6 @@
    "ignored_unrealistic": [],
    "reason": "De vacaturetekst ontbreekt in de beschrijving."
   },
-  "a456c43e94ad": {
-   "is_junior": false,
-   "score": 0,
-   "matched_skills": [],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "De vacaturetekst ontbreekt volledig."
-  },
   "42207997bb3b": {
    "is_junior": true,
    "score": 75,
@@ -166,34 +93,6 @@
    "missing_realistic": [],
    "ignored_unrealistic": [],
    "reason": "De vacaturetekst ontbreekt."
-  },
-  "0a80ed9a195b": {
-   "is_junior": true,
-   "score": 85,
-   "matched_skills": [
-    "C#",
-    ".NET",
-    "Zorg-IT"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je C#/.NET ervaring en recente achtergrond in de Zorg-IT passen uitstekend bij deze vacature."
-  },
-  "de1033d89ad8": {
-   "is_junior": false,
-   "score": 30,
-   "matched_skills": [
-    "API's",
-    "SQL"
-   ],
-   "missing_realistic": [
-    "integratie analyse",
-    "EDI"
-   ],
-   "ignored_unrealistic": [
-    "5+ jaar ervaring"
-   ],
-   "reason": "De gevraagde senioriteit en focus op specialistische integratie-analyse sluiten niet aan bij je huidige junior niveau."
   },
   "3283f4aa245d": {
    "is_junior": false,
@@ -2688,6 +2587,133 @@
    ],
    "ignored_unrealistic": [],
    "reason": "Je hbo Informatica-opleiding en affiniteit met security vormen een sterke basis voor deze adviesrol."
+  },
+  "657b773be51e": {
+   "is_junior": false,
+   "score": 20,
+   "matched_skills": [
+    "Nederlands",
+    "Engels"
+   ],
+   "missing_realistic": [
+    "Werktuigbouwkunde",
+    "3D CAD-software"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt een IT-achtergrond in plaats van de gevraagde werktuigbouwkundige opleiding en mechatronica."
+  },
+  "cadf7ba75887": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "API's",
+    "Agile",
+    "Python",
+    "Java"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je opleiding Informatica en leergierigheid sluiten goed aan bij deze back-end rol."
+  },
+  "1c6a0fd216cc": {
+   "is_junior": true,
+   "score": 75,
+   "matched_skills": [
+    "SQL",
+    "Analytisch"
+   ],
+   "missing_realistic": [
+    "Ervaring met datagedreven advies"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt een sterke IT-basis om de technische kant van data te verbinden met de organisatie."
+  },
+  "37620d1620a0": {
+   "is_junior": true,
+   "score": 80,
+   "matched_skills": [
+    "C#",
+    ".NET",
+    "Cloud",
+    "Azure",
+    "Support"
+   ],
+   "missing_realistic": [
+    "Microsoft Dynamics 365"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je C# en Azure-ervaring sluiten goed aan, hoewel je nog geen Dynamics 365 in je cv hebt staan."
+  },
+  "6bcf627ba8ab": {
+   "is_junior": true,
+   "score": 70,
+   "matched_skills": [
+    "Data",
+    "Consultancyvaardigheden"
+   ],
+   "missing_realistic": [
+    "Supply chain kennis"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je combinatie van techniek en klantcontact past goed bij de consultancyrol, hoewel supply chain nieuw voor je is."
+  },
+  "18939cfd4dc7": {
+   "is_junior": true,
+   "score": 60,
+   "matched_skills": [
+    "Excel",
+    "Analytisch"
+   ],
+   "missing_realistic": [
+    "Bedrijfskundige opleiding"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt wel de hbo-achtergrond en adviesvaardigheden, maar geen bedrijfskundige opleiding."
+  },
+  "6fc86df94146": {
+   "is_junior": false,
+   "score": 50,
+   "matched_skills": [
+    ".NET",
+    "C#",
+    "API's",
+    "SaaS",
+    "AI"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [
+    "3+ jaar ervaring"
+   ],
+   "reason": "Je technische .NET en API-vaardigheid passen goed, maar de vacature vraagt ten onrechte 3+ jaar ervaring."
+  },
+  "7a6e85db87b2": {
+   "is_junior": true,
+   "score": 75,
+   "matched_skills": [
+    "Software configuration",
+    "Database setup",
+    "Klantcontact"
+   ],
+   "missing_realistic": [
+    "Chemische achtergrond"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je technische achtergrond en ervaring met klantgerichte software-implementaties sluiten mooi aan."
+  },
+  "b6127c6a0a63": {
+   "is_junior": true,
+   "score": 75,
+   "matched_skills": [
+    "C#",
+    "SQL",
+    "REST API's",
+    "CI/CD"
+   ],
+   "missing_realistic": [
+    "Identity Governance and Administration (IGA) ervaring"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je C#- en API-ervaring sluit goed aan, hoewel specifieke IAM-kennis nog ontbreekt."
   }
  }
 }
