@@ -2694,6 +2694,34 @@
    ],
    "ignored_unrealistic": [],
    "reason": "Deze rol vraagt om productontwikkeling en SolidWorks voor fysieke zonweringsproducten, wat niet aansluit bij jouw software-achtergrond."
+  },
+  "801e0bb91091": {
+   "is_junior": true,
+   "score": 75,
+   "matched_skills": [
+    "Ubuntu / Linux",
+    "Python",
+    "Git"
+   ],
+   "missing_realistic": [
+    "diepgaande ervaring met Linux packaging en distributie"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je Linux- en Python-ervaring sluiten goed aan bij deze junior engineer rol."
+  },
+  "2043b2a0ea07": {
+   "is_junior": false,
+   "score": 30,
+   "matched_skills": [
+    "C#"
+   ],
+   "missing_realistic": [
+    "PLC-programmering",
+    "machinebouw",
+    "elektrotechniek"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Deze rol vraagt specifiek om PLC-software en machinebouw, wat niet aansluit bij je achtergrond in software engineering en IT-beheer."
   }
  }
 }
