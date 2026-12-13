@@ -13,20 +13,6 @@
    "ignored_unrealistic": [],
    "reason": "Je technische achtergrond en analytisch vermogen bieden een goede basis voor een startersfunctie."
   },
-  "93d7d8fed383": {
-   "is_junior": true,
-   "score": 85,
-   "matched_skills": [
-    "REST API’s",
-    "Klantgesprekken",
-    "Adviseren"
-   ],
-   "missing_realistic": [
-    "Ervaring met onderwijsfinanciën of begrotingen"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je adviesvaardigheden en technische achtergrond sluiten erg goed aan bij deze consultancyrol."
-  },
   "7aada642c6ca": {
    "is_junior": true,
    "score": 60,
@@ -75,24 +61,6 @@
    "missing_realistic": [],
    "ignored_unrealistic": [],
    "reason": "De vacaturetekst ontbreekt in de beschrijving."
-  },
-  "42207997bb3b": {
-   "is_junior": true,
-   "score": 75,
-   "matched_skills": [
-    "Java"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je Java-kennis en achtergrond in software engineering sluiten mooi aan bij deze rol."
-  },
-  "9c1ad87cdad8": {
-   "is_junior": false,
-   "score": 0,
-   "matched_skills": [],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "De vacaturetekst ontbreekt."
   },
   "3283f4aa245d": {
    "is_junior": false,
@@ -2714,6 +2682,18 @@
    ],
    "ignored_unrealistic": [],
    "reason": "Je C#- en API-ervaring sluit goed aan, hoewel specifieke IAM-kennis nog ontbreekt."
+  },
+  "a8336fedde0b": {
+   "is_junior": false,
+   "score": 0,
+   "matched_skills": [],
+   "missing_realistic": [
+    "SolidWorks",
+    "Productontwikkeling",
+    "Werktuigbouwkunde"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Deze rol vraagt om productontwikkeling en SolidWorks voor fysieke zonweringsproducten, wat niet aansluit bij jouw software-achtergrond."
   }
  }
 }
