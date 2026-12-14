@@ -165,7 +165,7 @@
     t = t.replace(/([a-zÀ-ɏ]):\s+(?=[a-zÀ-ɏ])/g, "$1, ");
     t = t.replace(/[“”„]/g, '"').replace(/[‘’‚]/g, "'").replace(/…/g, "...");
     t = t.replace(/[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}]/gu, "");
-    t = t.replace(/,\s*,/g, ",").replace(/,\s*\./g, ".");
+    t = t.replace(/,\s*,/g, ",").replace(/,\s*\.(?=\s|$)/g, ".");
     t = t.replace(/[ \t]+/g, " ").replace(/ +\n/g, "\n").replace(/\n{3,}/g, "\n\n");
     return t.trim();
   }

@@ -835,6 +835,8 @@
         </div>
         <button class="btn" id="regen">↻ Nieuwe versie</button>
         ${isOwn(job) ? `<button class="btn" id="edit-own">✎ Vacature aanpassen</button>` : ""}
+        <button class="btn" data-dl="pdf">⬇ Download PDF</button>
+        <button class="btn" data-dl="docx">⬇ Download Word</button>
         <button class="btn" id="qa">📝 Vragen formulier${answers[job.id]?.items?.length ? ` (${answers[job.id].items.length})` : ""}</button>
         ${fixable.length ? `<button class="btn" id="fix">+ Verwerk ontbrekende (${fixable.length})</button>` : ""}
       </div>
@@ -863,6 +865,17 @@
     if ($("#regen-stale")) $("#regen-stale").onclick = () => { delete letters[key]; openSheet(job); };
     if ($("#edit-own")) $("#edit-own").onclick = () => openOwnSheet(ownForm(job));
     $("#qa").onclick = () => openQuestions(job);
+    // Brief als bestand (PDF of Word), met de tekst zoals je hem hierboven eventueel hebt aangepast.
+    document.querySelectorAll("#sheet [data-dl]").forEach((b) => b.onclick = async () => {
+      const kind = b.dataset.dl, label = b.textContent;
+      b.disabled = true; b.textContent = "Bezig...";
+      try {
+        const how = await window.JTSDownload.downloadLetter(kind, { profile, job, text: L.sanitize(ta.value), lang });
+        if (how !== "cancelled") toast(kind === "pdf" ? "PDF klaar" : "Word-bestand klaar");
+        if (!status[job.id]) setStatus(job, "saved");   // staat dan ook in je tracker
+      } catch (e) { toast(e.message || "Downloaden mislukt"); }
+      finally { b.disabled = false; b.textContent = label; }
+    });
     document.querySelectorAll("#sheet [data-lang]").forEach((b) => b.onclick = () => {
       if (b.dataset.lang === lang) return;
       letterLang[job.id] = b.dataset.lang; store.set("letterLang", letterLang);
