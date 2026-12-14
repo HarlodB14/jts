@@ -3,25 +3,33 @@
   const clean = (s) => String(s || "").trim();
   const slug = (s) => clean(s).normalize("NFKD").replace(/[̀-ͯ]/g, "").replace(/[^A-Za-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 40);
 
-  // Brief opbouwen: kop met contactgegevens, plaats en datum, onderwerp, daarna de brieftekst per alinea.
-  // De contactregels die de brief zelf onderaan heeft (e-mail, telefoon) vallen weg, die staan al in de kop.
-  function letterParts({ profile, job, text, lang, now = new Date() }) {
+  // Brief opbouwen: alleen aanhef, tekst en afsluiting (groet, naam, telefoon). Geen kop, datum, onderwerp of e-mail.
+  function letterParts({ profile, job, text, lang }) {
     const en = lang === "en";
-    const place = clean(profile.home) || "Tilburg";
-    const date = now.toLocaleDateString(en ? "en-GB" : "nl-NL", { day: "numeric", month: "long", year: "numeric" });
-    const contact = [clean(profile.email), clean(profile.phone), place].filter(Boolean);
-    let lines = String(text || "").replace(/\r/g, "").trim().split("\n");
-    const drop = new Set([clean(profile.email), clean(profile.phone)].filter(Boolean).map((x) => x.toLowerCase()));
-    while (lines.length && (drop.has(clean(lines[lines.length - 1]).toLowerCase()) || !clean(lines[lines.length - 1]))) lines.pop();
+    const name = clean(profile.name), phone = clean(profile.phone), email = clean(profile.email).toLowerCase();
+    let lines = String(text || "").replace(/\r/g, "").trim().split("\n").map((l) => l.replace(/\s+$/, ""));
+    // E-mailadres eruit: als eigen regel of als deel van een contactregel ("mail | telefoon").
+    // Alleen in de afsluiting (het laatste blok na de laatste lege regel); in de lopende tekst blijft alles staan.
+    const EMAIL = /[\w.+-]+@[\w-]+\.[\w.-]*\w/g;
+    const closing = (() => { for (let i = lines.length - 1; i >= 0; i--) if (!clean(lines[i])) return i; return -1; })();
+    lines = lines.map((l, i) => (i > closing && l.match(EMAIL) ? l.replace(EMAIL, "").replace(/^[\s|·,;-]+|[\s|·,;-]+$/g, "").replace(/\s*[|·]\s*[|·]\s*/g, " | ") : l))
+      .filter((l, i, all) => clean(l) || (i > 0 && clean(all[i - 1])));   // regels die alleen het e-mailadres waren, vallen weg
+    while (lines.length && !clean(lines[lines.length - 1])) lines.pop();
+    // Telefoon direct onder de naam in de afsluiting (alleen als het nummer in je profiel staat).
+    const digits = (x) => x.replace(/\D/g, "");
+    const phoneAt = phone ? lines.findIndex((l) => digits(l) && digits(l) === digits(phone)) : -1;
+    if (phoneAt >= 0) lines.splice(phoneAt, 1);
+    if (phone) {
+      let at = -1;
+      for (let i = lines.length - 1; i >= Math.max(0, lines.length - 4); i--) if (name && clean(lines[i]).toLowerCase().includes(name.toLowerCase())) { at = i; break; }
+      if (at >= 0) lines.splice(at + 1, 0, phone); else lines.push(phone);
+    }
     const paragraphs = lines.join("\n").split(/\n\s*\n/).map((p) => p.split("\n").map(clean).filter(Boolean)).filter((p) => p.length);
-    const name = clean(profile.name);
     const kind = en ? "Cover-letter" : "Motivatiebrief";
     return {
-      name, contact,
-      dateLine: `${place}, ${date}`,
-      subject: en ? `Re: Application for the position of ${clean(job.title)}` : `Betreft: Sollicitatie naar de functie ${clean(job.title)}`,
-      paragraphs,
+      name, paragraphs,
       title: `${en ? "Cover letter" : "Motivatiebrief"} ${name}${job.company ? ` - ${clean(job.company)}` : ""}`.trim(),
+      subject: `${clean(job.title)}${job.company ? ` - ${clean(job.company)}` : ""}`,
       filename: [kind, slug(name), slug(clean(job.company).replace(/\b(b\.?\s?v|n\.?\s?v)\.?\s*$/i, ""))].filter(Boolean).join("-"),
       lang: en ? "en" : "nl",
     };
@@ -49,7 +57,7 @@
     const doc = new jsPDF({ unit: "mm", format: "a4", compress: true });
     doc.setProperties({ title: parts.title, author: parts.name, subject: parts.subject, creator: "JTS" });
     const L = 25, W = 210 - 2 * L, lh = (pt) => pt * 0.3528 * 1.45;   // regelhoogte in mm
-    let y = 27;
+    let y = 30;
     const write = (txt, size, style = "normal", color = [34, 42, 48], gap = 0) => {
       doc.setFont("helvetica", style); doc.setFontSize(size); doc.setTextColor(...color);
       for (const line of doc.splitTextToSize(pdfSafe(txt), W)) {
@@ -58,10 +66,6 @@
       }
       y += gap;
     };
-    write(parts.name, 16, "bold", [20, 120, 168], 0.5);
-    write(parts.contact.join("  |  "), 9.5, "normal", [80, 90, 98], 7);
-    write(parts.dateLine, 10.5, "normal", [34, 42, 48], 4);
-    write(parts.subject, 10.5, "bold", [34, 42, 48], 5);
     for (const p of parts.paragraphs) {
       p.forEach((line) => write(line, 10.5));
       y += 3.2;
@@ -76,10 +80,6 @@
       `<w:r><w:rPr>${b ? "<w:b/>" : ""}${color ? `<w:color w:val="${color}"/>` : ""}<w:sz w:val="${sz}"/><w:szCs w:val="${sz}"/></w:rPr><w:t xml:space="preserve">${xml(t)}</w:t></w:r>`;
     const para = (runs, after = 0) => `<w:p><w:pPr><w:spacing w:after="${after}" w:line="300" w:lineRule="auto"/></w:pPr>${runs}</w:p>`;
     const body = [
-      para(run(parts.name, { b: true, sz: 32, color: "1478A8" }), 40),
-      para(run(parts.contact.join("  |  "), { sz: 19, color: "50595F" }), 360),
-      para(run(parts.dateLine), 200),
-      para(run(parts.subject, { b: true }), 280),
       ...parts.paragraphs.map((p) => para(p.map((line, i) => (i ? "<w:r><w:br/></w:r>" : "") + run(line)).join(""), 220)),
     ].join("");
     return `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
