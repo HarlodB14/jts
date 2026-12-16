@@ -2391,6 +2391,270 @@
    ],
    "ignored_unrealistic": [],
    "reason": "Je IT-achtergrond en Azure-certificaat passen goed bij dit vroege carrièreprogramma voor data-engineering, al is machine learning geen directe specialisatie van je."
+  },
+  "e813accde92c": {
+   "is_junior": false,
+   "score": 0,
+   "matched_skills": [],
+   "missing_realistic": [
+    "Werktuigbouwkunde opleiding",
+    "AutoCAD"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt een IT-achtergrond in plaats van Werktuigbouwkunde en deze rol sluit niet aan bij je profiel."
+  },
+  "e84a0ca6966f": {
+   "is_junior": true,
+   "score": 60,
+   "matched_skills": [
+    "HBO Informatica",
+    "Klantgerichtheid"
+   ],
+   "missing_realistic": [
+    "Consultancyervaring"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hbo-opleiding en klantgerichte ervaring sluiten goed aan bij een consultancyfunctie in de zorg."
+  },
+  "b9b765bd7347": {
+   "is_junior": false,
+   "score": 45,
+   "matched_skills": [
+    ".NET",
+    "C#",
+    "Azure",
+    "Agile/Scrum"
+   ],
+   "missing_realistic": [
+    "Angular"
+   ],
+   "ignored_unrealistic": [
+    "minimaal 2 jaar ervaring"
+   ],
+   "reason": "Je .NET- en Azure-ervaring passen goed, maar de vacature vraagt specifiek om Angular."
+  },
+  "0f8fcc99b979": {
+   "is_junior": true,
+   "score": 65,
+   "matched_skills": [
+    "HBO Informatica",
+    "Java"
+   ],
+   "missing_realistic": [
+    "Kotlin",
+    "Swift"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hbo-diploma past goed, maar je zult nog wel mobiele talen zoals Kotlin en Swift moeten leren."
+  },
+  "2bdd79039741": {
+   "is_junior": true,
+   "score": 90,
+   "matched_skills": [
+    "PHP",
+    "Laravel",
+    "MySQL",
+    "REST API’s",
+    "Git",
+    "Scrum",
+    "Bitbucket"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [
+    "Een architectuur uitdenken en een ontwikkelteam begeleiden"
+   ],
+   "reason": "Je ervaring met PHP, Laravel en API's sluit heel sterk aan op deze backend rol."
+  },
+  "b148b85cbb37": {
+   "is_junior": true,
+   "score": 90,
+   "matched_skills": [
+    "PHP",
+    "Laravel",
+    "Frontend"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt direct toepasbare PHP- en Laravel-ervaring voor dit dashboard en de website."
+  },
+  "c093ebeeb566": {
+   "is_junior": false,
+   "score": 30,
+   "matched_skills": [
+    "Software Engineering"
+   ],
+   "missing_realistic": [
+    "Linked Data en ontologieën"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt een sterke software-achtergrond, maar mist specifieke ervaring met Linked Data en ontologieën."
+  },
+  "a31d0650c074": {
+   "is_junior": false,
+   "score": 40,
+   "matched_skills": [
+    "Python",
+    "Software Engineering"
+   ],
+   "missing_realistic": [
+    "Wetenschappelijke modelering",
+    "Astronomie/astrofysica"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt goede Python-vaardigheden, maar de rol vraagt specifiek om onderzoekservaring binnen exoplaneten."
+  },
+  "a85cfc460737": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "REST API’s",
+    "MCP / AI-koppelingen",
+    "Git / Bitbucket",
+    "Agile/Scrum"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [
+    "AI-first engineering expert"
+   ],
+   "reason": "Je hebt al praktische ervaring met AI-koppelingen en moderne webdevelopment, wat goed past bij deze AI-first rol."
+  },
+  "7c4f92c8852d": {
+   "is_junior": false,
+   "score": 20,
+   "matched_skills": [
+    "Engels"
+   ],
+   "missing_realistic": [
+    "Industriële Automatisering",
+    "PLC programmering",
+    "Elektrische schema's"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Deze vacature vraagt specifieke hardware- en PLC-kennis voor machinebouw die niet in jouw software- en IT-beheerprofiel past."
+  },
+  "c0fe22fa8f08": {
+   "is_junior": false,
+   "score": 30,
+   "matched_skills": [],
+   "missing_realistic": [
+    "Minimaal 2 jaar ervaring met D365 Business Central",
+    "Bedrijfseconomische achtergrond"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Dit is een medior consultancyfunctie waarin je twee jaar specifieke ervaring met Business Central mist."
+  },
+  "ce5780380ecf": {
+   "is_junior": true,
+   "score": 50,
+   "matched_skills": [],
+   "missing_realistic": [
+    "Ervaring met AFAS",
+    "Ervaring met Protime"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt een relevante ICT-achtergrond, maar mist specifieke ervaring met AFAS en HR-systemen."
+  },
+  "e3d4676793f8": {
+   "is_junior": true,
+   "score": 55,
+   "matched_skills": [
+    "Active Directory",
+    "Data security"
+   ],
+   "missing_realistic": [
+    "Ervaring met Assu",
+    "Functioneel beheer ervaring"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt een sterke IT-achtergrond, maar de focus op specifiek functioneel beheer in verzekeringssoftware is nieuw voor je."
+  },
+  "99b47c2583db": {
+   "is_junior": false,
+   "score": 40,
+   "matched_skills": [
+    "Data security"
+   ],
+   "missing_realistic": [
+    "Ervaring met AFAS",
+    "Ervaring met Protime",
+    "Aantoonbare functioneel beheer ervaring"
+   ],
+   "ignored_unrealistic": [
+    "Al de nodige ervaring"
+   ],
+   "reason": "Hoewel je een brede IT-opleiding hebt, vraagt deze rol om medior/senior ervaring in specifiek HRIS-beheer zoals AFAS."
+  },
+  "1bf7921a475b": {
+   "is_junior": false,
+   "score": 25,
+   "matched_skills": [
+    "Informatica"
+   ],
+   "missing_realistic": [
+    "Minimaal schaal 12 werk- en denkniveau",
+    "Ervaring als business analist"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Deze senior schaal 12 functie vraagt om diepgaande ervaring als business analist op overheidsniveau die je als starter nog niet hebt."
+  },
+  "f118f99eeed6": {
+   "is_junior": true,
+   "score": 70,
+   "matched_skills": [
+    "SQL",
+    "Analytisch vermogen"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je technische en analytische achtergrond sluit goed aan bij deze operationele data-analysefunctie."
+  },
+  "e5250d1aa9d4": {
+   "is_junior": false,
+   "score": 15,
+   "matched_skills": [],
+   "missing_realistic": [
+    "Ervaring met onderwijsbeleid",
+    "Beleidsmatige analysevaardigheden"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt wel een hbo-achtergrond en sterke analytische vaardigheden, maar deze functie is gericht op onderwijsbeleid en inspectie in plaats van software engineering."
+  },
+  "2ab263417324": {
+   "is_junior": false,
+   "score": 5,
+   "matched_skills": [],
+   "missing_realistic": [
+    "Laboratoriumervaring",
+    "Chemieopleiding"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je achtergrond ligt volledig in IT en softwareontwikkeling, waardoor deze chemische laboratoriumfunctie niet bij je profiel aansluit."
+  },
+  "b7bd7c815587": {
+   "is_junior": true,
+   "score": 75,
+   "matched_skills": [
+    "Probleemoplossend vermogen",
+    "Klantgerichtheid"
+   ],
+   "missing_realistic": [
+    "Ervaring met specifiek functioneel beheer"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt sterke communicatieve en technische vaardigheden vanuit je servicedesk- en software-ervaring, waardoor je goed past bij een technisch beheerdersrol."
+  },
+  "0fb2ccbea54b": {
+   "is_junior": true,
+   "score": 10,
+   "matched_skills": [
+    "MBO-achtergrond"
+   ],
+   "missing_realistic": [
+    "Laboratoriumervaring",
+    "Scheikundige kennis"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Hoewel je een MBO-diploma hebt, is deze rol specifiek voor chemisch analisten en sluit dit niet aan bij je ICT- en software-ervaring."
   }
  }
 }
