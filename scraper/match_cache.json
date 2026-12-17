@@ -2534,6 +2534,237 @@
     "complexe commerciële marktanalysestrategieën"
    ],
    "reason": "Hoewel je handig bent met data-analyses en SQL, mis je de specifieke commerciële achtergrond voor prijsstrategieën."
+  },
+  "9464a3259d0e": {
+   "is_junior": false,
+   "score": 10,
+   "matched_skills": [],
+   "missing_realistic": [
+    "Quantum physics",
+    "Cryogenic measurements"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt geen achtergrond in quantummetingen of natuurkunde."
+  },
+  "e85e17090d63": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "Windows Server",
+    "Active Directory",
+    "Microsoft Azure"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je IT-beheerachtergrond en mbo-diploma sluiten goed aan bij deze servicedesk- en testrol."
+  },
+  "c4f6549db73d": {
+   "is_junior": false,
+   "score": 15,
+   "matched_skills": [],
+   "missing_realistic": [
+    "Commerciële vastgoedervaring",
+    "Makelaardij"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Dit is een commerciële vastgoedfunctie en past niet bij jouw IT-profiel."
+  },
+  "bd68a075a84e": {
+   "is_junior": true,
+   "score": 60,
+   "matched_skills": [
+    "SQL"
+   ],
+   "missing_realistic": [
+    "Accountancy kennis",
+    "Data-analyse"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt een sterke IT-basis, maar mist specifieke ervaring met data-analyse voor accountancy."
+  },
+  "008182a68c92": {
+   "is_junior": true,
+   "score": 65,
+   "matched_skills": [
+    "SQL"
+   ],
+   "missing_realistic": [
+    "Statistiek"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt een goede technische basis, maar mist specifieke ervaring met statistische data-analyse."
+  },
+  "d6d27677e31c": {
+   "is_junior": true,
+   "score": 75,
+   "matched_skills": [
+    "Microsoft Azure",
+    "REST API’s"
+   ],
+   "missing_realistic": [
+    "Power Automate",
+    "Microsoft Copilot Studio"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je Azure-ervaring en programmeerskills passen goed, hoewel je specifieke Microsoft low-code tools mist."
+  },
+  "0e2ed4fb768c": {
+   "is_junior": true,
+   "score": 60,
+   "matched_skills": [
+    "Python",
+    ".NET"
+   ],
+   "missing_realistic": [
+    "UiPath"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je programmeerbackground is sterk, maar je hebt geen ervaring met de UiPath RPA-software."
+  },
+  "d420910198bc": {
+   "is_junior": true,
+   "score": 80,
+   "matched_skills": [
+    "C# / .NET",
+    "JavaScript",
+    "REST API’s",
+    "AWS"
+   ],
+   "missing_realistic": [
+    "Angular"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je .NET- en API-ervaring sluiten erg goed aan, alleen werk je liever met Vue in plaats van Angular."
+  },
+  "9fb44a0a339b": {
+   "is_junior": true,
+   "score": 60,
+   "matched_skills": [
+    "Python",
+    "Git"
+   ],
+   "missing_realistic": [
+    "PLC",
+    "HMI",
+    "SCADA",
+    "Industriële automatisering"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt affiniteit met techniek en programmeren, maar mist specifieke ervaring met industriële automatisering en PLC's."
+  },
+  "f9b97ec8f824": {
+   "is_junior": false,
+   "score": 40,
+   "matched_skills": [
+    "Nederlands"
+   ],
+   "missing_realistic": [
+    "Consultative selling",
+    "Netwerk binnen mobiliteit"
+   ],
+   "ignored_unrealistic": [
+    "Bewezen netwerk binnen mobiliteit",
+    "Ervaring in Consultative selling"
+   ],
+   "reason": "Deze rol vraagt om ervaren adviesvaardigheden en een specifiek netwerk in de mobiliteitssector dat je als starter nog opbouwt."
+  },
+  "c7b6fde1f34b": {
+   "is_junior": false,
+   "score": 20,
+   "matched_skills": [],
+   "missing_realistic": [
+    "SAP ECC",
+    "SAP S/4HANA EWM"
+   ],
+   "ignored_unrealistic": [
+    "Ervaring met SAP ECC en EWM"
+   ],
+   "reason": "Deze functie is specifiek gericht op ervaren SAP-consultants en sluit niet aan bij jouw software engineering achtergrond."
+  },
+  "6b5228c39528": {
+   "is_junior": true,
+   "score": 90,
+   "matched_skills": [
+    "Mbo ICT-beheerder",
+    "Microsoft Azure",
+    "Windows Server",
+    "Active Directory"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je IT-beheerachtergrond en servicedesk-ervaring sluiten naadloos aan bij de eisen van deze functie."
+  },
+  "fb26f5aa38cb": {
+   "is_junior": true,
+   "score": 65,
+   "matched_skills": [
+    "Mbo ICT-beheerder",
+    "Applicatiebeheer"
+   ],
+   "missing_realistic": [
+    "Rx.Base"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt een goede basis in applicatie- en systeembeheer, hoewel je de specifieke software Rx.Base nog moet leren."
+  },
+  "17bc536f1adc": {
+   "is_junior": false,
+   "score": 50,
+   "matched_skills": [
+    "Microsoft Azure",
+    "Ubuntu / Linux"
+   ],
+   "missing_realistic": [
+    "Kubernetes/AKS",
+    "Infrastructure as Code"
+   ],
+   "ignored_unrealistic": [
+    "Zelfstandig operationeel beheer van Azure"
+   ],
+   "reason": "De rol vraagt om vergaande zelfstandigheid in complex Azure- en Kubernetes-beheer dat wat zwaar is voor een junior."
+  },
+  "d74d9c780af2": {
+   "is_junior": false,
+   "score": 45,
+   "matched_skills": [
+    "SQL",
+    "Python"
+   ],
+   "missing_realistic": [
+    "Power BI",
+    "Business analyse"
+   ],
+   "ignored_unrealistic": [
+    "Aantoonbare ervaring als business analist"
+   ],
+   "reason": "Je hebt goede analytische vaardigheden vanuit je hbo-studie, maar de rol vraagt meer specifieke ervaring als business analist en Power BI."
+  },
+  "0749ae4c12cf": {
+   "is_junior": false,
+   "score": 65,
+   "matched_skills": [
+    "BSc Informatica",
+    "C# / .NET",
+    "JavaScript",
+    "Vue / Nuxt",
+    "Git",
+    "SQL"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [
+    "3-5 of meer jaar relevante ervaring"
+   ],
+   "reason": "Je .NET- en webontwikkeling sluiten erg goed aan bij de vacature, al vraagt de tekst om iets meer jaren ervaring."
+  },
+  "962a7d655c38": {
+   "is_junior": false,
+   "score": 10,
+   "matched_skills": [],
+   "missing_realistic": [
+    "Ervaring met sales en netwerkontwikkeling in de automobielsector"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Deze rol richt zich op sales en commerciële netwerkontwikkeling in plaats van software engineering, waardoor je profiel niet aansluit bij de functie."
   }
  }
 }
