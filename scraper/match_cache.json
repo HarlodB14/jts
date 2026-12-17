@@ -1,17 +1,6 @@
 {
  "cv_hash": "2ee06dbb22b325d1",
  "results": {
-  "bb8eab9b9117": {
-   "is_junior": false,
-   "score": 15,
-   "matched_skills": [],
-   "missing_realistic": [
-    "productie engineering",
-    "hardware assemblage"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt geen achtergrond in productie-engineering en deze rol past niet bij je software-ambities."
-  },
   "305239f5fa7c": {
    "is_junior": false,
    "score": 40,
@@ -2465,6 +2454,86 @@
    ],
    "ignored_unrealistic": [],
    "reason": "Je mist de gevraagde werkervaring van minimaal twee jaar als business analist in een complexe omgeving."
+  },
+  "c26d1ac4916a": {
+   "is_junior": false,
+   "score": 40,
+   "matched_skills": [
+    "Cyber Security Awareness",
+    "Principles of Secure Coding"
+   ],
+   "missing_realistic": [
+    "consultancyervaring",
+    "ISO 27001",
+    "NEN 7510"
+   ],
+   "ignored_unrealistic": [
+    "zelfstandig organisaties adviseren en begeleiden als CISO"
+   ],
+   "reason": "Je hebt wel basiskennis van security, maar deze rol vraagt senior consultancy-ervaring die je nog niet hebt."
+  },
+  "b32cc43df18a": {
+   "is_junior": false,
+   "score": 30,
+   "matched_skills": [],
+   "missing_realistic": [
+    "ervaring als security adviseur",
+    "beleidsontwikkeling"
+   ],
+   "ignored_unrealistic": [
+    "salarisschaal 09",
+    "ervaring met grootschalige militaire projecten"
+   ],
+   "reason": "Deze functie is duidelijk op medior/senior niveau ingedeeld met een hoog salarisniveau dat niet past bij een starter."
+  },
+  "8efa6bc69f2e": {
+   "is_junior": true,
+   "score": 60,
+   "matched_skills": [
+    "SQL",
+    "koppelingen",
+    "processen verbeteren"
+   ],
+   "missing_realistic": [
+    "ervaring met AFAS"
+   ],
+   "ignored_unrealistic": [
+    "jarenlange specifieke AFAS-ervaring"
+   ],
+   "reason": "Je hebt affiniteit met systemen en koppelingen, maar je mist specifieke ervaring met het bronsysteem AFAS."
+  },
+  "e172165046ac": {
+   "is_junior": true,
+   "score": 75,
+   "matched_skills": [
+    "SQL",
+    "analytisch vermogen",
+    "klantgesprekken",
+    "procesverbetering"
+   ],
+   "missing_realistic": [
+    "ervaring met dashboards bouwen"
+   ],
+   "ignored_unrealistic": [
+    "jarenlange senior analyse-ervaring"
+   ],
+   "reason": "Je communicatieve vaardigheden en analytische achtergrond passen goed bij het in kaart brengen van bedrijfsprocessen."
+  },
+  "8f86c8d8d782": {
+   "is_junior": false,
+   "score": 50,
+   "matched_skills": [
+    "data-analyses",
+    "Python",
+    "SQL"
+   ],
+   "missing_realistic": [
+    "ervaring met commerciële pricing"
+   ],
+   "ignored_unrealistic": [
+    "complexe commerciële marktanalysestrategieën"
+   ],
+   "reason": "Hoewel je handig bent met data-analyses en SQL, mis je de specifieke commerciële achtergrond voor prijsstrategieën."
   }
  }
 }
