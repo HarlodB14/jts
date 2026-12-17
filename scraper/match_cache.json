@@ -2317,6 +2317,154 @@
     "jarenlange ervaring in complexe defensiesystemen"
    ],
    "reason": "Je hebt een relevante IT-opleiding, maar de specifieke verificatie- en radarsystemenervaring sluit beter aan bij een medior profiel."
+  },
+  "43175c6aa2f7": {
+   "is_junior": true,
+   "score": 60,
+   "matched_skills": [
+    "Informatica"
+   ],
+   "missing_realistic": [
+    "Masterdiploma in Energy Science",
+    "Ervaring met projectmanagement in de energietransitie"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt een relevante IT-bachelor maar mist de specifieke master en ervaring in de energietransitie."
+  },
+  "cab23e7a77de": {
+   "is_junior": true,
+   "score": 75,
+   "matched_skills": [
+    "ICT-beheerder",
+    "Informatica"
+   ],
+   "missing_realistic": [
+    "Ervaring met elektrotechnische installaties en tekenprogramma's"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je IT-achtergrond sluit aan bij technische projectvoorbereiding, hoewel elektrotechnisch tekenen nieuw voor je is."
+  },
+  "6c20faddcecd": {
+   "is_junior": false,
+   "score": 20,
+   "matched_skills": [
+    "REST API’s",
+    "Git / Bitbucket"
+   ],
+   "missing_realistic": [
+    "Temenos T24",
+    "Temenos Transact",
+    "Arrangement Architecture"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Deze rol vraagt gespecialiseerde ervaring met Temenos T24 die niet in je cv staat."
+  },
+  "b410aeb92f59": {
+   "is_junior": false,
+   "score": 40,
+   "matched_skills": [],
+   "missing_realistic": [
+    "Ervaring als IT-recruiter"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt ervaring met klantgesprekken, maar deze vacature vraagt specifiek om een ervaren recruiter."
+  },
+  "f95f47d49e44": {
+   "is_junior": false,
+   "score": 45,
+   "matched_skills": [
+    "Informatica"
+   ],
+   "missing_realistic": [
+    "Ervaring als IT-adviseur op strategisch niveau"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt een goede IT-opleiding, maar de rol van adviseur IT op strategisch niveau is nog te hoog gegrepen."
+  },
+  "8c3bc47016ee": {
+   "is_junior": false,
+   "score": 40,
+   "matched_skills": [
+    "Informatica"
+   ],
+   "missing_realistic": [
+    "Ervaring met informatiemanagement in het onderwijs"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je technische achtergrond is sterk, maar je mist de gevraagde ervaring in informatiemanagement."
+  },
+  "5719b351e276": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "Windows Server",
+    "Ubuntu / Linux",
+    "Microsoft Azure",
+    "Active Directory"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je achtergrond als ICT-medewerker en beheerder sluit naadloos aan bij deze systeembeheerdersfunctie."
+  },
+  "c3b2c5f4bdb3": {
+   "is_junior": true,
+   "score": 70,
+   "matched_skills": [
+    "Informatica",
+    "ICT-beheerder"
+   ],
+   "missing_realistic": [
+    "Ervaring met functioneel beheer"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je opleiding en servicedesk-ervaring vormen een goede basis, hoewel functioneel beheer een nieuwe richting is."
+  },
+  "2e3cfe00fffd": {
+   "is_junior": false,
+   "score": 20,
+   "matched_skills": [
+    "SQL"
+   ],
+   "missing_realistic": [
+    "Planon-expertise",
+    "Functioneel beheer"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt geen ervaring met Planon of functioneel beheer, en de rol is te weinig gericht op software development."
+  },
+  "b547e057b0ea": {
+   "is_junior": false,
+   "score": 40,
+   "matched_skills": [
+    "SQL"
+   ],
+   "missing_realistic": [
+    "Power BI",
+    "Data-analyse"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt wel affiniteit met data, maar mist specifieke ervaring met Power BI en portfolio-analist rollen."
+  },
+  "150c23f38f2a": {
+   "is_junior": false,
+   "score": 0,
+   "matched_skills": [],
+   "missing_realistic": [
+    "Personal trainer certificering"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Deze rol vereist een internationale certificering als personal trainer, wat niet past bij jouw IT-achtergrond."
+  },
+  "be8051205594": {
+   "is_junior": false,
+   "score": 30,
+   "matched_skills": [],
+   "missing_realistic": [
+    "Minimaal 2 jaar ervaring als business analist",
+    "Ervaring in een bestuurlijke omgeving"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je mist de gevraagde werkervaring van minimaal twee jaar als business analist in een complexe omgeving."
   }
  }
 }
