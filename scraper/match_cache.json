@@ -3401,6 +3401,72 @@
    ],
    "ignored_unrealistic": [],
    "reason": "De rol vraagt om een zelfstandige security adviseur en past beter bij een senior profiel dan jouw achtergrond."
+  },
+  "e864b7a66018": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "Python",
+    "REST API’s",
+    "AI EN INTEGRATIES"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je AI-interesse en Python-ervaring sluiten goed aan bij dit intensieve AI-traineeship."
+  },
+  "7b0e62281363": {
+   "is_junior": true,
+   "score": 90,
+   "matched_skills": [
+    "JavaScript",
+    "Vue / Nuxt",
+    "PHP / Laravel",
+    "C# / .NET",
+    "REST API’s",
+    "Git / Bitbucket"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je combinatie van development-vaardigheden en klantgerichte ervaring past perfect bij deze full-stack rol."
+  },
+  "730c30c59ec7": {
+   "is_junior": true,
+   "score": 80,
+   "matched_skills": [
+    "Python",
+    "SQL",
+    "REST API’s",
+    "Git / Bitbucket"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je achtergrond in software engineering en data-vakken sluit goed aan bij deze data-gerichte engineering rol."
+  },
+  "181a60d4cb94": {
+   "is_junior": true,
+   "score": 75,
+   "matched_skills": [
+    "Windows Server",
+    "Active Directory"
+   ],
+   "missing_realistic": [
+    "ervaring specifiek met functioneel beheer"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je ICT-beheer achtergrond en ondersteunende ervaring vormen een solide basis voor functioneel beheer."
+  },
+  "f31646b2acc2": {
+   "is_junior": false,
+   "score": 40,
+   "matched_skills": [],
+   "missing_realistic": [
+    "ervaring met Quadient",
+    "ZZP/freelance status"
+   ],
+   "ignored_unrealistic": [
+    "hoge uurtarieven"
+   ],
+   "reason": "Deze rol vraagt specifieke zzp-ervaring met Quadient die niet direct uit je junior loondienst-cv blijkt."
   }
  }
 }
