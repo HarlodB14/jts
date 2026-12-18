@@ -1,20 +1,6 @@
 {
  "cv_hash": "2ee06dbb22b325d1",
  "results": {
-  "d44ba27d28f7": {
-   "is_junior": true,
-   "score": 85,
-   "matched_skills": [
-    "SQL",
-    "REST API’s",
-    "Agile/Scrum"
-   ],
-   "missing_realistic": [
-    "ERP-systemen"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt een sterke achtergrond in IT en analyse die goed aansluit bij deze junior functie."
-  },
   "39e2022a033e": {
    "is_junior": true,
    "score": 60,
@@ -3374,6 +3360,47 @@
    ],
    "ignored_unrealistic": [],
    "reason": "Je hebt ervaring met ondersteuning en beheer, maar specifieke AFAS ERP-kennis ontbreekt op je cv."
+  },
+  "2b285154d171": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "Python",
+    "REST API’s",
+    "Ubuntu / Linux"
+   ],
+   "missing_realistic": [
+    "Django",
+    "Docker"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt sterke Python- en API-ervaring die goed aansluit bij de ontwikkeling van webapplicaties."
+  },
+  "99d69a41863b": {
+   "is_junior": true,
+   "score": 80,
+   "matched_skills": [
+    "Zorg-IT",
+    "EPD en patiëntportaal"
+   ],
+   "missing_realistic": [
+    "HiX"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je recente ervaring in de Zorg-IT sluit nauw aan bij de rol van functioneel beheer in een kliniek."
+  },
+  "f15bbc83d610": {
+   "is_junior": false,
+   "score": 45,
+   "matched_skills": [
+    "Security Awareness",
+    "Principles of Secure Coding"
+   ],
+   "missing_realistic": [
+    "Ervaring als security adviseur"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "De rol vraagt om een zelfstandige security adviseur en past beter bij een senior profiel dan jouw achtergrond."
   }
  }
 }
