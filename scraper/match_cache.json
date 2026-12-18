@@ -3551,6 +3551,98 @@
    "missing_realistic": [],
    "ignored_unrealistic": [],
    "reason": "Je hebt goede communicatieve vaardigheden en ervaring met het vertalen van klantwensen naar technische oplossingen."
+  },
+  "ad72d1ee0dba": {
+   "is_junior": false,
+   "score": 0,
+   "matched_skills": [],
+   "missing_realistic": [
+    "ASIC design",
+    "RTL to GDSII",
+    "Verilog/VHDL"
+   ],
+   "ignored_unrealistic": [
+    "decades of combined physical design and tapeout experience"
+   ],
+   "reason": "Je hebt geen ervaring met ASIC-ontwerp en hardwarechips, aangezien je achtergrond in software en IT-beheer ligt."
+  },
+  "48216e38034a": {
+   "is_junior": false,
+   "score": 0,
+   "matched_skills": [],
+   "missing_realistic": [
+    "ASIC Front-End design",
+    "RTL",
+    "Verilog/VHDL"
+   ],
+   "ignored_unrealistic": [
+    "experienced ASIC, FPGA and software engineers"
+   ],
+   "reason": "Je hebt geen achtergrond in ASIC front-end design en chiparchitectuur."
+  },
+  "f62639ccb672": {
+   "is_junior": true,
+   "score": 75,
+   "matched_skills": [
+    "Laravel",
+    "JavaScript",
+    "Node.js"
+   ],
+   "missing_realistic": [
+    "React",
+    "React Native"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je Laravel-ervaring past goed bij de vacature, hoewel je nog ervaring met React moet opbouwen."
+  },
+  "bde55f1785d5": {
+   "is_junior": true,
+   "score": 60,
+   "matched_skills": [
+    "Python",
+    "SQL"
+   ],
+   "missing_realistic": [
+    "Data Science productie-omgevingen",
+    "Geavanceerde data-analyse"
+   ],
+   "ignored_unrealistic": [
+    "data science producten van begin tot eind bouwen als starter"
+   ],
+   "reason": "Je hebt basiskennis van Python en Data Science uit je studie, maar mist diepgaande ervaring als dedicated Data Scientist."
+  },
+  "9e525a0fc07c": {
+   "is_junior": false,
+   "score": 20,
+   "matched_skills": [
+    "Java"
+   ],
+   "missing_realistic": [
+    "Systems Engineering",
+    "complexe defensie- en radarsystemen"
+   ],
+   "ignored_unrealistic": [
+    "ervaring met high-tech krijgsmachtsystemen"
+   ],
+   "reason": "Deze complexe systems engineering rol vraagt meer specifieke domeinkennis dan je huidige achtergrond."
+  },
+  "2ad89ef8d71c": {
+   "is_junior": false,
+   "score": 30,
+   "matched_skills": [
+    "Python",
+    "SQL",
+    "Excel"
+   ],
+   "missing_realistic": [
+    "AutoCAD",
+    "CREO",
+    "CATIA"
+   ],
+   "ignored_unrealistic": [
+    "strong expertise in developing automated drawing-generation solutions for CAD"
+   ],
+   "reason": "Je kunt goed overweg met Python en data-automatisering, maar mist specifieke ervaring met CAD-tekenomgevingen zoals AutoCAD en CATIA."
   }
  }
 }
