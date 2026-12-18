@@ -3467,6 +3467,90 @@
     "hoge uurtarieven"
    ],
    "reason": "Deze rol vraagt specifieke zzp-ervaring met Quadient die niet direct uit je junior loondienst-cv blijkt."
+  },
+  "0b3673856321": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "Scrum"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [
+    "higher- or university eduction"
+   ],
+   "reason": "Je hebt een relevante hbo-achtergrond en ervaring met Scrum, waardoor deze rol goed aansluit bij je profiel."
+  },
+  "bbbdaafa9564": {
+   "is_junior": true,
+   "score": 60,
+   "matched_skills": [],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt sterke communicatieve vaardigheden en consultancy-ervaring, hoewel specifieke SAP-kennis ontbreekt."
+  },
+  "ecaec4da6980": {
+   "is_junior": false,
+   "score": 20,
+   "matched_skills": [],
+   "missing_realistic": [
+    "jarenlange ervaring in IT auditing en assurance"
+   ],
+   "ignored_unrealistic": [
+    "WO denkniveau",
+    "strategisch niveau"
+   ],
+   "reason": "Deze functie op strategisch niveau vraagt om senior ervaring in ICT-assurance die je als starter nog niet hebt."
+  },
+  "0b1cfe8d9abe": {
+   "is_junior": true,
+   "score": 80,
+   "matched_skills": [
+    "Microsoft Azure",
+    "Linux",
+    "Windows Server"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt een sterke basis in Azure en systemen opgebouwd tijdens je mbo ICT-beheer opleiding en stages."
+  },
+  "8eeba9b68f97": {
+   "is_junior": false,
+   "score": 40,
+   "matched_skills": [
+    "Windows Server",
+    "Linux"
+   ],
+   "missing_realistic": [
+    "diepgaande ervaring als 3e lijns storingsspecialist"
+   ],
+   "ignored_unrealistic": [
+    "technisch specialist voor complexe 3e lijns omgevingen"
+   ],
+   "reason": "Als 3e lijn cloud & infra engineer wordt er een niveau van zelfstandigheid gevraagd dat voor een junior te hoog gegrepen is."
+  },
+  "9ffdda5d9e30": {
+   "is_junior": false,
+   "score": 25,
+   "matched_skills": [],
+   "missing_realistic": [
+    "ervaring als business analist"
+   ],
+   "ignored_unrealistic": [
+    "schaal 12 salarisniveau",
+    "WO master vereiste"
+   ],
+   "reason": "Deze functie is ingedeeld op schaal 12 en vraagt om ervaren senior beleidsmatige business anonieme capaciteiten."
+  },
+  "0fed7634aa6b": {
+   "is_junior": true,
+   "score": 75,
+   "matched_skills": [
+    "REST API’s",
+    "IoT"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt goede communicatieve vaardigheden en ervaring met het vertalen van klantwensen naar technische oplossingen."
   }
  }
 }
