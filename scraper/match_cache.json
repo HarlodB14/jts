@@ -3313,6 +3313,331 @@
    ],
    "ignored_unrealistic": [],
    "reason": "Je uitgebreide achtergrond in IT-beheer en ondersteuning past goed bij de rol van functioneel beheerder."
+  },
+  "4047f38a49ce": {
+   "is_junior": true,
+   "score": 60,
+   "matched_skills": [
+    "Microsoft Azure"
+   ],
+   "missing_realistic": [
+    "TypeScript",
+    "Node.JS"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt Azure-ervaring maar mist TypeScript en Node.JS voor deze backend-rol."
+  },
+  "31179c9e8b03": {
+   "is_junior": false,
+   "score": 20,
+   "matched_skills": [
+    "SQL"
+   ],
+   "missing_realistic": [
+    "Business Intelligence",
+    "Datawarehousing"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Deze rol vraagt gerichte BI-ervaring die niet primair in je cv naar voren komt."
+  },
+  "49513d76ada2": {
+   "is_junior": true,
+   "score": 70,
+   "matched_skills": [
+    "Python",
+    "SQL"
+   ],
+   "missing_realistic": [
+    "Data Science praktijkervaring"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt een relevante achtergrond in Python en Data Science, maar de rol vraagt meer specifieke data-ervaring."
+  },
+  "81ebc8f91d0f": {
+   "is_junior": true,
+   "score": 65,
+   "matched_skills": [
+    "SQL",
+    "Python"
+   ],
+   "missing_realistic": [
+    "Data-analyse"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je programmeervaardigheden en SQL-kennis sluiten deels aan bij een analistenrol."
+  },
+  "498ba1fa100c": {
+   "is_junior": true,
+   "score": 75,
+   "matched_skills": [
+    "JavaScript",
+    "C# / .NET",
+    "Python"
+   ],
+   "missing_realistic": [
+    "Mobiele app ontwikkeling"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt sterke programmeerskills, maar mist specifieke ervaring met mobiele app-frameworks."
+  },
+  "20b81fec9ce4": {
+   "is_junior": true,
+   "score": 90,
+   "matched_skills": [
+    "AI-koppelingen",
+    "REST API's",
+    "Microsoft Azure",
+    "Python",
+    "C# / .NET"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je ervaring met AI-integraties, API's en softwareontwikkeling sluit uitstekend aan bij deze functie."
+  },
+  "4fbb48cab152": {
+   "is_junior": false,
+   "score": 30,
+   "matched_skills": [],
+   "missing_realistic": [
+    "SAP",
+    "ABAP"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt geen ervaring met SAP en ABAP."
+  },
+  "7b965d48e853": {
+   "is_junior": false,
+   "score": 40,
+   "matched_skills": [
+    "SQL",
+    "Python"
+   ],
+   "missing_realistic": [
+    "Analytics engineering",
+    "dbt"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt een goede basis met SQL en Python, maar mist specifieke analytics engineering ervaring."
+  },
+  "d6aaf4a90f2a": {
+   "is_junior": false,
+   "score": 0,
+   "matched_skills": [],
+   "missing_realistic": [
+    "Financial strategy",
+    "Financial analysis"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Deze rol is gericht op financiële analyse en strategie en past niet bij je software engineering achtergrond."
+  },
+  "794aaa349398": {
+   "is_junior": true,
+   "score": 60,
+   "matched_skills": [
+    "JavaScript",
+    "Nuxt/Vue"
+   ],
+   "missing_realistic": [
+    "React"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt sterke frontendervaring met JavaScript en Vue, maar je mist specifieke ervaring met React voor deze rol."
+  },
+  "e3c29074efe0": {
+   "is_junior": true,
+   "score": 75,
+   "matched_skills": [
+    "Python",
+    "Git"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je Python-ervaring uit je afstudeerstage bij Guerrilla sluit goed aan op de eisen van deze vacature."
+  },
+  "3be05e2c96f9": {
+   "is_junior": false,
+   "score": 0,
+   "matched_skills": [],
+   "missing_realistic": [
+    "Modereductie",
+    "Non-denim productontwerp"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Dit is een productontwerpfunctie voor kleding en sluit niet aan bij jouw ICT-achtergrond."
+  },
+  "bc86cdaed50a": {
+   "is_junior": true,
+   "score": 40,
+   "matched_skills": [
+    "Java"
+   ],
+   "missing_realistic": [
+    "Kotlin"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt ervaring met objectgeoriënteerd programmeren zoals Java, maar je mist specifieke Kotlin-ervaring."
+  },
+  "d15759a8c6dd": {
+   "is_junior": true,
+   "score": 50,
+   "matched_skills": [
+    "JavaScript",
+    "Nuxt/Vue"
+   ],
+   "missing_realistic": [
+    "Drupal",
+    "React"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt goede frontendkennis in JavaScript en Vue, maar mist ervaring met Drupal en React."
+  },
+  "1c5cb5892629": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "Java",
+    "Git"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt gedegen kennis van Java en softwareontwikkeling opgedaan tijdens je opleiding en projecten."
+  },
+  "f44bb149105b": {
+   "is_junior": true,
+   "score": 90,
+   "matched_skills": [
+    "C#",
+    ".NET",
+    "Git"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je professionele ervaring met C# en .NET sluit naadloos aan bij de eisen van deze vacature."
+  },
+  "4bd7d472f8af": {
+   "is_junior": true,
+   "score": 75,
+   "matched_skills": [
+    "JavaScript",
+    "Python",
+    "SQL",
+    "Git"
+   ],
+   "missing_realistic": [
+    "Ervaring met datavisualisatie of energiesector"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt een goede technische basis met Python en JavaScript, al mis ik specifieke affiniteit met de energiesector."
+  },
+  "c6253e0dcb69": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "C#",
+    ".NET",
+    "SQL"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je C# en .NET vaardigheden sluiten naadloos aan bij deze studentenrol."
+  },
+  "3fb1e232de8d": {
+   "is_junior": true,
+   "score": 60,
+   "matched_skills": [
+    "JavaScript"
+   ],
+   "missing_realistic": [
+    "Angular"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt brede frontend-ervaring met Vue, maar je mist de specifieke kennis van Angular."
+  },
+  "722c0fadd7e3": {
+   "is_junior": false,
+   "score": 20,
+   "matched_skills": [],
+   "missing_realistic": [
+    "Trade compliance ervaring"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Deze rol richt zich op trade compliance in plaats van software engineering, wat niet aansluit bij je profiel."
+  },
+  "5837fc8f8225": {
+   "is_junior": true,
+   "score": 80,
+   "matched_skills": [
+    "Python",
+    "C#",
+    ".NET"
+   ],
+   "missing_realistic": [
+    "CAD-software kennis"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt sterke Python- en automatiseringsskills, hoewel je specifieke CAD-ervaring ontbreekt."
+  },
+  "b7fa754a92db": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "PHP",
+    "JavaScript",
+    "Git"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je PHP- en webontwikkelingservaring passen uitstekend bij dit softwarebedrijf."
+  },
+  "0633b11b8532": {
+   "is_junior": true,
+   "score": 50,
+   "matched_skills": [
+    "Git"
+   ],
+   "missing_realistic": [
+    "Ruby"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt een sterke programmeerbasis, maar je hebt geen ervaring met Ruby."
+  },
+  "b093b9452dc2": {
+   "is_junior": true,
+   "score": 90,
+   "matched_skills": [
+    "PHP",
+    "Laravel",
+    "SQL",
+    "Git"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je professionele ervaring met PHP en Laravel maakt je een sterke kandidaat voor deze functie."
+  },
+  "58c569a32073": {
+   "is_junior": true,
+   "score": 60,
+   "matched_skills": [
+    "ICT-beheerder",
+    "Medewerker beheer ICT",
+    "Medewerker ICT"
+   ],
+   "missing_realistic": [
+    "ervaring als functioneel beheerder"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je IT-beheer achtergrond past redelijk, maar je hebt geen gerichte ervaring als functioneel beheerder."
+  },
+  "d56fb0882d1c": {
+   "is_junior": false,
+   "score": 0,
+   "matched_skills": [],
+   "missing_realistic": [
+    "financiële achtergrond",
+    "ervaring als business analyst"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Deze rol vraagt specifiek om een financieel analist en past niet bij jouw technische software development profiel."
   }
  }
 }
