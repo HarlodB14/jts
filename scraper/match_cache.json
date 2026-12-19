@@ -3285,6 +3285,34 @@
     "strong expertise in developing automated drawing-generation solutions for CAD"
    ],
    "reason": "Je kunt goed overweg met Python en data-automatisering, maar mist specifieke ervaring met CAD-tekenomgevingen zoals AutoCAD en CATIA."
+  },
+  "f978c9dece5a": {
+   "is_junior": true,
+   "score": 60,
+   "matched_skills": [
+    "SQL",
+    "Python",
+    "Analytische vaardigheden"
+   ],
+   "missing_realistic": [
+    "Ervaring met ESG-data en duurzaamheidsrapportages"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je analytische vaardigheden en achtergrond sluiten redelijk aan, hoewel je specifieke ESG-ervaring mist."
+  },
+  "7abe7bbc5fc4": {
+   "is_junior": true,
+   "score": 75,
+   "matched_skills": [
+    "Systeembeheer",
+    "ICT-ondersteuning",
+    "Communicatieve vaardigheden"
+   ],
+   "missing_realistic": [
+    "Specifieke ervaring met functioneel beheer in het sociaal domein"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je uitgebreide achtergrond in IT-beheer en ondersteuning past goed bij de rol van functioneel beheerder."
   }
  }
 }
