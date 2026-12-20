@@ -13,20 +13,6 @@
    "ignored_unrealistic": [],
    "reason": "Deze rol vraagt om productontwikkeling en SolidWorks voor fysieke zonweringsproducten, wat niet aansluit bij jouw software-achtergrond."
   },
-  "801e0bb91091": {
-   "is_junior": true,
-   "score": 75,
-   "matched_skills": [
-    "Ubuntu / Linux",
-    "Python",
-    "Git"
-   ],
-   "missing_realistic": [
-    "diepgaande ervaring met Linux packaging en distributie"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je Linux- en Python-ervaring sluiten goed aan bij deze junior engineer rol."
-  },
   "4a3b19827296": {
    "is_junior": false,
    "score": 40,
