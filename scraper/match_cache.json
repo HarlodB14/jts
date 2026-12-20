@@ -86,19 +86,6 @@
    "ignored_unrealistic": [],
    "reason": "Je klantgerichte vaardigheden zijn sterk, maar deze functie binnen de overheid vraagt meer senioriteit dan een startende developer."
   },
-  "08c46c4d0d15": {
-   "is_junior": false,
-   "score": 45,
-   "matched_skills": [
-    "Data Science",
-    "Analytisch vermogen"
-   ],
-   "missing_realistic": [
-    "Ervaring als data-analist in de opsporing"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt affiniteit met data vanuit je minor, maar mist de specifieke intelligence- en analyse-ervaring voor een echte data-analist rol."
-  },
   "b347bc1521e5": {
    "is_junior": true,
    "score": 90,
