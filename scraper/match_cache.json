@@ -3118,6 +3118,136 @@
    ],
    "ignored_unrealistic": [],
    "reason": "Deze rol vraagt specifiek om actuariële en pricing-ervaring binnen verzekeringen, wat niet aansluit bij je technische IT-profiel."
+  },
+  "df600a6e4e9d": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "SQL",
+    "REST API’s",
+    "Git / Bitbucket"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je adviesvaardigheden en ervaring met klantsystemen sluiten goed aan bij deze consultancyrol."
+  },
+  "df3553f5d978": {
+   "is_junior": true,
+   "score": 75,
+   "matched_skills": [
+    "Python",
+    "SQL",
+    "REST API’s"
+   ],
+   "missing_realistic": [
+    "Machine learning ervaring"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je achtergrond in Informatica en affiniteit met AI passen goed bij deze R&D-functie."
+  },
+  "6c640bffe54b": {
+   "is_junior": true,
+   "score": 90,
+   "matched_skills": [
+    "JavaScript",
+    "Vue / Nuxt",
+    "Git / Bitbucket"
+   ],
+   "missing_realistic": [
+    "WordPress"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je front-end vaardigheden in JavaScript en Vue sluiten goed aan bij deze ontwikkelrol."
+  },
+  "508caccf5184": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "C# / .NET",
+    "JavaScript",
+    "Python",
+    "REST API’s",
+    "MCP / AI-koppelingen"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je ervaring met maatwerksoftware, API's en AI-koppelingen sluit direct aan op deze functie."
+  },
+  "3306fb819377": {
+   "is_junior": true,
+   "score": 90,
+   "matched_skills": [
+    "Windows Server",
+    "Active Directory",
+    "Ubuntu / Linux"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je mbo ICT-achtergrond en servicedeskervaring vormen een solide basis voor dit systeembeheer."
+  },
+  "61dc8ca8c417": {
+   "is_junior": false,
+   "score": 50,
+   "matched_skills": [
+    "SQL"
+   ],
+   "missing_realistic": [
+    "SAP kennis"
+   ],
+   "ignored_unrealistic": [
+    "Salaris schaal 10 voor junior"
+   ],
+   "reason": "Deze functie vraagt specifieke SAP-ervaring die niet direct uit je hbo-opleiding blijkt."
+  },
+  "23619d5bec42": {
+   "is_junior": false,
+   "score": 45,
+   "matched_skills": [],
+   "missing_realistic": [
+    "Financiële domeinkennis",
+    "Microsoft Dynamics"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je mist specifieke ervaring met het financiële domein en ERP-systemen zoals Dynamics."
+  },
+  "963f8968f0c0": {
+   "is_junior": false,
+   "score": 40,
+   "matched_skills": [
+    "Python",
+    "SQL"
+   ],
+   "missing_realistic": [
+    "Epidemiologische onderzoekservaring"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Deze onderzoekersrol vraagt meer medische en epidemiologische achtergrond dan je IT-opleiding."
+  },
+  "92740087379e": {
+   "is_junior": false,
+   "score": 40,
+   "matched_skills": [
+    "Hbo/wo werk- en denkniveau",
+    "Data Science"
+   ],
+   "missing_realistic": [
+    "Ervaring als data-analist, business analist of journey/chain analist"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Deze rol vraagt specifieke ervaring als analist die je niet in je werkervaring hebt."
+  },
+  "9480bdca5ce8": {
+   "is_junior": true,
+   "score": 90,
+   "matched_skills": [
+    "Data Science",
+    "ICT-ondersteuning",
+    "AI-tools",
+    "Programmeervaardigheden"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je IT-achtergrond en ervaring met ondersteuning en data sluiten uitstekend aan bij deze junior rol."
   }
  }
 }
