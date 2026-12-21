@@ -3248,6 +3248,159 @@
    "missing_realistic": [],
    "ignored_unrealistic": [],
    "reason": "Je IT-achtergrond en ervaring met ondersteuning en data sluiten uitstekend aan bij deze junior rol."
+  },
+  "3add67b8f3fc": {
+   "is_junior": true,
+   "score": 75,
+   "matched_skills": [
+    "SQL"
+   ],
+   "missing_realistic": [
+    "data analysis",
+    "business analysis"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt een relevante hbo-bachelor Informatica en affiniteit met processen, hoewel je ervaring meer technisch is dan puur data-analist."
+  },
+  "65b68907527c": {
+   "is_junior": true,
+   "score": 60,
+   "matched_skills": [
+    "Linux",
+    "Git"
+   ],
+   "missing_realistic": [
+    "Kubernetes",
+    "Terraform",
+    "Docker"
+   ],
+   "ignored_unrealistic": [
+    "jarenlange ervaring met complexe enterprise systemen zoals Oracle en Elastic"
+   ],
+   "reason": "Je hebt een goede achtergrond in ICT-beheer en Linux, maar mist specifieke productie-ervaring met Kubernetes en CI/CD-platforms zoals ArgoCD."
+  },
+  "dd2b7dcefe11": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "Python",
+    "SQL",
+    "AWS",
+    "Git"
+   ],
+   "missing_realistic": [
+    "ETL pipeline development"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt een sterke softwarematige achtergrond en ervaring met Python en AWS die goed aansluiten bij deze datagerichte rol."
+  },
+  "76bcb7a2b17c": {
+   "is_junior": true,
+   "score": 90,
+   "matched_skills": [
+    "C#",
+    ".NET",
+    "JavaScript",
+    "Python",
+    "Git",
+    "Playwright"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt een passende hbo-opleiding en al praktijkervaring als junior software engineer met moderne programmeertalen."
+  },
+  "0962c8a65acd": {
+   "is_junior": true,
+   "score": 65,
+   "matched_skills": [
+    "C#",
+    ".NET"
+   ],
+   "missing_realistic": [
+    "PLC programming",
+    "HMI software"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je programmeerervaring in C# en .NET is sterk, maar je mist specifieke industriële ervaring met PLC- en besturingssoftware."
+  },
+  "e703e76e2e15": {
+   "is_junior": true,
+   "score": 80,
+   "matched_skills": [
+    "Klantencontact",
+    "Support",
+    "Nederlands"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt bewezen communicatieve vaardigheden en praktijkervaring met het adviseren van klanten en het oplossen van supportvragen."
+  },
+  "e6b78eeccfa5": {
+   "is_junior": true,
+   "score": 70,
+   "matched_skills": [
+    "Active Directory",
+    "Support",
+    "Autorisaties"
+   ],
+   "missing_realistic": [
+    "ervaring als functioneel beheerder in een zorgomgeving"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je achtergrond in IT-support en systeembeheer sluit goed aan bij de taken van een functioneel beheerder."
+  },
+  "685e21e468c9": {
+   "is_junior": true,
+   "score": 65,
+   "matched_skills": [
+    "Support",
+    "Klantgerichtheid"
+   ],
+   "missing_realistic": [
+    "ervaring met telefonie- en communicatieplatforms"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt goede servicedesk- en ondersteunende ervaring opgedaan, hoewel specifieke kennis van omnichannel-telefonieplatforms ontbreekt."
+  },
+  "aadc05fae752": {
+   "is_junior": false,
+   "score": 35,
+   "matched_skills": [
+    "SQL"
+   ],
+   "missing_realistic": [
+    "Ervaring met business analysis",
+    "BI-tooling"
+   ],
+   "ignored_unrealistic": [
+    "Minimaal 1 jaar ervaring als Business Analist"
+   ],
+   "reason": "Je hebt sterke communicatieve vaardigheden en IT-achtergrond, maar de rol vraagt echte businessanalyse-ervaring die buiten jouw scope valt."
+  },
+  "187ae2879757": {
+   "is_junior": true,
+   "score": 75,
+   "matched_skills": [
+    "SQL",
+    "REST API’s"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt sterke communicatieve en technische vaardigheden die goed aansluiten bij deze junior rol."
+  },
+  "130b4b5b3978": {
+   "is_junior": true,
+   "score": 70,
+   "matched_skills": [
+    "SQL",
+    "Python",
+    "Microsoft Azure"
+   ],
+   "missing_realistic": [
+    "Microsoft Fabric"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je achtergrond in data science en cloud sluit goed aan bij deze data- en AI-functie voor starters."
   }
  }
 }
