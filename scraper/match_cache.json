@@ -3414,6 +3414,21 @@
    ],
    "ignored_unrealistic": [],
    "reason": "Je PHP- en Laravel-ervaring sluit goed aan bij deze rol, al gebruik je liever Vue in plaats van React."
+  },
+  "918cfc670463": {
+   "is_junior": true,
+   "score": 90,
+   "matched_skills": [
+    "Windows Server",
+    "Active Directory",
+    "hardware",
+    "software",
+    "support",
+    "netwerk"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je achtergrond in ICT-beheer en ervaring bij de servicedesk sluiten heel goed aan bij deze brede systeembeheerdersrol."
   }
  }
 }
