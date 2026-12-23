@@ -3736,6 +3736,33 @@
    "missing_realistic": [],
    "ignored_unrealistic": [],
    "reason": "Je recente werk in de zorg-IT en ervaring met het vertalen van klantwensen sluiten goed aan bij deze analysefunctie."
+  },
+  "180d0dcee59f": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "Python",
+    "AI",
+    "Integraties",
+    "REST API's"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je sterke Python-fundament en ervaring met AI en integraties sluiten heel goed aan bij deze rol."
+  },
+  "16ed11f9dc02": {
+   "is_junior": true,
+   "score": 50,
+   "matched_skills": [
+    "Data Science",
+    "Python"
+   ],
+   "missing_realistic": [
+    "Ervaring met healthcare analytics",
+    "Analytics engineering"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt enige achtergrond in data science en Python, maar specifieke ervaring met healthcare analytics ontbreekt."
   }
  }
 }
