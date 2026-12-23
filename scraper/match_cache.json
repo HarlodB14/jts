@@ -4001,6 +4001,141 @@
     "Ervaring als senior pricing analist in de energiemarkt"
    ],
    "reason": "Je hebt algemene analytische vaardigheden, maar de rol vraagt diepgaande commerciële pricing-ervaring."
+  },
+  "02c49879e461": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "REST API’s",
+    "MCP / AI-koppelingen",
+    "Python"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt sterke affiniteit met AI en praktijkervaring met MCP-koppelingen en Python die goed van pas komen in dit traineeship."
+  },
+  "83ab3be3265c": {
+   "is_junior": true,
+   "score": 80,
+   "matched_skills": [
+    "BSc Informatica",
+    "REST API’s"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je IT-achtergrond en communicatieve vaardigheden om technische concepten uit te leggen sluiten goed aan bij deze adviesrol."
+  },
+  "12d220ff7247": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "BSc Informatica",
+    "Microsoft Azure",
+    "REST API’s"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je opleiding Informatica en certificering in Azure passen precies bij de gevraagde basis voor deze AI-consultantfunctie."
+  },
+  "e6ce1a16111f": {
+   "is_junior": true,
+   "score": 80,
+   "matched_skills": [
+    "MCP / AI-koppelingen",
+    "Python",
+    "REST API’s"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je hands-on ervaring met AI-koppelingen en Python sluit goed aan bij deze technische AI engineer rol."
+  },
+  "f15e7914eaa5": {
+   "is_junior": true,
+   "score": 90,
+   "matched_skills": [
+    "BSc Informatica",
+    "REST API’s",
+    "Playwright (testing)"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je combinatie van klantgerichtheid en softwareontwikkeling past perfect bij deze forward deployed engineer rol."
+  },
+  "51ea8c696569": {
+   "is_junior": true,
+   "score": 80,
+   "matched_skills": [
+    "Python",
+    "SQL",
+    "BSc Informatica"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je Python- en SQL-vaardigheden sluiten goed aan bij de gevraagde kwantitatieve modellering en workflows."
+  },
+  "e91e7023936a": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "JavaScript",
+    "Vue / Nuxt",
+    "REST API’s",
+    "Ubuntu / Linux"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je ervaring met Vue, Nuxt, REST API's en Linux sluit naadloos aan op de frontend- en serververeisten."
+  },
+  "e88731c1774a": {
+   "is_junior": true,
+   "score": 80,
+   "matched_skills": [
+    "Mbo 4 ICT-beheerder",
+    "Klantgesprekken"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je achtergrond in ICT-beheer en ervaring met klantgesprekken passen goed bij deze advies- en projectrol."
+  },
+  "33364ca0e869": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "Gebruikers ondersteunen",
+    "Problemen oplossen",
+    "Systeembeheer",
+    "Testen"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je achtergrond in ICT-beheer en ervaring op de servicedesk sluiten goed aan bij deze beheersrol."
+  },
+  "f8b03d5397b2": {
+   "is_junior": true,
+   "score": 80,
+   "matched_skills": [
+    "Informatiesystemen",
+    "Testen",
+    "Problemen oplossen"
+   ],
+   "missing_realistic": [
+    "Specifieke ervaring met roosterapplicaties"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je IT-opleiding en beheerservaring sluiten goed aan bij de taken van een functioneel beheerder."
+  },
+  "350d158611fe": {
+   "is_junior": true,
+   "score": 60,
+   "matched_skills": [
+    "Klanten adviseren",
+    "Projecten"
+   ],
+   "missing_realistic": [
+    "Supply chain management achtergrond"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je adviesvaardigheid en klantgerichte ervaring passen bij een consultantsrol, al ontbreekt specifieke supply chain kennis."
   }
  }
 }
