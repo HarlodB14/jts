@@ -97,17 +97,6 @@
    "ignored_unrealistic": [],
    "reason": "Je hbo-diploma en klantgerichte ervaring sluiten goed aan bij een junior rol in IT-strategie."
   },
-  "9464a3259d0e": {
-   "is_junior": false,
-   "score": 10,
-   "matched_skills": [],
-   "missing_realistic": [
-    "Quantum physics",
-    "Cryogenic measurements"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt geen achtergrond in quantummetingen of natuurkunde."
-  },
   "775b28f5d909": {
    "is_junior": true,
    "score": 60,
@@ -3214,6 +3203,35 @@
    ],
    "ignored_unrealistic": [],
    "reason": "Je hebt een technische IT-achtergrond en mist de specifieke financiële en treasury-ervaring voor deze functie."
+  },
+  "a371d10fb3f4": {
+   "is_junior": true,
+   "score": 90,
+   "matched_skills": [
+    "Python",
+    "AI",
+    "REST API’s",
+    "MCP / AI-koppelingen"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt al relevante AI- en praktijkervaring opgedaan en past daardoor uitstekend bij deze junior AI-rol."
+  },
+  "7e8145ab76fb": {
+   "is_junior": false,
+   "score": 45,
+   "matched_skills": [
+    "AI",
+    "Klantgesprekken"
+   ],
+   "missing_realistic": [
+    "Ervaring als business analist",
+    "Salarisniveau duidt op senior functie"
+   ],
+   "ignored_unrealistic": [
+    "Salaris van € 4.223 tot € 6.033 past niet bij een echte junior functie"
+   ],
+   "reason": "Deze rol is qua salaris en verantwoordelijkheden te zwaar voor een junior en sluit beter aan bij een medior of senior."
   }
  }
 }
