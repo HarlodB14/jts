@@ -97,503 +97,6 @@
    "ignored_unrealistic": [],
    "reason": "Je hbo-diploma en klantgerichte ervaring sluiten goed aan bij een junior rol in IT-strategie."
   },
-  "7ae491c71baf": {
-   "is_junior": true,
-   "score": 90,
-   "matched_skills": [
-    "Cyber Security Awareness",
-    "Principles of Secure Coding"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je afgeronde IT-beveiligingsvakken en security-certificaten maken dit cybersecurity traineeship een uitstekende match."
-  },
-  "c9ab408007a0": {
-   "is_junior": true,
-   "score": 60,
-   "matched_skills": [
-    "Nederlands",
-    "Engels"
-   ],
-   "missing_realistic": [
-    "ervaring met functioneel beheer",
-    "kennis van onderwijssystemen"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt een relevante ICT-achtergrond en goede communicatieve vaardigheden, maar mist specifieke ervaring met functioneel beheer in het onderwijs."
-  },
-  "107d61fd453a": {
-   "is_junior": true,
-   "score": 85,
-   "matched_skills": [
-    "PHP",
-    "API's",
-    "SQL"
-   ],
-   "missing_realistic": [
-    "Symfony"
-   ],
-   "ignored_unrealistic": [
-    "ervaring als marktleider",
-    "diepgaande architectuurkennis"
-   ],
-   "reason": "Je PHP-ervaring en achtergrond in webontwikkeling sluiten goed aan bij deze fullstack programmeerrol."
-  },
-  "ec6957018de2": {
-   "is_junior": false,
-   "score": 30,
-   "matched_skills": [
-    "Python"
-   ],
-   "missing_realistic": [
-    "ervaring in R&D",
-    "3D CAD tekenen"
-   ],
-   "ignored_unrealistic": [
-    "tot 5000 euro salaris",
-    "brede R&D-verantwoordelijkheden"
-   ],
-   "reason": "Deze rol vraagt specifiek om mechanische R&D en 3D CAD-ervaring die niet aansluit bij je software-achtergrond."
-  },
-  "7cb37c9e65c4": {
-   "is_junior": true,
-   "score": 75,
-   "matched_skills": [
-    "klantgericht",
-    "analytisch",
-    "SQL"
-   ],
-   "missing_realistic": [
-    "logistieke proceskennis",
-    "WMS-ervaring"
-   ],
-   "ignored_unrealistic": [
-    "jarenlange consultancy-ervaring"
-   ],
-   "reason": "Je sterke soft skills en adviserende ervaring bij CBYTE passen goed bij deze consultancy- en implementatierol."
-  },
-  "6f082592d078": {
-   "is_junior": true,
-   "score": 75,
-   "matched_skills": [
-    "SQL",
-    "AI",
-    "klantgericht"
-   ],
-   "missing_realistic": [
-    "financiële achtergrond"
-   ],
-   "ignored_unrealistic": [
-    "jarenlange consultancy-ervaring"
-   ],
-   "reason": "Je hebt goede communicatieve vaardigheden en affiniteit met software, maar de focus ligt hier sterk op financiële processen."
-  },
-  "d37dbfafc392": {
-   "is_junior": true,
-   "score": 65,
-   "matched_skills": [
-    "Nederlands"
-   ],
-   "missing_realistic": [
-    "ervaring met Osiris",
-    "ervaring met functioneel beheer"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je beschikt over de juiste ICT-opleiding, maar mist specifieke ervaring met het studentinformatiesysteem Osiris."
-  },
-  "8aa30216347f": {
-   "is_junior": false,
-   "score": 50,
-   "matched_skills": [
-    "Nederlands",
-    "Engels",
-    "Agile"
-   ],
-   "missing_realistic": [
-    "ervaring met functioneel beheer binnen onderzoek"
-   ],
-   "ignored_unrealistic": [
-    "salaris tot 5760 euro",
-    "jarenlange ervaring"
-   ],
-   "reason": "Hoewel je Agile kunt werken en talen spreekt, vraagt deze functie om ervaren beheer op academisch niveau."
-  },
-  "5c0e59274ef0": {
-   "is_junior": true,
-   "score": 70,
-   "matched_skills": [
-    "SQL",
-    "Python",
-    "analytisch"
-   ],
-   "missing_realistic": [
-    "Power BI"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je analytische vaardigheden en data-achtergrond passen goed, hoewel je nog ervaring moet opdoen met Power BI."
-  },
-  "e813accde92c": {
-   "is_junior": false,
-   "score": 0,
-   "matched_skills": [],
-   "missing_realistic": [
-    "Werktuigbouwkunde opleiding",
-    "AutoCAD"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt een IT-achtergrond in plaats van Werktuigbouwkunde en deze rol sluit niet aan bij je profiel."
-  },
-  "e84a0ca6966f": {
-   "is_junior": true,
-   "score": 60,
-   "matched_skills": [
-    "HBO Informatica",
-    "Klantgerichtheid"
-   ],
-   "missing_realistic": [
-    "Consultancyervaring"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hbo-opleiding en klantgerichte ervaring sluiten goed aan bij een consultancyfunctie in de zorg."
-  },
-  "b9b765bd7347": {
-   "is_junior": false,
-   "score": 45,
-   "matched_skills": [
-    ".NET",
-    "C#",
-    "Azure",
-    "Agile/Scrum"
-   ],
-   "missing_realistic": [
-    "Angular"
-   ],
-   "ignored_unrealistic": [
-    "minimaal 2 jaar ervaring"
-   ],
-   "reason": "Je .NET- en Azure-ervaring passen goed, maar de vacature vraagt specifiek om Angular."
-  },
-  "c093ebeeb566": {
-   "is_junior": false,
-   "score": 30,
-   "matched_skills": [
-    "Software Engineering"
-   ],
-   "missing_realistic": [
-    "Linked Data en ontologieën"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt een sterke software-achtergrond, maar mist specifieke ervaring met Linked Data en ontologieën."
-  },
-  "a31d0650c074": {
-   "is_junior": false,
-   "score": 40,
-   "matched_skills": [
-    "Python",
-    "Software Engineering"
-   ],
-   "missing_realistic": [
-    "Wetenschappelijke modelering",
-    "Astronomie/astrofysica"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt goede Python-vaardigheden, maar de rol vraagt specifiek om onderzoekservaring binnen exoplaneten."
-  },
-  "7c4f92c8852d": {
-   "is_junior": false,
-   "score": 20,
-   "matched_skills": [
-    "Engels"
-   ],
-   "missing_realistic": [
-    "Industriële Automatisering",
-    "PLC programmering",
-    "Elektrische schema's"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Deze vacature vraagt specifieke hardware- en PLC-kennis voor machinebouw die niet in jouw software- en IT-beheerprofiel past."
-  },
-  "c0fe22fa8f08": {
-   "is_junior": false,
-   "score": 30,
-   "matched_skills": [],
-   "missing_realistic": [
-    "Minimaal 2 jaar ervaring met D365 Business Central",
-    "Bedrijfseconomische achtergrond"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Dit is een medior consultancyfunctie waarin je twee jaar specifieke ervaring met Business Central mist."
-  },
-  "e3d4676793f8": {
-   "is_junior": true,
-   "score": 55,
-   "matched_skills": [
-    "Active Directory",
-    "Data security"
-   ],
-   "missing_realistic": [
-    "Ervaring met Assu",
-    "Functioneel beheer ervaring"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt een sterke IT-achtergrond, maar de focus op specifiek functioneel beheer in verzekeringssoftware is nieuw voor je."
-  },
-  "1bf7921a475b": {
-   "is_junior": false,
-   "score": 25,
-   "matched_skills": [
-    "Informatica"
-   ],
-   "missing_realistic": [
-    "Minimaal schaal 12 werk- en denkniveau",
-    "Ervaring als business analist"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Deze senior schaal 12 functie vraagt om diepgaande ervaring als business analist op overheidsniveau die je als starter nog niet hebt."
-  },
-  "e5250d1aa9d4": {
-   "is_junior": false,
-   "score": 15,
-   "matched_skills": [],
-   "missing_realistic": [
-    "Ervaring met onderwijsbeleid",
-    "Beleidsmatige analysevaardigheden"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt wel een hbo-achtergrond en sterke analytische vaardigheden, maar deze functie is gericht op onderwijsbeleid en inspectie in plaats van software engineering."
-  },
-  "d3f992997a79": {
-   "is_junior": true,
-   "score": 85,
-   "matched_skills": [
-    "Windows Server",
-    "Active Directory",
-    "Azure",
-    "Nederlands"
-   ],
-   "missing_realistic": [
-    "VoIP"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je IT-achtergrond, servicedesk-ervaring en Azure-kennis sluiten goed aan bij deze startersrol."
-  },
-  "43175c6aa2f7": {
-   "is_junior": true,
-   "score": 60,
-   "matched_skills": [
-    "Informatica"
-   ],
-   "missing_realistic": [
-    "Masterdiploma in Energy Science",
-    "Ervaring met projectmanagement in de energietransitie"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt een relevante IT-bachelor maar mist de specifieke master en ervaring in de energietransitie."
-  },
-  "cab23e7a77de": {
-   "is_junior": true,
-   "score": 75,
-   "matched_skills": [
-    "ICT-beheerder",
-    "Informatica"
-   ],
-   "missing_realistic": [
-    "Ervaring met elektrotechnische installaties en tekenprogramma's"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je IT-achtergrond sluit aan bij technische projectvoorbereiding, hoewel elektrotechnisch tekenen nieuw voor je is."
-  },
-  "6c20faddcecd": {
-   "is_junior": false,
-   "score": 20,
-   "matched_skills": [
-    "REST API’s",
-    "Git / Bitbucket"
-   ],
-   "missing_realistic": [
-    "Temenos T24",
-    "Temenos Transact",
-    "Arrangement Architecture"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Deze rol vraagt gespecialiseerde ervaring met Temenos T24 die niet in je cv staat."
-  },
-  "b410aeb92f59": {
-   "is_junior": false,
-   "score": 40,
-   "matched_skills": [],
-   "missing_realistic": [
-    "Ervaring als IT-recruiter"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt ervaring met klantgesprekken, maar deze vacature vraagt specifiek om een ervaren recruiter."
-  },
-  "f95f47d49e44": {
-   "is_junior": false,
-   "score": 45,
-   "matched_skills": [
-    "Informatica"
-   ],
-   "missing_realistic": [
-    "Ervaring als IT-adviseur op strategisch niveau"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt een goede IT-opleiding, maar de rol van adviseur IT op strategisch niveau is nog te hoog gegrepen."
-  },
-  "8c3bc47016ee": {
-   "is_junior": false,
-   "score": 40,
-   "matched_skills": [
-    "Informatica"
-   ],
-   "missing_realistic": [
-    "Ervaring met informatiemanagement in het onderwijs"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je technische achtergrond is sterk, maar je mist de gevraagde ervaring in informatiemanagement."
-  },
-  "5719b351e276": {
-   "is_junior": true,
-   "score": 85,
-   "matched_skills": [
-    "Windows Server",
-    "Ubuntu / Linux",
-    "Microsoft Azure",
-    "Active Directory"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je achtergrond als ICT-medewerker en beheerder sluit naadloos aan bij deze systeembeheerdersfunctie."
-  },
-  "c3b2c5f4bdb3": {
-   "is_junior": true,
-   "score": 70,
-   "matched_skills": [
-    "Informatica",
-    "ICT-beheerder"
-   ],
-   "missing_realistic": [
-    "Ervaring met functioneel beheer"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je opleiding en servicedesk-ervaring vormen een goede basis, hoewel functioneel beheer een nieuwe richting is."
-  },
-  "2e3cfe00fffd": {
-   "is_junior": false,
-   "score": 20,
-   "matched_skills": [
-    "SQL"
-   ],
-   "missing_realistic": [
-    "Planon-expertise",
-    "Functioneel beheer"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt geen ervaring met Planon of functioneel beheer, en de rol is te weinig gericht op software development."
-  },
-  "b547e057b0ea": {
-   "is_junior": false,
-   "score": 40,
-   "matched_skills": [
-    "SQL"
-   ],
-   "missing_realistic": [
-    "Power BI",
-    "Data-analyse"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt wel affiniteit met data, maar mist specifieke ervaring met Power BI en portfolio-analist rollen."
-  },
-  "150c23f38f2a": {
-   "is_junior": false,
-   "score": 0,
-   "matched_skills": [],
-   "missing_realistic": [
-    "Personal trainer certificering"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Deze rol vereist een internationale certificering als personal trainer, wat niet past bij jouw IT-achtergrond."
-  },
-  "c26d1ac4916a": {
-   "is_junior": false,
-   "score": 40,
-   "matched_skills": [
-    "Cyber Security Awareness",
-    "Principles of Secure Coding"
-   ],
-   "missing_realistic": [
-    "consultancyervaring",
-    "ISO 27001",
-    "NEN 7510"
-   ],
-   "ignored_unrealistic": [
-    "zelfstandig organisaties adviseren en begeleiden als CISO"
-   ],
-   "reason": "Je hebt wel basiskennis van security, maar deze rol vraagt senior consultancy-ervaring die je nog niet hebt."
-  },
-  "b32cc43df18a": {
-   "is_junior": false,
-   "score": 30,
-   "matched_skills": [],
-   "missing_realistic": [
-    "ervaring als security adviseur",
-    "beleidsontwikkeling"
-   ],
-   "ignored_unrealistic": [
-    "salarisschaal 09",
-    "ervaring met grootschalige militaire projecten"
-   ],
-   "reason": "Deze functie is duidelijk op medior/senior niveau ingedeeld met een hoog salarisniveau dat niet past bij een starter."
-  },
-  "8efa6bc69f2e": {
-   "is_junior": true,
-   "score": 60,
-   "matched_skills": [
-    "SQL",
-    "koppelingen",
-    "processen verbeteren"
-   ],
-   "missing_realistic": [
-    "ervaring met AFAS"
-   ],
-   "ignored_unrealistic": [
-    "jarenlange specifieke AFAS-ervaring"
-   ],
-   "reason": "Je hebt affiniteit met systemen en koppelingen, maar je mist specifieke ervaring met het bronsysteem AFAS."
-  },
-  "e172165046ac": {
-   "is_junior": true,
-   "score": 75,
-   "matched_skills": [
-    "SQL",
-    "analytisch vermogen",
-    "klantgesprekken",
-    "procesverbetering"
-   ],
-   "missing_realistic": [
-    "ervaring met dashboards bouwen"
-   ],
-   "ignored_unrealistic": [
-    "jarenlange senior analyse-ervaring"
-   ],
-   "reason": "Je communicatieve vaardigheden en analytische achtergrond passen goed bij het in kaart brengen van bedrijfsprocessen."
-  },
-  "8f86c8d8d782": {
-   "is_junior": false,
-   "score": 50,
-   "matched_skills": [
-    "data-analyses",
-    "Python",
-    "SQL"
-   ],
-   "missing_realistic": [
-    "ervaring met commerciële pricing"
-   ],
-   "ignored_unrealistic": [
-    "complexe commerciële marktanalysestrategieën"
-   ],
-   "reason": "Hoewel je handig bent met data-analyses en SQL, mis je de specifieke commerciële achtergrond voor prijsstrategieën."
-  },
   "9464a3259d0e": {
    "is_junior": false,
    "score": 10,
@@ -604,226 +107,6 @@
    ],
    "ignored_unrealistic": [],
    "reason": "Je hebt geen achtergrond in quantummetingen of natuurkunde."
-  },
-  "e85e17090d63": {
-   "is_junior": true,
-   "score": 85,
-   "matched_skills": [
-    "Windows Server",
-    "Active Directory",
-    "Microsoft Azure"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je IT-beheerachtergrond en mbo-diploma sluiten goed aan bij deze servicedesk- en testrol."
-  },
-  "c4f6549db73d": {
-   "is_junior": false,
-   "score": 15,
-   "matched_skills": [],
-   "missing_realistic": [
-    "Commerciële vastgoedervaring",
-    "Makelaardij"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Dit is een commerciële vastgoedfunctie en past niet bij jouw IT-profiel."
-  },
-  "bd68a075a84e": {
-   "is_junior": true,
-   "score": 60,
-   "matched_skills": [
-    "SQL"
-   ],
-   "missing_realistic": [
-    "Accountancy kennis",
-    "Data-analyse"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt een sterke IT-basis, maar mist specifieke ervaring met data-analyse voor accountancy."
-  },
-  "008182a68c92": {
-   "is_junior": true,
-   "score": 65,
-   "matched_skills": [
-    "SQL"
-   ],
-   "missing_realistic": [
-    "Statistiek"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt een goede technische basis, maar mist specifieke ervaring met statistische data-analyse."
-  },
-  "d6d27677e31c": {
-   "is_junior": true,
-   "score": 75,
-   "matched_skills": [
-    "Microsoft Azure",
-    "REST API’s"
-   ],
-   "missing_realistic": [
-    "Power Automate",
-    "Microsoft Copilot Studio"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je Azure-ervaring en programmeerskills passen goed, hoewel je specifieke Microsoft low-code tools mist."
-  },
-  "0e2ed4fb768c": {
-   "is_junior": true,
-   "score": 60,
-   "matched_skills": [
-    "Python",
-    ".NET"
-   ],
-   "missing_realistic": [
-    "UiPath"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je programmeerbackground is sterk, maar je hebt geen ervaring met de UiPath RPA-software."
-  },
-  "d420910198bc": {
-   "is_junior": true,
-   "score": 80,
-   "matched_skills": [
-    "C# / .NET",
-    "JavaScript",
-    "REST API’s",
-    "AWS"
-   ],
-   "missing_realistic": [
-    "Angular"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je .NET- en API-ervaring sluiten erg goed aan, alleen werk je liever met Vue in plaats van Angular."
-  },
-  "9fb44a0a339b": {
-   "is_junior": true,
-   "score": 60,
-   "matched_skills": [
-    "Python",
-    "Git"
-   ],
-   "missing_realistic": [
-    "PLC",
-    "HMI",
-    "SCADA",
-    "Industriële automatisering"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt affiniteit met techniek en programmeren, maar mist specifieke ervaring met industriële automatisering en PLC's."
-  },
-  "f9b97ec8f824": {
-   "is_junior": false,
-   "score": 40,
-   "matched_skills": [
-    "Nederlands"
-   ],
-   "missing_realistic": [
-    "Consultative selling",
-    "Netwerk binnen mobiliteit"
-   ],
-   "ignored_unrealistic": [
-    "Bewezen netwerk binnen mobiliteit",
-    "Ervaring in Consultative selling"
-   ],
-   "reason": "Deze rol vraagt om ervaren adviesvaardigheden en een specifiek netwerk in de mobiliteitssector dat je als starter nog opbouwt."
-  },
-  "c7b6fde1f34b": {
-   "is_junior": false,
-   "score": 20,
-   "matched_skills": [],
-   "missing_realistic": [
-    "SAP ECC",
-    "SAP S/4HANA EWM"
-   ],
-   "ignored_unrealistic": [
-    "Ervaring met SAP ECC en EWM"
-   ],
-   "reason": "Deze functie is specifiek gericht op ervaren SAP-consultants en sluit niet aan bij jouw software engineering achtergrond."
-  },
-  "6b5228c39528": {
-   "is_junior": true,
-   "score": 90,
-   "matched_skills": [
-    "Mbo ICT-beheerder",
-    "Microsoft Azure",
-    "Windows Server",
-    "Active Directory"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je IT-beheerachtergrond en servicedesk-ervaring sluiten naadloos aan bij de eisen van deze functie."
-  },
-  "fb26f5aa38cb": {
-   "is_junior": true,
-   "score": 65,
-   "matched_skills": [
-    "Mbo ICT-beheerder",
-    "Applicatiebeheer"
-   ],
-   "missing_realistic": [
-    "Rx.Base"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt een goede basis in applicatie- en systeembeheer, hoewel je de specifieke software Rx.Base nog moet leren."
-  },
-  "17bc536f1adc": {
-   "is_junior": false,
-   "score": 50,
-   "matched_skills": [
-    "Microsoft Azure",
-    "Ubuntu / Linux"
-   ],
-   "missing_realistic": [
-    "Kubernetes/AKS",
-    "Infrastructure as Code"
-   ],
-   "ignored_unrealistic": [
-    "Zelfstandig operationeel beheer van Azure"
-   ],
-   "reason": "De rol vraagt om vergaande zelfstandigheid in complex Azure- en Kubernetes-beheer dat wat zwaar is voor een junior."
-  },
-  "d74d9c780af2": {
-   "is_junior": false,
-   "score": 45,
-   "matched_skills": [
-    "SQL",
-    "Python"
-   ],
-   "missing_realistic": [
-    "Power BI",
-    "Business analyse"
-   ],
-   "ignored_unrealistic": [
-    "Aantoonbare ervaring als business analist"
-   ],
-   "reason": "Je hebt goede analytische vaardigheden vanuit je hbo-studie, maar de rol vraagt meer specifieke ervaring als business analist en Power BI."
-  },
-  "0749ae4c12cf": {
-   "is_junior": false,
-   "score": 65,
-   "matched_skills": [
-    "BSc Informatica",
-    "C# / .NET",
-    "JavaScript",
-    "Vue / Nuxt",
-    "Git",
-    "SQL"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [
-    "3-5 of meer jaar relevante ervaring"
-   ],
-   "reason": "Je .NET- en webontwikkeling sluiten erg goed aan bij de vacature, al vraagt de tekst om iets meer jaren ervaring."
-  },
-  "962a7d655c38": {
-   "is_junior": false,
-   "score": 10,
-   "matched_skills": [],
-   "missing_realistic": [
-    "Ervaring met sales en netwerkontwikkeling in de automobielsector"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Deze rol richt zich op sales en commerciële netwerkontwikkeling in plaats van software engineering, waardoor je profiel niet aansluit bij de functie."
   },
   "775b28f5d909": {
    "is_junior": true,
@@ -889,20 +172,6 @@
    ],
    "ignored_unrealistic": [],
    "reason": "Je mbo-opleiding en beheerervaring sluiten redelijk aan bij de technische eisen voor datacenters."
-  },
-  "92de89725560": {
-   "is_junior": true,
-   "score": 90,
-   "matched_skills": [
-    "PHP",
-    "Laravel",
-    "JavaScript",
-    "Vue",
-    "SQL"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt direct relevante ervaring met Laravel, Vue en full-stack development."
   },
   "ebf198b43e69": {
    "is_junior": false,
@@ -1019,14 +288,6 @@
    "ignored_unrealistic": [],
    "reason": "Je hebt programmeervaardigheden, maar mist de specifieke financiële waarderingsachtergrond."
   },
-  "e1a448fbd0f3": {
-   "is_junior": false,
-   "score": 0,
-   "matched_skills": [],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Deze rol sluit niet aan bij je technische achtergrond en ervaring als software engineer."
-  },
   "132ec61ccec0": {
    "is_junior": false,
    "score": 40,
@@ -1040,83 +301,6 @@
    "ignored_unrealistic": [],
    "reason": "Je hebt wel analytische ervaring vanuit consultancy, maar dit is een niveau 2 functie die meer vraagt dan een startende rol."
   },
-  "958ff6e636c7": {
-   "is_junior": true,
-   "score": 75,
-   "matched_skills": [
-    "Python",
-    "SQL",
-    "Analytisch vermogen"
-   ],
-   "missing_realistic": [
-    "affiniteit met trading"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je afgeronde bachelor Informatica en sterke analytische vaardigheden sluiten goed aan bij deze startersrol."
-  },
-  "e641ca50c145": {
-   "is_junior": true,
-   "score": 85,
-   "matched_skills": [
-    "JavaScript",
-    "PHP / Laravel",
-    "Vue / Nuxt",
-    "REST API’s"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je recente ervaring als software engineer met Laravel en Vue past uitstekend bij deze full stack positie."
-  },
-  "00640400541c": {
-   "is_junior": true,
-   "score": 80,
-   "matched_skills": [
-    "C# / .NET",
-    "JavaScript",
-    "SQL"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt al goede .NET en C#-ervaring opgedaan in je huidige baan die mooi aansluit bij deze development rol."
-  },
-  "9e6bb5a8e4aa": {
-   "is_junior": true,
-   "score": 70,
-   "matched_skills": [
-    "Windows Server",
-    "Active Directory",
-    "Ubuntu / Linux",
-    "Microsoft Azure"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je achtergrond in ICT-beheer en je MBO-opleidingen vormen een sterke basis voor deze infrastructuurrol."
-  },
-  "d99c1c4d3021": {
-   "is_junior": true,
-   "score": 60,
-   "matched_skills": [
-    "Klantcontact",
-    "Communicatieve vaardigheden"
-   ],
-   "missing_realistic": [
-    "specifieke marketingervaring"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je sterke soft skills en ervaring met klantgesprekken passen goed bij een junior analistrol."
-  },
-  "580e7b995d7a": {
-   "is_junior": true,
-   "score": 75,
-   "matched_skills": [
-    "Windows Server",
-    "Ubuntu / Linux",
-    "Hardware en netwerken"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je MBO ICT-beheer achtergrond en eerdere servicedesk-ervaring sluiten goed aan bij een datacenter traineeship."
-  },
   "6b096ea7f1ad": {
    "is_junior": false,
    "score": 30,
@@ -1129,200 +313,6 @@
    ],
    "ignored_unrealistic": [],
    "reason": "Deze rol vraagt specifiek om ervaren BI-ontwikkeling en Microsoft Fabric wat niet past bij jouw achtergrond als software developer."
-  },
-  "e58e415e39b8": {
-   "is_junior": false,
-   "score": 40,
-   "matched_skills": [
-    "Python",
-    "Linux",
-    "Git"
-   ],
-   "missing_realistic": [
-    "IT automation ervaring"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "De vacaturetekst ontbreekt grotendeels, waardoor deze rol te onduidelijk is om goed te beoordelen."
-  },
-  "ccc45a7368cb": {
-   "is_junior": false,
-   "score": 40,
-   "matched_skills": [
-    "Python",
-    "Linux",
-    "Git"
-   ],
-   "missing_realistic": [
-    "IT automation ervaring"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Ook deze vacaturetekst is onvolledig en mist specifieke junior-eisen om een goede match aan te kunnen gaan."
-  },
-  "ce0a5cec62ab": {
-   "is_junior": false,
-   "score": 45,
-   "matched_skills": [
-    "Cyber Security Awareness",
-    "Principles of Secure Coding"
-   ],
-   "missing_realistic": [
-    "Consultancy-ervaring"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt basiskennis van security, maar de rol van consultant vraagt meer ervaring dan je nu hebt."
-  },
-  "e6b6e66fa2d5": {
-   "is_junior": false,
-   "score": 40,
-   "matched_skills": [
-    "Active Directory",
-    "Windows Server"
-   ],
-   "missing_realistic": [
-    "Continuïteit en advisering"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je achtergrond in systeembeheer past bij IT, maar deze adviserende rol op senior niveau sluit nog niet aan."
-  },
-  "0136a4d864a6": {
-   "is_junior": true,
-   "score": 80,
-   "matched_skills": [
-    "Klantencontact",
-    "REST API's",
-    "Agile/Scrum"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je combinatie van technische skills en klantgerichtheid sluit erg goed aan bij de rol van IT-consultant."
-  },
-  "9086f97b2307": {
-   "is_junior": false,
-   "score": 50,
-   "matched_skills": [
-    "Functioneel beheer"
-   ],
-   "missing_realistic": [
-    "Ervaring als adviseur"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Hoewel je affiniteit hebt met systemen en processen, vraagt de functie van adviseur meer werkervaring."
-  },
-  "cba7e7729b75": {
-   "is_junior": false,
-   "score": 0,
-   "matched_skills": [],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Deze vacature bevat geen beschrijving om te beoordelen."
-  },
-  "2498df564540": {
-   "is_junior": false,
-   "score": 0,
-   "matched_skills": [],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Deze vacature bevat geen beschrijving om te beoordelen."
-  },
-  "69bb81c5c60a": {
-   "is_junior": false,
-   "score": 0,
-   "matched_skills": [],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Deze vacature bevat geen beschrijving om te beoordelen."
-  },
-  "3728ac7e3558": {
-   "is_junior": true,
-   "score": 85,
-   "matched_skills": [
-    "ICT-achtergrond",
-    "communicatieve vaardigheden"
-   ],
-   "missing_realistic": [
-    "specifieke HR-systeemkennis"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je IT-achtergrond en ervaring met gebruikersondersteuning passen goed bij deze junior beheersrol."
-  },
-  "e83c02385744": {
-   "is_junior": false,
-   "score": 10,
-   "matched_skills": [],
-   "missing_realistic": [
-    "managementervaring"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Deze rol vraagt om een teammanager, wat niet past bij jouw ervaringsniveau als starter."
-  },
-  "433d56359483": {
-   "is_junior": false,
-   "score": 0,
-   "matched_skills": [],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Deze vacature bevat geen beschrijving om te beoordelen."
-  },
-  "b6b77878e816": {
-   "is_junior": false,
-   "score": 20,
-   "matched_skills": [
-    "ICT-achtergrond"
-   ],
-   "missing_realistic": [
-    "jarenmalige HRIS-ervaring"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Deze functie is niet specifiek als junior aangemerkt en vraagt diepgaande HRIS-ervaring."
-  },
-  "27c2a68d43d1": {
-   "is_junior": false,
-   "score": 40,
-   "matched_skills": [
-    "klantgesprekken",
-    "analytisch vermogen"
-   ],
-   "missing_realistic": [
-    "jarenbare consultancy-ervaring"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt affiniteit met advisering, maar deze senior consultancyrol sluit niet aan bij een starter."
-  },
-  "ec6ebab93066": {
-   "is_junior": true,
-   "score": 30,
-   "matched_skills": [],
-   "missing_realistic": [
-    "Data-analyse",
-    "Statistiek"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt wel enige data-ervaring via je studie, maar je mist de specifieke data-analist vaardigheden."
-  },
-  "a2eb29408761": {
-   "is_junior": true,
-   "score": 30,
-   "matched_skills": [],
-   "missing_realistic": [
-    "Database analyse",
-    "Campagnemanagement"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt geen directe ervaring met database-analyse voor klantbehoud en campagnes."
-  },
-  "6739716c04dd": {
-   "is_junior": true,
-   "score": 35,
-   "matched_skills": [
-    "SQL",
-    "Python"
-   ],
-   "missing_realistic": [
-    "Dashboarding",
-    "HR-data"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt programmeerervaring, maar mist specifieke ervaring met HR-dashboards en rapportages."
   },
   "2c44da6090d2": {
    "is_junior": true,
@@ -1818,18 +808,6 @@
    "ignored_unrealistic": [],
    "reason": "Je hebt gedegen kennis van Java en softwareontwikkeling opgedaan tijdens je opleiding en projecten."
   },
-  "f44bb149105b": {
-   "is_junior": true,
-   "score": 90,
-   "matched_skills": [
-    "C#",
-    ".NET",
-    "Git"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je professionele ervaring met C# en .NET sluit naadloos aan bij de eisen van deze vacature."
-  },
   "4bd7d472f8af": {
    "is_junior": true,
    "score": 75,
@@ -1868,54 +846,6 @@
    ],
    "ignored_unrealistic": [],
    "reason": "Je hebt brede frontend-ervaring met Vue, maar je mist de specifieke kennis van Angular."
-  },
-  "722c0fadd7e3": {
-   "is_junior": false,
-   "score": 20,
-   "matched_skills": [],
-   "missing_realistic": [
-    "Trade compliance ervaring"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Deze rol richt zich op trade compliance in plaats van software engineering, wat niet aansluit bij je profiel."
-  },
-  "5837fc8f8225": {
-   "is_junior": true,
-   "score": 80,
-   "matched_skills": [
-    "Python",
-    "C#",
-    ".NET"
-   ],
-   "missing_realistic": [
-    "CAD-software kennis"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt sterke Python- en automatiseringsskills, hoewel je specifieke CAD-ervaring ontbreekt."
-  },
-  "b7fa754a92db": {
-   "is_junior": true,
-   "score": 85,
-   "matched_skills": [
-    "PHP",
-    "JavaScript",
-    "Git"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je PHP- en webontwikkelingservaring passen uitstekend bij dit softwarebedrijf."
-  },
-  "0633b11b8532": {
-   "is_junior": true,
-   "score": 50,
-   "matched_skills": [
-    "Git"
-   ],
-   "missing_realistic": [
-    "Ruby"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt een sterke programmeerbasis, maar je hebt geen ervaring met Ruby."
   },
   "d3a830d990a0": {
    "is_junior": true,
@@ -2653,60 +1583,6 @@
    ],
    "ignored_unrealistic": [],
    "reason": "Je hebt ervaring met klantgesprekken en wensen ophalen, maar mist formele ervaring als functioneel analist."
-  },
-  "d2ba7e426dca": {
-   "is_junior": true,
-   "score": 75,
-   "matched_skills": [
-    "Python",
-    "SQL",
-    "Git"
-   ],
-   "missing_realistic": [
-    "Biogas domeinkennis"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt sterke programmeervaardigheden in Python en SQL die goed aansluiten bij deze rol."
-  },
-  "bf11a958dac2": {
-   "is_junior": true,
-   "score": 80,
-   "matched_skills": [
-    "C#",
-    ".NET",
-    "REST API's"
-   ],
-   "missing_realistic": [
-    "Ervaring in de hulsartsenzorg"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je .NET- en C#-ervaring sluit nauw aan bij de technische eisen van deze zorg-IT vacature."
-  },
-  "e7d5737beee6": {
-   "is_junior": true,
-   "score": 70,
-   "matched_skills": [
-    "Java",
-    "Python",
-    "SQL"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je achtergrond in backend-talen zoals Java en Python vormt een prima basis voor deze functie."
-  },
-  "92031a5bad00": {
-   "is_junior": true,
-   "score": 50,
-   "matched_skills": [
-    "Python",
-    "C#"
-   ],
-   "missing_realistic": [
-    "Embedded systemen",
-    "C/C++"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt wel programmeerervaring, maar specialistische embedded kennis ontbreekt grotendeels op je cv."
   },
   "918cfc670463": {
    "is_junior": true,
@@ -3650,80 +2526,6 @@
    "ignored_unrealistic": [],
    "reason": "Je hebt al basale Azure-certificering en .NET-ervaring, wat goed aansluit bij deze rol."
   },
-  "0baad55c68ca": {
-   "is_junior": true,
-   "score": 80,
-   "matched_skills": [
-    "C# / .NET",
-    "SQL",
-    "REST API’s"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je C#- en SQL-ervaring sluiten direct aan bij wat er gevraagd wordt voor deze softwarefunctie."
-  },
-  "cd8dbb3cd76d": {
-   "is_junior": true,
-   "score": 78,
-   "matched_skills": [
-    "Java",
-    "SQL",
-    "Git / Bitbucket"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt gedegen Java- en SQL-kennis die goed past bij deze developmentvacature."
-  },
-  "6766a68e224e": {
-   "is_junior": true,
-   "score": 40,
-   "matched_skills": [
-    "C# / .NET"
-   ],
-   "missing_realistic": [
-    "C++ ervaring",
-    "Embedded systemen"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je mist de specifieke C++- en embedded-ervaring die cruciaal is voor deze rol."
-  },
-  "a7aefde236f6": {
-   "is_junior": true,
-   "score": 85,
-   "matched_skills": [
-    "Klantencontact",
-    "REST API’s",
-    "Agile/Scrum"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je combinatie van technische vaardigheden en recente ervaring met klantgesprekken past perfect bij een consultantrol."
-  },
-  "b9d6c81a96d9": {
-   "is_junior": true,
-   "score": 60,
-   "matched_skills": [
-    "SQL",
-    "Python"
-   ],
-   "missing_realistic": [
-    "Ervaring met product management"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt sterke datavaardigheden, maar de productmanagementkant is minder sterk vertegenwoordigd in je achtergrond."
-  },
-  "f01c26f4ada7": {
-   "is_junior": true,
-   "score": 80,
-   "matched_skills": [
-    "Zorg-IT",
-    "REST API’s",
-    "Agile/Scrum"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je recente werk in de zorg-IT en ervaring met het vertalen van klantwensen sluiten goed aan bij deze analysefunctie."
-  },
   "180d0dcee59f": {
    "is_junior": true,
    "score": 85,
@@ -3988,20 +2790,6 @@
    ],
    "reason": "Je hebt wel programmeer- en datakennis, maar mist de specifieke marketingachtergrond die deze rol vraagt."
   },
-  "342d4652b1b4": {
-   "is_junior": false,
-   "score": 35,
-   "matched_skills": [
-    "SQL"
-   ],
-   "missing_realistic": [
-    "Commerciële en financiële analyse-ervaring"
-   ],
-   "ignored_unrealistic": [
-    "Ervaring als senior pricing analist in de energiemarkt"
-   ],
-   "reason": "Je hebt algemene analytische vaardigheden, maar de rol vraagt diepgaande commerciële pricing-ervaring."
-  },
   "02c49879e461": {
    "is_junior": true,
    "score": 85,
@@ -4136,6 +2924,88 @@
    ],
    "ignored_unrealistic": [],
    "reason": "Je adviesvaardigheid en klantgerichte ervaring passen bij een consultantsrol, al ontbreekt specifieke supply chain kennis."
+  },
+  "3e39168c28a3": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "Windows Server",
+    "Active Directory"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je IT-support ervaring bij OGD past uitstekend bij deze servicedeskrol."
+  },
+  "373ee0b7b5b1": {
+   "is_junior": false,
+   "score": 20,
+   "matched_skills": [
+    "Informatica"
+   ],
+   "missing_realistic": [
+    "ervaring in onderwijsontwikkeling"
+   ],
+   "ignored_unrealistic": [
+    "ervaring met curriculumontwikkeling voor professionals"
+   ],
+   "reason": "Deze functie vraagt om senior onderwijskundige ervaring die niet bij je achtergrond past."
+  },
+  "f1d77fcba04f": {
+   "is_junior": false,
+   "score": 40,
+   "matched_skills": [
+    "SQL"
+   ],
+   "missing_realistic": [
+    "BI-ervaring",
+    "datawarehousing"
+   ],
+   "ignored_unrealistic": [
+    "HBO/WO werk- en denkniveau met jarenlange BI-ervaring"
+   ],
+   "reason": "De rol richt zich primair op Business Intelligence en datawarehouses, wat buiten je directe focus ligt."
+  },
+  "2fa6fc0f5917": {
+   "is_junior": true,
+   "score": 75,
+   "matched_skills": [
+    "klantgesprekken",
+    "software-implementatie"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je combinatie van technische kennis en sterke communicatieve vaardigheden sluit mooi aan bij deze consultancyrol."
+  },
+  "62d0b29e4c15": {
+   "is_junior": false,
+   "score": 50,
+   "matched_skills": [
+    "AWS",
+    "Linux",
+    "Git"
+   ],
+   "missing_realistic": [
+    "ervaring als dedicated Site Reliability Engineer"
+   ],
+   "ignored_unrealistic": [
+    "diepgaande SRE-ervaring voor grote productieomgevingen"
+   ],
+   "reason": "Dit is een medior/senior DevOps-functie die meer diepgaande infrastructuurervaring vraagt dan je nu hebt."
+  },
+  "169f399f5c44": {
+   "is_junior": false,
+   "score": 30,
+   "matched_skills": [
+    "analytische vaardigheden"
+   ],
+   "missing_realistic": [
+    "ervaring als business analist",
+    "financiële achtergrond"
+   ],
+   "ignored_unrealistic": [
+    "jarenlange ervaring binnen finance en woningcorporaties"
+   ],
+   "reason": "De functie van Business Analist met focus op finance sluit onvoldoende aan bij jouw software engineering profiel."
   }
  }
 }
