@@ -3006,6 +3006,78 @@
     "jarenlange ervaring binnen finance en woningcorporaties"
    ],
    "reason": "De functie van Business Analist met focus op finance sluit onvoldoende aan bij jouw software engineering profiel."
+  },
+  "d81f063420f1": {
+   "is_junior": true,
+   "score": 75,
+   "matched_skills": [
+    "Python",
+    "REST API’s",
+    "MCP / AI-koppelingen",
+    "AWS"
+   ],
+   "missing_realistic": [
+    "ervaring met specifieke research infrastructure zoals SURF"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je Python- en AI-ervaring sluiten goed aan bij deze web- en AI-ontwikkelaarsrol."
+  },
+  "aae5d08454a5": {
+   "is_junior": true,
+   "score": 70,
+   "matched_skills": [
+    "incidentbehandeling",
+    "gebersondersteuning",
+    "Active Directory",
+    "Windows Server"
+   ],
+   "missing_realistic": [
+    "specifieke ervaring met functioneel beheer in de lokale overheid"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je achtergrond in ICT-beheer en servicedesk past goed bij deze beheersrol."
+  },
+  "f08da411d166": {
+   "is_junior": true,
+   "score": 60,
+   "matched_skills": [
+    "JavaScript",
+    "testing",
+    "AI"
+   ],
+   "missing_realistic": [
+    "ervaring met online marketing en conversie-optimalisatie"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je technische en AI-achtergrond sluiten deels aan, maar online marketing is nieuw."
+  },
+  "0fb2e69cc8b0": {
+   "is_junior": true,
+   "score": 80,
+   "matched_skills": [
+    "softwareontwikkeling",
+    "klantgesprekken",
+    "SQL"
+   ],
+   "missing_realistic": [
+    "ervaring met Claris FileMaker"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je ervaring met maatwerksoftware en klantcontact sluit goed aan bij deze ontwikkelaarsrol."
+  },
+  "efcc9281ad01": {
+   "is_junior": true,
+   "score": 70,
+   "matched_skills": [
+    "Playwright (testing)",
+    "Python",
+    "C# / .NET"
+   ],
+   "missing_realistic": [
+    "ervaring met defensiesystemen en complexe high-tech testomgevingen"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je test- en programmeerervaring sluiten goed aan bij deze softwaretestfunctie."
   }
  }
 }
