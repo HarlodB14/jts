@@ -2571,6 +2571,71 @@
     "Salaris van € 4.223 tot € 6.033 past niet bij een echte junior functie"
    ],
    "reason": "Deze rol is qua salaris en verantwoordelijkheden te zwaar voor een junior en sluit beter aan bij een medior of senior."
+  },
+  "0dde1ef8045a": {
+   "is_junior": true,
+   "score": 60,
+   "matched_skills": [
+    "Python",
+    "SQL",
+    "REST API’s"
+   ],
+   "missing_realistic": [
+    "ervaring met datawarehouses",
+    "ETL pipeline development"
+   ],
+   "ignored_unrealistic": [
+    "1-2 jaar ervaring"
+   ],
+   "reason": "Je hebt affiniteit met Python en SQL, maar mist specifieke ervaring met datawarehouses en ETL-pipelines."
+  },
+  "30254b43770a": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "C#",
+    ".NET",
+    "Microsoft SQL Server",
+    "Agile"
+   ],
+   "missing_realistic": [
+    "Angular",
+    "WPF"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je C# en .NET vaardigheden sluiten uitstekend aan bij deze junior ontwikkelrol."
+  },
+  "dbe2e897033a": {
+   "is_junior": true,
+   "score": 75,
+   "matched_skills": [
+    "ICT-ondersteuning",
+    "servicedesk",
+    "zorg-ICT"
+   ],
+   "missing_realistic": [
+    "ervaring met specifieke telefoniesystemen"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je achtergrond in ICT-beheer en ervaring met zorg-IT sluiten goed aan bij deze functie."
+  },
+  "c4e06b51ccf5": {
+   "is_junior": false,
+   "score": 40,
+   "matched_skills": [
+    "AWS",
+    "Azure",
+    "Linux",
+    "CI/CD"
+   ],
+   "missing_realistic": [
+    "uitgebreide professionele cloud engineering ervaring"
+   ],
+   "ignored_unrealistic": [
+    "salaris indicatie passend bij medior/senior",
+    "jarenlange cloud infrastructuur ervaring"
+   ],
+   "reason": "Deze rol is te zwaar en vraagt meer senior cloudervaring dan je als starter meebrengt."
   }
  }
 }
