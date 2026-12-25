@@ -134,18 +134,6 @@
    "ignored_unrealistic": [],
    "reason": "Je IT-beheerachtergrond sluit redelijk aan, maar specifieke ervaring met functioneel beheer ontbreekt."
   },
-  "e864b7a66018": {
-   "is_junior": true,
-   "score": 85,
-   "matched_skills": [
-    "Python",
-    "REST API’s",
-    "AI EN INTEGRATIES"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je AI-interesse en Python-ervaring sluiten goed aan bij dit intensieve AI-traineeship."
-  },
   "ad72d1ee0dba": {
    "is_junior": false,
    "score": 0,
@@ -2636,6 +2624,29 @@
     "jarenlange cloud infrastructuur ervaring"
    ],
    "reason": "Deze rol is te zwaar en vraagt meer senior cloudervaring dan je als starter meebrengt."
+  },
+  "a8242ec86979": {
+   "is_junior": false,
+   "score": 0,
+   "matched_skills": [],
+   "missing_realistic": [
+    "vastgoedontwikkeling",
+    "ruimtelijk en financieel haalbaarheidsonderzoek"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt geen ervaring met vastgoedontwikkeling en deze rol past niet bij je IT-achtergrond."
+  },
+  "44714963dac7": {
+   "is_junior": false,
+   "score": 35,
+   "matched_skills": [
+    "testing"
+   ],
+   "missing_realistic": [
+    "ervaring als business of system analyst"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je mist gerichte ervaring als business of system analyst voor e-commerceplatformen."
   }
  }
 }
