@@ -134,34 +134,6 @@
    "ignored_unrealistic": [],
    "reason": "Je IT-beheerachtergrond sluit redelijk aan, maar specifieke ervaring met functioneel beheer ontbreekt."
   },
-  "ad72d1ee0dba": {
-   "is_junior": false,
-   "score": 0,
-   "matched_skills": [],
-   "missing_realistic": [
-    "ASIC design",
-    "RTL to GDSII",
-    "Verilog/VHDL"
-   ],
-   "ignored_unrealistic": [
-    "decades of combined physical design and tapeout experience"
-   ],
-   "reason": "Je hebt geen ervaring met ASIC-ontwerp en hardwarechips, aangezien je achtergrond in software en IT-beheer ligt."
-  },
-  "48216e38034a": {
-   "is_junior": false,
-   "score": 0,
-   "matched_skills": [],
-   "missing_realistic": [
-    "ASIC Front-End design",
-    "RTL",
-    "Verilog/VHDL"
-   ],
-   "ignored_unrealistic": [
-    "experienced ASIC, FPGA and software engineers"
-   ],
-   "reason": "Je hebt geen achtergrond in ASIC front-end design en chiparchitectuur."
-  },
   "f978c9dece5a": {
    "is_junior": true,
    "score": 60,
