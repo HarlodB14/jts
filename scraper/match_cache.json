@@ -110,20 +110,6 @@
    "ignored_unrealistic": [],
    "reason": "Je IT-beheerachtergrond sluit redelijk aan, maar specifieke ervaring met functioneel beheer ontbreekt."
   },
-  "f978c9dece5a": {
-   "is_junior": true,
-   "score": 60,
-   "matched_skills": [
-    "SQL",
-    "Python",
-    "Analytische vaardigheden"
-   ],
-   "missing_realistic": [
-    "Ervaring met ESG-data en duurzaamheidsrapportages"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je analytische vaardigheden en achtergrond sluiten redelijk aan, hoewel je specifieke ESG-ervaring mist."
-  },
   "4047f38a49ce": {
    "is_junior": true,
    "score": 60,
@@ -2452,6 +2438,20 @@
    ],
    "ignored_unrealistic": [],
    "reason": "Je mist gerichte ervaring als business of system analyst voor e-commerceplatformen."
+  },
+  "7bd160d4e318": {
+   "is_junior": true,
+   "score": 60,
+   "matched_skills": [
+    "PHP",
+    "Agile",
+    "Cloud"
+   ],
+   "missing_realistic": [
+    "Symfony"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt sterke PHP-ervaring, maar de rol vraagt specifiek om Symfony wat je niet op je cv hebt staan."
   }
  }
 }
