@@ -2452,6 +2452,22 @@
    ],
    "ignored_unrealistic": [],
    "reason": "Je hebt sterke PHP-ervaring, maar de rol vraagt specifiek om Symfony wat je niet op je cv hebt staan."
+  },
+  "730e96dcae2e": {
+   "is_junior": false,
+   "score": 30,
+   "matched_skills": [
+    "REST API’s",
+    "SQL"
+   ],
+   "missing_realistic": [
+    "Salesforce Marketing Cloud",
+    "Deployteq",
+    "Bloomreach",
+    "marketing automation"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Deze rol vraagt specifieke ervaring met marketing automation en platforms zoals Salesforce Marketing Cloud die niet in je achtergrond passen."
   }
  }
 }
