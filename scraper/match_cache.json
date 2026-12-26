@@ -97,30 +97,6 @@
    "ignored_unrealistic": [],
    "reason": "Je hbo-diploma en klantgerichte ervaring sluiten goed aan bij een junior rol in IT-strategie."
   },
-  "ebf198b43e69": {
-   "is_junior": false,
-   "score": 35,
-   "matched_skills": [
-    "SQL"
-   ],
-   "missing_realistic": [
-    "Murex kennis"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Deze consultantfunctie vraagt om gespecialiseerde Murex-ervaring die je niet hebt."
-  },
-  "2cbb6c342fa5": {
-   "is_junior": true,
-   "score": 50,
-   "matched_skills": [
-    "Klantgerichtheid"
-   ],
-   "missing_realistic": [
-    "Ervaring als functioneel beheerder"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je IT-achtergrond en klantcontactervaring zijn handig, maar je hebt nog geen specifiek functioneel beheer gedaan."
-  },
   "2c44da6090d2": {
    "is_junior": true,
    "score": 60,
@@ -148,20 +124,6 @@
    "ignored_unrealistic": [],
    "reason": "Je analytische vaardigheden en achtergrond sluiten redelijk aan, hoewel je specifieke ESG-ervaring mist."
   },
-  "7abe7bbc5fc4": {
-   "is_junior": true,
-   "score": 75,
-   "matched_skills": [
-    "Systeembeheer",
-    "ICT-ondersteuning",
-    "Communicatieve vaardigheden"
-   ],
-   "missing_realistic": [
-    "Specifieke ervaring met functioneel beheer in het sociaal domein"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je uitgebreide achtergrond in IT-beheer en ondersteuning past goed bij de rol van functioneel beheerder."
-  },
   "4047f38a49ce": {
    "is_junior": true,
    "score": 60,
@@ -174,81 +136,6 @@
    ],
    "ignored_unrealistic": [],
    "reason": "Je hebt Azure-ervaring maar mist TypeScript en Node.JS voor deze backend-rol."
-  },
-  "31179c9e8b03": {
-   "is_junior": false,
-   "score": 20,
-   "matched_skills": [
-    "SQL"
-   ],
-   "missing_realistic": [
-    "Business Intelligence",
-    "Datawarehousing"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Deze rol vraagt gerichte BI-ervaring die niet primair in je cv naar voren komt."
-  },
-  "49513d76ada2": {
-   "is_junior": true,
-   "score": 70,
-   "matched_skills": [
-    "Python",
-    "SQL"
-   ],
-   "missing_realistic": [
-    "Data Science praktijkervaring"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt een relevante achtergrond in Python en Data Science, maar de rol vraagt meer specifieke data-ervaring."
-  },
-  "81ebc8f91d0f": {
-   "is_junior": true,
-   "score": 65,
-   "matched_skills": [
-    "SQL",
-    "Python"
-   ],
-   "missing_realistic": [
-    "Data-analyse"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je programmeervaardigheden en SQL-kennis sluiten deels aan bij een analistenrol."
-  },
-  "20b81fec9ce4": {
-   "is_junior": true,
-   "score": 90,
-   "matched_skills": [
-    "AI-koppelingen",
-    "REST API's",
-    "Microsoft Azure",
-    "Python",
-    "C# / .NET"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je ervaring met AI-integraties, API's en softwareontwikkeling sluit uitstekend aan bij deze functie."
-  },
-  "4fbb48cab152": {
-   "is_junior": false,
-   "score": 30,
-   "matched_skills": [],
-   "missing_realistic": [
-    "SAP",
-    "ABAP"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt geen ervaring met SAP en ABAP."
-  },
-  "d6aaf4a90f2a": {
-   "is_junior": false,
-   "score": 0,
-   "matched_skills": [],
-   "missing_realistic": [
-    "Financial strategy",
-    "Financial analysis"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Deze rol is gericht op financiële analyse en strategie en past niet bij je software engineering achtergrond."
   },
   "d3a830d990a0": {
    "is_junior": true,
@@ -837,20 +724,6 @@
    ],
    "reason": "Deze rol is te zwaar gericht op productieomgevingen en geavanceerde AI-productorisatie voor een junior."
   },
-  "1c504776eff1": {
-   "is_junior": false,
-   "score": 45,
-   "matched_skills": [
-    "Python"
-   ],
-   "missing_realistic": [
-    "ervaring als ML Engineer"
-   ],
-   "ignored_unrealistic": [
-    "medior/senior machine learning achtergrond"
-   ],
-   "reason": "Je hebt affiniteit met Python, maar mist de specifieke machine learning engineer ervaring voor deze bank."
-  },
   "405cbe973ff9": {
    "is_junior": true,
    "score": 80,
@@ -861,30 +734,6 @@
    "missing_realistic": [],
    "ignored_unrealistic": [],
    "reason": "Je Python-vaardigheden en API-kennis sluiten naadloos aan bij deze software engineer rol."
-  },
-  "7410eb29010f": {
-   "is_junior": true,
-   "score": 85,
-   "matched_skills": [
-    "C# / .NET",
-    "SQL",
-    "REST API's"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je C# en .NET-ervaring sluiten perfect aan bij de eisen van deze .NET-ontwikkelaar rol."
-  },
-  "bbdbf9f4e5c5": {
-   "is_junior": true,
-   "score": 80,
-   "matched_skills": [
-    "Microsoft Azure",
-    "Windows Server",
-    "Active Directory"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je achtergrond als systeembeheerder en je Azure certificaat sluiten goed aan bij deze cloud rol."
   },
   "918cfc670463": {
    "is_junior": true,
@@ -1797,22 +1646,6 @@
    "missing_realistic": [],
    "ignored_unrealistic": [],
    "reason": "Deze managementrol is niet geschikt voor een starter."
-  },
-  "94a7f2897d95": {
-   "is_junior": false,
-   "score": 0,
-   "matched_skills": [],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Deze rol mist een duidelijke junior aanduiding en niveauomschrijving in de vacaturetekst."
-  },
-  "1f6ee415d5ea": {
-   "is_junior": false,
-   "score": 0,
-   "matched_skills": [],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Deze functie richt zich op functioneel beheer in plaats van software engineering."
   },
   "180d0dcee59f": {
    "is_junior": true,
