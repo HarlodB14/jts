@@ -2476,6 +2476,175 @@
    ],
    "ignored_unrealistic": [],
    "reason": "Je mist specifieke PLC- en industriële automatiseringservaring die voor deze machinebouwrol vereist is."
+  },
+  "fa0ce90354ef": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "Agile/Scrum",
+    "Analyseren",
+    "Samenwerken"
+   ],
+   "missing_realistic": [
+    "Usoft kennis"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt al ervaring met Agile/Scrum en analytisch werk, waardoor je deze junior ontwikkelaarsrol goed aankunt."
+  },
+  "69fd2f93b243": {
+   "is_junior": true,
+   "score": 80,
+   "matched_skills": [
+    "Java",
+    "Git",
+    "CI/CD",
+    "Analytisch vermogen"
+   ],
+   "missing_realistic": [
+    "Modelleertechnieken"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je sterke Java-basis en ervaring met CI/CD sluiten goed aan bij deze ondersteunende ontwikkelaarsrol."
+  },
+  "dc4fccf7d049": {
+   "is_junior": true,
+   "score": 75,
+   "matched_skills": [
+    "JavaScript",
+    "AI-tools",
+    "Websitebeheer"
+   ],
+   "missing_realistic": [
+    "WordPress",
+    "Premiere Pro"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt goede webvaardigheden en interesse in AI, hoewel WordPress en videobewerking niet expliciet uit je cv blijken."
+  },
+  "7aaeb861be30": {
+   "is_junior": false,
+   "score": 30,
+   "matched_skills": [
+    "Analytisch",
+    "SQL"
+   ],
+   "missing_realistic": [
+    "Minimaal een jaar RPA-ervaring",
+    "UiPath",
+    "Microsoft Power Automate"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Deze functie vraagt specifiek om minimaal een jaar gerichte RPA-ervaring, wat te ver afstaat van jouw achtergrond."
+  },
+  "9fa2e6524837": {
+   "is_junior": true,
+   "score": 90,
+   "matched_skills": [
+    "Webdevelopment",
+    "Testing",
+    "Klantcontact"
+   ],
+   "missing_realistic": [
+    "Ruby on Rails"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt een sterke achtergrond als webdeveloper en past qua niveau perfect in deze startersfunctie bij een scale-up."
+  },
+  "e75a85299048": {
+   "is_junior": true,
+   "score": 95,
+   "matched_skills": [
+    "API's",
+    "Klantgesprekken",
+    "AI-tools",
+    "Software testen"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je combinatie van technische skills, klantgerichtheid en ervaring met AI en API's maakt je een ideale kandidaat voor deze rol."
+  },
+  "af6d0735bcea": {
+   "is_junior": false,
+   "score": 25,
+   "matched_skills": [
+    "C#"
+   ],
+   "missing_realistic": [
+    "Elektrotechniek diploma",
+    "PLC-programmering",
+    "CAN-bus systems"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Deze technische functie vereist specifieke kennis van embedded systemen en elektrotechniek die niet in je IT-cv past."
+  },
+  "44acff354dce": {
+   "is_junior": true,
+   "score": 80,
+   "matched_skills": [
+    "Agile",
+    "Klantgericht",
+    "Informatiebeveiliging"
+   ],
+   "missing_realistic": [
+    "Ervaring met specifiek functioneel beheer in de zorg"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je analytische en communicatieve vaardigheden passen goed bij een functie waarin je processen vertaalt naar IT-oplossingen."
+  },
+  "dbe860bba59e": {
+   "is_junior": true,
+   "score": 60,
+   "matched_skills": [
+    "support",
+    "testen"
+   ],
+   "missing_realistic": [
+    "AFAS ERP",
+    "functioneel beheer"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt ervaring met support en testen, maar mist specifieke kennis van AFAS ERP."
+  },
+  "f690f6abcd21": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "Python",
+    "JavaScript",
+    "REST API’s",
+    "AI-koppelingen"
+   ],
+   "missing_realistic": [
+    "Make",
+    "n8n",
+    "Zapier"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je programmeer- en AI-ervaring sluiten erg goed aan bij deze technische stage."
+  },
+  "68f1bf8f3e4d": {
+   "is_junior": true,
+   "score": 50,
+   "matched_skills": [],
+   "missing_realistic": [
+    "privacywetgeving",
+    "consultancyervaring"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt wel een IT-achtergrond, maar de vacature vraagt specifiek om privacy-expertise die je grotendeels mist."
+  },
+  "26dd052835eb": {
+   "is_junior": true,
+   "score": 70,
+   "matched_skills": [
+    "klantgesprekken",
+    "analyseren"
+   ],
+   "missing_realistic": [
+    "managementconsultancy"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt goede communicatieve vaardigheden en ervaring met klantgesprekken, wat past bij een adviesrol."
   }
  }
 }
