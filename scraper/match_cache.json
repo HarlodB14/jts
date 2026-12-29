@@ -1927,6 +1927,93 @@
     "salarisschaal tot bijna 7k"
    ],
    "reason": "Deze senior stafrol vraagt om zwaardere ervaring met verandermanagement en portfoliobesturing dan je als starter meebrengt."
+  },
+  "c6bf54005f97": {
+   "is_junior": true,
+   "score": 45,
+   "matched_skills": [
+    "SQL"
+   ],
+   "missing_realistic": [
+    "Actuariële modellen",
+    "Financiële analyses"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt een sterke IT-achtergrond maar deze rol richt zich specifiek op actuariële data-analyses in plaats van software engineering."
+  },
+  "ed1f0e7e0f97": {
+   "is_junior": true,
+   "score": 50,
+   "matched_skills": [
+    "Windows Server",
+    "Active Directory"
+   ],
+   "missing_realistic": [
+    "Klimaattechniek",
+    "Gebouwautomatisering"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt wel mbo IT-beheerervaring, maar de specifieke focus op gebouwautomatisering en klimaattechniek ontbeert in je cv."
+  },
+  "d3bdc2107a28": {
+   "is_junior": true,
+   "score": 75,
+   "matched_skills": [
+    "JavaScript",
+    "REST API’s",
+    "Microsoft Azure",
+    "AI-koppelingen"
+   ],
+   "missing_realistic": [
+    "Next.js",
+    "React",
+    "Flutter"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je brete web- en AI-ervaring sluit goed aan bij deze full-stack zorgfunctie, al vragen ze specifiek om Next.js en React."
+  },
+  "37d80c90890b": {
+   "is_junior": true,
+   "score": 90,
+   "matched_skills": [
+    "PHP",
+    "Laravel",
+    "Git"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je Laravel-ervaring en klantgerichte houding passen uitstekend bij deze software developer rol voor verduurzamingssoftware."
+  },
+  "a428fd231c4a": {
+   "is_junior": true,
+   "score": 80,
+   "matched_skills": [
+    "JavaScript",
+    "Python",
+    "REST API’s"
+   ],
+   "missing_realistic": [
+    "WordPress",
+    "Elementor"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je brede technische basis en AI-interesse passen goed bij deze allround ontwikkelaarsrol, hoewel WordPress niet op je cv staat."
+  },
+  "aff325998106": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "Python",
+    "REST API’s",
+    "SQL"
+   ],
+   "missing_realistic": [
+    "Django",
+    "Flask of FastAPI",
+    "MariaDB"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je Python-kennis en achtergrond in software engineering sluiten prima aan bij deze backend Python-positie."
   }
  }
 }
