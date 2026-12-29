@@ -1731,6 +1731,202 @@
     "Complexe core-systemen migraties"
    ],
    "reason": "Deze rol vraagt meer senior bedrijfskundige ervaring en specifieke data-stackkennis dan je als starter meeneemt."
+  },
+  "336cfa45798a": {
+   "is_junior": true,
+   "score": 75,
+   "matched_skills": [
+    "Agile",
+    "Scrum",
+    "JavaScript",
+    "SQL"
+   ],
+   "missing_realistic": [
+    "GIS",
+    "GitLab"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt een goede technische achtergrond met hbo Informatica en programmeerervaring, hoewel specifieke GIS-kennis ontbreekt."
+  },
+  "521b4d14b16f": {
+   "is_junior": true,
+   "score": 90,
+   "matched_skills": [
+    "PHP",
+    "Laravel",
+    "JavaScript",
+    "Vue",
+    "REST API’s"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je hbo-bachelor en recente werkervaring met full-stack development sluiten naadloos aan bij deze junior rol."
+  },
+  "689dc2656395": {
+   "is_junior": false,
+   "score": 10,
+   "matched_skills": [],
+   "missing_realistic": [
+    "SAP",
+    "Finance"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Deze rol richt zich specifiek op consultancy binnen SAP Finance, wat niet aansluit bij je software engineering profiel."
+  },
+  "acbcee265edd": {
+   "is_junior": true,
+   "score": 70,
+   "matched_skills": [
+    "SQL",
+    "Python"
+   ],
+   "missing_realistic": [
+    "Statistiek"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hbo-opleiding Informatica vormt een solide basis voor dit data engineering traineeship."
+  },
+  "96bfadcc423b": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "Windows Server",
+    "Active Directory",
+    "Playwright"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je mbo ICT-beheer achtergrond en ervaring met applicatiebeheer en testen sluiten goed aan bij deze beheerrol in de zorg."
+  },
+  "ff489738172a": {
+   "is_junior": false,
+   "score": 60,
+   "matched_skills": [
+    "PHP",
+    "JavaScript",
+    "Vue",
+    "Laravel",
+    "REST API’s"
+   ],
+   "missing_realistic": [
+    "HTML5",
+    "CSS"
+   ],
+   "ignored_unrealistic": [
+    "At least 2 years of experience as a Full Stack Developer"
+   ],
+   "reason": "Je hebt goede technische vaardigheden in PHP en Laravel, maar de vacature vraagt specifiek om medior+ ervaring."
+  },
+  "4203c77728e2": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "Python",
+    "JavaScript",
+    "SQL"
+   ],
+   "missing_realistic": [
+    "Odoo"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je gedegen Python-kennis en hbo-achtergrond maken je een sterke kandidaat voor deze rol."
+  },
+  "56cd52d0ea46": {
+   "is_junior": false,
+   "score": 20,
+   "matched_skills": [],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Deze rol vraagt expliciet om technisch leiderschap, wat te gegrond is voor je ervaringsniveau als starter."
+  },
+  "6d7abd8d3683": {
+   "is_junior": true,
+   "score": 60,
+   "matched_skills": [
+    "Playwright (testing)"
+   ],
+   "missing_realistic": [
+    "PLC architectures",
+    "OT software experience"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt goede testervaring met Playwright, maar mist specifieke achtergrond in PLC-systemen en industriële automatisering."
+  },
+  "ba2e5def4b8a": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "BSc Informatica",
+    "Klantgesprekken",
+    "Adviseren",
+    "Softwareontwikkeling"
+   ],
+   "missing_realistic": [
+    "Odoo ERP kennis"
+   ],
+   "ignored_unrealistic": [
+    "minimaal 2 jaar ervaring"
+   ],
+   "reason": "Je hbo-opleiding en sterke communicatieve vaardigheden in combinatie met klantcontact sluiten goed aan bij deze consultancy- en implementatierol."
+  },
+  "cadd616a6851": {
+   "is_junior": true,
+   "score": 75,
+   "matched_skills": [
+    "Python",
+    "SQL",
+    "Playwright (testing)",
+    "BSc Informatica"
+   ],
+   "missing_realistic": [
+    "Tax domain kennis"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je technische achtergrond met Python en testen past goed bij een QA-analyse rol, al is specifieke fiscale domeinkennis nieuw voor je."
+  },
+  "5522bf8b63c6": {
+   "is_junior": true,
+   "score": 80,
+   "matched_skills": [
+    "Nederlands",
+    "Engels",
+    "Security awareness"
+   ],
+   "missing_realistic": [
+    "specifieke opleiding Informatiebeveiliging"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt affiniteit met security en goede communicatieve vaardigheden, wat dit traineeship een passende opstap maakt."
+  },
+  "b7c0b522a3b9": {
+   "is_junior": true,
+   "score": 70,
+   "matched_skills": [
+    "Mbo ICT-beheerder",
+    "Netwerken",
+    "Hardware"
+   ],
+   "missing_realistic": [
+    "fysieke beveiligingssystemen zoals camera's en toegangscontrole"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je achtergrond in IT-beheer en hardware sluit goed aan bij een technisch traineeship, hoewel specifieke beveiligingssystemen nieuw zijn."
+  },
+  "df47777e96c6": {
+   "is_junior": false,
+   "score": 40,
+   "matched_skills": [
+    "BSc Informatica",
+    "Data Science minor"
+   ],
+   "missing_realistic": [
+    "ervaring als grootschalig verandermanager",
+    "Epic Owner achtergrond"
+   ],
+   "ignored_unrealistic": [
+    "salarisschaal tot bijna 7k"
+   ],
+   "reason": "Deze senior stafrol vraagt om zwaardere ervaring met verandermanagement en portfoliobesturing dan je als starter meebrengt."
   }
  }
 }
