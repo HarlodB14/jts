@@ -1,18 +1,18 @@
 {
- "updated_at": "2026-12-29T01:01:44.344910+00:00",
+ "updated_at": "2026-12-29T08:13:04.988660+00:00",
  "sources": {
   "linkedin_apify": 0,
   "jsearch": 0,
-  "jobspy": 428,
+  "jobspy": 420,
   "jobicy": 200,
   "adzuna": 0,
   "jooble": 0,
   "careerjet": 0,
   "arbeitnow": 900,
   "remotive": 24,
-  "himalayas": 10
+  "himalayas": 1
  },
- "count": 128,
+ "count": 131,
  "jobs": [
   {
    "id": "d58469916eed",
@@ -62,6 +62,122 @@
     "ai": true,
     "check": false,
     "visible": false
+   }
+  },
+  {
+   "id": "1ad1a5d6676b",
+   "source": "JobSpy",
+   "title": "functioneel beheerder handhaving",
+   "company": "Politie",
+   "location": "Zwolle, OV, Netherlands",
+   "remote": false,
+   "posted_at": "2026-12-29T00:00:00+00:00",
+   "url": "https://nl.indeed.com/viewjob?jk=12cfca897d0321b7",
+   "salary": "€3271 - €5075 per maand",
+   "tags": [
+    "",
+    "fulltime"
+   ],
+   "full_text": "Bouw mee aan een veiliger Nederland! Word jij onderdeel van de grootste functioneel beheerorganisatie van het land? Ontdek de uitdaging in de complexiteit van onze systemen en draag bij aan de innovatie van ons applicatielandschap. Wil jij bijdragen aan een veilige toekomst voor ons allemaal? Specificaties vacature Locatie(s): Zwolle Organisatieonderdeel: Politiedienstencentrum Vakgebied(en): ICT Niveau: MBO 4 Wat ga je doen? Binnen één van onze negen aandachtsgebieden bij de Afdeling Functioneel Beheer vorm je samen met je team de verbindende schakel tussen de gebruikers van diverse applicaties en de DevOps-teams. Het mooie van jouw werk is dat je direct betrokken bent bij de politieoperatie. Handhaving betekent dat de politie ervoor zorgt dat wetten en regels in Nederland worden nageleefd. We hebben verschillende (deels mobiele) applicaties die dat proces ondersteunen, zoals RAPP (Registratieve Applicatie Politie Processen), BVH (BasisVoorziening Handhaving) en DPD (Digitaal Politiedossier). Voor de teams die zich bezighouden met het beheer van deze applicaties en de ondersteuning aan de gebruikers/ontwikkelteams van de beheerlijn Handhaving/Ketenservices zijn wij op zoek naar een nieuwe collega! Als functioneel beheerder ondersteun je gebruikers van informatiesystemen en (mobiele) applicaties. Je bent verantwoordelijk voor het implementeren van geautomatiseerde informatiesystemen ter ondersteuning en optimalisatie van de werkprocessen binnen de politieorganisatie. Incidenten en standaard verzoeken handel je snel en adequaat af. Daarnaast ben je verantwoordelijk voor het beheer van gebruikersdocumentatie. Als functioneel beheerder speel je een actieve rol in het begeleiden en deelnemen aan functionele acceptatietesten, waarbij je ervoor zorgt dat de gegevensverzamelingen betrouwbaar zijn. Je vindt het mooi om collega’s te helpen met vragen en het geven van advies over het gebruik van applicaties. Bovendien ben je in staat om complexe technische informatie op een begrijpelijke manier over te brengen. Waar ga je werken? Bij de politie, specifiek op de Afdeling Functioneel Beheer van het Politiedienstencentrum, vervullen we een cruciale rol in het ondersteunen van collega's op straat en op kantoor met maatwerk informatievoorzieningen. Met meer dan vierhonderd collega's zijn we een van de grootste functioneel beheer organisaties van het land, verdeeld over negen aandachtsgebieden met werklocaties in Rotterdam, Eindhoven, Zwolle en omgeving Utrecht. Voor deze positie ga je aan de slag in een team van de beheerlijn Handhaving of cluster Ketenservices. Je bent minimaal één dag in de week te vinden in Zwolle en één dag in de week in Utrecht, waarbij Zwolle je formele standplaats is. We zijn trots op onze agile werkwijze, waardoor we snel vooruitgang kunnen boeken. Daarnaast bieden we een stimulerende werkomgeving waarin je de kans krijgt om jezelf te ontwikkelen en bij te dragen aan onze missie om de politie te ondersteunen met hoogwaardige informatievoorziening. Bekijk onze video voor een beter beeld van ons werk en sluit je aan bij ons team om collega's te ondersteunen en de informatievoorziening bij de politie te verbeteren! Informatievoorziening bij de politie: Je moest eens weten Wie ben jij? Een klantgerichte houding naar gebruikers en de samenwerking opzoeken met anderen, dat geeft jou energie! Je gebruikt jouw mondelinge uitdrukkingsvaardigheden om met de gebruikers in contact te blijven en de samenwerking met anderen op te zoeken, maar je kunt ook goed zelfstandig werken. Altijd streef je naar verbetering en de hoogste kwaliteit, ook projectmatig en gestructureerd werken is jou toevertrouwd. Jouw overzicht in het werk dat gedaan moet worden en je flexibele instelling komen goed van pas bij de veranderingen binnen de informatievoorzieningsorganisatie en de huidige applicaties. Jij neemt hierin een voortrekkersrol. Verder heb je: mbo 4 werk- en denkniveau*, bij voorkeur op basis van een opleiding in Functioneel Beheer, Informatiemanagement , ICT en business of een vergelijkbare richting; minimaal twee jaar ervaring met functioneel beheer of informatiemanagement in een grootschalige en soms complexe omgeving; actuele ICT-kennis door aanvullende opleidingen in testen (TMAP, ISTQB), gegevensbeheer, business intelligence of servicemanagement (BISL); brede conceptuele kennis van ICT oplossingen in het algemeen; ervaring met en kennis van bedrijfsprocessen; kennis van en ervaring met Agile werken; bij voorkeur kennis van de lean-filosofie op het niveau yellow belt, of de bereidheid om hiervoor een training te volgen. Wat wij bieden De standplaats is Zwolle. Er is ruimte voor 1 fte. Het betreft een functie voor 36 uur per week. Omdat goede mensen belangrijk zijn binnen de politie investeren we in jouw toekomst. We bieden uitgebreide ontwikkelingsmogelijkheden en een aanstelling in tijdelijke dienst voor een proeftijd van een jaar. Bij voldoende functioneren zetten we na een jaar de aanstelling om in een vaste aanstelling. Verder kun je van ons verwachten: een bruto maandsalaris van minimaal € 3.271,- en maximaal € 5.075,- (schaal 8 Bbp) op basis van een 36-urige werkweek; een Individueel Keuzebudget (IKB) dat uit twee delen bestaat: Een bruto deel van 19,01% van je salaris. Met dit budget kun je een deel van je arbeidsvoorwaarden zelf samenstellen. Denk bijvoorbeeld aan het uitbetalen van je budget, het kopen van extra vakantie-uren of ontwikkelactiviteiten zoals een opleiding. Een netto deel van € 538,61 per jaar. Dit budget kun je bijvoorbeeld gebruiken voor duurzaamheidsdoelen, vakbondscontributie, vitaliteit of het aflossen van je studieschuld bij DUO. een uitstekende pensioenopbouw bij ABP en betaald ouderschapsverlof (meer info over verlof, regelingen en mogelijkheden). De formele functie binnen het functiegebouw van de politie is gespecialiseerd medewerker B, werkterrein informatie- en communicatietechnologie. Interesse? Mail met Rianne Hoes, personeelscoördinator (rianne.hoes@politie.n",
+   "applicants": null,
+   "publisher": "Indeed",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": false,
+   "traineeship": false,
+   "short_desc": "Bouw mee aan een veiliger Nederland! Word jij onderdeel van de grootste functioneel beheerorganisatie van het land? Ontdek de uitdaging in de complexiteit van onze systemen en draag bij aan de innovatie van ons applicatielandschap. Wil jij bijdragen aan een veilige toekomst voor ons allemaal?...",
+   "benefits": [
+    "Opleidingsbudget",
+    "Pensioen",
+    "32-36 uur",
+    "Vaste baan"
+   ],
+   "skills": [
+    "Agile",
+    "DevOps"
+   ],
+   "lang": "nl",
+   "linkedin": false,
+   "unrealistic_hint": false,
+   "first_seen": "2026-12-29T08:13:04.988660+00:00",
+   "match": {
+    "is_junior": true,
+    "score": 85,
+    "matched_skills": [
+     "ICT-beheerder",
+     "Incidenten oplossen",
+     "Gebruikers ondersteunen"
+    ],
+    "missing_realistic": [
+     "Ervaring met specifiek functioneel beheer"
+    ],
+    "ignored_unrealistic": [],
+    "reason": "Je achtergrond als MBO ICT-beheerder en servicedeskmedewerker past goed bij deze startersfunctie in functioneel beheer.",
+    "local_score": 65,
+    "ai": true,
+    "check": false,
+    "visible": true
+   }
+  },
+  {
+   "id": "cf93cec82632",
+   "source": "JobSpy",
+   "title": "Data Analist Operations",
+   "company": "Jumbo Supermarkten",
+   "location": "Veghel, NB, Netherlands",
+   "remote": false,
+   "posted_at": "2026-12-29T00:00:00+00:00",
+   "url": "https://nl.indeed.com/viewjob?jk=ababb55bcb658cdd",
+   "salary": "€4600 - €5900 per maand",
+   "tags": [
+    "",
+    "fulltime"
+   ],
+   "full_text": "In het kort Jouw baan in een notendop: Je vertaalt data over winkels en Supply Chain naar inzichten waarmee Jumbo betere beslissingen neemt. Je voert (strategische) analyses uit, ontwikkelt dashboards en automatiseert oplossingen voor terugkerende vragen. Waar doen we het voor?: Met data helpen we winkels beter te functioneren en de Supply Chain slimmer te organiseren. Zo verbeteren we de productkwaliteit voor klanten, verhogen we beschikbaarheid van producten in onze winkels en beheersen we kosten. Jouw nieuwe team: Je wordt onderdeel van het Data Analytics team binnen Operations. Samen met andere Data Analisten draag je bij aan het jaarplan van Operations. Bij grote projecten word je hierbij ondersteund door een Data Consultant. Met wie werk je samen?: Je hebt rechtstreeks contact met business stakeholders. Jouw primaire stakeholders zijn Proces Experts, Proces Managers en Product Owners. Hierbij komen alle onderdelen binnen Supply Chain en de winkelorganisatie aan bod. Daarnaast heb je rechtstreeks contact met Data Engineers. Bij Jumbo doen we er alles aan om lekker, betaalbaar en verantwoord eten aan te bieden. Als Data Analist Operations werk je daar dagelijks aan door met scherpe analyses en toegankelijke dashboards de business betere beslissingen te laten maken. Je onderzoekt de informatiebehoefte, combineert relevante databronnen en vertaalt uitkomsten naar concrete verbeterkansen. Met Power BI, Python en SQL maak je inzichten bruikbaar en herhaalbare analyses efficiënter. Dit doe je binnen ons moderne data platform in Databricks. Waar mogelijk laat je agentic AI je ondersteunen zodat jij meer tijd krijgt voor jouw stakeholders. Aan de slag! Dit ga je doen: Breng samen met de business de informatiebehoefte in kaart en vertaal deze naar concrete datavraagstukken. Analyseer data over winkelprestaties, productbeschikbaarheid en de productiviteit van onze distributiecentra. Ontwikkel Power BI-dashboards die collega's helpen om betere, datagedreven beslissingen te nemen. Verwerk en transformeer grote hoeveelheden data met Python en Databricks (PySpark). Automatiseer terugkerende analyses en rapportages, zodat collega's sneller beschikken over actuele inzichten. Vertaal complexe analyses naar heldere conclusies en presenteer jouw inzichten aan stakeholders. Signaleer kansen om processen te verbeteren en onderzoek hoe data hieraan kan bijdragen. Werk nauw samen met collega's binnen Sales, Supply Chain, IT en andere Data & Analytics-teams. Betrek eindgebruikers bij de ontwikkeling van dashboards en verbeter jouw oplossingen op basis van hun feedback. Draag bij aan het verbeteren en toegankelijk maken van databronnen voor andere collega's. Identificeer kansen om agentic AI ons efficiënter te laten werken. Samen zijn we Jumbo: Hier kom je te werken Je maakt deel uit van een team met 7 andere Data Analisten en een consultant. Het team werkt voor onze winkelorganisatie en de supply chain. Je rapporteert aan Walter Füglistahler. Naast het directe team sta je in nauw contact met de Data Analisten binnen de 2 andere focusgebieden. Er gebeurt veel bij Jumbo: geen dag is hetzelfde, we schakelen snel en kijken hoe we het iedere dag beter kunnen doen voor onze klanten en collega’s. We moedigen je aan kansen te zien en initiatief te nemen op de zaken die bijdragen aan de doelstellingen. Met een informele werksfeer, ruimte voor initiatief, humor en plezier werk je bij Jumbo iedere dag met een glimlach. WO werk- en denkniveau en minimaal 2 jaar ervaring in een soortgelijke functie. Vaardigheid in Python en Power BI. Vaardigheid in SQL is een pré. Affiniteit met agentic AI voor data analyse en reporting. Kennis van Databricks (PySpark) is een pré. Goede communicatieve vaardigheden: je kunt uitleggen wat de boodschap is die uit je analyses komt en je neemt eindgebruikers op het juiste tempo mee door de mogelijkheden van een dashboard dat je hebt gemaakt. Een brutosalaris tussen €4.600 - €5.900 per maand (op basis van 40 uur). Een jaarlijkse bonus van max 5% van je jaarsalaris op basis van organisatiedoelstellingen. 30 vakantiedagen (met de mogelijkheid tot aan- of verkoop van vakantiedagen) en 8% vakantiegeld. Je bouwt pensioen op door deelname aan het Bedrijfstakpensioenfonds voor het Levensmiddelenbedrijf. Een tegemoetkoming in jouw reiskosten (€ 0,21 cent per kilometer met een max. van 35 kilometer enkele reis). We werken graag samen op kantoor, maar je kunt ook deels vanuit huis werken. Ruimte voor ondernemerschap, groei en ontwikkeling. Niet alleen in je baan maar ook via onze Jumbo Academy, online trainingen via GoodHabitz en met een opleidingsbudget. Een (di)verse lunch in ons Foodcafé, goede koffie en vers fruit. Tegen een kleine vergoeding sport je in onze Jumbo Gym. Diverse collega kortingen, zoals 10% korting op je boodschappen (max. € 325 per jaar), deelname aan onze collectieve zorgverzekering en mooie kortingen via Benefits at Work. Wil je meer weten over onze arbeidsvoorwaarden? Klik dan hier.",
+   "applicants": null,
+   "publisher": "Indeed",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": false,
+   "traineeship": false,
+   "short_desc": "In het kort Jouw baan in een notendop: Je vertaalt data over winkels en Supply Chain naar inzichten waarmee Jumbo betere beslissingen neemt. Je voert (strategische) analyses uit, ontwikkelt dashboards en automatiseert oplossingen voor terugkerende vragen. Waar doen we het voor?: Met data helpen we...",
+   "benefits": [
+    "Opleidingsbudget",
+    "Pensioen",
+    "Bonus",
+    "Reiskosten"
+   ],
+   "skills": [
+    "Python",
+    "SQL",
+    "AI",
+    "Data analyse",
+    "Power BI",
+    "Databricks",
+    "Spark"
+   ],
+   "lang": "nl",
+   "linkedin": false,
+   "unrealistic_hint": false,
+   "first_seen": "2026-12-29T08:13:04.988660+00:00",
+   "match": {
+    "is_junior": true,
+    "score": 75,
+    "matched_skills": [
+     "Python",
+     "SQL"
+    ],
+    "missing_realistic": [
+     "Ervaring met Power BI"
+    ],
+    "ignored_unrealistic": [],
+    "reason": "Je Python- en SQL-vaardigheden sluiten goed aan bij deze data-analistenrol voor starters.",
+    "local_score": 60,
+    "ai": true,
+    "check": false,
+    "visible": true
    }
   },
   {
@@ -179,20 +295,20 @@
    }
   },
   {
-   "id": "dc4fccf7d049",
+   "id": "9fa2e6524837",
    "source": "JobSpy",
-   "title": "Allround Web Developer / Content Creator",
-   "company": "Vanhaaster Reclamebureau",
-   "location": "Hoogeveen, DR, Netherlands",
+   "title": "Software Developer",
+   "company": "Afterservice",
+   "location": "Eindhoven, NB, Netherlands",
    "remote": false,
    "posted_at": "2026-12-28T00:00:00+00:00",
-   "url": "https://nl.indeed.com/viewjob?jk=2d71676e52207099",
-   "salary": null,
+   "url": "https://nl.indeed.com/viewjob?jk=bdc0d7e9827404c8",
+   "salary": "€2800 - €3600 per maand",
    "tags": [
     "",
-    "parttime"
+    "fulltime"
    ],
-   "full_text": "Een telefoon veranderen in een roze banaan? Dat is tegenwoordig zo geregeld. Maar een website bouwen die aansluit bij een merk, een video monteren die de aandacht vasthoudt en social content maken die de juiste doelgroep aanspreekt? Daar komt meer bij kijken. En precies daarvoor zoeken we jou. Bij Vanhaaster draait het om nuchtere, creatieve oplossingen, korte lijnen en geen agency-poeha. Voor onze studio (in Hoogeveen) zoeken we iemand die websites ontwerpt, bouwt en onderhoudt, strakke video- en socialmedia-edits maakt. Wat ga je doen? Bouwen, doorontwikkelen en onderhouden van WordPress websites. Uitvoeren van onderhoud, updates, performance checks en responsive aanpassingen aan bestaande klantprojecten. Monteren en exporteren van korte video's voor social media en campagnes in Premiere Pro Onderzoeken, testen en inzetten van AI-tools en slimme workflows om werk sneller en beter te maken. Wat zoeken wij? Wij zoeken iemand met: Aantoonbare ervaring met WordPress en een sterke basis in HTML, CSS, JavaScript en technisch websitebeheer. Ervaring met Premiere Pro of een vergelijkbaar montageprogramma. Kennis van After Effects (een pré, geen vereiste). Een gedreven en nieuwsgierige houding. Een zelfstandige werkhouding en het vermogen om goed samen te werken. Wat bieden wij? Bij Vanhaaster kun je rekenen op: Een veelzijdige functie binnen een nuchter en creatief team met korte lijnen. De ruimte om actief mee te denken en te werken aan nieuwe AI-toepassingen binnen ons bureau. Afwisselende projecten voor uiteenlopende klanten en merken, waarbij je jouw werk daadwerkelijk terugziet. Arbeidsvoorwaarden die aansluiten bij jouw kennis en ervaring. Denk je dat je binnen ons team past? We maken graag kennis met je. Stuur je cv en je portfolio naar info@vanhaaster.nl of bel 0528-348450 . Verwacht aantal uur: 32.0 – 40.0 per week Werklocatie: Fysiek",
+   "full_text": "Vast Eindhoven 32-40 uur €2.800-3.600/mnd +31 6 82 33 22 36 Ben jij een enthousiaste webdeveloper? Wil je bijdragen aan het verduurzamen van de IT-sector en meegroeien met een opkomende scale-up? WAAROM AFTERSERVICE? Bij ons krijg je de kans om technisch het verschil te maken en betrokken te zijn bij alle stappen van softwaredevelopment, in een klein team met veel begeleiding. We zijn op zoek naar iemand die met ons mee wil denken over oplossingen voor onze klanten en die in zijn eigen kennis wil investeren. We bieden een open werkomgeving met veel kansen om te leren en te groeien, bijvoorbeeld richting product lead of Integration Manager. Kom je net van school? Dan ben je hier op je plek. Of je nu van het mbo, het hbo of de universiteit komt maakt ons niet uit, we kijken naar wat je kunt en wat je wilt leren. WAT DOET AFTERSERVICE? We verminderen de IT-afvalberg door bedrijven te helpen met optimaal gebruik van hardware. Onze klanten kunnen in ons systeem bijhouden welke apparaten door wie gebruikt worden. Medewerkers van onze klanten kunnen zelf apparaten bestellen, vervangen, laten repareren en meer. We geven aanbevelingen om duurzamere keuzes te maken door data op een slimme manier te gebruiken. JOUW WERKZAAMHEDEN Als developer bij Afterservice werk je aan de ontwikkeling van ons platform: van het bedenken van nieuwe features tot het testen en uiteindelijk uitrollen naar klanten. Ons systeem is geschreven in Ruby on Rails, met AlpineJS voor front-end interactie. We gebruiken TailwindCSS voor styling, PostgreSQL als database en Redis voor background job processing. Qua nieuwe ontwikkelingen kun je denken aan het slim gebruiken van data om aanbevelingen te maken, ML-tooling voor voorspellingen en het integreren met systemen van partners. Je werkt in een team van zes, waardoor je hulp kunt krijgen wanneer nodig, maar wel je eigen projecten kunt doen. WAT WIJ VRAGEN Je kunt programmeren. Dat mag blijken uit een opleiding, een stage, eigen projecten of een eerdere baan. Ervaring met webdevelopment en Ruby is een pre, maar niet noodzakelijk. Je bent bereid om te leren en vraagt op tijd om hulp. Je vindt het leuk om mee te denken over het platform. Engels is genoeg. Nederlands hoeft niet, want een deel van het team is internationaal. Je woont in Nederland en mag hier werken. We werken op kantoor in Eindhoven, dus dit is geen functie op afstand. Herken je jezelf in het grootste deel hiervan, maar niet in alles? Stuur toch een mail. WAT JE KRIJGT Een salaris tussen € 2.800 en € 3.600 bruto per maand bij fulltime, plus 8% vakantiegeld. Reiskostenvergoeding: een ov-kaart, of de maximale onbelaste kilometervergoeding als je met de auto of de fiets komt. Wat jou het beste uitkomt. Dagelijks lunch met het team. 25 vakantiedagen, met de mogelijkheid voor extra onbetaald verlof. Een contract van zeven maanden of een jaar, waarna we snel naar een vast contract gaan. Mogelijkheid voor aandelenopties in de toekomst. Een klein team met korte lijnen. Je bent hier meteen een belangrijk onderdeel van het bedrijf en geen nummer. Veel ruimte om de rol zelf vorm te geven in een snelgroeiend bedrijf. We weten wat er moet gebeuren, maar niet precies hoe. Dat ga jij uitvinden, en de rol kan met je meegroeien. Een levendige werkplek midden in Strijp-S, omringd door andere innovatieve bedrijven. Met een kantoorhond, en buren van Ignition Computing om mee te borrelen. Een team dat naast hard werken ook regelmatig samen wat doet, van vrijdagmiddagborrels en spelletjesavonden tot potluck dinners. INTERESSE? Stuur een mail naar Mark met je cv en een korte motivatie. Heb je iets gemaakt waar je trots op bent, stuur dat vooral mee. We nemen zo snel mogelijk contact met je op. mark@afterservice.nl +31 6 82 33 22 36",
    "applicants": null,
    "publisher": "Indeed",
    "closed": false,
@@ -200,13 +316,17 @@
    "date_known": true,
    "title_junior": false,
    "traineeship": false,
-   "short_desc": "Een telefoon veranderen in een roze banaan? Dat is tegenwoordig zo geregeld. Maar een website bouwen die aansluit bij een merk, een video monteren die de aandacht vasthoudt en social content maken die de juiste doelgroep aanspreekt? Daar komt meer bij kijken. En precies daarvoor zoeken we jou. Bij...",
-   "benefits": [],
+   "short_desc": "Vast Eindhoven 32-40 uur €2.800-3.600/mnd +31 6 82 33 22 36 Ben jij een enthousiaste webdeveloper? Wil je bijdragen aan het verduurzamen van de IT-sector en meegroeien met een opkomende scale-up? WAAROM AFTERSERVICE? Bij ons krijg je de kans om technisch het verschil te maken en betrokken te zijn...",
+   "benefits": [
+    "Reiskosten",
+    "Vaste baan"
+   ],
    "skills": [
-    "JavaScript",
-    "HTML",
-    "CSS",
-    "AI"
+    "Ruby",
+    "SQL",
+    "Machine learning",
+    "Engels",
+    "Nederlands"
    ],
    "lang": "nl",
    "linkedin": false,
@@ -214,82 +334,21 @@
    "first_seen": "2026-12-28T16:26:34.675352+00:00",
    "match": {
     "is_junior": true,
-    "score": 75,
+    "score": 90,
     "matched_skills": [
-     "JavaScript",
-     "AI-tools",
-     "Websitebeheer"
+     "Webdevelopment",
+     "Testing",
+     "Klantcontact"
     ],
     "missing_realistic": [
-     "WordPress",
-     "Premiere Pro"
+     "Ruby on Rails"
     ],
     "ignored_unrealistic": [],
-    "reason": "Je hebt goede webvaardigheden en interesse in AI, hoewel WordPress en videobewerking niet expliciet uit je cv blijken.",
-    "local_score": 65,
+    "reason": "Je hebt een sterke achtergrond als webdeveloper en past qua niveau perfect in deze startersfunctie bij een scale-up.",
+    "local_score": 53,
     "ai": true,
     "check": false,
     "visible": true
-   }
-  },
-  {
-   "id": "bda494927a69",
-   "source": "JobSpy",
-   "title": "Shopify Front-end Developer",
-   "company": "Catalyzed",
-   "location": "Werk van thuis, Netherlands",
-   "remote": true,
-   "posted_at": "2026-12-28T00:00:00+00:00",
-   "url": "https://nl.indeed.com/viewjob?jk=4e6a0302ced97317",
-   "salary": null,
-   "tags": [
-    "",
-    "fulltime"
-   ],
-   "full_text": "About the role Shopify Front-end Developer | Freelance to full-time | 100% Remote Want the code you ship judged by conversion rate? Catalyzed is the Rotterdam e-commerce agency that helps Shopify brands scale with sharp strategy and tight execution. We test everything. Every design goes live as an A/B test against the original, with real traffic, and the winner stays. You're the one who makes it live. As Shopify Front-end Developer you turn Figma designs into fast, pixel-perfect test variants and theme changes. You work with heavy hitters: CRO specialists who know what to test and a UX designer who knows how it should look. Spotted a good idea? Live tomorrow. Built by you. Fully remote, flexible hours. Let's catalyze. Together. Responsibilities What will your day-to-day look like? Build A/B test variants and theme changes from Figma: product pages, collections, carts and landing pages. Ship clean, fast, mobile-first front-end that works in every browser. You QA your own work before anyone else sees it. Set up variants in the testing tool and check the tracking, so every result can be trusted. Tell the team what's buildable, and how to build it faster or better. Write code the next test can build on: reusable sections and snippets, not one-off hacks. Your goal: tests live fast, bug-free, and results we can trust. Requirements You bring the code. And the care for every pixel and millisecond. At least 3 years of front-end development, with Shopify stores in production. Strong in Liquid, JavaScript, HTML and CSS, and Online Store 2.0 themes (sections, blocks, metafields). You build from Figma accurately, mobile first, and you care about page speed. Git and Shopify CLI are part of your daily work. AI-savvy: AI is part of how you code, test and QA, and you still review every line yourself. Plus: Shopify Plus and checkout extensibility, A/B testing tools (Shogun, Intelligems, Convert, VWO), Klaviyo, Rebuy, GA4 and GTM. You work independently and own your work from handover to live. Fluent English is required. Dutch is a plus. What we offer What do we bring to the table? 100% remote. Work where you work best, on hours you plan yourself. See what your code earns. Every variant you build runs as an A/B test on real traffic. Moving the reviews right under the add-to-cart button lifted add-to-cart by 25.87%. Small builds, real numbers, and you see your own. ️ Brands that want to scale. Cloudpillo, plnktn, Boombrush, Somnox: real products, real customers, real stakes. Heavy hitters. CRO specialists and designers who hand over clear briefs and clean Figma files. Start freelance, grow into the team. Show us your work for a few weeks; if it clicks on both sides, we go full-time. Ready to catalyze? Email hr@catalyzed.com (click the address, the email is ready for you). Subject: your full name exactly as on LinkedIn + Shopify Developer. Example: Ana Silva - Shopify Developer In the email: Link to your LinkedIn profile Links to 2 or 3 live Shopify stores you built or worked on, and what you did on each One build you are proud of: the challenge, how you built it, and what happened after it went live Your GitHub or code samples, if you can share them Where you are based Your availability: full-time, or how many days a week (minimum 2), and from when Your salary or rate expectation: gross, in EUR, per month (full-time) or per day (freelance) How you use AI in your development work, in one or two lines No live stores, no review. We answer every application, including a no. Niet lullen maar poetsen. We'd love to see what you build. About Catalyzed Catalyzed is the Rotterdam e-commerce agency that helps online stores scale for real, with sharp strategy and tight execution. We combine data, creativity and sprint-driven teamwork into measurable revenue growth. ‍ You work with heavy hitters: senior specialists and founders who have taken several stores from 0 to millions. You learn from real practitioners every day and see the results straight away in the numbers. ‍ Our culture is no-nonsense and ambitious. No vague retainers or endless meetings, just clear goals, smart tools and fast feedback loops. Spotted a good idea? Live tomorrow. ‍ Clients who break records and a team that makes each other better, wherever they work from: that is Catalyzed. Join us and become the catalyst behind the next growth spurt. Sounds like you? Apply via hr@catalyzed.com",
-   "applicants": null,
-   "publisher": "Indeed",
-   "closed": false,
-   "closed_reason": "",
-   "date_known": true,
-   "title_junior": false,
-   "traineeship": false,
-   "short_desc": "About the role Shopify Front-end Developer Freelance to full-time 100% Remote Want the code you ship judged by conversion rate? Catalyzed is the Rotterdam e-commerce agency that helps Shopify brands scale with sharp strategy and tight execution. We test everything. Every design goes live as an A/B...",
-   "benefits": [
-    "Thuiswerken",
-    "Flexibele uren"
-   ],
-   "skills": [
-    "JavaScript",
-    "Go",
-    "HTML",
-    "CSS",
-    "Git",
-    "AI",
-    "Figma",
-    "UX",
-    "Mobile",
-    "Requirements",
-    "Engels",
-    "Nederlands"
-   ],
-   "lang": "en",
-   "linkedin": false,
-   "unrealistic_hint": false,
-   "first_seen": "2026-12-29T01:01:44.344910+00:00",
-   "match": {
-    "is_junior": false,
-    "score": 0,
-    "matched_skills": [],
-    "missing_realistic": [],
-    "ignored_unrealistic": [
-     "At least 3 years of front-end development, with Shopify stores in production"
-    ],
-    "reason": "Deze rol is ongeschikt omdat er minstens 3 jaar gerichte Shopify-ervaring wordt gevraagd, wat te senior is voor jouw profiel.",
-    "local_score": 51,
-    "ai": true,
-    "check": true,
-    "visible": false
    }
   },
   {
@@ -350,20 +409,20 @@
    }
   },
   {
-   "id": "9fa2e6524837",
+   "id": "bda494927a69",
    "source": "JobSpy",
-   "title": "Software Developer",
-   "company": "Afterservice",
-   "location": "Eindhoven, NB, Netherlands",
-   "remote": false,
+   "title": "Shopify Front-end Developer",
+   "company": "Catalyzed",
+   "location": "Werk van thuis, Netherlands",
+   "remote": true,
    "posted_at": "2026-12-28T00:00:00+00:00",
-   "url": "https://nl.indeed.com/viewjob?jk=bdc0d7e9827404c8",
-   "salary": "€2800 - €3600 per maand",
+   "url": "https://nl.indeed.com/viewjob?jk=df188279e3317b60",
+   "salary": null,
    "tags": [
     "",
-    "fulltime"
+    ""
    ],
-   "full_text": "Vast Eindhoven 32-40 uur €2.800-3.600/mnd +31 6 82 33 22 36 Ben jij een enthousiaste webdeveloper? Wil je bijdragen aan het verduurzamen van de IT-sector en meegroeien met een opkomende scale-up? WAAROM AFTERSERVICE? Bij ons krijg je de kans om technisch het verschil te maken en betrokken te zijn bij alle stappen van softwaredevelopment, in een klein team met veel begeleiding. We zijn op zoek naar iemand die met ons mee wil denken over oplossingen voor onze klanten en die in zijn eigen kennis wil investeren. We bieden een open werkomgeving met veel kansen om te leren en te groeien, bijvoorbeeld richting product lead of Integration Manager. Kom je net van school? Dan ben je hier op je plek. Of je nu van het mbo, het hbo of de universiteit komt maakt ons niet uit, we kijken naar wat je kunt en wat je wilt leren. WAT DOET AFTERSERVICE? We verminderen de IT-afvalberg door bedrijven te helpen met optimaal gebruik van hardware. Onze klanten kunnen in ons systeem bijhouden welke apparaten door wie gebruikt worden. Medewerkers van onze klanten kunnen zelf apparaten bestellen, vervangen, laten repareren en meer. We geven aanbevelingen om duurzamere keuzes te maken door data op een slimme manier te gebruiken. JOUW WERKZAAMHEDEN Als developer bij Afterservice werk je aan de ontwikkeling van ons platform: van het bedenken van nieuwe features tot het testen en uiteindelijk uitrollen naar klanten. Ons systeem is geschreven in Ruby on Rails, met AlpineJS voor front-end interactie. We gebruiken TailwindCSS voor styling, PostgreSQL als database en Redis voor background job processing. Qua nieuwe ontwikkelingen kun je denken aan het slim gebruiken van data om aanbevelingen te maken, ML-tooling voor voorspellingen en het integreren met systemen van partners. Je werkt in een team van zes, waardoor je hulp kunt krijgen wanneer nodig, maar wel je eigen projecten kunt doen. WAT WIJ VRAGEN Je kunt programmeren. Dat mag blijken uit een opleiding, een stage, eigen projecten of een eerdere baan. Ervaring met webdevelopment en Ruby is een pre, maar niet noodzakelijk. Je bent bereid om te leren en vraagt op tijd om hulp. Je vindt het leuk om mee te denken over het platform. Engels is genoeg. Nederlands hoeft niet, want een deel van het team is internationaal. Je woont in Nederland en mag hier werken. We werken op kantoor in Eindhoven, dus dit is geen functie op afstand. Herken je jezelf in het grootste deel hiervan, maar niet in alles? Stuur toch een mail. WAT JE KRIJGT Een salaris tussen € 2.800 en € 3.600 bruto per maand bij fulltime, plus 8% vakantiegeld. Reiskostenvergoeding: een ov-kaart, of de maximale onbelaste kilometervergoeding als je met de auto of de fiets komt. Wat jou het beste uitkomt. Dagelijks lunch met het team. 25 vakantiedagen, met de mogelijkheid voor extra onbetaald verlof. Een contract van zeven maanden of een jaar, waarna we snel naar een vast contract gaan. Mogelijkheid voor aandelenopties in de toekomst. Een klein team met korte lijnen. Je bent hier meteen een belangrijk onderdeel van het bedrijf en geen nummer. Veel ruimte om de rol zelf vorm te geven in een snelgroeiend bedrijf. We weten wat er moet gebeuren, maar niet precies hoe. Dat ga jij uitvinden, en de rol kan met je meegroeien. Een levendige werkplek midden in Strijp-S, omringd door andere innovatieve bedrijven. Met een kantoorhond, en buren van Ignition Computing om mee te borrelen. Een team dat naast hard werken ook regelmatig samen wat doet, van vrijdagmiddagborrels en spelletjesavonden tot potluck dinners. INTERESSE? Stuur een mail naar Mark met je cv en een korte motivatie. Heb je iets gemaakt waar je trots op bent, stuur dat vooral mee. We nemen zo snel mogelijk contact met je op. mark@afterservice.nl +31 6 82 33 22 36",
+   "full_text": "About the role Shopify Front-end Developer | Freelance to full-time | 100% Remote Want the code you ship judged by conversion rate? Catalyzed is the Rotterdam e-commerce agency that helps Shopify brands scale with sharp strategy and tight execution. We test everything. Every design goes live as an A/B test against the original, with real traffic, and the winner stays. You're the one who makes it live. As Shopify Front-end Developer you turn Figma designs into fast, pixel-perfect test variants and theme changes. You work with heavy hitters: CRO specialists who know what to test and a UX designer who knows how it should look. Spotted a good idea? Live tomorrow. Built by you. Fully remote, flexible hours. Let's catalyze. Together. Responsibilities What will your day-to-day look like? Build A/B test variants and theme changes from Figma: product pages, collections, carts and landing pages. Ship clean, fast, mobile-first front-end that works in every browser. You QA your own work before anyone else sees it. Set up variants in the testing tool and check the tracking, so every result can be trusted. Tell the team what's buildable, and how to build it faster or better. Write code the next test can build on: reusable sections and snippets, not one-off hacks. Your goal: tests live fast, bug-free, and results we can trust. Requirements You bring the code. And the care for every pixel and millisecond. At least 3 years of front-end development, with Shopify stores in production. Strong in Liquid, JavaScript, HTML and CSS, and Online Store 2.0 themes (sections, blocks, metafields). You build from Figma accurately, mobile first, and you care about page speed. Git and Shopify CLI are part of your daily work. AI-savvy: AI is part of how you code, test and QA, and you still review every line yourself. Plus: Shopify Plus and checkout extensibility, A/B testing tools (Shogun, Intelligems, Convert, VWO), Klaviyo, Rebuy, GA4 and GTM. You work independently and own your work from handover to live. Fluent English is required. Dutch is a plus. What we offer What do we bring to the table? 100% remote. Work where you work best, on hours you plan yourself. See what your code earns. Every variant you build runs as an A/B test on real traffic. Moving the reviews right under the add-to-cart button lifted add-to-cart by 25.87%. Small builds, real numbers, and you see your own. ️ Brands that want to scale. Cloudpillo, plnktn, Boombrush, Somnox: real products, real customers, real stakes. Heavy hitters. CRO specialists and designers who hand over clear briefs and clean Figma files. Start freelance, grow into the team. Show us your work for a few weeks; if it clicks on both sides, we go full-time. Ready to catalyze? Email hr@catalyzed.com (click the address, the email is ready for you). Subject: your full name exactly as on LinkedIn + Shopify Developer. Example: Ana Silva - Shopify Developer In the email: Link to your LinkedIn profile Links to 2 or 3 live Shopify stores you built or worked on, and what you did on each One build you are proud of: the challenge, how you built it, and what happened after it went live Your GitHub or code samples, if you can share them Where you are based Your availability: full-time, or how many days a week (minimum 2), and from when Your salary or rate expectation: gross, in EUR, per month (full-time) or per day (freelance) How you use AI in your development work, in one or two lines No live stores, no review. We answer every application, including a no. Niet lullen maar poetsen. We'd love to see what you build. About Catalyzed Catalyzed is the Rotterdam e-commerce agency that helps online stores scale for real, with sharp strategy and tight execution. We combine data, creativity and sprint-driven teamwork into measurable revenue growth. ‍ You work with heavy hitters: senior specialists and founders who have taken several stores from 0 to millions. You learn from real practitioners every day and see the results straight away in the numbers. ‍ Our culture is no-nonsense and ambitious. No vague retainers or endless meetings, just clear goals, smart tools and fast feedback loops. Spotted a good idea? Live tomorrow. ‍ Clients who break records and a team that makes each other better, wherever they work from: that is Catalyzed. Join us and become the catalyst behind the next growth spurt. Sounds like you? Apply via hr@catalyzed.com",
    "applicants": null,
    "publisher": "Indeed",
    "closed": false,
@@ -371,17 +430,73 @@
    "date_known": true,
    "title_junior": false,
    "traineeship": false,
-   "short_desc": "Vast Eindhoven 32-40 uur €2.800-3.600/mnd +31 6 82 33 22 36 Ben jij een enthousiaste webdeveloper? Wil je bijdragen aan het verduurzamen van de IT-sector en meegroeien met een opkomende scale-up? WAAROM AFTERSERVICE? Bij ons krijg je de kans om technisch het verschil te maken en betrokken te zijn...",
+   "short_desc": "About the role Shopify Front-end Developer Freelance to full-time 100% Remote Want the code you ship judged by conversion rate? Catalyzed is the Rotterdam e-commerce agency that helps Shopify brands scale with sharp strategy and tight execution. We test everything. Every design goes live as an A/B...",
    "benefits": [
-    "Reiskosten",
-    "Vaste baan"
+    "Thuiswerken",
+    "Flexibele uren"
    ],
    "skills": [
-    "Ruby",
-    "SQL",
-    "Machine learning",
+    "JavaScript",
+    "Go",
+    "HTML",
+    "CSS",
+    "Git",
+    "AI",
+    "Figma",
+    "UX",
+    "Mobile",
+    "Requirements",
     "Engels",
     "Nederlands"
+   ],
+   "lang": "en",
+   "linkedin": false,
+   "unrealistic_hint": false,
+   "first_seen": "2026-12-29T01:01:44.344910+00:00",
+   "match": {
+    "is_junior": false,
+    "score": 0,
+    "matched_skills": [],
+    "missing_realistic": [],
+    "ignored_unrealistic": [
+     "At least 3 years of front-end development, with Shopify stores in production"
+    ],
+    "reason": "Deze rol is ongeschikt omdat er minstens 3 jaar gerichte Shopify-ervaring wordt gevraagd, wat te senior is voor jouw profiel.",
+    "local_score": 51,
+    "ai": true,
+    "check": true,
+    "visible": false
+   }
+  },
+  {
+   "id": "dc4fccf7d049",
+   "source": "JobSpy",
+   "title": "Allround Web Developer / Content Creator",
+   "company": "Vanhaaster Reclamebureau",
+   "location": "Hoogeveen, DR, Netherlands",
+   "remote": false,
+   "posted_at": "2026-12-28T00:00:00+00:00",
+   "url": "https://nl.indeed.com/viewjob?jk=2d71676e52207099",
+   "salary": null,
+   "tags": [
+    "",
+    "parttime"
+   ],
+   "full_text": "Een telefoon veranderen in een roze banaan? Dat is tegenwoordig zo geregeld. Maar een website bouwen die aansluit bij een merk, een video monteren die de aandacht vasthoudt en social content maken die de juiste doelgroep aanspreekt? Daar komt meer bij kijken. En precies daarvoor zoeken we jou. Bij Vanhaaster draait het om nuchtere, creatieve oplossingen, korte lijnen en geen agency-poeha. Voor onze studio (in Hoogeveen) zoeken we iemand die websites ontwerpt, bouwt en onderhoudt, strakke video- en socialmedia-edits maakt. Wat ga je doen? Bouwen, doorontwikkelen en onderhouden van WordPress websites. Uitvoeren van onderhoud, updates, performance checks en responsive aanpassingen aan bestaande klantprojecten. Monteren en exporteren van korte video's voor social media en campagnes in Premiere Pro Onderzoeken, testen en inzetten van AI-tools en slimme workflows om werk sneller en beter te maken. Wat zoeken wij? Wij zoeken iemand met: Aantoonbare ervaring met WordPress en een sterke basis in HTML, CSS, JavaScript en technisch websitebeheer. Ervaring met Premiere Pro of een vergelijkbaar montageprogramma. Kennis van After Effects (een pré, geen vereiste). Een gedreven en nieuwsgierige houding. Een zelfstandige werkhouding en het vermogen om goed samen te werken. Wat bieden wij? Bij Vanhaaster kun je rekenen op: Een veelzijdige functie binnen een nuchter en creatief team met korte lijnen. De ruimte om actief mee te denken en te werken aan nieuwe AI-toepassingen binnen ons bureau. Afwisselende projecten voor uiteenlopende klanten en merken, waarbij je jouw werk daadwerkelijk terugziet. Arbeidsvoorwaarden die aansluiten bij jouw kennis en ervaring. Denk je dat je binnen ons team past? We maken graag kennis met je. Stuur je cv en je portfolio naar info@vanhaaster.nl of bel 0528-348450 . Verwacht aantal uur: 32.0 – 40.0 per week Werklocatie: Fysiek",
+   "applicants": null,
+   "publisher": "Indeed",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": false,
+   "traineeship": false,
+   "short_desc": "Een telefoon veranderen in een roze banaan? Dat is tegenwoordig zo geregeld. Maar een website bouwen die aansluit bij een merk, een video monteren die de aandacht vasthoudt en social content maken die de juiste doelgroep aanspreekt? Daar komt meer bij kijken. En precies daarvoor zoeken we jou. Bij...",
+   "benefits": [],
+   "skills": [
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "AI"
    ],
    "lang": "nl",
    "linkedin": false,
@@ -389,18 +504,19 @@
    "first_seen": "2026-12-28T16:26:34.675352+00:00",
    "match": {
     "is_junior": true,
-    "score": 90,
+    "score": 75,
     "matched_skills": [
-     "Webdevelopment",
-     "Testing",
-     "Klantcontact"
+     "JavaScript",
+     "AI-tools",
+     "Websitebeheer"
     ],
     "missing_realistic": [
-     "Ruby on Rails"
+     "WordPress",
+     "Premiere Pro"
     ],
     "ignored_unrealistic": [],
-    "reason": "Je hebt een sterke achtergrond als webdeveloper en past qua niveau perfect in deze startersfunctie bij een scale-up.",
-    "local_score": 53,
+    "reason": "Je hebt goede webvaardigheden en interesse in AI, hoewel WordPress en videobewerking niet expliciet uit je cv blijken.",
+    "local_score": 65,
     "ai": true,
     "check": false,
     "visible": true
@@ -522,61 +638,6 @@
    }
   },
   {
-   "id": "44acff354dce",
-   "source": "JobSpy",
-   "title": "Functioneel Beheerder Zorgapplicaties",
-   "company": "BrabantZorg",
-   "location": "Oss, NB, Netherlands",
-   "remote": false,
-   "posted_at": "2026-12-28T00:00:00+00:00",
-   "url": "https://nl.indeed.com/viewjob?jk=39dbe780ac221fab",
-   "salary": "€3502 - €4822 per maand",
-   "tags": [
-    "",
-    "parttime"
-   ],
-   "full_text": "Dit ga je doen Technologie die het werk van zorgprofessionals écht makkelijker maakt. Daar zet jij je als Functioneel Beheerder Zorgapplicaties bij BrabantZorg dagelijks voor in. Met jouw expertise zorg je ervoor dat onze zorgapplicaties PUUR., Medimo en Ysis optimaal aansluiten op de dagelijkse zorgpraktijk. Binnen BrabantZorg werken we vanuit een ‘cloud tenzij’-strategie in een moderne, agile IT-omgeving. Technologische ontwikkelingen, updates en nieuwe functionaliteiten volgen elkaar in hoog tempo op. Juist die dynamiek maakt jouw werk uitdagend. Vanuit jouw expertise behoud je het overzicht, anticipeer je op veranderingen en vertaal je gebruikersbehoeften naar slimme, toekomstbestendige oplossingen. Jouw werkzaamheden bestaan onder andere uit: Functioneel beheren, optimaliseren en doorontwikkelen van de zorgapplicaties PUUR., Medimo en Ysis. Analyseren en oplossen van tweedelijns gebruikersvragen en beoordelen van incidenten en wijzigingsverzoeken, aanvullend op de werkzaamheden van het Serviceteam. Vertalen van gebruikerswensen naar functionele oplossingen en concrete wijzigingsvoorstellen. Opstellen van functionele ontwerpen, wijzigingsnotities, testscenario's en werkinstructies. Monitoren van updates en upgrades, beoordelen van de impact op zorgprocessen en begeleiden van implementaties. Adviseren van zorgprofessionals en leidinggevenden over het optimale gebruik van applicaties. Bewaken van kwaliteit, informatiebeveiliging, autorisaties en naleving van AVG-richtlijnen. Signaleren van verbeterkansen binnen zorgprocessen en applicaties en deze vertalen naar concrete verbeterinitiatieven. Als verbindende schakel tussen zorgprofessionals, leveranciers, ICT en Informatiemanagement zorg je ervoor dat onze applicaties betrouwbaar, gebruiksvriendelijk en toekomstbestendig blijven. Dit krijg je van ons Een veelzijdige functie waarin jouw technische en procesmatige expertise direct bijdraagt aan de kwaliteit van onze zorg. Volop ruimte voor eigen initiatief, verantwoordelijkheid en professionele ontwikkeling binnen een organisatie die volop investeert in digitalisering. Daarnaast kun je rekenen op: Een dienstverband van 32 tot 36 uur per week. Salaris volgens de cao VVT, FWG 50, aangevuld met 8% vakantiegeld, een volledige dertiende maand en een goede pensioenregeling. Persoonlijke en professionele ontwikkelmogelijkheden via de BrabantZorg Academie en GoodHabitz. Een werkomgeving met vertrouwen, verantwoordelijkheid en korte lijnen. Aandacht voor jouw gezondheid en vitaliteit, onder andere met gratis fruit op de werkvloer. Aantrekkelijke extra's, zoals een fiets- of laptopregeling met fiscaal voordeel en collectieve verzekeringsmogelijkheden. Dit ben jij Met jouw analytische vermogen en procesgerichte blik weet je snel de verbinding te leggen tussen gebruikersbehoeften, zorgprocessen en technologische mogelijkheden. Een omgeving waarin veranderingen elkaar snel opvolgen geeft jou energie. Daarbij houd je overzicht, neem je initiatief en weet je verschillende stakeholders mee te nemen in ontwikkelingen. Voor jou is een wijziging pas succesvol wanneer gebruikers er daadwerkelijk beter mee kunnen werken. Verder breng je mee: Hbo werk- en denkniveau. Ervaring als functioneel beheerder, applicatiebeheerder of in een vergelijkbare functie. Affiniteit met de zorg en inzicht in de manier waarop applicaties het primaire zorgproces ondersteunen. Sterke analytische, procesmatige en communicatieve vaardigheden. Bij voorkeur ervaring met PUUR., Medimo, Ysis of andere zorgapplicaties. Kennis van TOPdesk en zorgprocessen binnen de VVT is een pré. Bouw met jouw expertise mee aan de digitale toekomst van onze zorg. Solliciteer via de sollicitatiebutton. Wil je eerst meer weten over de functie? Neem dan voor inhoudelijke vragen contact op met een van de teammanagers: Marije Brugman via 06-48008789 of Ellen van den Brand via 06-55160739. We beoordelen sollicitaties doorlopend en sluiten de vacature zodra we de juiste persoon hebben gevonden. Acquisitie naar aanleiding van deze vacature wordt niet op prijs gesteld. Opleidingsniveau: hbo/wo",
-   "applicants": null,
-   "publisher": "Indeed",
-   "closed": false,
-   "closed_reason": "",
-   "date_known": true,
-   "title_junior": false,
-   "traineeship": false,
-   "short_desc": "Dit ga je doen Technologie die het werk van zorgprofessionals écht makkelijker maakt. Daar zet jij je als Functioneel Beheerder Zorgapplicaties bij BrabantZorg dagelijks voor in. Met jouw expertise zorg je ervoor dat onze zorgapplicaties PUUR., Medimo en Ysis optimaal aansluiten op de dagelijkse...",
-   "benefits": [
-    "Pensioen",
-    "32-36 uur",
-    "Laptop"
-   ],
-   "skills": [
-    "Agile",
-    "Security"
-   ],
-   "lang": "nl",
-   "linkedin": false,
-   "unrealistic_hint": false,
-   "first_seen": "2026-12-28T16:26:34.675352+00:00",
-   "match": {
-    "is_junior": true,
-    "score": 80,
-    "matched_skills": [
-     "Agile",
-     "Klantgericht",
-     "Informatiebeveiliging"
-    ],
-    "missing_realistic": [
-     "Ervaring met specifiek functioneel beheer in de zorg"
-    ],
-    "ignored_unrealistic": [],
-    "reason": "Je analytische en communicatieve vaardigheden passen goed bij een functie waarin je processen vertaalt naar IT-oplossingen.",
-    "local_score": 100,
-    "ai": true,
-    "check": false,
-    "visible": true
-   }
-  },
-  {
    "id": "dbe860bba59e",
    "source": "JobSpy",
    "title": "Functioneel beheerder AFAS ERP",
@@ -628,6 +689,61 @@
     "ignored_unrealistic": [],
     "reason": "Je hebt ervaring met support en testen, maar mist specifieke kennis van AFAS ERP.",
     "local_score": 65,
+    "ai": true,
+    "check": false,
+    "visible": true
+   }
+  },
+  {
+   "id": "44acff354dce",
+   "source": "JobSpy",
+   "title": "Functioneel Beheerder Zorgapplicaties",
+   "company": "BrabantZorg",
+   "location": "Oss, NB, Netherlands",
+   "remote": false,
+   "posted_at": "2026-12-28T00:00:00+00:00",
+   "url": "https://nl.indeed.com/viewjob?jk=39dbe780ac221fab",
+   "salary": "€3502 - €4822 per maand",
+   "tags": [
+    "",
+    "parttime"
+   ],
+   "full_text": "Dit ga je doen Technologie die het werk van zorgprofessionals écht makkelijker maakt. Daar zet jij je als Functioneel Beheerder Zorgapplicaties bij BrabantZorg dagelijks voor in. Met jouw expertise zorg je ervoor dat onze zorgapplicaties PUUR., Medimo en Ysis optimaal aansluiten op de dagelijkse zorgpraktijk. Binnen BrabantZorg werken we vanuit een ‘cloud tenzij’-strategie in een moderne, agile IT-omgeving. Technologische ontwikkelingen, updates en nieuwe functionaliteiten volgen elkaar in hoog tempo op. Juist die dynamiek maakt jouw werk uitdagend. Vanuit jouw expertise behoud je het overzicht, anticipeer je op veranderingen en vertaal je gebruikersbehoeften naar slimme, toekomstbestendige oplossingen. Jouw werkzaamheden bestaan onder andere uit: Functioneel beheren, optimaliseren en doorontwikkelen van de zorgapplicaties PUUR., Medimo en Ysis. Analyseren en oplossen van tweedelijns gebruikersvragen en beoordelen van incidenten en wijzigingsverzoeken, aanvullend op de werkzaamheden van het Serviceteam. Vertalen van gebruikerswensen naar functionele oplossingen en concrete wijzigingsvoorstellen. Opstellen van functionele ontwerpen, wijzigingsnotities, testscenario's en werkinstructies. Monitoren van updates en upgrades, beoordelen van de impact op zorgprocessen en begeleiden van implementaties. Adviseren van zorgprofessionals en leidinggevenden over het optimale gebruik van applicaties. Bewaken van kwaliteit, informatiebeveiliging, autorisaties en naleving van AVG-richtlijnen. Signaleren van verbeterkansen binnen zorgprocessen en applicaties en deze vertalen naar concrete verbeterinitiatieven. Als verbindende schakel tussen zorgprofessionals, leveranciers, ICT en Informatiemanagement zorg je ervoor dat onze applicaties betrouwbaar, gebruiksvriendelijk en toekomstbestendig blijven. Dit krijg je van ons Een veelzijdige functie waarin jouw technische en procesmatige expertise direct bijdraagt aan de kwaliteit van onze zorg. Volop ruimte voor eigen initiatief, verantwoordelijkheid en professionele ontwikkeling binnen een organisatie die volop investeert in digitalisering. Daarnaast kun je rekenen op: Een dienstverband van 32 tot 36 uur per week. Salaris volgens de cao VVT, FWG 50, aangevuld met 8% vakantiegeld, een volledige dertiende maand en een goede pensioenregeling. Persoonlijke en professionele ontwikkelmogelijkheden via de BrabantZorg Academie en GoodHabitz. Een werkomgeving met vertrouwen, verantwoordelijkheid en korte lijnen. Aandacht voor jouw gezondheid en vitaliteit, onder andere met gratis fruit op de werkvloer. Aantrekkelijke extra's, zoals een fiets- of laptopregeling met fiscaal voordeel en collectieve verzekeringsmogelijkheden. Dit ben jij Met jouw analytische vermogen en procesgerichte blik weet je snel de verbinding te leggen tussen gebruikersbehoeften, zorgprocessen en technologische mogelijkheden. Een omgeving waarin veranderingen elkaar snel opvolgen geeft jou energie. Daarbij houd je overzicht, neem je initiatief en weet je verschillende stakeholders mee te nemen in ontwikkelingen. Voor jou is een wijziging pas succesvol wanneer gebruikers er daadwerkelijk beter mee kunnen werken. Verder breng je mee: Hbo werk- en denkniveau. Ervaring als functioneel beheerder, applicatiebeheerder of in een vergelijkbare functie. Affiniteit met de zorg en inzicht in de manier waarop applicaties het primaire zorgproces ondersteunen. Sterke analytische, procesmatige en communicatieve vaardigheden. Bij voorkeur ervaring met PUUR., Medimo, Ysis of andere zorgapplicaties. Kennis van TOPdesk en zorgprocessen binnen de VVT is een pré. Bouw met jouw expertise mee aan de digitale toekomst van onze zorg. Solliciteer via de sollicitatiebutton. Wil je eerst meer weten over de functie? Neem dan voor inhoudelijke vragen contact op met een van de teammanagers: Marije Brugman via 06-48008789 of Ellen van den Brand via 06-55160739. We beoordelen sollicitaties doorlopend en sluiten de vacature zodra we de juiste persoon hebben gevonden. Acquisitie naar aanleiding van deze vacature wordt niet op prijs gesteld. Opleidingsniveau: hbo/wo",
+   "applicants": null,
+   "publisher": "Indeed",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": false,
+   "traineeship": false,
+   "short_desc": "Dit ga je doen Technologie die het werk van zorgprofessionals écht makkelijker maakt. Daar zet jij je als Functioneel Beheerder Zorgapplicaties bij BrabantZorg dagelijks voor in. Met jouw expertise zorg je ervoor dat onze zorgapplicaties PUUR., Medimo en Ysis optimaal aansluiten op de dagelijkse...",
+   "benefits": [
+    "Pensioen",
+    "32-36 uur",
+    "Laptop"
+   ],
+   "skills": [
+    "Agile",
+    "Security"
+   ],
+   "lang": "nl",
+   "linkedin": false,
+   "unrealistic_hint": false,
+   "first_seen": "2026-12-28T16:26:34.675352+00:00",
+   "match": {
+    "is_junior": true,
+    "score": 80,
+    "matched_skills": [
+     "Agile",
+     "Klantgericht",
+     "Informatiebeveiliging"
+    ],
+    "missing_realistic": [
+     "Ervaring met specifiek functioneel beheer in de zorg"
+    ],
+    "ignored_unrealistic": [],
+    "reason": "Je analytische en communicatieve vaardigheden passen goed bij een functie waarin je processen vertaalt naar IT-oplossingen.",
+    "local_score": 100,
     "ai": true,
     "check": false,
     "visible": true
@@ -853,20 +969,20 @@
    }
   },
   {
-   "id": "d77e1885409a",
+   "id": "3baa80f8ad64",
    "source": "JobSpy",
-   "title": "Data Scientist",
-   "company": "BridgeFund",
-   "location": "Amsterdam Zuid, NH, Netherlands",
+   "title": "Business Analyst",
+   "company": "BEEQUIP",
+   "location": "Rotterdam, ZH, Netherlands",
    "remote": false,
    "posted_at": "2026-12-28T00:00:00+00:00",
-   "url": "https://nl.indeed.com/viewjob?jk=97156485ce4ab35d",
-   "salary": "€5085 - €5743 per maand",
+   "url": "https://nl.indeed.com/viewjob?jk=37d3fbe04e009ef5",
+   "salary": null,
    "tags": [
     "",
     "fulltime"
    ],
-   "full_text": "Are you ready to turn complex data and signals into smarter lending decisions? As our Data Scientist, you’ll build and improve the models and decision logic that power credit acceptance and portfolio steering across BridgeFund. Your role As a Data Scientist, you help move BridgeFund further toward automated, data-driven lending decisions while balancing risk appetite and growth. Working alongside data scientists, engineers, analysts, and risk specialists, you’ll use modern tooling and agentic workflows to experiment, validate models, and partner with stakeholders to ship practical solutions across two streams: new clients (from application to payout: who we fund, for how much and on what terms) and existing clients (from payout onwards: monitoring risk, follow-up funding and recovery). Your responsibilities Develop and improve the models that estimate risk and help decide who we fund, for how much and on what terms. Dig into bank transaction, bureau and application data, and prove whether a new idea beats what we use today. Run impact analyses and align changes with Risk and business stakeholders. Bring your work to production together with our engineers, and investigate when something looks off. Refine automated modelling loops, agent instructions, and review checks. Brainstorm with other teams about their problems and turn ideas into practical solutions. Who we are While small businesses drive the economy, when it comes to financing, traditional systems still move at the speed of paper. We founded BridgeFund in 2018 to change that. We've stripped away the bureaucracy: an entrepreneur applies in just five minutes, and our advanced technology processes the data quickly and efficiently. By combining cutting-edge automation with real human logic, we make financing decisions that are both fast and fair. We grew 55% last year and we have proudly fast-tracked over €1B in loans to entrepreneurs. Our next goal? To scale our data capabilities by making our platform even sharper, ensuring support for the next generation of entrepreneurs. What you bring Minimum 2 years of experience in building predictive models that run in production. A solid foundation in statistics and machine learning (e.g. out-of-time validation, calibration). You know when a model is truly better, and when it only looks better. Good Python and SQL skills, and code that a teammate can review and build on Affinity with agentic development (e.g. Claude Code). You're curious what it can do and critical of what it produces. You're pragmatic, explain your choices clearly to people without a data background, and enjoy it when they challenge you Experience with credit risk, Databricks or bank transaction data is a plus, not a requirement What we offer A competitive salary between €5,085 and €5,743 based on 40 hours per week. Growth is intentional here. We use an internal competency framework to help you track your progress and continuously evolve in your role. A hybrid model, requiring three days per week in our office. 6% pension via ASR Doen Pensioen 25 paid vacation days and 8% holiday allowance Four weeks per year of remote work from abroad Travel allowance of €0.25 per kilometer (even if you cycle) €40 Epassi budget per month for things like TrainMore, Uber, or a day out BridgeFund Academy for personal growth, learning, and coaching Annual Learning & Development budget of €1,500 for your professional growth Modern workspace with a MacBook, open areas, quiet zones, and zero ceiling tiles Bridge Day: one extra day off for something that matters to you Company boat The Royal Ted for team events or private use Sports activities such as boxing classes and a running club 50% paid lunches Free snacks: healthy and not-so-healthy Friday drinks, quarterly parties, and team outings BridgeFun(d) bar with DJ booth, stage, and karaoke Curious? Good. That is usually how the best scientists start here at BridgeFund. Apply directly! For additional questions only, reach out to Anna-Maria at annamaria.oikonomou@bridgefund.nl. We would love to hear what you would build next.",
+   "full_text": "Beequip financiert zwaar rollend, rijdend en varend materieel voor de bouw, infra, agri- en logistieke sector. Wij zijn er voor ondernemers en starters die dóór moeten. Voor al die MKB’ers die de motor zijn van de economie. Beequip is opgericht om het anders te doen. Sneller, slimmer, menselijker. Wij geloven in leaseoplossingen die meebewegen mét ondernemers, niet andersom. Deze rol staat met één been in de business en één been in data, met het accent op de business. Je wacht niet tot er een vraag binnenkomt. Je maakt Beequip continu beter en stelt zelf de vragen: waar zit frictie, waar lekt tijd of marge weg, en wat levert het meeste op? Daar bouw je de oplossing voor, met data en AI. De afgelopen twee jaar hebben we al onze core-systemen gemigreerd. Het resultaat: een moderne stack zonder legacy. Snowflake als kloppend hart, dbt voor transformaties, Airflow voor orkestratie en Sigma voor de business. Snowflake groeit door van datawarehouse naar volwaardig AI-platform: het datateam heeft daarop met Cortex het volledige AI-systeem ingericht. Bij ons zijn data en AI één product. Collega's werken zelf met data en stellen vragen aan onze AI-agents, dus losse vragen beantwoorden is niet waar jouw waarde zit. Het fundament is de semantische laag. Hoe definiëren we een actieve klant, een achterstand of nieuwe productie? Hoe scherper die definities, hoe beter dashboards én AI-agents dezelfde, juiste antwoorden geven. Jouw uitdaging Je analyseert vraagstukken en processen in de hele organisatie en vertaalt die naar concrete verbeteringen. Je maakt projectplannen voor verbeteringen van complexe processen en brengt ze tot implementatie, samen met de teams die het raakt. Je bereidt tactische keuzes voor. Je bouwt dashboards, self-service en AI-toepassingen waarmee collega's zelf verder kunnen. Je legt samen met de data engineers businessbegrippen vast in de semantische laag. Je bent de brug tussen business, tech en het datateam, en maakt complexe onderwerpen begrijpelijk voor het MT. Je bent vraagbaak en mentor voor collega's in het werken met data en AI, en bouwt mee aan een datagedreven cultuur. Jouw impact Je maakt Beequip aantoonbaar efficiënter. Processen bij sales, risk, finance en operations lopen sneller en met minder handwerk. Collega's beslissen sneller en beter, omdat de definities kloppen en ze zelf met data en AI-agents aan de slag kunnen. Je verbeteringen zijn gemeten: van nulmeting tot resultaat. Wat werkt schaal je op, wat niet werkt stop je bewust. Je werkt hands-on met AI: je hebt zelf agents, skills of AI-workflows gebouwd en je weet hoe je de kwaliteit ervan bewaakt. Je hebt een aantal jaar ervaring als business- of data-analist, of in een vergelijkbare rol, bij voorkeur in een dynamische en datarijke omgeving zoals een scale-up, (strategie)consulting of financial services. Je bent sterk in SQL; met Python kun je goed uit de voeten. Je hebt ervaring met een BI-tool zoals Sigma, Looker of Tableau. Je weet wat een goed dashboard is, en wanneer een dashboard niet het antwoord is. Je denkt in problemen en oplossingen, niet in rapportages: je vertaalt een kans naar een aanpak en een aanpak naar resultaat, en je vertelt dat verhaal helder aan iedereen, van MT tot werkvloer. Je neemt het stuur en bent eigenaar van de uitkomst: een oplossing is voor jou pas af als die gebruikt wordt, iets oplevert en blijft draaien. Je bent nieuwsgierig, legt de lat hoog en blijft leren. Dat weegt voor ons zwaarder dan welke tool je al beheerst: je test ideeën, leert van wat niet werkt en maakt je nieuwe dingen snel eigen. Je spreekt en schrijft vloeiend Nederlands en Engels. Het allerbelangrijkste: je bent helemaal jezelf.",
    "applicants": null,
    "publisher": "Indeed",
    "closed": false,
@@ -874,39 +990,39 @@
    "date_known": true,
    "title_junior": false,
    "traineeship": false,
-   "short_desc": "Are you ready to turn complex data and signals into smarter lending decisions? As our Data Scientist, you’ll build and improve the models and decision logic that power credit acceptance and portfolio steering across BridgeFund. Your role As a Data Scientist, you help move BridgeFund further toward...",
+   "short_desc": "Beequip financiert zwaar rollend, rijdend en varend materieel voor de bouw, infra, agri- en logistieke sector. Wij zijn er voor ondernemers en starters die dóór moeten. Voor al die MKB’ers die de motor zijn van de economie. Beequip is opgericht om het anders te doen. Sneller, slimmer, menselijker....",
    "benefits": [
-    "Thuiswerken",
-    "Opleidingsbudget",
-    "Pensioen",
-    "Laptop",
-    "Reiskosten",
     "Coaching"
    ],
    "skills": [
     "Python",
     "SQL",
-    "Machine learning",
-    "Databricks"
+    "AI",
+    "Tableau",
+    "Consultancy",
+    "Engels",
+    "Nederlands"
    ],
-   "lang": "en",
+   "lang": "nl",
    "linkedin": false,
    "unrealistic_hint": false,
-   "first_seen": "2026-12-29T01:01:44.344910+00:00",
+   "first_seen": "2026-12-29T08:13:04.988660+00:00",
    "match": {
     "is_junior": false,
-    "score": 50,
+    "score": 40,
     "matched_skills": [
-     "Python"
+     "Data Science"
     ],
     "missing_realistic": [
-     "Modelleren van kredietrisico's"
+     "Ervaring met Snowflake",
+     "Bedrijfsanalist ervaring"
     ],
     "ignored_unrealistic": [
-     "Ervaren Data Scientist"
+     "Volledige AI-systeem inrichten met Snowflake Cortex",
+     "Complexe core-systemen migraties"
     ],
-    "reason": "Je hebt enige ervaring met Python en data-analytische vakken tijdens je studie, maar de vacature vraagt om een zelfstandige data scientist voor risicomodellen.",
-    "local_score": 65,
+    "reason": "Deze rol vraagt meer senior bedrijfskundige ervaring en specifieke data-stackkennis dan je als starter meeneemt.",
+    "local_score": 72,
     "ai": true,
     "check": false,
     "visible": false
@@ -1074,6 +1190,66 @@
     "ai": true,
     "check": false,
     "visible": true
+   }
+  },
+  {
+   "id": "d77e1885409a",
+   "source": "JobSpy",
+   "title": "Data Scientist",
+   "company": "BridgeFund",
+   "location": "Amsterdam Zuid, NH, Netherlands",
+   "remote": false,
+   "posted_at": "2026-12-28T00:00:00+00:00",
+   "url": "https://nl.indeed.com/viewjob?jk=97156485ce4ab35d",
+   "salary": "€5085 - €5743 per maand",
+   "tags": [
+    "",
+    "fulltime"
+   ],
+   "full_text": "Are you ready to turn complex data and signals into smarter lending decisions? As our Data Scientist, you’ll build and improve the models and decision logic that power credit acceptance and portfolio steering across BridgeFund. Your role As a Data Scientist, you help move BridgeFund further toward automated, data-driven lending decisions while balancing risk appetite and growth. Working alongside data scientists, engineers, analysts, and risk specialists, you’ll use modern tooling and agentic workflows to experiment, validate models, and partner with stakeholders to ship practical solutions across two streams: new clients (from application to payout: who we fund, for how much and on what terms) and existing clients (from payout onwards: monitoring risk, follow-up funding and recovery). Your responsibilities Develop and improve the models that estimate risk and help decide who we fund, for how much and on what terms. Dig into bank transaction, bureau and application data, and prove whether a new idea beats what we use today. Run impact analyses and align changes with Risk and business stakeholders. Bring your work to production together with our engineers, and investigate when something looks off. Refine automated modelling loops, agent instructions, and review checks. Brainstorm with other teams about their problems and turn ideas into practical solutions. Who we are While small businesses drive the economy, when it comes to financing, traditional systems still move at the speed of paper. We founded BridgeFund in 2018 to change that. We've stripped away the bureaucracy: an entrepreneur applies in just five minutes, and our advanced technology processes the data quickly and efficiently. By combining cutting-edge automation with real human logic, we make financing decisions that are both fast and fair. We grew 55% last year and we have proudly fast-tracked over €1B in loans to entrepreneurs. Our next goal? To scale our data capabilities by making our platform even sharper, ensuring support for the next generation of entrepreneurs. What you bring Minimum 2 years of experience in building predictive models that run in production. A solid foundation in statistics and machine learning (e.g. out-of-time validation, calibration). You know when a model is truly better, and when it only looks better. Good Python and SQL skills, and code that a teammate can review and build on Affinity with agentic development (e.g. Claude Code). You're curious what it can do and critical of what it produces. You're pragmatic, explain your choices clearly to people without a data background, and enjoy it when they challenge you Experience with credit risk, Databricks or bank transaction data is a plus, not a requirement What we offer A competitive salary between €5,085 and €5,743 based on 40 hours per week. Growth is intentional here. We use an internal competency framework to help you track your progress and continuously evolve in your role. A hybrid model, requiring three days per week in our office. 6% pension via ASR Doen Pensioen 25 paid vacation days and 8% holiday allowance Four weeks per year of remote work from abroad Travel allowance of €0.25 per kilometer (even if you cycle) €40 Epassi budget per month for things like TrainMore, Uber, or a day out BridgeFund Academy for personal growth, learning, and coaching Annual Learning & Development budget of €1,500 for your professional growth Modern workspace with a MacBook, open areas, quiet zones, and zero ceiling tiles Bridge Day: one extra day off for something that matters to you Company boat The Royal Ted for team events or private use Sports activities such as boxing classes and a running club 50% paid lunches Free snacks: healthy and not-so-healthy Friday drinks, quarterly parties, and team outings BridgeFun(d) bar with DJ booth, stage, and karaoke Curious? Good. That is usually how the best scientists start here at BridgeFund. Apply directly! For additional questions only, reach out to Anna-Maria at annamaria.oikonomou@bridgefund.nl. We would love to hear what you would build next.",
+   "applicants": null,
+   "publisher": "Indeed",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": false,
+   "traineeship": false,
+   "short_desc": "Are you ready to turn complex data and signals into smarter lending decisions? As our Data Scientist, you’ll build and improve the models and decision logic that power credit acceptance and portfolio steering across BridgeFund. Your role As a Data Scientist, you help move BridgeFund further toward...",
+   "benefits": [
+    "Thuiswerken",
+    "Opleidingsbudget",
+    "Pensioen",
+    "Laptop",
+    "Reiskosten",
+    "Coaching"
+   ],
+   "skills": [
+    "Python",
+    "SQL",
+    "Machine learning",
+    "Databricks"
+   ],
+   "lang": "en",
+   "linkedin": false,
+   "unrealistic_hint": false,
+   "first_seen": "2026-12-29T01:01:44.344910+00:00",
+   "match": {
+    "is_junior": false,
+    "score": 50,
+    "matched_skills": [
+     "Python"
+    ],
+    "missing_realistic": [
+     "Modelleren van kredietrisico's"
+    ],
+    "ignored_unrealistic": [
+     "Ervaren Data Scientist"
+    ],
+    "reason": "Je hebt enige ervaring met Python en data-analytische vakken tijdens je studie, maar de vacature vraagt om een zelfstandige data scientist voor risicomodellen.",
+    "local_score": 65,
+    "ai": true,
+    "check": false,
+    "visible": false
    }
   },
   {
@@ -3040,7 +3216,7 @@
    "tags": [
     "Product"
    ],
-   "full_text": "We're looking for a junior data analyst with 1-2 years of experience who wants to learn broadly. You'll cover the full data lifecycle, from ETL and analytics engineering to analysis, reporting, automation, and AI, at a fast-moving SaaS company, working with every team to help them make better decisions and our product surface the right insights. About Trengo Welcome to the forefront of AI-driven communication. At Trengo, we’re redefining the industry by replacing repetitive work with meaningful conversations through our AI-powered customer engagement platform. We unify communication channels and leverage agentic AI to deliver proactive, human-like service, boosting efficiency for thousands of businesses worldwide. As a fast-moving Dutch scale-up, backed by a $36M Series A and an official WhatsApp Business Solutions Provider, we thrive on acceleration. Your expertise will drive growth: you’ll make a strategic impact, champion AI innovation, and help shape the product roadmap. You’ll do this alongside an international team guided by our Dynamic pace, Future-proof mindset, Ownership, and Open culture. What your role looks like Build and maintain ETL pipelines into and out of our warehouse, data models, and data architecture together with our infrastructure and engineering teams Help step up our data governance, quality, and privacy, in our data products and beyond: documentation, metric definitions, data quality monitoring, and privacy controls such as PII access and data erasure Help enable every team in the company to get their own insights, with reliable, well-documented data, a semantic layer, and a data catalog that people and AI tools can use for self-service analytics Support the datasets, pipelines, and definitions behind analytics features in the Trengo platform Do data analysis and report the insights in a way that helps teams act on them; help find the right solution for each business problem, from a simple analysis to a predictive model, for decisions on churn, pipeline health, marketing effectiveness, and customer operations Build automations and use AI in our pipelines and workflows, so teams get answers faster and spend less time on manual work What you’ll bring Solid SQL and data modelling, experience with a data warehouse, and an understanding of data architecture and the ETL/ELT flow as a concept; dbt and BigQuery are a strong plus, and other tools are welcome A good understanding of what makes analytics self-service: reliable, well-modelled, well-documented data that people and AI tools can use Focused on outcomes: you keep the goal in view and want to learn to tell when a request for more content or more data output won't bring value to teams or customers A hyper-learner with a people-first mindset: you enjoy working with colleagues from every team, you want to understand what you build, and you ask when something is unclear Resourceful with AI: you use it to learn and build, and you understand the concept behind what it produces; you keep a mental picture of how the parts connect and depend on each other, and you can explain it to others A plus: the concepts of statistics (sample size, statistical significance, experimentation) and predictive modelling Stack: BlazeSQL · Cursor · SQL · BigQuery · Looker Studio · Google Cloud Platform · dbt · Git · Python (a plus) What you'll grow into You'll start by joining stakeholder meetings to build context, then build what comes out of them. Over time you'll take on more ownership, speak for the data team in more conversations, and go deeper where your strengths and the team's needs meet. Our tech & AI mindset AI is not a buzzword at Trengo. It is part of how we build and operate. You’ll work with AI-driven features, automation, data, or tools that help us move faster and smarter. We value thoughtful use of AI that creates real value for customers and teams. What’s in it for you? We believe in supporting you to perform at your best and grow with us: 🚀 A key role where you’ll make a visible impact in a vibrant scale-up environment. 🌍 Hybrid working + 60 days per year to work abroad. 🧘 Mental health support with free sessions from on-demand psychologists (OpenUp). 📚 Learning budget + 2 extra days off to attend courses or conferences. 🌴 28 vacation days to rest, recharge, and travel 🚆 Travel reimbursement to our Utrecht HQ. 📶 Monthly internet & phone allowance to stay connected. 🍴 Daily warm lunches prepared by our workplace experience team when you’re at our beautiful Utrecht office. 💼 Pension contribution to help you plan for the future. 🛫 Sabbatical: After two years, enjoy up to three months away (unpaid) to rest, recharge, or see the world. 🔍 Our hiring process Introductory call – First conversation with our Talent team. Manager interview – Deep dive into experience and expectations. Practical assignment – Role-related, real-world challenge. Team connection – Meet future colleagues and confirm mutual fit. We aim to keep the process clear, fair, and timely, and we’ll keep you informed at every step. Join us in building the future of customer engagement — we’d love to have you on the team. 👉 Apply today and let’s grow together! We believe great ideas come from diverse perspectives. If you’re excited about this role but don’t meet every requirement, we encourage you to apply. #LI-Hybrid #LI-MT1 Find Jobs in Netherlands on Arbeitnow",
+   "full_text": "We're looking for a junior data analyst with 1-2 years of experience who wants to learn broadly. You'll cover the full data lifecycle, from ETL and analytics engineering to analysis, reporting, automation, and AI, at a fast-moving SaaS company, working with every team to help them make better decisions and our product surface the right insights. About Trengo Welcome to the forefront of AI-driven communication. At Trengo, we’re redefining the industry by replacing repetitive work with meaningful conversations through our AI-powered customer engagement platform. We unify communication channels and leverage agentic AI to deliver proactive, human-like service, boosting efficiency for thousands of businesses worldwide. As a fast-moving Dutch scale-up, backed by a $36M Series A and an official WhatsApp Business Solutions Provider, we thrive on acceleration. Your expertise will drive growth: you’ll make a strategic impact, champion AI innovation, and help shape the product roadmap. You’ll do this alongside an international team guided by our Dynamic pace, Future-proof mindset, Ownership, and Open culture. What your role looks like Build and maintain ETL pipelines into and out of our warehouse, data models, and data architecture together with our infrastructure and engineering teams Help step up our data governance, quality, and privacy, in our data products and beyond: documentation, metric definitions, data quality monitoring, and privacy controls such as PII access and data erasure Help enable every team in the company to get their own insights, with reliable, well-documented data, a semantic layer, and a data catalog that people and AI tools can use for self-service analytics Support the datasets, pipelines, and definitions behind analytics features in the Trengo platform Do data analysis and report the insights in a way that helps teams act on them; help find the right solution for each business problem, from a simple analysis to a predictive model, for decisions on churn, pipeline health, marketing effectiveness, and customer operations Build automations and use AI in our pipelines and workflows, so teams get answers faster and spend less time on manual work What you’ll bring Solid SQL and data modelling, experience with a data warehouse, and an understanding of data architecture and the ETL/ELT flow as a concept; dbt and BigQuery are a strong plus, and other tools are welcome A good understanding of what makes analytics self-service: reliable, well-modelled, well-documented data that people and AI tools can use Focused on outcomes: you keep the goal in view and want to learn to tell when a request for more content or more data output won't bring value to teams or customers A hyper-learner with a people-first mindset: you enjoy working with colleagues from every team, you want to understand what you build, and you ask when something is unclear Resourceful with AI: you use it to learn and build, and you understand the concept behind what it produces; you keep a mental picture of how the parts connect and depend on each other, and you can explain it to others A plus: the concepts of statistics (sample size, statistical significance, experimentation) and predictive modelling Stack: BlazeSQL · Cursor · SQL · BigQuery · Looker Studio · Google Cloud Platform · dbt · Git · Python (a plus) What you'll grow into You'll start by joining stakeholder meetings to build context, then build what comes out of them. Over time you'll take on more ownership, speak for the data team in more conversations, and go deeper where your strengths and the team's needs meet. Our tech & AI mindset AI is not a buzzword at Trengo. It is part of how we build and operate. You’ll work with AI-driven features, automation, data, or tools that help us move faster and smarter. We value thoughtful use of AI that creates real value for customers and teams. What’s in it for you? We believe in supporting you to perform at your best and grow with us: 🚀 A key role where you’ll make a visible impact in a vibrant scale-up environment. 🌍 Hybrid working + 60 days per year to work abroad. 🧘 Mental health support with free sessions from on-demand psychologists (OpenUp). 📚 Learning budget + 2 extra days off to attend courses or conferences. 🌴 28 vacation days to rest, recharge, and travel 🚆 Travel reimbursement to our Utrecht HQ. 📶 Monthly internet & phone allowance to stay connected. 🍴 Daily warm lunches prepared by our workplace experience team when you’re at our beautiful Utrecht office. 💼 Pension contribution to help you plan for the future. 🛫 Sabbatical: After two years, enjoy up to three months away (unpaid) to rest, recharge, or see the world. 🔍 Our hiring process Introductory call – First conversation with our Talent team. Manager interview – Deep dive into experience and expectations. Practical assignment – Role-related, real-world challenge. Team connection – Meet future colleagues and confirm mutual fit. We aim to keep the process clear, fair, and timely, and we’ll keep you informed at every step. Join us in building the future of customer engagement — we’d love to have you on the team. 👉 Apply today and let’s grow together! We believe great ideas come from diverse perspectives. If you’re excited about this role but don’t meet every requirement, we encourage you to apply. #LI-Hybrid #LI-MT1 Find more English Speaking Jobs in Netherlands on Arbeitnow",
    "applicants": null,
    "publisher": "Arbeitnow",
    "closed": false,
@@ -3065,6 +3241,7 @@
     "AI",
     "Data analyse",
     "ETL",
+    "Engels",
     "Nederlands"
    ],
    "lang": "en",
@@ -3311,116 +3488,6 @@
    }
   },
   {
-   "id": "880f78d1c9d7",
-   "source": "JobSpy",
-   "title": "- Software developer",
-   "company": "IF - inti ferreira",
-   "location": "Den Haag, ZH, Netherlands",
-   "remote": false,
-   "posted_at": "2026-12-24T00:00:00+00:00",
-   "url": "https://nl.indeed.com/viewjob?jk=f34e52899875f32a",
-   "salary": null,
-   "tags": [
-    "",
-    ""
-   ],
-   "full_text": "staff for an innovative digital + brick & mortar project that will change for good the Fashion ecosystem. If you have a genuine passion for sustainable living, truly believe that together we can build a better world and don't hesitate to work smart and hard to pursue this objective then we'd love to hear from you. Grab your CV and send an email to ict@intiferreira.eu telling us who you are, your talents and skills, what you have done, what would you dream to do and why you think you'd fit this project! We will respond as soon as possible and might schedule an interview. Software developer Responsibilities / Knowledge: develop and test in a cloudified CI/CD and/or ITE environment specific components of inti ferreira's PaaS according to a program roadmap and functional specifications in an Agile culture; provide remote technical user support when required; solid knowledge in Ruby and Rails, JS, Bootstrap 5 and preferably Vue; knowledge of Spree Commerce, namely versions 3.x and 4.x is a plus;",
-   "applicants": null,
-   "publisher": "Indeed",
-   "closed": false,
-   "closed_reason": "",
-   "date_known": true,
-   "title_junior": false,
-   "traineeship": false,
-   "short_desc": "staff for an innovative digital + brick & mortar project that will change for good the Fashion ecosystem. If you have a genuine passion for sustainable living, truly believe that together we can build a better world and don't hesitate to work smart and hard to pursue this objective then we'd love...",
-   "benefits": [
-    "Thuiswerken"
-   ],
-   "skills": [
-    "JavaScript",
-    "Ruby",
-    "Vue",
-    "CI/CD",
-    "Agile"
-   ],
-   "lang": "en",
-   "linkedin": false,
-   "unrealistic_hint": false,
-   "first_seen": "2026-12-24T17:40:25.489858+00:00",
-   "match": {
-    "is_junior": true,
-    "score": 45,
-    "matched_skills": [
-     "JavaScript",
-     "Vue / Nuxt",
-     "Git / Bitbucket"
-    ],
-    "missing_realistic": [
-     "Ruby",
-     "Ruby on Rails"
-    ],
-    "ignored_unrealistic": [],
-    "reason": "Je mist ervaring met Ruby en Rails, hoewel je frontend-kennis wel bruikbaar is.",
-    "local_score": 86,
-    "ai": true,
-    "check": true,
-    "visible": false
-   }
-  },
-  {
-   "id": "373ee0b7b5b1",
-   "source": "JobSpy",
-   "title": "Educational Developer & Consultant – Onderwijs voor Professionals (Beethoven",
-   "company": "Universiteit Twente",
-   "location": "Enschede, OV, Netherlands",
-   "remote": false,
-   "posted_at": "2026-12-24T00:00:00+00:00",
-   "url": "https://nl.indeed.com/viewjob?jk=c27716f4cda2e33d",
-   "salary": "€5932 - €7573 per maand",
-   "tags": [
-    "",
-    "parttime, fulltime"
-   ],
-   "full_text": "Belangrijkste punten Uur 32 - 38 u. Salarisindicatie bruto/mnd. o.b.v. fulltime € 5.932 - € 7.573 Deadline 10 jan 2027 Vanuit het Centre of Expertise in Learning and Teaching (CELT) zoeken wij een Educational Developer & Consultant die de faculteiten ondersteunt bij het ontwerpen, ontwikkelen en realiseren van hoogwaardig onderwijs voor professionals. Je verbindt onderwijskundige expertise met kennis van de technische praktijk en helpt academici om hun kennis en expertise te vertalen naar relevant en flexibel onderwijs voor werkenden. Binnen het Beethoven-programma werken de faculteiten Engineering Technology (ET), Electrical Engineering, Mathematics and Computer Science (EEMCS), Behavioral and Management Science (BMS) en Science & Technology (S&T) en diverse ondersteunende diensten samen aan onder meer de verdere ontwikkeling van initieel onderwijs en aanbod op het gebied van Life Long Learning (LLO). Wat ga je doen? Binnen het Beethoven-programma werkt de Universiteit Twente aan de versterking en uitbreiding van het onderwijsaanbod voor professionals gericht op de semicon sector en de gerelateerde machinebouw toeleverketen. Samen ontwikkelen we flexibel, praktijkgericht en toekomstbestendig onderwijs dat aansluit bij de behoeften van de sector. Jij speelt hierin een belangrijke rol op het gebied van onderwijsontwikkeling. Je werkt nauw samen met docenten, onderzoekers en opleidingsdirecteuren binnen de faculteiten en met collega's binnen de zich ontwikkelende organisatie voor onderwijs voor professionals. Je draagt actief en constructief bij aan de verdere ontwikkeling van deze organisatie, de onderlinge samenwerking en de manier waarop onderwijs voor professionals binnen de universiteit wordt vormgegeven en ondersteund. Je houdt je onder andere bezig met: Adviseren en begeleiden van docenten bij het ontwerpen en ontwikkelen van onderwijs voor professionals. Ontwikkelen en toepassen van passende onderwijsconcepten, werkvormen, toetsmethoden en leertrajecten voor werkenden. Ondersteunen van docenten bij het verzorgen van onderwijs aan professionals, bijvoorbeeld via workshops, training en kennisuitwisseling. Begeleiden van pilots, zoals masterclasses, mixed classrooms, leergangen, modulaire programma’s en andere vormen van onderwijs voor professionals. Bijdragen aan de ontwikkeling van flexibel en modulair masteronderwijs, waarin professionals en reguliere masterstudenten samen kunnen leren. Ontwikkelen van praktische tools, modellen en aanpakken waarmee faculteiten zelfstandig hoogwaardig onderwijs voor professionals kunnen ontwerpen en uitvoeren. Evalueren van pilots en vertalen van ervaringen naar verbeteringen en structurele toepassing. Samenwerken met collega's aan de verdere ontwikkeling van de organisatie, processen en dienstverlening rondom onderwijs voor professionals. Profiel Je bent een onderwijskundig sterke adviseur en ontwikkelaar die zich thuis voelt in een technische en academische omgeving. Je begrijpt de praktijk en dynamiek van technische disciplines en kunt die verbinden met effectieve onderwijsontwerpen voor volwassen lerenden. Je bent daarnaast een constructieve samenwerkingspartner die zich gemakkelijk beweegt in een organisatie die nog volop in ontwikkeling is. Daarnaast heb je: Een relevante opleiding en ervaring op het gebied van onderwijskunde, educational design of een vergelijkbaar vakgebied. Bij voorkeur aantoonbare kennis van en ervaring met een technische of technologische omgeving. Je begrijpt de context waarin technische professionals werken en leren. Ervaring met het werken met professionals in de chiptech- of semiconsector is een pré. Ervaring met het ontwikkelen van onderwijs voor volwassenen en/of professionals, bij voorkeur in het hoger onderwijs. Ervaring met het adviseren en begeleiden van docenten, onderzoekers en andere inhoudelijke experts. Het vermogen om complexe inhoud te vertalen naar heldere, praktijkgerichte en didactisch sterke leeractiviteiten. Een zelfstandige, verbindende en resultaatgerichte werkhouding. Je neemt initiatief, denkt mee over de verdere ontwikkeling van de organisatie en draagt constructief bij aan samenwerking en vernieuwing. Een uitstekende beheersing van zowel het Nederlands als het Engels, mondeling en schriftelijk (minimaal C1-niveau). Ons aanbod Je krijgt de kans om bij te dragen aan een vernieuwende ontwikkeling binnen de Universiteit Twente en samen met technische faculteiten onderwijs voor professionals verder vorm te geven. Een aanstelling voor 32-40 uur per week, tot en met 31 december 2030. Salaris € 7.573,= per maand bij een fulltime dienstverband (schaal 12, conform de cao Nederlandse Universiteiten). Goede secundaire arbeidsvoorwaarden, waaronder 232 vakantie-uren bij een fulltime dienstverband. Een inspirerende werkomgeving waarin onderwijsontwikkeling, techniek en samenwerking met het werkveld samenkomen. Informatie en aanmelding Wil je meer informatie over deze vacature neem dan contact op met Angelique Assink via mail op a.h.assink@utwente.nl. Een screening maakt onderdeel uit van de sollicitatieprocedure. Over de afdeling De Universiteit van Twente, een topuniversiteit. High Tech Human Touch. Onderwijs en onderzoek dat het verschil maakt. Nieuwe technologie die leidt tot verandering, innovatie en vooruitgang in de samenleving. De Universiteit van Twente is de enige echte campusuniversiteit in Nederland; Verdeeld in vijf faculteiten bieden we meer dan 50 verschillende opleidingen aan voor meer dan 10.000 studenten. We hebben een sterke focus op persoonlijke ontwikkeling en getalenteerde medewerkers. De UT is een werkgever die gelijke kansen biedt en hecht waarde aan diversiteit binnen de organisatie. In deze functie maak je deel uit van CELT (Centre of Expertise in Learning and Teaching), maar word je gedetacheerd aan de ET-faculteit. CELT is een team van onderwijskundigen die samenwerkt met docenten om leren en onderwijs te versterken door middel van professionele ontwikkeling, advies en educatieve ",
-   "applicants": null,
-   "publisher": "Indeed",
-   "closed": false,
-   "closed_reason": "",
-   "date_known": true,
-   "title_junior": false,
-   "traineeship": false,
-   "short_desc": "Belangrijkste punten Uur 32 - 38 u. Salarisindicatie bruto/mnd. o.b.v. fulltime € 5.932 - € 7.573 Deadline 10 jan 2027 Vanuit het Centre of Expertise in Learning and Teaching (CELT) zoeken wij een Educational Developer & Consultant die de faculteiten ondersteunt bij het ontwerpen, ontwikkelen en...",
-   "benefits": [
-    "Opleidingsbudget"
-   ],
-   "skills": [
-    "Engels",
-    "Nederlands"
-   ],
-   "lang": "nl",
-   "linkedin": false,
-   "unrealistic_hint": false,
-   "first_seen": "2026-12-24T02:28:57.762328+00:00",
-   "match": {
-    "is_junior": false,
-    "score": 20,
-    "matched_skills": [
-     "Informatica"
-    ],
-    "missing_realistic": [
-     "ervaring in onderwijsontwikkeling"
-    ],
-    "ignored_unrealistic": [
-     "ervaring met curriculumontwikkeling voor professionals"
-    ],
-    "reason": "Deze functie vraagt om senior onderwijskundige ervaring die niet bij je achtergrond past.",
-    "local_score": 50,
-    "ai": true,
-    "check": false,
-    "visible": false
-   }
-  },
-  {
    "id": "fc537f0c28e0",
    "source": "JobSpy",
    "title": "Full Stack Developer",
@@ -3487,6 +3554,63 @@
     "local_score": 75,
     "ai": true,
     "check": false,
+    "visible": false
+   }
+  },
+  {
+   "id": "880f78d1c9d7",
+   "source": "JobSpy",
+   "title": "- Software developer",
+   "company": "IF - inti ferreira",
+   "location": "Den Haag, ZH, Netherlands",
+   "remote": false,
+   "posted_at": "2026-12-24T00:00:00+00:00",
+   "url": "https://nl.indeed.com/viewjob?jk=f34e52899875f32a",
+   "salary": null,
+   "tags": [
+    "",
+    ""
+   ],
+   "full_text": "staff for an innovative digital + brick & mortar project that will change for good the Fashion ecosystem. If you have a genuine passion for sustainable living, truly believe that together we can build a better world and don't hesitate to work smart and hard to pursue this objective then we'd love to hear from you. Grab your CV and send an email to ict@intiferreira.eu telling us who you are, your talents and skills, what you have done, what would you dream to do and why you think you'd fit this project! We will respond as soon as possible and might schedule an interview. Software developer Responsibilities / Knowledge: develop and test in a cloudified CI/CD and/or ITE environment specific components of inti ferreira's PaaS according to a program roadmap and functional specifications in an Agile culture; provide remote technical user support when required; solid knowledge in Ruby and Rails, JS, Bootstrap 5 and preferably Vue; knowledge of Spree Commerce, namely versions 3.x and 4.x is a plus;",
+   "applicants": null,
+   "publisher": "Indeed",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": false,
+   "traineeship": false,
+   "short_desc": "staff for an innovative digital + brick & mortar project that will change for good the Fashion ecosystem. If you have a genuine passion for sustainable living, truly believe that together we can build a better world and don't hesitate to work smart and hard to pursue this objective then we'd love...",
+   "benefits": [
+    "Thuiswerken"
+   ],
+   "skills": [
+    "JavaScript",
+    "Ruby",
+    "Vue",
+    "CI/CD",
+    "Agile"
+   ],
+   "lang": "en",
+   "linkedin": false,
+   "unrealistic_hint": false,
+   "first_seen": "2026-12-24T17:40:25.489858+00:00",
+   "match": {
+    "is_junior": true,
+    "score": 45,
+    "matched_skills": [
+     "JavaScript",
+     "Vue / Nuxt",
+     "Git / Bitbucket"
+    ],
+    "missing_realistic": [
+     "Ruby",
+     "Ruby on Rails"
+    ],
+    "ignored_unrealistic": [],
+    "reason": "Je mist ervaring met Ruby en Rails, hoewel je frontend-kennis wel bruikbaar is.",
+    "local_score": 86,
+    "ai": true,
+    "check": true,
     "visible": false
    }
   },
@@ -3562,6 +3686,59 @@
     "ai": true,
     "check": false,
     "visible": true
+   }
+  },
+  {
+   "id": "373ee0b7b5b1",
+   "source": "JobSpy",
+   "title": "Educational Developer & Consultant – Onderwijs voor Professionals (Beethoven",
+   "company": "Universiteit Twente",
+   "location": "Enschede, OV, Netherlands",
+   "remote": false,
+   "posted_at": "2026-12-24T00:00:00+00:00",
+   "url": "https://nl.indeed.com/viewjob?jk=c27716f4cda2e33d",
+   "salary": "€5932 - €7573 per maand",
+   "tags": [
+    "",
+    "parttime, fulltime"
+   ],
+   "full_text": "Belangrijkste punten Uur 32 - 38 u. Salarisindicatie bruto/mnd. o.b.v. fulltime € 5.932 - € 7.573 Deadline 10 jan 2027 Vanuit het Centre of Expertise in Learning and Teaching (CELT) zoeken wij een Educational Developer & Consultant die de faculteiten ondersteunt bij het ontwerpen, ontwikkelen en realiseren van hoogwaardig onderwijs voor professionals. Je verbindt onderwijskundige expertise met kennis van de technische praktijk en helpt academici om hun kennis en expertise te vertalen naar relevant en flexibel onderwijs voor werkenden. Binnen het Beethoven-programma werken de faculteiten Engineering Technology (ET), Electrical Engineering, Mathematics and Computer Science (EEMCS), Behavioral and Management Science (BMS) en Science & Technology (S&T) en diverse ondersteunende diensten samen aan onder meer de verdere ontwikkeling van initieel onderwijs en aanbod op het gebied van Life Long Learning (LLO). Wat ga je doen? Binnen het Beethoven-programma werkt de Universiteit Twente aan de versterking en uitbreiding van het onderwijsaanbod voor professionals gericht op de semicon sector en de gerelateerde machinebouw toeleverketen. Samen ontwikkelen we flexibel, praktijkgericht en toekomstbestendig onderwijs dat aansluit bij de behoeften van de sector. Jij speelt hierin een belangrijke rol op het gebied van onderwijsontwikkeling. Je werkt nauw samen met docenten, onderzoekers en opleidingsdirecteuren binnen de faculteiten en met collega's binnen de zich ontwikkelende organisatie voor onderwijs voor professionals. Je draagt actief en constructief bij aan de verdere ontwikkeling van deze organisatie, de onderlinge samenwerking en de manier waarop onderwijs voor professionals binnen de universiteit wordt vormgegeven en ondersteund. Je houdt je onder andere bezig met: Adviseren en begeleiden van docenten bij het ontwerpen en ontwikkelen van onderwijs voor professionals. Ontwikkelen en toepassen van passende onderwijsconcepten, werkvormen, toetsmethoden en leertrajecten voor werkenden. Ondersteunen van docenten bij het verzorgen van onderwijs aan professionals, bijvoorbeeld via workshops, training en kennisuitwisseling. Begeleiden van pilots, zoals masterclasses, mixed classrooms, leergangen, modulaire programma’s en andere vormen van onderwijs voor professionals. Bijdragen aan de ontwikkeling van flexibel en modulair masteronderwijs, waarin professionals en reguliere masterstudenten samen kunnen leren. Ontwikkelen van praktische tools, modellen en aanpakken waarmee faculteiten zelfstandig hoogwaardig onderwijs voor professionals kunnen ontwerpen en uitvoeren. Evalueren van pilots en vertalen van ervaringen naar verbeteringen en structurele toepassing. Samenwerken met collega's aan de verdere ontwikkeling van de organisatie, processen en dienstverlening rondom onderwijs voor professionals. Profiel Je bent een onderwijskundig sterke adviseur en ontwikkelaar die zich thuis voelt in een technische en academische omgeving. Je begrijpt de praktijk en dynamiek van technische disciplines en kunt die verbinden met effectieve onderwijsontwerpen voor volwassen lerenden. Je bent daarnaast een constructieve samenwerkingspartner die zich gemakkelijk beweegt in een organisatie die nog volop in ontwikkeling is. Daarnaast heb je: Een relevante opleiding en ervaring op het gebied van onderwijskunde, educational design of een vergelijkbaar vakgebied. Bij voorkeur aantoonbare kennis van en ervaring met een technische of technologische omgeving. Je begrijpt de context waarin technische professionals werken en leren. Ervaring met het werken met professionals in de chiptech- of semiconsector is een pré. Ervaring met het ontwikkelen van onderwijs voor volwassenen en/of professionals, bij voorkeur in het hoger onderwijs. Ervaring met het adviseren en begeleiden van docenten, onderzoekers en andere inhoudelijke experts. Het vermogen om complexe inhoud te vertalen naar heldere, praktijkgerichte en didactisch sterke leeractiviteiten. Een zelfstandige, verbindende en resultaatgerichte werkhouding. Je neemt initiatief, denkt mee over de verdere ontwikkeling van de organisatie en draagt constructief bij aan samenwerking en vernieuwing. Een uitstekende beheersing van zowel het Nederlands als het Engels, mondeling en schriftelijk (minimaal C1-niveau). Ons aanbod Je krijgt de kans om bij te dragen aan een vernieuwende ontwikkeling binnen de Universiteit Twente en samen met technische faculteiten onderwijs voor professionals verder vorm te geven. Een aanstelling voor 32-40 uur per week, tot en met 31 december 2030. Salaris € 7.573,= per maand bij een fulltime dienstverband (schaal 12, conform de cao Nederlandse Universiteiten). Goede secundaire arbeidsvoorwaarden, waaronder 232 vakantie-uren bij een fulltime dienstverband. Een inspirerende werkomgeving waarin onderwijsontwikkeling, techniek en samenwerking met het werkveld samenkomen. Informatie en aanmelding Wil je meer informatie over deze vacature neem dan contact op met Angelique Assink via mail op a.h.assink@utwente.nl. Een screening maakt onderdeel uit van de sollicitatieprocedure. Over de afdeling De Universiteit van Twente, een topuniversiteit. High Tech Human Touch. Onderwijs en onderzoek dat het verschil maakt. Nieuwe technologie die leidt tot verandering, innovatie en vooruitgang in de samenleving. De Universiteit van Twente is de enige echte campusuniversiteit in Nederland; Verdeeld in vijf faculteiten bieden we meer dan 50 verschillende opleidingen aan voor meer dan 10.000 studenten. We hebben een sterke focus op persoonlijke ontwikkeling en getalenteerde medewerkers. De UT is een werkgever die gelijke kansen biedt en hecht waarde aan diversiteit binnen de organisatie. In deze functie maak je deel uit van CELT (Centre of Expertise in Learning and Teaching), maar word je gedetacheerd aan de ET-faculteit. CELT is een team van onderwijskundigen die samenwerkt met docenten om leren en onderwijs te versterken door middel van professionele ontwikkeling, advies en educatieve ",
+   "applicants": null,
+   "publisher": "Indeed",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": false,
+   "traineeship": false,
+   "short_desc": "Belangrijkste punten Uur 32 - 38 u. Salarisindicatie bruto/mnd. o.b.v. fulltime € 5.932 - € 7.573 Deadline 10 jan 2027 Vanuit het Centre of Expertise in Learning and Teaching (CELT) zoeken wij een Educational Developer & Consultant die de faculteiten ondersteunt bij het ontwerpen, ontwikkelen en...",
+   "benefits": [
+    "Opleidingsbudget"
+   ],
+   "skills": [
+    "Engels",
+    "Nederlands"
+   ],
+   "lang": "nl",
+   "linkedin": false,
+   "unrealistic_hint": false,
+   "first_seen": "2026-12-24T02:28:57.762328+00:00",
+   "match": {
+    "is_junior": false,
+    "score": 20,
+    "matched_skills": [
+     "Informatica"
+    ],
+    "missing_realistic": [
+     "ervaring in onderwijsontwikkeling"
+    ],
+    "ignored_unrealistic": [
+     "ervaring met curriculumontwikkeling voor professionals"
+    ],
+    "reason": "Deze functie vraagt om senior onderwijskundige ervaring die niet bij je achtergrond past.",
+    "local_score": 50,
+    "ai": true,
+    "check": false,
+    "visible": false
    }
   },
   {
@@ -4058,6 +4235,60 @@
    }
   },
   {
+   "id": "09cd32c881ce",
+   "source": "JobSpy",
+   "title": "Treasury Analyst",
+   "company": "UL Solutions",
+   "location": "Arnhem, GE, Netherlands",
+   "remote": false,
+   "posted_at": "2026-12-24T00:00:00+00:00",
+   "url": "https://nl.indeed.com/viewjob?jk=b4f92a139d6158d2",
+   "salary": null,
+   "tags": [
+    "",
+    ""
+   ],
+   "full_text": "We are looking for a motivated Treasury Analyst to join our international team hybrid in Arnhem and join our international Treasury team and gain hands-on experience in a dynamic, global environment! Reporting to the EMEA Treasury Manager, you will support regional treasury operations, including cash management, liquidity planning, banking relationships, electronic cash transactions, and financial reporting. This is a great opportunity to develop your financial expertise, collaborate with colleagues across different countries, and grow your career in corporate treasury. Support daily cash management activities and liquidity forecasting for selected entities across the region. Assist with cash positioning, short-term investment activities, and liquidity planning. Support the preparation of investment recommendations and ensure compliance with internal policies. Assist in maintaining treasury controls and ensuring compliance with relevant regulations, SOX requirements, and internal policies. Support bank account administration, eBanking platforms, and Know Your Customer (KYC) requirements. Execute and monitor transactions related to funding, payments, and investments. Support treasury activities related to international banking regulations, including China-specific requirements where applicable. Assist with dividend repatriation and M&A-related treasury activities. Maintain accurate treasury records, ensure data quality, and contribute to process improvements. Collaborate with regional and global finance teams, banking partners, and other stakeholders. Support additional treasury projects and initiatives as required. Bachelor's degree in Finance, Accounting, Banking, Business Administration, Economics, or a related field. Recent graduates are encouraged to apply. Previous professional treasury experience is not mandatory. Initial experience through internships, working student positions, or entry-level roles in Treasury, Finance, Accounting, or Banking would be an advantage. Interest in developing a career in corporate treasury and international cash management. Technical Skills Good knowledge of Microsoft Excel and PowerPoint. Strong analytical skills and confidence working with financial data. Familiarity with treasury management systems, ERP platforms, or electronic banking tools is an advantage but not required. Basic understanding of cash management, financial transactions, or liquidity planning would be beneficial. Personal Skills Strong verbal and written communication skills in English. Excellent organizational skills and attention to detail. Proactive approach to problem-solving and willingness to learn. Ability to collaborate effectively with international teams. Adaptability and willingness to work in a changing business environment. Ability to manage multiple priorities and contribute to process improvements. Total Rewards: We understand that rewards are an important consideration as you plan the next step in your career. This position is eligible for an annual bonus with a target payout of 10% of base salary. You’ll also enjoy annual paid leave, access to our ULS University to support continuous learning and career development, two volunteering days each year to participate in community activities, and flexible working arrangements designed to help you balance work and life. What you’ll experience working for ULS UL Solutions has been pioneering change since 1894 and we’re still leading the way. From day one, we’ve blazed a trail protecting the planet and everyone on it. Our teams have influenced billions of products, plus services, software offerings and more. We break things, burn things and blow things up. All in the name of safety science. That’s where you come in — because none of it could happen without you. It takes passion to protect people, problem-solving to safeguard personal data and conviction to make the world a more sustainable place. It takes bold ideas and brilliant minds to build a better world for future generations across the globe. This is more than a job. It’s a calling. A passion to use our expertise and play our part in creating a more secure, sustainable world today — and tomorrow. As a member of our safety science community, you’ll use your ideas, your energy and your ambition to innovate, challenge and ultimately, help create a safer world. Everyone here is unique. But we’re also a global community, working together to help create a safer world. Join UL Solutions and you can connect with the brightest minds in the business, all bringing their distinct perspectives and diverse backgrounds together to deliver real change. Empowering our customers to keep the world safe means thinking ahead. It means investing in training and empowering our people to learn and innovate. At UL Solutions, we help build a better future — one where everyone benefits. Join UL Solutions to be at the center of safety. To learn more about us and the work we do, visit UL.com #LI-IE1 #LI-hybrid A global leader in applied safety science, UL Solutions (NYSE: ULS) transforms safety, security and sustainability challenges into opportunities for customers in more than 110 countries. UL Solutions delivers testing, inspection and certification services, together with software products and advisory offerings, that support our customers’ product innovation and business growth. The UL Mark serves as a recognized symbol of trust in our customers’ products and reflects an unwavering commitment to advancing our safety mission. We help our customers innovate, launch new products and services, navigate global markets and complex supply chains, and grow sustainably and responsibly into the future. Our science is your advantage. At the core of our expanding organization is our Finance team. We’re a growing group of professionals, based around the world, who share ideas, work together and innovate to drive strategic growth and ensure ﬁnancial integrity. Whether you’re an expert in taxes, treasury,",
+   "applicants": null,
+   "publisher": "Indeed",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": false,
+   "traineeship": false,
+   "short_desc": "We are looking for a motivated Treasury Analyst to join our international team hybrid in Arnhem and join our international Treasury team and gain hands-on experience in a dynamic, global environment! Reporting to the EMEA Treasury Manager, you will support regional treasury operations, including...",
+   "benefits": [
+    "Thuiswerken",
+    "Bonus"
+   ],
+   "skills": [
+    "Excel",
+    "Security",
+    "Requirements",
+    "Engels"
+   ],
+   "lang": "en",
+   "linkedin": false,
+   "unrealistic_hint": false,
+   "first_seen": "2026-12-24T17:40:25.489858+00:00",
+   "match": {
+    "is_junior": true,
+    "score": 30,
+    "matched_skills": [],
+    "missing_realistic": [
+     "Treasury management",
+     "Financiële administratie",
+     "Cash management"
+    ],
+    "ignored_unrealistic": [],
+    "reason": "Je hebt een technische IT-achtergrond en mist de specifieke financiële en treasury-ervaring voor deze functie.",
+    "local_score": 53,
+    "ai": true,
+    "check": false,
+    "visible": false
+   }
+  },
+  {
    "id": "44714963dac7",
    "source": "JobSpy",
    "title": "Business Analyst I – CHO Herengracht Amsterdam | 40h",
@@ -4238,60 +4469,6 @@
     "ai": true,
     "check": false,
     "visible": true
-   }
-  },
-  {
-   "id": "09cd32c881ce",
-   "source": "JobSpy",
-   "title": "Treasury Analyst",
-   "company": "UL Solutions",
-   "location": "Arnhem, GE, Netherlands",
-   "remote": false,
-   "posted_at": "2026-12-24T00:00:00+00:00",
-   "url": "https://nl.indeed.com/viewjob?jk=b4f92a139d6158d2",
-   "salary": null,
-   "tags": [
-    "",
-    ""
-   ],
-   "full_text": "We are looking for a motivated Treasury Analyst to join our international team hybrid in Arnhem and join our international Treasury team and gain hands-on experience in a dynamic, global environment! Reporting to the EMEA Treasury Manager, you will support regional treasury operations, including cash management, liquidity planning, banking relationships, electronic cash transactions, and financial reporting. This is a great opportunity to develop your financial expertise, collaborate with colleagues across different countries, and grow your career in corporate treasury. Support daily cash management activities and liquidity forecasting for selected entities across the region. Assist with cash positioning, short-term investment activities, and liquidity planning. Support the preparation of investment recommendations and ensure compliance with internal policies. Assist in maintaining treasury controls and ensuring compliance with relevant regulations, SOX requirements, and internal policies. Support bank account administration, eBanking platforms, and Know Your Customer (KYC) requirements. Execute and monitor transactions related to funding, payments, and investments. Support treasury activities related to international banking regulations, including China-specific requirements where applicable. Assist with dividend repatriation and M&A-related treasury activities. Maintain accurate treasury records, ensure data quality, and contribute to process improvements. Collaborate with regional and global finance teams, banking partners, and other stakeholders. Support additional treasury projects and initiatives as required. Bachelor's degree in Finance, Accounting, Banking, Business Administration, Economics, or a related field. Recent graduates are encouraged to apply. Previous professional treasury experience is not mandatory. Initial experience through internships, working student positions, or entry-level roles in Treasury, Finance, Accounting, or Banking would be an advantage. Interest in developing a career in corporate treasury and international cash management. Technical Skills Good knowledge of Microsoft Excel and PowerPoint. Strong analytical skills and confidence working with financial data. Familiarity with treasury management systems, ERP platforms, or electronic banking tools is an advantage but not required. Basic understanding of cash management, financial transactions, or liquidity planning would be beneficial. Personal Skills Strong verbal and written communication skills in English. Excellent organizational skills and attention to detail. Proactive approach to problem-solving and willingness to learn. Ability to collaborate effectively with international teams. Adaptability and willingness to work in a changing business environment. Ability to manage multiple priorities and contribute to process improvements. Total Rewards: We understand that rewards are an important consideration as you plan the next step in your career. This position is eligible for an annual bonus with a target payout of 10% of base salary. You’ll also enjoy annual paid leave, access to our ULS University to support continuous learning and career development, two volunteering days each year to participate in community activities, and flexible working arrangements designed to help you balance work and life. What you’ll experience working for ULS UL Solutions has been pioneering change since 1894 and we’re still leading the way. From day one, we’ve blazed a trail protecting the planet and everyone on it. Our teams have influenced billions of products, plus services, software offerings and more. We break things, burn things and blow things up. All in the name of safety science. That’s where you come in — because none of it could happen without you. It takes passion to protect people, problem-solving to safeguard personal data and conviction to make the world a more sustainable place. It takes bold ideas and brilliant minds to build a better world for future generations across the globe. This is more than a job. It’s a calling. A passion to use our expertise and play our part in creating a more secure, sustainable world today — and tomorrow. As a member of our safety science community, you’ll use your ideas, your energy and your ambition to innovate, challenge and ultimately, help create a safer world. Everyone here is unique. But we’re also a global community, working together to help create a safer world. Join UL Solutions and you can connect with the brightest minds in the business, all bringing their distinct perspectives and diverse backgrounds together to deliver real change. Empowering our customers to keep the world safe means thinking ahead. It means investing in training and empowering our people to learn and innovate. At UL Solutions, we help build a better future — one where everyone benefits. Join UL Solutions to be at the center of safety. To learn more about us and the work we do, visit UL.com #LI-IE1 #LI-hybrid A global leader in applied safety science, UL Solutions (NYSE: ULS) transforms safety, security and sustainability challenges into opportunities for customers in more than 110 countries. UL Solutions delivers testing, inspection and certification services, together with software products and advisory offerings, that support our customers’ product innovation and business growth. The UL Mark serves as a recognized symbol of trust in our customers’ products and reflects an unwavering commitment to advancing our safety mission. We help our customers innovate, launch new products and services, navigate global markets and complex supply chains, and grow sustainably and responsibly into the future. Our science is your advantage. At the core of our expanding organization is our Finance team. We’re a growing group of professionals, based around the world, who share ideas, work together and innovate to drive strategic growth and ensure ﬁnancial integrity. Whether you’re an expert in taxes, treasury,",
-   "applicants": null,
-   "publisher": "Indeed",
-   "closed": false,
-   "closed_reason": "",
-   "date_known": true,
-   "title_junior": false,
-   "traineeship": false,
-   "short_desc": "We are looking for a motivated Treasury Analyst to join our international team hybrid in Arnhem and join our international Treasury team and gain hands-on experience in a dynamic, global environment! Reporting to the EMEA Treasury Manager, you will support regional treasury operations, including...",
-   "benefits": [
-    "Thuiswerken",
-    "Bonus"
-   ],
-   "skills": [
-    "Excel",
-    "Security",
-    "Requirements",
-    "Engels"
-   ],
-   "lang": "en",
-   "linkedin": false,
-   "unrealistic_hint": false,
-   "first_seen": "2026-12-24T17:40:25.489858+00:00",
-   "match": {
-    "is_junior": true,
-    "score": 30,
-    "matched_skills": [],
-    "missing_realistic": [
-     "Treasury management",
-     "Financiële administratie",
-     "Cash management"
-    ],
-    "ignored_unrealistic": [],
-    "reason": "Je hebt een technische IT-achtergrond en mist de specifieke financiële en treasury-ervaring voor deze functie.",
-    "local_score": 53,
-    "ai": true,
-    "check": false,
-    "visible": false
    }
   },
   {
@@ -4858,58 +5035,6 @@
    }
   },
   {
-   "id": "0255e530eb30",
-   "source": "JobSpy",
-   "title": "Product Developer",
-   "company": "SL Lederwaren BV",
-   "location": "Zutphen, GE, Netherlands",
-   "remote": false,
-   "posted_at": "2026-12-23T00:00:00+00:00",
-   "url": "https://nl.indeed.com/viewjob?jk=a76f5762626af7f3",
-   "salary": "€3500 - €4500 per maand",
-   "tags": [
-    "",
-    "parttime, fulltime"
-   ],
-   "full_text": "Heb jij gevoel voor design, oog voor trends en een passie voor tassen? Bij SL BAGS geef je ideeën vorm en zie je jouw ontwerpen uitgroeien tot echte producten. We zoeken een creatieve Product Developer die graag zelf ontwerpt, technisch sterk is en energie krijgt van mooie, slimme en maakbare tassen. Jouw rol Als onze Product Developer ben jij verantwoordelijk voor het design en de technische ontwikkeling van nieuwe collecties en modellen. Je start vanuit een productbrief van Category Management en vertaalt die naar creatieve ontwerpen, materiaalkeuzes en heldere technische specificaties. Met jouw gevoel voor trends, kleuren en details geef je elk product nét dat beetje extra. Samen met Category Management en Procurement & Sourcing werk je jaarlijks aan een inspirerende en vernieuwende tassencollectie. Category Management bepaalt de commerciële richting en de productbrief; jij zorgt voor het creatieve en technische ontwerp. Met Procurement & Sourcing stem je af over materialen, maakbaarheid en productie. Je schakelt ook met ons team in China en internationale fabrikanten. Wat ga je doen? · Ontwerpen: je ontwikkelt nieuwe tassen en accessoires op basis van productbriefings, met aandacht voor vormgeving, functionaliteit en gebruiksgemak. · Materialen & details: je kiest kleuren, materialen, fournituren, constructies en afwerkingen en onderzoekt nieuwe mogelijkheden. Hierbij spelen duurzaamheid en innovatie een belangrijke rol. · Technische uitwerking: je maakt technische tekeningen, productspecificaties, style sheets en productieklaar artwork in Adobe Creative Cloud. · Samples & kwaliteit: je begeleidt sampletrajecten, beoordeelt prototypes en stuurt verbeteringen aan tot het product klaar is voor productie. · Samenwerking & voortgang: je houdt overzicht over ontwikkeltrajecten, stemt af met collega’s en leveranciers en bewaakt afspraken en deadlines. · Productinformatie & presentatie: je houdt productgegevens actueel en ondersteunt waar nodig bij fotobriefings en productpresentaties. En je komt nog eens ergens! Eén tot twee keer per jaar reis je naar het Verre Oosten om leveranciers en internationale vakbeurzen te bezoeken. Daar doe je inspiratie op, ontdek je innovatieve materialen en ontmoet je onze producenten. Wie zoeken wij? Een creatieve, zelfstandige productontwikkelaar die ideeën niet alleen bedenkt, maar ook tot in detail weet uit te werken. Je hebt gevoel voor trends en design, stelt goede vragen en werkt graag samen. Ook als er meerdere projecten lopen, houd je overzicht. · Een afgeronde hbo-opleiding in bijvoorbeeld productdesign, mode- en/of textiel, industrieel productontwerp of een vergelijkbare richting. · Enkele jaren ervaring in productontwikkeling, bijvoorbeeld met tassen, accessoires, outdoor-, lifestyle- of andere textielproducten. · Een sterk gevoel voor trends, kleuren, materialen, vormgeving en functionaliteit. · Ervaring met technische productontwikkeling, specificaties en samplebeoordeling. · Een gestructureerde manier van werken en het vermogen om meerdere projecten tegelijk te begeleiden. · Goede kennis van Adobe Creative Cloud en vaardigheid met Excel. · Een proactieve, nauwkeurige werkwijze en goede beheersing van Nederlands en Engels. · Zin om één tot twee keer per jaar internationaal te reizen. Wat krijg je van ons? Je komt terecht in een internationaal opererend familiebedrijf waar productkennis, kwaliteit, samenwerking en duurzaamheid centraal staan. Je krijgt ruimte om eigen ideeën in te brengen en verantwoordelijkheid te nemen voor de producten die je ontwikkelt. Daarnaast kun je rekenen op: -Een veelzijdige functie waarin je zichtbaar bijdraagt aan nieuwe collecties en productverbeteringen -Een creatieve, afwisselende functie met veel ruimte voor eigen ideeën en verantwoordelijkheid -Een jaarcontract met uitzicht op een langdurige samenwerking binnen onze organisatie -Een betrokken, informeel team met korte lijnen en internationale samenwerking. -Een marktconform salaris volgens de CAO Groothandel in Textielgoederen -Een werkweek van 32 tot 38 uur (bespreekbaar), wat je flexibiliteit biedt -Pensioenregeling en reiskostenvergoeding als onderdeel van goede secundaire arbeidsvoorwaarden -Volop mogelijkheden om jezelf verder te ontwikkelen, met trainingen binnen onze eigen SL BAGS Academy en bezoeken aan internationale vakbeurzen in Azië. Zo investeren we actief in jouw talent en competentieontwikkeling. -Regelmatig gezellige teammomenten zoals borrels en bedrijfsuitjes Bouw jij met ons mee? Word jij enthousiast van tassen die niet alleen goed ogen, maar ook slim ontworpen, duurzaam en prettig in gebruik zijn? En wil je jouw ideeën daadwerkelijk terugzien in producten die internationaal worden gebruikt? Dan maken wij graag kennis met je! Solliciteer en ontwikkel samen met ons de volgende generatie tassen van SL BAGS. Over SL BAGS Wij zijn SL BAGS: een derde generatie familiebedrijf met meer dan honderd jaar expertise en een grote passie voor tassen. We ontwikkelen en leveren tassen aan internationale B2B-markten, waaronder promotionele toepassingen, sport, zorg en waarderingsgeschenken. Met onze merken VASAD en Recycle Bags combineren we design, functionaliteit, retailkwaliteit en bewuste materiaalkeuzes. Lees meer op www.slbags.com. Salaris: €3.500,00 - €4.500,00 per maand Arbeidsvoorwaarden: Bedrijfsfeesten Budget voor professionele ontwikkeling Kerstpakket Kosteloos parkeren Pensioen Reiskostenvergoeding Werklocatie: Fysiek",
-   "applicants": null,
-   "publisher": "Indeed",
-   "closed": false,
-   "closed_reason": "",
-   "date_known": true,
-   "title_junior": false,
-   "traineeship": false,
-   "short_desc": "Heb jij gevoel voor design, oog voor trends en een passie voor tassen? Bij SL BAGS geef je ideeën vorm en zie je jouw ontwerpen uitgroeien tot echte producten. We zoeken een creatieve Product Developer die graag zelf ontwerpt, technisch sterk is en energie krijgt van mooie, slimme en maakbare...",
-   "benefits": [
-    "Opleidingsbudget",
-    "Pensioen",
-    "Reiskosten"
-   ],
-   "skills": [
-    "Excel",
-    "Engels",
-    "Nederlands"
-   ],
-   "lang": "nl",
-   "linkedin": false,
-   "unrealistic_hint": false,
-   "first_seen": "2026-12-23T15:43:26.442693+00:00",
-   "match": {
-    "is_junior": false,
-    "score": 0,
-    "matched_skills": [],
-    "missing_realistic": [
-     "Ervaring met mode- en tassendesign"
-    ],
-    "ignored_unrealistic": [],
-    "reason": "Deze rol richt zich op productontwikkeling van tassen, wat niet past bij jouw IT-achtergrond.",
-    "local_score": 30,
-    "ai": true,
-    "check": false,
-    "visible": false
-   }
-  },
-  {
    "id": "e91e7023936a",
    "source": "JobSpy",
    "title": "Full-Stack Web Developer",
@@ -4975,6 +5100,58 @@
    }
   },
   {
+   "id": "0255e530eb30",
+   "source": "JobSpy",
+   "title": "Product Developer",
+   "company": "SL Lederwaren BV",
+   "location": "Zutphen, GE, Netherlands",
+   "remote": false,
+   "posted_at": "2026-12-23T00:00:00+00:00",
+   "url": "https://nl.indeed.com/viewjob?jk=a76f5762626af7f3",
+   "salary": "€3500 - €4500 per maand",
+   "tags": [
+    "",
+    "parttime, fulltime"
+   ],
+   "full_text": "Heb jij gevoel voor design, oog voor trends en een passie voor tassen? Bij SL BAGS geef je ideeën vorm en zie je jouw ontwerpen uitgroeien tot echte producten. We zoeken een creatieve Product Developer die graag zelf ontwerpt, technisch sterk is en energie krijgt van mooie, slimme en maakbare tassen. Jouw rol Als onze Product Developer ben jij verantwoordelijk voor het design en de technische ontwikkeling van nieuwe collecties en modellen. Je start vanuit een productbrief van Category Management en vertaalt die naar creatieve ontwerpen, materiaalkeuzes en heldere technische specificaties. Met jouw gevoel voor trends, kleuren en details geef je elk product nét dat beetje extra. Samen met Category Management en Procurement & Sourcing werk je jaarlijks aan een inspirerende en vernieuwende tassencollectie. Category Management bepaalt de commerciële richting en de productbrief; jij zorgt voor het creatieve en technische ontwerp. Met Procurement & Sourcing stem je af over materialen, maakbaarheid en productie. Je schakelt ook met ons team in China en internationale fabrikanten. Wat ga je doen? · Ontwerpen: je ontwikkelt nieuwe tassen en accessoires op basis van productbriefings, met aandacht voor vormgeving, functionaliteit en gebruiksgemak. · Materialen & details: je kiest kleuren, materialen, fournituren, constructies en afwerkingen en onderzoekt nieuwe mogelijkheden. Hierbij spelen duurzaamheid en innovatie een belangrijke rol. · Technische uitwerking: je maakt technische tekeningen, productspecificaties, style sheets en productieklaar artwork in Adobe Creative Cloud. · Samples & kwaliteit: je begeleidt sampletrajecten, beoordeelt prototypes en stuurt verbeteringen aan tot het product klaar is voor productie. · Samenwerking & voortgang: je houdt overzicht over ontwikkeltrajecten, stemt af met collega’s en leveranciers en bewaakt afspraken en deadlines. · Productinformatie & presentatie: je houdt productgegevens actueel en ondersteunt waar nodig bij fotobriefings en productpresentaties. En je komt nog eens ergens! Eén tot twee keer per jaar reis je naar het Verre Oosten om leveranciers en internationale vakbeurzen te bezoeken. Daar doe je inspiratie op, ontdek je innovatieve materialen en ontmoet je onze producenten. Wie zoeken wij? Een creatieve, zelfstandige productontwikkelaar die ideeën niet alleen bedenkt, maar ook tot in detail weet uit te werken. Je hebt gevoel voor trends en design, stelt goede vragen en werkt graag samen. Ook als er meerdere projecten lopen, houd je overzicht. · Een afgeronde hbo-opleiding in bijvoorbeeld productdesign, mode- en/of textiel, industrieel productontwerp of een vergelijkbare richting. · Enkele jaren ervaring in productontwikkeling, bijvoorbeeld met tassen, accessoires, outdoor-, lifestyle- of andere textielproducten. · Een sterk gevoel voor trends, kleuren, materialen, vormgeving en functionaliteit. · Ervaring met technische productontwikkeling, specificaties en samplebeoordeling. · Een gestructureerde manier van werken en het vermogen om meerdere projecten tegelijk te begeleiden. · Goede kennis van Adobe Creative Cloud en vaardigheid met Excel. · Een proactieve, nauwkeurige werkwijze en goede beheersing van Nederlands en Engels. · Zin om één tot twee keer per jaar internationaal te reizen. Wat krijg je van ons? Je komt terecht in een internationaal opererend familiebedrijf waar productkennis, kwaliteit, samenwerking en duurzaamheid centraal staan. Je krijgt ruimte om eigen ideeën in te brengen en verantwoordelijkheid te nemen voor de producten die je ontwikkelt. Daarnaast kun je rekenen op: -Een veelzijdige functie waarin je zichtbaar bijdraagt aan nieuwe collecties en productverbeteringen -Een creatieve, afwisselende functie met veel ruimte voor eigen ideeën en verantwoordelijkheid -Een jaarcontract met uitzicht op een langdurige samenwerking binnen onze organisatie -Een betrokken, informeel team met korte lijnen en internationale samenwerking. -Een marktconform salaris volgens de CAO Groothandel in Textielgoederen -Een werkweek van 32 tot 38 uur (bespreekbaar), wat je flexibiliteit biedt -Pensioenregeling en reiskostenvergoeding als onderdeel van goede secundaire arbeidsvoorwaarden -Volop mogelijkheden om jezelf verder te ontwikkelen, met trainingen binnen onze eigen SL BAGS Academy en bezoeken aan internationale vakbeurzen in Azië. Zo investeren we actief in jouw talent en competentieontwikkeling. -Regelmatig gezellige teammomenten zoals borrels en bedrijfsuitjes Bouw jij met ons mee? Word jij enthousiast van tassen die niet alleen goed ogen, maar ook slim ontworpen, duurzaam en prettig in gebruik zijn? En wil je jouw ideeën daadwerkelijk terugzien in producten die internationaal worden gebruikt? Dan maken wij graag kennis met je! Solliciteer en ontwikkel samen met ons de volgende generatie tassen van SL BAGS. Over SL BAGS Wij zijn SL BAGS: een derde generatie familiebedrijf met meer dan honderd jaar expertise en een grote passie voor tassen. We ontwikkelen en leveren tassen aan internationale B2B-markten, waaronder promotionele toepassingen, sport, zorg en waarderingsgeschenken. Met onze merken VASAD en Recycle Bags combineren we design, functionaliteit, retailkwaliteit en bewuste materiaalkeuzes. Lees meer op www.slbags.com. Salaris: €3.500,00 - €4.500,00 per maand Arbeidsvoorwaarden: Bedrijfsfeesten Budget voor professionele ontwikkeling Kerstpakket Kosteloos parkeren Pensioen Reiskostenvergoeding Werklocatie: Fysiek",
+   "applicants": null,
+   "publisher": "Indeed",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": false,
+   "traineeship": false,
+   "short_desc": "Heb jij gevoel voor design, oog voor trends en een passie voor tassen? Bij SL BAGS geef je ideeën vorm en zie je jouw ontwerpen uitgroeien tot echte producten. We zoeken een creatieve Product Developer die graag zelf ontwerpt, technisch sterk is en energie krijgt van mooie, slimme en maakbare...",
+   "benefits": [
+    "Opleidingsbudget",
+    "Pensioen",
+    "Reiskosten"
+   ],
+   "skills": [
+    "Excel",
+    "Engels",
+    "Nederlands"
+   ],
+   "lang": "nl",
+   "linkedin": false,
+   "unrealistic_hint": false,
+   "first_seen": "2026-12-23T15:43:26.442693+00:00",
+   "match": {
+    "is_junior": false,
+    "score": 0,
+    "matched_skills": [],
+    "missing_realistic": [
+     "Ervaring met mode- en tassendesign"
+    ],
+    "ignored_unrealistic": [],
+    "reason": "Deze rol richt zich op productontwikkeling van tassen, wat niet past bij jouw IT-achtergrond.",
+    "local_score": 30,
+    "ai": true,
+    "check": false,
+    "visible": false
+   }
+  },
+  {
    "id": "30254b43770a",
    "source": "JobSpy",
    "title": ".NET Developer",
@@ -5031,6 +5208,63 @@
     "ignored_unrealistic": [],
     "reason": "Je C# en .NET vaardigheden sluiten uitstekend aan bij deze junior ontwikkelrol.",
     "local_score": 82,
+    "ai": true,
+    "check": false,
+    "visible": true
+   }
+  },
+  {
+   "id": "0fb2e69cc8b0",
+   "source": "JobSpy",
+   "title": "Low-code Software Developer",
+   "company": "4PROCES",
+   "location": "Hillegom, ZH, Netherlands",
+   "remote": false,
+   "posted_at": "2026-12-23T00:00:00+00:00",
+   "url": "https://nl.indeed.com/viewjob?jk=794490fb033796cd",
+   "salary": "€2600 - €4000 per maand",
+   "tags": [
+    "",
+    "parttime, fulltime"
+   ],
+   "full_text": "Zet bedrijfsuitdagingen om in slimme, digitale oplossingen. Je vertaalt processen van bedrijven in productie, logistiek, handel en tuinbouw naar maatwerkapplicaties in FileMaker, samen met een hecht team van collega’s. ? Eerst even sparren? Bel 0252 794 001 Fulltime (40 uur) of parttime (32 uur) €2.600 tot €4.000 per maand, plus winstdeling Kantoor in Hillegom, korte lijnen Het werk Jij bouwt de software tussen het proces en het platform Veel bedrijven werken nog met losse Excelbestanden, handmatige processen of systemen die niet op elkaar aansluiten. Jij maakt het overzichtelijker, sneller en slimmer. Je onderzoekt hoe een organisatie werkt, waar processen efficiënter kunnen en hoe automatisering daarbij kan helpen. Bij ons is het proces van de klant de leidraad . Onze klanten zitten in productie, logistiek, handel en tuinbouw. Wat je bouwt is altijd maatwerk, geen standaardsoftware: systemen voor registratie, planning, dashboards of procesbeheer, die volledig aansluiten op de werkwijze van de klant. Je bouwt in Claris FileMaker: FileMaker Pro, FileMaker Go, FileMaker Server en WebDirect. 4PROCES is Claris Platinum Partner en de grootste FileMaker-partner van de Benelux, dus je leert van de mensen die het platform het best kennen. Geen dag is hetzelfde. Wat je gaat doen: Bedrijfsprocessen in kaart brengen en uitwerken. Wensen van de klant vertalen naar een slimme softwareoplossing. Maatwerkapplicaties ontwikkelen binnen het FileMaker-platform. Meedenken over verbeteringen en nieuwe functionaliteiten. Met collega’s uit een vast projectteam samenwerken aan technische oplossingen. Testen en optimaliseren, tot de applicatie in de praktijk doet wat hij moet doen. Zo werken we Van proces naar werkende applicatie In korte stappen, met de klant dichtbij. Je ziet je werk direct gebruikt worden. Begrijpen. Samen met collega’s breng je in kaart hoe het proces van de klant loopt en waar het knelt. Eerste versie. Er staat snel een eerste werkende versie in FileMaker, zodat de klant meteen ziet of het klopt. Bouwen in korte stappen. Je bouwt stap voor stap verder, de gebruikers testen mee en jij past het aan. Doorbouwen. De applicatie draait, en groeit mee met nieuwe wensen, koppelingen en AI. Jouw profiel Wie we zoeken Denkniveau Mbo+/hbo werk- en denkniveau. Ervaring met ICT Kennis van software of databases. Analytisch Sterk analytisch vermogen en interesse in bedrijfsprocessen. Communicatief Goed in het Nederlands, mondeling en schriftelijk. Proactief Een zelfstandige werkhouding; je pakt dingen op. Vanuit Hillegom Je ontwikkelt vanuit ons kantoor in Hillegom, in de toekomst eventueel ook bij klanten. Wat wij bieden Wat je van ons krijgt Salaris: €2.600 tot €4.000 per maand, afhankelijk van leeftijd en ervaring. Fulltime of parttime: 40 of 32 uur per week, kies wat bij jou past. Winstdeling: je profiteert mee van het succes van het bedrijf. Pensioen: een uitstekende pensioenregeling voor je toekomst. Opleiding: ruimte om jezelf verder te ontwikkelen en door te groeien. Van de zaak: laptop en telefoon, auto in overleg. Een hecht team: geen ingewikkelde managementlagen, wel korte lijnen en collega’s die je kent. Gezelligheid: een verzorgde lunch, teamuitjes en vrijdagmiddagborrels. Over 4PROCES Een hechte groep collega’s 4PROCES ontwikkelt maatwerksoftware voor bedrijven die méér uit hun processen willen halen. Met ruim tien jaar ervaring in Claris FileMaker en webdevelopment bouwen we slimme applicaties en portals die organisaties efficiënter laten werken en beter inzicht geven in hun data. We geloven niet in one-size-fits-all software. Iedere organisatie werkt anders, dus bouwen we oplossingen die aansluiten op processen, gebruikers en doelen. Met succes: 4PROCES is Platinum Partner van Claris FileMaker. Laat van je horen! Denk jij in oplossingen en wil je impact maken met slimme software? Dan maken we graag kennis. Stuur je cv en motivatie in het Nederlands naar Maaike Hoekstra via info@4proces.nl. Acquisitie naar aanleiding van deze vacature stellen we niet op prijs. Liever direct contact? Bel of mail ons. Je spreekt meteen iemand van ons team. Bel 0252 794 001 Mail info@4proces.nl Veelgestelde vragen Vragen over deze vacature Staat je vraag er niet bij? Bel ons op 0252 794 001 of mail naar info@4proces.nl. Hoe solliciteer ik? + Stuur je cv en motivatie in het Nederlands naar Maaike Hoekstra via info@4proces.nl. Eerst even sparren mag ook; bel dan 0252 794 001. Waar werk ik? + Je ontwikkelt vanuit ons kantoor in Hillegom. In de toekomst kunnen daar klantbezoeken bij komen. Kan ik ook parttime werken? + Ja. De functie kan fulltime (40 uur) of parttime (32 uur). Wat verdien ik? + Tussen €2.600 en €4.000 per maand, afhankelijk van leeftijd en ervaring. Daarbovenop komen winstdeling en een pensioenregeling. Wat voor projecten zijn het? + Maatwerkapplicaties voor bedrijven in onder andere productie, logistiek, handel en tuinbouw, zoals registratiesystemen, realtime dashboards, planningstools en koppelingen tussen systemen. Bekijk onze klantcases.",
+   "applicants": null,
+   "publisher": "Indeed",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": false,
+   "traineeship": false,
+   "short_desc": "Zet bedrijfsuitdagingen om in slimme, digitale oplossingen. Je vertaalt processen van bedrijven in productie, logistiek, handel en tuinbouw naar maatwerkapplicaties in FileMaker, samen met een hecht team van collega’s. ? Eerst even sparren? Bel 0252 794 001 Fulltime (40 uur) of parttime (32 uur)...",
+   "benefits": [
+    "Pensioen",
+    "32-36 uur",
+    "Laptop",
+    "Bonus"
+   ],
+   "skills": [
+    "Go",
+    "AI",
+    "Nederlands"
+   ],
+   "lang": "nl",
+   "linkedin": false,
+   "unrealistic_hint": false,
+   "first_seen": "2026-12-24T10:09:01.686200+00:00",
+   "match": {
+    "is_junior": true,
+    "score": 80,
+    "matched_skills": [
+     "softwareontwikkeling",
+     "klantgesprekken",
+     "SQL"
+    ],
+    "missing_realistic": [
+     "ervaring met Claris FileMaker"
+    ],
+    "ignored_unrealistic": [],
+    "reason": "Je ervaring met maatwerksoftware en klantcontact sluit goed aan bij deze ontwikkelaarsrol.",
+    "local_score": 65,
     "ai": true,
     "check": false,
     "visible": true
@@ -5099,56 +5333,6 @@
    }
   },
   {
-   "id": "2fa6fc0f5917",
-   "source": "JobSpy",
-   "title": "Software Implementatie Consultant",
-   "company": "ATPS Software",
-   "location": "Ede, GE, Netherlands",
-   "remote": false,
-   "posted_at": "2026-12-23T00:00:00+00:00",
-   "url": "https://nl.indeed.com/viewjob?jk=26b722437adf265f",
-   "salary": null,
-   "tags": [
-    "",
-    ""
-   ],
-   "full_text": "ATPS BV is een toonaangevend softwarebedrijf gevestigd in Ede. Geheel in eigenbeheer ontwikkelen en onderhouden wij systemen voor personeelsplanning, tijdregistratie, toegangscontrole en bezoekersregistratie. Voor de uitbreiding op onze consultancy afdeling zijn wij opzoek naar een Software Implementatie Consultant. Jouw werkzaamheden als Consultant Je komt te werken als software consultant bij ATPS op de consultancy afdeling. Samen met een team van collega’s richt je softwaresystemen in op basis van CAO en bedrijfsprocessen bij gerenommeerde bedrijven. Je bent verantwoordelijk voor de implementatie en optimalisatie van onze software. In jouw rol als consultant en projectverantwoordelijke ben jij de spin in het web die het project van A tot Z begeleidt. Je bouwt relaties op met onze klanten en onderhoudt deze. Je adviseert ze in de verbetering van hun processen, met inzet van ons aanbod aan producten en diensten. Je signaleert -als leadbron- voor de accountmanagers, kansen voor cross- en upsell van licenties en one-offs zoals bijv. trainingen. Je krijgt en neemt de verantwoordelijkheid voor de dienstenomzet en de tevredenheid van de klant. Om succesvol te zijn als consultant bij ATPS is het noodzakelijk dat je sterk bent in projectmatig werken. Voor jou is dit dan ook vanzelfsprekend. Je plant vooruit, communiceert duidelijk met alle betrokkenen en evalueert ieder implementatietraject na afloop. Als Consultant werk je samen met het enthousiaste ATPS-team, bestaande uit softwareontwikkelaars, accountmanagers en servicedeskmedewerkers. Vereiste ervaring en skills als Consultant Als je gedreven bent om iedere dag verder te groeien, zit je bij ATPS goed. Maar natuurlijk is ambitie niet de enige succesfactor. Wij vinden het belangrijk dat jij: Sterk bent in het projectmatig benaderen van implementatietrajecten; Een hbo- of wo-studie afgerond hebt; Klantgericht, ondernemend en commercieel bent; Kansen ziet, deze creëert en beschikt over een probleemoplossende instelling; Een passie voor klant contact hebt en uiteraard affiniteit met IT; Ervaring met het implementeren van software is een must; Naast kennis stellen we jouw eigen ideeën ook zeer op prijs. Wat hebben wij te bieden? Buiten een oneindige voorraad koffie, leuke collega’s en een veelzijdige functie waarbinnen jij jezelf volop kunt ontwikkelen, bieden wij het volgende: Een marktconform salaris; Prima secundaire arbeidsvoorwaarden en onkostenvergoeding; Diverse doorgroei- en scholingsmogelijkheden; Een gemotiveerd team in een informele sfeer; Telefoon, Laptop; Auto van de zaak; Pensioenvoorziening. Nieuwsgierig geworden? Ben jij van mening dat jij wel eens precies degene zou kunnen zijn waar wij naar op zoek zijn? Wij ontvangen graag jouw CV met beknopte motivatie per email naar p.jongman@atps.nl. Voor eventuele vragen over de vacature kun je tijdens kantooruren bellen (0318-644200) en vragen naar Peter Jongman of Pieter Evers. Voor meer informatie verwijzen wij naar www.atps.nl. Acquisitie op basis van deze vacature wordt niet op prijs gesteld.",
-   "applicants": null,
-   "publisher": "Indeed",
-   "closed": false,
-   "closed_reason": "",
-   "date_known": true,
-   "title_junior": false,
-   "traineeship": false,
-   "short_desc": "ATPS BV is een toonaangevend softwarebedrijf gevestigd in Ede. Geheel in eigenbeheer ontwikkelen en onderhouden wij systemen voor personeelsplanning, tijdregistratie, toegangscontrole en bezoekersregistratie. Voor de uitbreiding op onze consultancy afdeling zijn wij opzoek naar een Software...",
-   "benefits": [
-    "Pensioen",
-    "Laptop"
-   ],
-   "skills": [
-    "Consultancy"
-   ],
-   "lang": "nl",
-   "linkedin": false,
-   "unrealistic_hint": false,
-   "first_seen": "2026-12-24T02:28:57.762328+00:00",
-   "match": {
-    "is_junior": true,
-    "score": 75,
-    "matched_skills": [
-     "klantgesprekken",
-     "software-implementatie"
-    ],
-    "missing_realistic": [],
-    "ignored_unrealistic": [],
-    "reason": "Je combinatie van technische kennis en sterke communicatieve vaardigheden sluit mooi aan bij deze consultancyrol.",
-    "local_score": 30,
-    "ai": true,
-    "check": true,
-    "visible": true
-   }
-  },
-  {
    "id": "e88731c1774a",
    "source": "JobSpy",
    "title": "ICT Consultant (low-code)",
@@ -5199,6 +5383,56 @@
     "local_score": 65,
     "ai": true,
     "check": false,
+    "visible": true
+   }
+  },
+  {
+   "id": "2fa6fc0f5917",
+   "source": "JobSpy",
+   "title": "Software Implementatie Consultant",
+   "company": "ATPS Software",
+   "location": "Ede, GE, Netherlands",
+   "remote": false,
+   "posted_at": "2026-12-23T00:00:00+00:00",
+   "url": "https://nl.indeed.com/viewjob?jk=26b722437adf265f",
+   "salary": null,
+   "tags": [
+    "",
+    ""
+   ],
+   "full_text": "ATPS BV is een toonaangevend softwarebedrijf gevestigd in Ede. Geheel in eigenbeheer ontwikkelen en onderhouden wij systemen voor personeelsplanning, tijdregistratie, toegangscontrole en bezoekersregistratie. Voor de uitbreiding op onze consultancy afdeling zijn wij opzoek naar een Software Implementatie Consultant. Jouw werkzaamheden als Consultant Je komt te werken als software consultant bij ATPS op de consultancy afdeling. Samen met een team van collega’s richt je softwaresystemen in op basis van CAO en bedrijfsprocessen bij gerenommeerde bedrijven. Je bent verantwoordelijk voor de implementatie en optimalisatie van onze software. In jouw rol als consultant en projectverantwoordelijke ben jij de spin in het web die het project van A tot Z begeleidt. Je bouwt relaties op met onze klanten en onderhoudt deze. Je adviseert ze in de verbetering van hun processen, met inzet van ons aanbod aan producten en diensten. Je signaleert -als leadbron- voor de accountmanagers, kansen voor cross- en upsell van licenties en one-offs zoals bijv. trainingen. Je krijgt en neemt de verantwoordelijkheid voor de dienstenomzet en de tevredenheid van de klant. Om succesvol te zijn als consultant bij ATPS is het noodzakelijk dat je sterk bent in projectmatig werken. Voor jou is dit dan ook vanzelfsprekend. Je plant vooruit, communiceert duidelijk met alle betrokkenen en evalueert ieder implementatietraject na afloop. Als Consultant werk je samen met het enthousiaste ATPS-team, bestaande uit softwareontwikkelaars, accountmanagers en servicedeskmedewerkers. Vereiste ervaring en skills als Consultant Als je gedreven bent om iedere dag verder te groeien, zit je bij ATPS goed. Maar natuurlijk is ambitie niet de enige succesfactor. Wij vinden het belangrijk dat jij: Sterk bent in het projectmatig benaderen van implementatietrajecten; Een hbo- of wo-studie afgerond hebt; Klantgericht, ondernemend en commercieel bent; Kansen ziet, deze creëert en beschikt over een probleemoplossende instelling; Een passie voor klant contact hebt en uiteraard affiniteit met IT; Ervaring met het implementeren van software is een must; Naast kennis stellen we jouw eigen ideeën ook zeer op prijs. Wat hebben wij te bieden? Buiten een oneindige voorraad koffie, leuke collega’s en een veelzijdige functie waarbinnen jij jezelf volop kunt ontwikkelen, bieden wij het volgende: Een marktconform salaris; Prima secundaire arbeidsvoorwaarden en onkostenvergoeding; Diverse doorgroei- en scholingsmogelijkheden; Een gemotiveerd team in een informele sfeer; Telefoon, Laptop; Auto van de zaak; Pensioenvoorziening. Nieuwsgierig geworden? Ben jij van mening dat jij wel eens precies degene zou kunnen zijn waar wij naar op zoek zijn? Wij ontvangen graag jouw CV met beknopte motivatie per email naar p.jongman@atps.nl. Voor eventuele vragen over de vacature kun je tijdens kantooruren bellen (0318-644200) en vragen naar Peter Jongman of Pieter Evers. Voor meer informatie verwijzen wij naar www.atps.nl. Acquisitie op basis van deze vacature wordt niet op prijs gesteld.",
+   "applicants": null,
+   "publisher": "Indeed",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": false,
+   "traineeship": false,
+   "short_desc": "ATPS BV is een toonaangevend softwarebedrijf gevestigd in Ede. Geheel in eigenbeheer ontwikkelen en onderhouden wij systemen voor personeelsplanning, tijdregistratie, toegangscontrole en bezoekersregistratie. Voor de uitbreiding op onze consultancy afdeling zijn wij opzoek naar een Software...",
+   "benefits": [
+    "Pensioen",
+    "Laptop"
+   ],
+   "skills": [
+    "Consultancy"
+   ],
+   "lang": "nl",
+   "linkedin": false,
+   "unrealistic_hint": false,
+   "first_seen": "2026-12-24T02:28:57.762328+00:00",
+   "match": {
+    "is_junior": true,
+    "score": 75,
+    "matched_skills": [
+     "klantgesprekken",
+     "software-implementatie"
+    ],
+    "missing_realistic": [],
+    "ignored_unrealistic": [],
+    "reason": "Je combinatie van technische kennis en sterke communicatieve vaardigheden sluit mooi aan bij deze consultancyrol.",
+    "local_score": 30,
+    "ai": true,
+    "check": true,
     "visible": true
    }
   },
@@ -5419,6 +5653,56 @@
    }
   },
   {
+   "id": "53b0e96cc12e",
+   "source": "JobSpy",
+   "title": "Functioneel Beheerder 4PS",
+   "company": "Remondis",
+   "location": "Lichtenvoorde, GE, Netherlands",
+   "remote": false,
+   "posted_at": "2026-12-23T00:00:00+00:00",
+   "url": "https://nl.indeed.com/viewjob?jk=8e117c5f35c40ccd",
+   "salary": null,
+   "tags": [
+    "",
+    "fulltime"
+   ],
+   "full_text": "Ben jij analytisch sterk en heb je kennis van 4PS Construct? Krijg je energie van het oplossen van complexe vraagstukken, het verbeteren van processen en het ondersteunen van gebruikers? Dan zijn wij op zoek naar jou. Bij REMONDIS maak je deel uit van een IT-afdeling met 22 professionals, waarvan 11 collega's binnen het functioneel beheerteam. Samen zorgen jullie ervoor dat onze bedrijfsapplicaties optimaal functioneren en aansluiten op de behoeften van de organisatie. Als Functioneel Beheerder 4PS ben jij de schakel tussen gebruikers, IT en bedrijfsprocessen. Je lost niet alleen problemen op, maar krijgt ook de ruimte om systemen en processen structureel te verbeteren. Uitgebreide functieomschrijving Wat maakt onze werkomgeving bijzonder? Samenwerking: je werkt nauw samen met collega’s, key-users, interne IT-teams en externe leveranciers. Innovatie: we blijven ons IT-landschap ontwikkelen. Jouw ideeën en verbetervoorstellen dragen direct bij aan slimmere en efficiëntere processen. Groei en ontwikkeling: je krijgt de ruimte om je kennis te verdiepen, initiatief te nemen en jezelf verder te ontwikkelen binnen een dynamische IT-omgeving. Wat ga je doen? Je zorgt ervoor dat 4PS Construct optimaal functioneert en ondersteunt gebruikers bij uiteenlopende functionele vraagstukken. Daarbij kijk je verder dan de dagelijkse ondersteuning. Je krijgt de ruimte om verbeteringen aan te dragen, projecten te initiëren en actief bij te dragen aan de ontwikkeling van onze applicaties. Jouw belangrijkste werkzaamheden en verantwoordelijkheden: Behandelen en oplossen van tweedelijns functionele incidenten, changes en serviceverzoeken. Analyseren van gebruikersproblemen en realiseren van structurele oplossingen. Testen en documenteren van wijzigingen in de relevante applicaties en configuratie-instellingen. Adviseren van key-users en management over systeemoptimalisaties. Verzorgen van gebruikersinstructies. Ondersteunen bij implementaties, updates en migraties. Signaleren van verbeterkansen en zelfstandig initiëren van verbeterprojecten binnen functioneel beheer. Samenwerken met interne IT-teams en externe leveranciers om applicaties en bedrijfsprocessen te optimaliseren. Wat verwachten wij van jou? Je doorgrondt graag problemen, werkt nauwkeurig en krijgt energie van het helpen van collega’s. Je weet technische mogelijkheden te vertalen naar praktische oplossingen voor de organisatie. Daarnaast breng je het volgende mee: Hbo-werk- en -denkniveau, bij voorkeur in de richting van IT of informatiemanagement. Ervaring met functioneel beheer of consultancy, bij voorkeur binnen een dynamische organisatie. Kennis van 4PS Construct, bij voorkeur opgedaan binnen de aannemerij of een projectgerichte organisatie. Sterk analytisch vermogen en het vermogen om complexe vraagstukken om te zetten in praktische oplossingen. Goede communicatieve vaardigheden en het vermogen om gebruikers en key-users helder te adviseren. Een proactieve, nauwkeurige en klantgerichte werkhouding. Je werkt graag samen, neemt initiatief en houdt overzicht wanneer meerdere vraagstukken tegelijkertijd spelen. Dit is een landelijke functie. Met ruim 40 locaties in Nederland kijken we samen welke werklocatie het beste bij jou past. Waarom REMONDIS? Bij REMONDIS werken we dagelijks aan een duurzamere toekomst. Met ruim 2.000 collega's in Nederland zetten we ons in voor het inzamelen, verwerken en recyclen van afval en grondstoffen én voor veilig waterbeheer. We blijven groeien en ontwikkelen, waarbij IT een belangrijke rol speelt. Als Functioneel Beheerder 4PS draag jij bij aan slimme systemen en efficiënte processen die onze organisatie verder helpen. Je kunt rekenen op: De inschaling van deze functie is afhankelijk van je opleiding, relevante werkervaring en de mate waarin je zelfstandig kunt werken. We bespreken de salarisrange graag vooraf met je. Structurele mogelijkheden voor vakgerichte opleiding en bijscholing. 24 vakantiedagen en 3,5 ATV-dagen conform de cao Beroepsgoederenvervoer. Een pensioenregeling waarbij REMONDIS twee derde van de premie betaalt. Extra voordelen, waaronder korting op je zorgverzekering en aantrekkelijke voordeelprogramma’s voor bijvoorbeeld een elektrische fiets of telefoon. Klaar om jouw kennis van 4PS Construct in te zetten? Tijdens een persoonlijk gesprek vertellen we je graag meer over de functie, het team en de vraagstukken die je bij ons kunt verwachten. Heb je vragen over de functie? Neem dan gerust contact met ons op via recruitment@remondis.nl. Ben jij aan het oriënteren of wil jij meer weten? Over REMONDIS REMONDIS is sinds de oprichting in 1934 uitgegroeid tot één van de grootste dienstverleners op het gebied van recycling, afvalinzameling en afvalwaterbehandeling in de wereld. REMONDIS is actief in meer dan 34 landen in Azië, Afrika, Australië en Europa. Wereldwijd rekenen meer dan 30 miljoen burgers op de dienstverlening van de REMONDIS Groep. De waarden in het familiebedrijf vormen al tientallen jaren een solide fundament voor innovatie en groei. Bij REMONDIS in Nederland kunnen zakelijke en particuliere klanten terecht voor vrijwel alle denkbare diensten en oplossingen op het gebied van afvalinzameling, afvalrecycling en rioolservice.",
+   "applicants": null,
+   "publisher": "Indeed",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": false,
+   "traineeship": false,
+   "short_desc": "Ben jij analytisch sterk en heb je kennis van 4PS Construct? Krijg je energie van het oplossen van complexe vraagstukken, het verbeteren van processen en het ondersteunen van gebruikers? Dan zijn wij op zoek naar jou. Bij REMONDIS maak je deel uit van een IT-afdeling met 22 professionals, waarvan...",
+   "benefits": [
+    "Pensioen"
+   ],
+   "skills": [
+    "Consultancy"
+   ],
+   "lang": "nl",
+   "linkedin": false,
+   "unrealistic_hint": false,
+   "first_seen": "2026-12-23T15:43:26.442693+00:00",
+   "match": {
+    "is_junior": true,
+    "score": 60,
+    "matched_skills": [
+     "SQL"
+    ],
+    "missing_realistic": [
+     "Kennis van 4PS Construct"
+    ],
+    "ignored_unrealistic": [],
+    "reason": "Je brengt relevante IT-ondersteuningservaring mee, maar mist de specifieke kennis van het gevraagde ERP-systeem.",
+    "local_score": 30,
+    "ai": true,
+    "check": false,
+    "visible": true
+   }
+  },
+  {
    "id": "f8b03d5397b2",
    "source": "JobSpy",
    "title": "Functioneel Beheerder Roostering en Inzetplanning",
@@ -5466,56 +5750,6 @@
     "ignored_unrealistic": [],
     "reason": "Je IT-opleiding en beheerservaring sluiten goed aan bij de taken van een functioneel beheerder.",
     "local_score": 100,
-    "ai": true,
-    "check": false,
-    "visible": true
-   }
-  },
-  {
-   "id": "53b0e96cc12e",
-   "source": "JobSpy",
-   "title": "Functioneel Beheerder 4PS",
-   "company": "Remondis",
-   "location": "Lichtenvoorde, GE, Netherlands",
-   "remote": false,
-   "posted_at": "2026-12-23T00:00:00+00:00",
-   "url": "https://nl.indeed.com/viewjob?jk=8e117c5f35c40ccd",
-   "salary": null,
-   "tags": [
-    "",
-    "fulltime"
-   ],
-   "full_text": "Ben jij analytisch sterk en heb je kennis van 4PS Construct? Krijg je energie van het oplossen van complexe vraagstukken, het verbeteren van processen en het ondersteunen van gebruikers? Dan zijn wij op zoek naar jou. Bij REMONDIS maak je deel uit van een IT-afdeling met 22 professionals, waarvan 11 collega's binnen het functioneel beheerteam. Samen zorgen jullie ervoor dat onze bedrijfsapplicaties optimaal functioneren en aansluiten op de behoeften van de organisatie. Als Functioneel Beheerder 4PS ben jij de schakel tussen gebruikers, IT en bedrijfsprocessen. Je lost niet alleen problemen op, maar krijgt ook de ruimte om systemen en processen structureel te verbeteren. Uitgebreide functieomschrijving Wat maakt onze werkomgeving bijzonder? Samenwerking: je werkt nauw samen met collega’s, key-users, interne IT-teams en externe leveranciers. Innovatie: we blijven ons IT-landschap ontwikkelen. Jouw ideeën en verbetervoorstellen dragen direct bij aan slimmere en efficiëntere processen. Groei en ontwikkeling: je krijgt de ruimte om je kennis te verdiepen, initiatief te nemen en jezelf verder te ontwikkelen binnen een dynamische IT-omgeving. Wat ga je doen? Je zorgt ervoor dat 4PS Construct optimaal functioneert en ondersteunt gebruikers bij uiteenlopende functionele vraagstukken. Daarbij kijk je verder dan de dagelijkse ondersteuning. Je krijgt de ruimte om verbeteringen aan te dragen, projecten te initiëren en actief bij te dragen aan de ontwikkeling van onze applicaties. Jouw belangrijkste werkzaamheden en verantwoordelijkheden: Behandelen en oplossen van tweedelijns functionele incidenten, changes en serviceverzoeken. Analyseren van gebruikersproblemen en realiseren van structurele oplossingen. Testen en documenteren van wijzigingen in de relevante applicaties en configuratie-instellingen. Adviseren van key-users en management over systeemoptimalisaties. Verzorgen van gebruikersinstructies. Ondersteunen bij implementaties, updates en migraties. Signaleren van verbeterkansen en zelfstandig initiëren van verbeterprojecten binnen functioneel beheer. Samenwerken met interne IT-teams en externe leveranciers om applicaties en bedrijfsprocessen te optimaliseren. Wat verwachten wij van jou? Je doorgrondt graag problemen, werkt nauwkeurig en krijgt energie van het helpen van collega’s. Je weet technische mogelijkheden te vertalen naar praktische oplossingen voor de organisatie. Daarnaast breng je het volgende mee: Hbo-werk- en -denkniveau, bij voorkeur in de richting van IT of informatiemanagement. Ervaring met functioneel beheer of consultancy, bij voorkeur binnen een dynamische organisatie. Kennis van 4PS Construct, bij voorkeur opgedaan binnen de aannemerij of een projectgerichte organisatie. Sterk analytisch vermogen en het vermogen om complexe vraagstukken om te zetten in praktische oplossingen. Goede communicatieve vaardigheden en het vermogen om gebruikers en key-users helder te adviseren. Een proactieve, nauwkeurige en klantgerichte werkhouding. Je werkt graag samen, neemt initiatief en houdt overzicht wanneer meerdere vraagstukken tegelijkertijd spelen. Dit is een landelijke functie. Met ruim 40 locaties in Nederland kijken we samen welke werklocatie het beste bij jou past. Waarom REMONDIS? Bij REMONDIS werken we dagelijks aan een duurzamere toekomst. Met ruim 2.000 collega's in Nederland zetten we ons in voor het inzamelen, verwerken en recyclen van afval en grondstoffen én voor veilig waterbeheer. We blijven groeien en ontwikkelen, waarbij IT een belangrijke rol speelt. Als Functioneel Beheerder 4PS draag jij bij aan slimme systemen en efficiënte processen die onze organisatie verder helpen. Je kunt rekenen op: De inschaling van deze functie is afhankelijk van je opleiding, relevante werkervaring en de mate waarin je zelfstandig kunt werken. We bespreken de salarisrange graag vooraf met je. Structurele mogelijkheden voor vakgerichte opleiding en bijscholing. 24 vakantiedagen en 3,5 ATV-dagen conform de cao Beroepsgoederenvervoer. Een pensioenregeling waarbij REMONDIS twee derde van de premie betaalt. Extra voordelen, waaronder korting op je zorgverzekering en aantrekkelijke voordeelprogramma’s voor bijvoorbeeld een elektrische fiets of telefoon. Klaar om jouw kennis van 4PS Construct in te zetten? Tijdens een persoonlijk gesprek vertellen we je graag meer over de functie, het team en de vraagstukken die je bij ons kunt verwachten. Heb je vragen over de functie? Neem dan gerust contact met ons op via recruitment@remondis.nl. Ben jij aan het oriënteren of wil jij meer weten? Over REMONDIS REMONDIS is sinds de oprichting in 1934 uitgegroeid tot één van de grootste dienstverleners op het gebied van recycling, afvalinzameling en afvalwaterbehandeling in de wereld. REMONDIS is actief in meer dan 34 landen in Azië, Afrika, Australië en Europa. Wereldwijd rekenen meer dan 30 miljoen burgers op de dienstverlening van de REMONDIS Groep. De waarden in het familiebedrijf vormen al tientallen jaren een solide fundament voor innovatie en groei. Bij REMONDIS in Nederland kunnen zakelijke en particuliere klanten terecht voor vrijwel alle denkbare diensten en oplossingen op het gebied van afvalinzameling, afvalrecycling en rioolservice.",
-   "applicants": null,
-   "publisher": "Indeed",
-   "closed": false,
-   "closed_reason": "",
-   "date_known": true,
-   "title_junior": false,
-   "traineeship": false,
-   "short_desc": "Ben jij analytisch sterk en heb je kennis van 4PS Construct? Krijg je energie van het oplossen van complexe vraagstukken, het verbeteren van processen en het ondersteunen van gebruikers? Dan zijn wij op zoek naar jou. Bij REMONDIS maak je deel uit van een IT-afdeling met 22 professionals, waarvan...",
-   "benefits": [
-    "Pensioen"
-   ],
-   "skills": [
-    "Consultancy"
-   ],
-   "lang": "nl",
-   "linkedin": false,
-   "unrealistic_hint": false,
-   "first_seen": "2026-12-23T15:43:26.442693+00:00",
-   "match": {
-    "is_junior": true,
-    "score": 60,
-    "matched_skills": [
-     "SQL"
-    ],
-    "missing_realistic": [
-     "Kennis van 4PS Construct"
-    ],
-    "ignored_unrealistic": [],
-    "reason": "Je brengt relevante IT-ondersteuningservaring mee, maar mist de specifieke kennis van het gevraagde ERP-systeem.",
-    "local_score": 30,
     "ai": true,
     "check": false,
     "visible": true
@@ -5571,66 +5805,6 @@
     "ai": true,
     "check": false,
     "visible": true
-   }
-  },
-  {
-   "id": "708bfc1a5abf",
-   "source": "JobSpy",
-   "title": "Data Analyst",
-   "company": "De Bijenkorf",
-   "location": "Amsterdam, NH, Netherlands",
-   "remote": false,
-   "posted_at": "2026-12-23T00:00:00+00:00",
-   "url": "https://nl.indeed.com/viewjob?jk=fe1f63c665d09c7c",
-   "salary": "€3943 - €5200 per maand",
-   "tags": [
-    "",
-    "fulltime"
-   ],
-   "full_text": "Amsterdam - Servicekantoor ICT 40 uur Fulltime Informatie Analist Millions of customers visit de Bijenkorf every year, both online and in-store. Behind every interaction lies a wealth of data that influences decisions across the business, from assortment and marketing to customer experience and operations. As a Data Analyst, you'll help turn that data into meaningful action Data Analyst Amsterdam - Servicekantoor Fulltime ICT Informatie Analist 40 uur Your role As a Data Analyst, you help our whole organization make better decisions with data by delivering scalable data products, and trusted analytics. Our aim is not to answer every question ourselved but to help colleagues across every department find their own insights. AI is transforming how we work. It now takes on much of the hands-on work: writing dbt models, pulling datasets, building reports and setting up dashboards. That frees your time for the thinking that makes the difference: asking the right question, judging whether an answer holds up, and steering the AI until it does. You'll work with modern technologies including BigQuery, dbt, Tableau, Qlik Sense, Git and Claude, while collaborating with stakeholders across every area of the business. The variety, visibility and impact of your work make this a unique opportunity for an ambitious analyst ready for the next step. You will: Model the data. Building and maintaining robust data models in dbt and BigQuery that form the reliable foundation for reporting, self-service and conversational analytics. Deliver insights. Answer business questions end-to-end, from sharpening the question to a clear recommendation the business can act on. Build data products. Developing dashboards, reports and data products that empower colleagues to find answers independently. Make Conversational analytics trustworthy. Help improve the metric definitions, instructions and checks behind our AI tools and conversational analytics, so the answers are insightful and reliable. Who you are You're naturally curious and enjoy solving business problems with data. You understand that the value of analytics isn't in producing reports, but in influencing decisions. You are proactive, commercially aware and comfortable working with stakeholders across different functions. You're excited about the possibilities of AI, but critical enough to ensure the insights generated can be trusted. We would like you to bring: 2+ years of experience as a Data Analyst, Analytics Engineer or BI Developer. Strong SQL skills and the ability to validate and challenge outputs. Experience with dbt or similar data modelling tools. Experience with Tableau, Qlik Sense or other BI visualization platforms is a plus. Practical experience using AI tools in analytical work. Experience with Git; Python knowledge is considered a plus. HBO or university-level working and thinking ability. Living in the Neterlands with a valid working permit is a must! What we offer Working in a great team of professionals in an Agile environment with a high level of ownership, trust and autonomy. A role with real impact, modern technology, and plenty of room to develop your skills while helping de Bijenkorf make smarter decisions every day. A gross monthly salary between €3.943,- and €5.200,- (based on 40 hours); Pension contributions; Personal & profit sharing bonuses; Vitality budget; 30 holiday days; 20% discount on your purchases from De Bijenkorf; A fantastic opportunity for developing yourself in a fast-paced environment with a great culture and talented colleagues. Ready to help shape the future of data and AI at de Bijenkorf? We'd love to hear from you. Sollicitatieprocedure Stap1 Stap 1 CV + Motivatie uploaden Stap2 Stap 2 Kennismakingsgesprek Stap3 Stap 3 Tweede gesprek Stap4 Stap 4 Voorwaardengesprek",
-   "applicants": null,
-   "publisher": "Indeed",
-   "closed": false,
-   "closed_reason": "",
-   "date_known": true,
-   "title_junior": false,
-   "traineeship": false,
-   "short_desc": "Amsterdam - Servicekantoor ICT 40 uur Fulltime Informatie Analist Millions of customers visit de Bijenkorf every year, both online and in-store. Behind every interaction lies a wealth of data that influences decisions across the business, from assortment and marketing to customer experience and...",
-   "benefits": [
-    "Pensioen",
-    "Bonus"
-   ],
-   "skills": [
-    "Python",
-    "SQL",
-    "Git",
-    "Agile",
-    "AI",
-    "Tableau"
-   ],
-   "lang": "en",
-   "linkedin": false,
-   "unrealistic_hint": false,
-   "first_seen": "2026-12-23T15:43:26.442693+00:00",
-   "match": {
-    "is_junior": false,
-    "score": 40,
-    "matched_skills": [
-     "SQL",
-     "Git",
-     "Python"
-    ],
-    "missing_realistic": [
-     "Aantoonbare werkervaring als data-analist"
-    ],
-    "ignored_unrealistic": [
-     "Ervaring met Claude en specifieke dbt modellen op senior niveau"
-    ],
-    "reason": "Deze rol vraagt om meer gerichte ervaring in data-analyse dan jouw huidige achtergrond primair biedt.",
-    "local_score": 88,
-    "ai": true,
-    "check": true,
-    "visible": false
    }
   },
   {
@@ -5743,6 +5917,66 @@
    }
   },
   {
+   "id": "708bfc1a5abf",
+   "source": "JobSpy",
+   "title": "Data Analyst",
+   "company": "De Bijenkorf",
+   "location": "Amsterdam, NH, Netherlands",
+   "remote": false,
+   "posted_at": "2026-12-23T00:00:00+00:00",
+   "url": "https://nl.indeed.com/viewjob?jk=fe1f63c665d09c7c",
+   "salary": "€3943 - €5200 per maand",
+   "tags": [
+    "",
+    "fulltime"
+   ],
+   "full_text": "Amsterdam - Servicekantoor ICT 40 uur Fulltime Informatie Analist Millions of customers visit de Bijenkorf every year, both online and in-store. Behind every interaction lies a wealth of data that influences decisions across the business, from assortment and marketing to customer experience and operations. As a Data Analyst, you'll help turn that data into meaningful action Data Analyst Amsterdam - Servicekantoor Fulltime ICT Informatie Analist 40 uur Your role As a Data Analyst, you help our whole organization make better decisions with data by delivering scalable data products, and trusted analytics. Our aim is not to answer every question ourselved but to help colleagues across every department find their own insights. AI is transforming how we work. It now takes on much of the hands-on work: writing dbt models, pulling datasets, building reports and setting up dashboards. That frees your time for the thinking that makes the difference: asking the right question, judging whether an answer holds up, and steering the AI until it does. You'll work with modern technologies including BigQuery, dbt, Tableau, Qlik Sense, Git and Claude, while collaborating with stakeholders across every area of the business. The variety, visibility and impact of your work make this a unique opportunity for an ambitious analyst ready for the next step. You will: Model the data. Building and maintaining robust data models in dbt and BigQuery that form the reliable foundation for reporting, self-service and conversational analytics. Deliver insights. Answer business questions end-to-end, from sharpening the question to a clear recommendation the business can act on. Build data products. Developing dashboards, reports and data products that empower colleagues to find answers independently. Make Conversational analytics trustworthy. Help improve the metric definitions, instructions and checks behind our AI tools and conversational analytics, so the answers are insightful and reliable. Who you are You're naturally curious and enjoy solving business problems with data. You understand that the value of analytics isn't in producing reports, but in influencing decisions. You are proactive, commercially aware and comfortable working with stakeholders across different functions. You're excited about the possibilities of AI, but critical enough to ensure the insights generated can be trusted. We would like you to bring: 2+ years of experience as a Data Analyst, Analytics Engineer or BI Developer. Strong SQL skills and the ability to validate and challenge outputs. Experience with dbt or similar data modelling tools. Experience with Tableau, Qlik Sense or other BI visualization platforms is a plus. Practical experience using AI tools in analytical work. Experience with Git; Python knowledge is considered a plus. HBO or university-level working and thinking ability. Living in the Neterlands with a valid working permit is a must! What we offer Working in a great team of professionals in an Agile environment with a high level of ownership, trust and autonomy. A role with real impact, modern technology, and plenty of room to develop your skills while helping de Bijenkorf make smarter decisions every day. A gross monthly salary between €3.943,- and €5.200,- (based on 40 hours); Pension contributions; Personal & profit sharing bonuses; Vitality budget; 30 holiday days; 20% discount on your purchases from De Bijenkorf; A fantastic opportunity for developing yourself in a fast-paced environment with a great culture and talented colleagues. Ready to help shape the future of data and AI at de Bijenkorf? We'd love to hear from you. Sollicitatieprocedure Stap1 Stap 1 CV + Motivatie uploaden Stap2 Stap 2 Kennismakingsgesprek Stap3 Stap 3 Tweede gesprek Stap4 Stap 4 Voorwaardengesprek",
+   "applicants": null,
+   "publisher": "Indeed",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": false,
+   "traineeship": false,
+   "short_desc": "Amsterdam - Servicekantoor ICT 40 uur Fulltime Informatie Analist Millions of customers visit de Bijenkorf every year, both online and in-store. Behind every interaction lies a wealth of data that influences decisions across the business, from assortment and marketing to customer experience and...",
+   "benefits": [
+    "Pensioen",
+    "Bonus"
+   ],
+   "skills": [
+    "Python",
+    "SQL",
+    "Git",
+    "Agile",
+    "AI",
+    "Tableau"
+   ],
+   "lang": "en",
+   "linkedin": false,
+   "unrealistic_hint": false,
+   "first_seen": "2026-12-23T15:43:26.442693+00:00",
+   "match": {
+    "is_junior": false,
+    "score": 40,
+    "matched_skills": [
+     "SQL",
+     "Git",
+     "Python"
+    ],
+    "missing_realistic": [
+     "Aantoonbare werkervaring als data-analist"
+    ],
+    "ignored_unrealistic": [
+     "Ervaring met Claude en specifieke dbt modellen op senior niveau"
+    ],
+    "reason": "Deze rol vraagt om meer gerichte ervaring in data-analyse dan jouw huidige achtergrond primair biedt.",
+    "local_score": 88,
+    "ai": true,
+    "check": true,
+    "visible": false
+   }
+  },
+  {
    "id": "2800a4f23ae7",
    "source": "JobSpy",
    "title": "Data Analist",
@@ -5798,69 +6032,6 @@
     ],
     "reason": "De functie van medior/senior data-analist in schaal 11 past niet bij jouw huidige junior werkervaring.",
     "local_score": 53,
-    "ai": true,
-    "check": false,
-    "visible": false
-   }
-  },
-  {
-   "id": "6b5d69123f19",
-   "source": "JobSpy",
-   "title": "Data Engineer",
-   "company": "landal",
-   "location": "Amsterdam, NH, Netherlands",
-   "remote": false,
-   "posted_at": "2026-12-23T00:00:00+00:00",
-   "url": "https://nl.indeed.com/viewjob?jk=61fefdb548114332",
-   "salary": "€4253 - €6076 per maand",
-   "tags": [
-    "",
-    "parttime, fulltime"
-   ],
-   "full_text": "About the role: In this pivotal role, you will act as a bridge between business and IT, translating business needs into effective BI solutions using a variety of analysis and reporting tools. You will work closely with key stakeholders to understand and leverage Landal’s datasets, establish standards and templates, and promote best practices across the organization. Develop and maintain high-quality analytics data models, BI reports, and semantic layers that power data-driven decisions across Finance, Commerce, and Operations. The Analytics Engineer works hands-on in Databricks, DBT, and Power BI to translate raw data into reliable, well-documented assets contributing to our Customer 360 initiative, marketing attribution models, and cost-to-LTV analytics under the guidance of the Lead Analytics Engineer. What will you do: As a Analytics Engineer at Landal, you will play a key role in bridging the gap between business and IT, helping our organization make data-informed decisions at both strategic and tactical levels. In this role, you will: Build and maintain DBT data models in Databricks, ensuring data quality, performance, and documentation standards are met. Help integrating customer touchpoints across marketing, commerce, and operations. Support the development and maintenance of multi-touch attribution (MTA) models and assist in laying the groundwork for MMM. Develop and maintain Power BI dashboards, semantic models, and metric definitions that serve business stakeholders. Write and optimise SQL transformations and work with Data Engineers on ingestion pipelines across Azure and GCP. Follow version control, CI/CD, and documentation standards using Azure DevOps and Git. Work closely with the Lead Analytics Engineer and business stakeholders to translate requirements into analytics solutions. Proactively monitor data accuracy and flag integrity issues in analytical models. This position offers a dynamic mix of hands-on development and advisory responsibilities, allowing you to have a real impact on the organization’s data-driven decision-making. Your work location is our new office on Wibautstraat in Amsterdam. Of course, working from home is possible, but it is desirable that you work from the office at least 3 days a week. For this position, we can only consider applicants who are already residing in the Netherlands and hold a valid work permit. This is you: Bachelor’s or Master’s degree in a quantitative field such as Computer Science, Business Information Management, Engineering, or a related discipline; A minimum of 2 years of relevant experience as a Data Analyst or Analytics Engineer; Ideally you have some understanding of AI applied analytics, such as Databricks Genie; Proven experience in querying, analyzing, and managing large datasets; Advanced proficiency in BI and analytics tools such as Power BI, DBT, Databricks, Power Apps, or similar; Strong experience in dashboard development and data visualization, with understanding of data relationships; SQL proficiency and experience with Data Modeling (Kimball) and Semantic Models; Hands-on experience creating comprehensive business reports and interactive dashboards; Ability to translate complex business requirements into technical BI solutions; Analytical skills for interpreting critical and complex data sets. Come work with us, as this is what we offer! Together, we go all out to offer the best to our guests and colleagues. If you join us, your efforts will be rewarded with: An annual contract with a trial period of one month, whereby we would of course ultimately be happy to employ you permanently. A salary between €4.253,- and €6,076,- gross per month on a full-time basis*. A bonus scheme. 27 days' holiday for a full-time working week* with the option to purchase 10 additional days off. Flexible working hours and the possibility of (partly) working from home. Working from home allowance of €2,45 per home working day. A travel allowance in accordance with the Landal travel allowance scheme based on €0,25 cents per km. If you decide to travel by public transport, your travel costs will be 100% reimbursed. Training and education options. Participation in the Recreation pension fund. The standard retirement date in this scheme is 67 years. The premium for this old-age pension is 21.8% of the pension basis, with Landal and you each paying half. Various group insurance policies, including free continuous travel insurance for you and your family. A full-time employment contract at Landal has a 38-hour working week, which is equivalent to a 5-day working week. If you have a part-time employment contract, your salary and vacation days are calculated pro rata.",
-   "applicants": null,
-   "publisher": "Indeed",
-   "closed": false,
-   "closed_reason": "",
-   "date_known": true,
-   "title_junior": false,
-   "traineeship": false,
-   "short_desc": "About the role: In this pivotal role, you will act as a bridge between business and IT, translating business needs into effective BI solutions using a variety of analysis and reporting tools. You will work closely with key stakeholders to understand and leverage Landal’s datasets, establish...",
-   "benefits": [
-    "Pensioen",
-    "Bonus",
-    "Reiskosten"
-   ],
-   "skills": [
-    "Go",
-    "SQL",
-    "Git",
-    "CI/CD",
-    "Azure",
-    "GCP",
-    "DevOps",
-    "AI",
-    "Power BI",
-    "Databricks",
-    "Requirements"
-   ],
-   "lang": "en",
-   "linkedin": false,
-   "unrealistic_hint": false,
-   "first_seen": "2026-12-23T15:43:26.442693+00:00",
-   "match": {
-    "is_junior": false,
-    "score": 45,
-    "matched_skills": [
-     "SQL",
-     "Python"
-    ],
-    "missing_realistic": [
-     "Hands-on ervaring met Databricks en Power BI"
-    ],
-    "ignored_unrealistic": [],
-    "reason": "De rol van Analytics Engineer vraagt specifieke technische data-stackervaring die in jouw profiel minder zwaar weegt.",
-    "local_score": 62,
     "ai": true,
     "check": false,
     "visible": false
@@ -6034,20 +6205,20 @@
    }
   },
   {
-   "id": "0fb2e69cc8b0",
+   "id": "6b5d69123f19",
    "source": "JobSpy",
-   "title": "Low-code Software Developer",
-   "company": "4PROCES",
-   "location": "Hillegom, ZH, Netherlands",
+   "title": "Data Engineer",
+   "company": "landal",
+   "location": "Amsterdam, NH, Netherlands",
    "remote": false,
    "posted_at": "2026-12-23T00:00:00+00:00",
-   "url": "https://nl.indeed.com/viewjob?jk=794490fb033796cd",
-   "salary": "€2600 - €4000 per maand",
+   "url": "https://nl.indeed.com/viewjob?jk=61fefdb548114332",
+   "salary": "€4253 - €6076 per maand",
    "tags": [
     "",
     "parttime, fulltime"
    ],
-   "full_text": "Zet bedrijfsuitdagingen om in slimme, digitale oplossingen. Je vertaalt processen van bedrijven in productie, logistiek, handel en tuinbouw naar maatwerkapplicaties in FileMaker, samen met een hecht team van collega’s. ? Eerst even sparren? Bel 0252 794 001 Fulltime (40 uur) of parttime (32 uur) €2.600 tot €4.000 per maand, plus winstdeling Kantoor in Hillegom, korte lijnen Het werk Jij bouwt de software tussen het proces en het platform Veel bedrijven werken nog met losse Excelbestanden, handmatige processen of systemen die niet op elkaar aansluiten. Jij maakt het overzichtelijker, sneller en slimmer. Je onderzoekt hoe een organisatie werkt, waar processen efficiënter kunnen en hoe automatisering daarbij kan helpen. Bij ons is het proces van de klant de leidraad . Onze klanten zitten in productie, logistiek, handel en tuinbouw. Wat je bouwt is altijd maatwerk, geen standaardsoftware: systemen voor registratie, planning, dashboards of procesbeheer, die volledig aansluiten op de werkwijze van de klant. Je bouwt in Claris FileMaker: FileMaker Pro, FileMaker Go, FileMaker Server en WebDirect. 4PROCES is Claris Platinum Partner en de grootste FileMaker-partner van de Benelux, dus je leert van de mensen die het platform het best kennen. Geen dag is hetzelfde. Wat je gaat doen: Bedrijfsprocessen in kaart brengen en uitwerken. Wensen van de klant vertalen naar een slimme softwareoplossing. Maatwerkapplicaties ontwikkelen binnen het FileMaker-platform. Meedenken over verbeteringen en nieuwe functionaliteiten. Met collega’s uit een vast projectteam samenwerken aan technische oplossingen. Testen en optimaliseren, tot de applicatie in de praktijk doet wat hij moet doen. Zo werken we Van proces naar werkende applicatie In korte stappen, met de klant dichtbij. Je ziet je werk direct gebruikt worden. Begrijpen. Samen met collega’s breng je in kaart hoe het proces van de klant loopt en waar het knelt. Eerste versie. Er staat snel een eerste werkende versie in FileMaker, zodat de klant meteen ziet of het klopt. Bouwen in korte stappen. Je bouwt stap voor stap verder, de gebruikers testen mee en jij past het aan. Doorbouwen. De applicatie draait, en groeit mee met nieuwe wensen, koppelingen en AI. Jouw profiel Wie we zoeken Denkniveau Mbo+/hbo werk- en denkniveau. Ervaring met ICT Kennis van software of databases. Analytisch Sterk analytisch vermogen en interesse in bedrijfsprocessen. Communicatief Goed in het Nederlands, mondeling en schriftelijk. Proactief Een zelfstandige werkhouding; je pakt dingen op. Vanuit Hillegom Je ontwikkelt vanuit ons kantoor in Hillegom, in de toekomst eventueel ook bij klanten. Wat wij bieden Wat je van ons krijgt Salaris: €2.600 tot €4.000 per maand, afhankelijk van leeftijd en ervaring. Fulltime of parttime: 40 of 32 uur per week, kies wat bij jou past. Winstdeling: je profiteert mee van het succes van het bedrijf. Pensioen: een uitstekende pensioenregeling voor je toekomst. Opleiding: ruimte om jezelf verder te ontwikkelen en door te groeien. Van de zaak: laptop en telefoon, auto in overleg. Een hecht team: geen ingewikkelde managementlagen, wel korte lijnen en collega’s die je kent. Gezelligheid: een verzorgde lunch, teamuitjes en vrijdagmiddagborrels. Over 4PROCES Een hechte groep collega’s 4PROCES ontwikkelt maatwerksoftware voor bedrijven die méér uit hun processen willen halen. Met ruim tien jaar ervaring in Claris FileMaker en webdevelopment bouwen we slimme applicaties en portals die organisaties efficiënter laten werken en beter inzicht geven in hun data. We geloven niet in one-size-fits-all software. Iedere organisatie werkt anders, dus bouwen we oplossingen die aansluiten op processen, gebruikers en doelen. Met succes: 4PROCES is Platinum Partner van Claris FileMaker. Laat van je horen! Denk jij in oplossingen en wil je impact maken met slimme software? Dan maken we graag kennis. Stuur je cv en motivatie in het Nederlands naar Maaike Hoekstra via info@4proces.nl. Acquisitie naar aanleiding van deze vacature stellen we niet op prijs. Liever direct contact? Bel of mail ons. Je spreekt meteen iemand van ons team. Bel 0252 794 001 Mail info@4proces.nl Veelgestelde vragen Vragen over deze vacature Staat je vraag er niet bij? Bel ons op 0252 794 001 of mail naar info@4proces.nl. Hoe solliciteer ik? + Stuur je cv en motivatie in het Nederlands naar Maaike Hoekstra via info@4proces.nl. Eerst even sparren mag ook; bel dan 0252 794 001. Waar werk ik? + Je ontwikkelt vanuit ons kantoor in Hillegom. In de toekomst kunnen daar klantbezoeken bij komen. Kan ik ook parttime werken? + Ja. De functie kan fulltime (40 uur) of parttime (32 uur). Wat verdien ik? + Tussen €2.600 en €4.000 per maand, afhankelijk van leeftijd en ervaring. Daarbovenop komen winstdeling en een pensioenregeling. Wat voor projecten zijn het? + Maatwerkapplicaties voor bedrijven in onder andere productie, logistiek, handel en tuinbouw, zoals registratiesystemen, realtime dashboards, planningstools en koppelingen tussen systemen. Bekijk onze klantcases.",
+   "full_text": "About the role: In this pivotal role, you will act as a bridge between business and IT, translating business needs into effective BI solutions using a variety of analysis and reporting tools. You will work closely with key stakeholders to understand and leverage Landal’s datasets, establish standards and templates, and promote best practices across the organization. Develop and maintain high-quality analytics data models, BI reports, and semantic layers that power data-driven decisions across Finance, Commerce, and Operations. The Analytics Engineer works hands-on in Databricks, DBT, and Power BI to translate raw data into reliable, well-documented assets contributing to our Customer 360 initiative, marketing attribution models, and cost-to-LTV analytics under the guidance of the Lead Analytics Engineer. What will you do: As a Analytics Engineer at Landal, you will play a key role in bridging the gap between business and IT, helping our organization make data-informed decisions at both strategic and tactical levels. In this role, you will: Build and maintain DBT data models in Databricks, ensuring data quality, performance, and documentation standards are met. Help integrating customer touchpoints across marketing, commerce, and operations. Support the development and maintenance of multi-touch attribution (MTA) models and assist in laying the groundwork for MMM. Develop and maintain Power BI dashboards, semantic models, and metric definitions that serve business stakeholders. Write and optimise SQL transformations and work with Data Engineers on ingestion pipelines across Azure and GCP. Follow version control, CI/CD, and documentation standards using Azure DevOps and Git. Work closely with the Lead Analytics Engineer and business stakeholders to translate requirements into analytics solutions. Proactively monitor data accuracy and flag integrity issues in analytical models. This position offers a dynamic mix of hands-on development and advisory responsibilities, allowing you to have a real impact on the organization’s data-driven decision-making. Your work location is our new office on Wibautstraat in Amsterdam. Of course, working from home is possible, but it is desirable that you work from the office at least 3 days a week. For this position, we can only consider applicants who are already residing in the Netherlands and hold a valid work permit. This is you: Bachelor’s or Master’s degree in a quantitative field such as Computer Science, Business Information Management, Engineering, or a related discipline; A minimum of 2 years of relevant experience as a Data Analyst or Analytics Engineer; Ideally you have some understanding of AI applied analytics, such as Databricks Genie; Proven experience in querying, analyzing, and managing large datasets; Advanced proficiency in BI and analytics tools such as Power BI, DBT, Databricks, Power Apps, or similar; Strong experience in dashboard development and data visualization, with understanding of data relationships; SQL proficiency and experience with Data Modeling (Kimball) and Semantic Models; Hands-on experience creating comprehensive business reports and interactive dashboards; Ability to translate complex business requirements into technical BI solutions; Analytical skills for interpreting critical and complex data sets. Come work with us, as this is what we offer! Together, we go all out to offer the best to our guests and colleagues. If you join us, your efforts will be rewarded with: An annual contract with a trial period of one month, whereby we would of course ultimately be happy to employ you permanently. A salary between €4.253,- and €6,076,- gross per month on a full-time basis*. A bonus scheme. 27 days' holiday for a full-time working week* with the option to purchase 10 additional days off. Flexible working hours and the possibility of (partly) working from home. Working from home allowance of €2,45 per home working day. A travel allowance in accordance with the Landal travel allowance scheme based on €0,25 cents per km. If you decide to travel by public transport, your travel costs will be 100% reimbursed. Training and education options. Participation in the Recreation pension fund. The standard retirement date in this scheme is 67 years. The premium for this old-age pension is 21.8% of the pension basis, with Landal and you each paying half. Various group insurance policies, including free continuous travel insurance for you and your family. A full-time employment contract at Landal has a 38-hour working week, which is equivalent to a 5-day working week. If you have a part-time employment contract, your salary and vacation days are calculated pro rata.",
    "applicants": null,
    "publisher": "Indeed",
    "closed": false,
@@ -6055,39 +6226,45 @@
    "date_known": true,
    "title_junior": false,
    "traineeship": false,
-   "short_desc": "Zet bedrijfsuitdagingen om in slimme, digitale oplossingen. Je vertaalt processen van bedrijven in productie, logistiek, handel en tuinbouw naar maatwerkapplicaties in FileMaker, samen met een hecht team van collega’s. ? Eerst even sparren? Bel 0252 794 001 Fulltime (40 uur) of parttime (32 uur)...",
+   "short_desc": "About the role: In this pivotal role, you will act as a bridge between business and IT, translating business needs into effective BI solutions using a variety of analysis and reporting tools. You will work closely with key stakeholders to understand and leverage Landal’s datasets, establish...",
    "benefits": [
     "Pensioen",
-    "32-36 uur",
-    "Laptop",
-    "Bonus"
+    "Bonus",
+    "Reiskosten"
    ],
    "skills": [
     "Go",
+    "SQL",
+    "Git",
+    "CI/CD",
+    "Azure",
+    "GCP",
+    "DevOps",
     "AI",
-    "Nederlands"
+    "Power BI",
+    "Databricks",
+    "Requirements"
    ],
-   "lang": "nl",
+   "lang": "en",
    "linkedin": false,
    "unrealistic_hint": false,
-   "first_seen": "2026-12-24T10:09:01.686200+00:00",
+   "first_seen": "2026-12-23T15:43:26.442693+00:00",
    "match": {
-    "is_junior": true,
-    "score": 80,
+    "is_junior": false,
+    "score": 45,
     "matched_skills": [
-     "softwareontwikkeling",
-     "klantgesprekken",
-     "SQL"
+     "SQL",
+     "Python"
     ],
     "missing_realistic": [
-     "ervaring met Claris FileMaker"
+     "Hands-on ervaring met Databricks en Power BI"
     ],
     "ignored_unrealistic": [],
-    "reason": "Je ervaring met maatwerksoftware en klantcontact sluit goed aan bij deze ontwikkelaarsrol.",
-    "local_score": 65,
+    "reason": "De rol van Analytics Engineer vraagt specifieke technische data-stackervaring die in jouw profiel minder zwaar weegt.",
+    "local_score": 62,
     "ai": true,
     "check": false,
-    "visible": true
+    "visible": false
    }
   },
   {

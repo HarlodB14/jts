@@ -1688,6 +1688,49 @@
     "Ervaren Data Scientist"
    ],
    "reason": "Je hebt enige ervaring met Python en data-analytische vakken tijdens je studie, maar de vacature vraagt om een zelfstandige data scientist voor risicomodellen."
+  },
+  "1ad1a5d6676b": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "ICT-beheerder",
+    "Incidenten oplossen",
+    "Gebruikers ondersteunen"
+   ],
+   "missing_realistic": [
+    "Ervaring met specifiek functioneel beheer"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je achtergrond als MBO ICT-beheerder en servicedeskmedewerker past goed bij deze startersfunctie in functioneel beheer."
+  },
+  "cf93cec82632": {
+   "is_junior": true,
+   "score": 75,
+   "matched_skills": [
+    "Python",
+    "SQL"
+   ],
+   "missing_realistic": [
+    "Ervaring met Power BI"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je Python- en SQL-vaardigheden sluiten goed aan bij deze data-analistenrol voor starters."
+  },
+  "3baa80f8ad64": {
+   "is_junior": false,
+   "score": 40,
+   "matched_skills": [
+    "Data Science"
+   ],
+   "missing_realistic": [
+    "Ervaring met Snowflake",
+    "Bedrijfsanalist ervaring"
+   ],
+   "ignored_unrealistic": [
+    "Volledige AI-systeem inrichten met Snowflake Cortex",
+    "Complexe core-systemen migraties"
+   ],
+   "reason": "Deze rol vraagt meer senior bedrijfskundige ervaring en specifieke data-stackkennis dan je als starter meeneemt."
   }
  }
 }
