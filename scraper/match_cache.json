@@ -1645,6 +1645,102 @@
    "missing_realistic": [],
    "ignored_unrealistic": [],
    "reason": "Je sterke communicatieve vaardigheden en achtergrond in IT sluiten goed aan bij dit traineeship."
+  },
+  "4a59fc647b2d": {
+   "is_junior": true,
+   "score": 90,
+   "matched_skills": [
+    "Windows Server",
+    "Active Directory",
+    "Azure",
+    "REST API's"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je achtergrond in IT-beheer en communicatieve vaardigheden sluiten goed aan bij deze rol."
+  },
+  "ba8bd6b0cdc1": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "JavaScript",
+    "C#",
+    "REST API's"
+   ],
+   "missing_realistic": [
+    "WordPress"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt sterke programmeervaardigheden in JavaScript en C#, hoewel je WordPress mist."
+  },
+  "a05c5965d23d": {
+   "is_junior": true,
+   "score": 80,
+   "matched_skills": [
+    "Python",
+    "SQL",
+    "Git"
+   ],
+   "missing_realistic": [
+    "Spring Boot",
+    "Kubernetes"
+   ],
+   "ignored_unrealistic": [
+    "Kubernetes"
+   ],
+   "reason": "Je backend-vaardigheden sluiten goed aan, hoewel specifieke frameworks zoals Spring Boot ontbreken."
+  },
+  "5fffa7238fe1": {
+   "is_junior": true,
+   "score": 75,
+   "matched_skills": [
+    "SQL"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je mbo-ict achtergrond past op het niveau, maar data-analyse is niet je hoofdfocus."
+  },
+  "88bd15e70870": {
+   "is_junior": false,
+   "score": 50,
+   "matched_skills": [
+    "SQL",
+    "Python",
+    "AWS"
+   ],
+   "missing_realistic": [
+    "Databricks",
+    "Medallion architecture"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Dit is te veel gericht op senior data engineering en architectuur voor een junior."
+  },
+  "3926b1c129eb": {
+   "is_junior": true,
+   "score": 60,
+   "matched_skills": [
+    "SQL",
+    "Python"
+   ],
+   "missing_realistic": [
+    "Credit risk domein"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt goede analytische vaardigheden, maar mist ervaring binnen de credit risk sector."
+  },
+  "823ab6624c13": {
+   "is_junior": true,
+   "score": 70,
+   "matched_skills": [
+    "JavaScript",
+    "HTML",
+    "CSS"
+   ],
+   "missing_realistic": [
+    "WordPress"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt een goede technische basis, maar mist specifieke WordPress-ervaring."
   }
  }
 }
