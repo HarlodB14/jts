@@ -85,65 +85,6 @@
    "ignored_unrealistic": [],
    "reason": "Je hebt al ervaring met softwareontwikkeling, klantcontact en support, wat goed aansluit bij deze junior rol."
   },
-  "02c49879e461": {
-   "is_junior": true,
-   "score": 85,
-   "matched_skills": [
-    "REST API’s",
-    "MCP / AI-koppelingen",
-    "Python"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt sterke affiniteit met AI en praktijkervaring met MCP-koppelingen en Python die goed van pas komen in dit traineeship."
-  },
-  "83ab3be3265c": {
-   "is_junior": true,
-   "score": 80,
-   "matched_skills": [
-    "BSc Informatica",
-    "REST API’s"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je IT-achtergrond en communicatieve vaardigheden om technische concepten uit te leggen sluiten goed aan bij deze adviesrol."
-  },
-  "12d220ff7247": {
-   "is_junior": true,
-   "score": 85,
-   "matched_skills": [
-    "BSc Informatica",
-    "Microsoft Azure",
-    "REST API’s"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je opleiding Informatica en certificering in Azure passen precies bij de gevraagde basis voor deze AI-consultantfunctie."
-  },
-  "e6ce1a16111f": {
-   "is_junior": true,
-   "score": 80,
-   "matched_skills": [
-    "MCP / AI-koppelingen",
-    "Python",
-    "REST API’s"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je hands-on ervaring met AI-koppelingen en Python sluit goed aan bij deze technische AI engineer rol."
-  },
-  "f15e7914eaa5": {
-   "is_junior": true,
-   "score": 90,
-   "matched_skills": [
-    "BSc Informatica",
-    "REST API’s",
-    "Playwright (testing)"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je combinatie van klantgerichtheid en softwareontwikkeling past perfect bij deze forward deployed engineer rol."
-  },
   "33364ca0e869": {
    "is_junior": true,
    "score": 85,
@@ -1741,6 +1682,97 @@
    ],
    "ignored_unrealistic": [],
    "reason": "Je hebt een goede technische basis, maar mist specifieke WordPress-ervaring."
+  },
+  "bb752e54233f": {
+   "is_junior": true,
+   "score": 10,
+   "matched_skills": [],
+   "missing_realistic": [
+    "Quantum physics",
+    "Superconducting circuit design",
+    "EM simulations"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt geen ervaring met quantum computing en superconducting circuits."
+  },
+  "d4056a57e8a1": {
+   "is_junior": true,
+   "score": 90,
+   "matched_skills": [
+    "C#",
+    ".NET",
+    "JavaScript",
+    "SQL",
+    "Git"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je C#-, .NET- en SQL-ervaring sluit naadloos aan bij deze softwareontwikkelingrol."
+  },
+  "1a1ddd57bb92": {
+   "is_junior": false,
+   "score": 40,
+   "matched_skills": [
+    "Python",
+    "REST API’s",
+    "Microsoft Azure",
+    "LLM’s"
+   ],
+   "missing_realistic": [
+    "Power Platform",
+    "Ervaring als senior sparringpartner voor junioren"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Deze rol vraagt medior/senior ervaring in het begeleiden van collega's en de focus ligt te zwaar op consultancy."
+  },
+  "2d3fe2256572": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "Java",
+    "C#",
+    ".NET",
+    "Playwright"
+   ],
+   "missing_realistic": [
+    "Swift",
+    "Kotlin"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt sterke programmeerbasis in C# en Java die goed past bij deze mobiele ontwikkelfunctie."
+  },
+  "d338c3f408cd": {
+   "is_junior": true,
+   "score": 50,
+   "matched_skills": [],
+   "missing_realistic": [
+    "PLC-programmeren",
+    "HMI-systemen"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je mist specifieke machinebouwkennis zoals PLC-programmeren voor industriële machines."
+  },
+  "069098313aec": {
+   "is_junior": true,
+   "score": 45,
+   "matched_skills": [],
+   "missing_realistic": [
+    "AFAS HRM/Payroll"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt IT-beheerervaring, maar mist specifieke kennis van het AFAS-systeem."
+  },
+  "148ef4963cc3": {
+   "is_junior": false,
+   "score": 15,
+   "matched_skills": [],
+   "missing_realistic": [
+    "Regulatory Reporting",
+    "FINREP/COREP",
+    "Financial engineering"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Dit is een financiële analistenrol op medior/senior niveau die niet aansluit bij je software engineering achtergrond."
   }
  }
 }
