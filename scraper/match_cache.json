@@ -85,254 +85,6 @@
    "ignored_unrealistic": [],
    "reason": "Je hebt al ervaring met softwareontwikkeling, klantcontact en support, wat goed aansluit bij deze junior rol."
   },
-  "33364ca0e869": {
-   "is_junior": true,
-   "score": 85,
-   "matched_skills": [
-    "Gebruikers ondersteunen",
-    "Problemen oplossen",
-    "Systeembeheer",
-    "Testen"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je achtergrond in ICT-beheer en ervaring op de servicedesk sluiten goed aan bij deze beheersrol."
-  },
-  "3e39168c28a3": {
-   "is_junior": true,
-   "score": 85,
-   "matched_skills": [
-    "Windows Server",
-    "Active Directory"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je IT-support ervaring bij OGD past uitstekend bij deze servicedeskrol."
-  },
-  "373ee0b7b5b1": {
-   "is_junior": false,
-   "score": 20,
-   "matched_skills": [
-    "Informatica"
-   ],
-   "missing_realistic": [
-    "ervaring in onderwijsontwikkeling"
-   ],
-   "ignored_unrealistic": [
-    "ervaring met curriculumontwikkeling voor professionals"
-   ],
-   "reason": "Deze functie vraagt om senior onderwijskundige ervaring die niet bij je achtergrond past."
-  },
-  "f1d77fcba04f": {
-   "is_junior": false,
-   "score": 40,
-   "matched_skills": [
-    "SQL"
-   ],
-   "missing_realistic": [
-    "BI-ervaring",
-    "datawarehousing"
-   ],
-   "ignored_unrealistic": [
-    "HBO/WO werk- en denkniveau met jarenlange BI-ervaring"
-   ],
-   "reason": "De rol richt zich primair op Business Intelligence en datawarehouses, wat buiten je directe focus ligt."
-  },
-  "d81f063420f1": {
-   "is_junior": true,
-   "score": 75,
-   "matched_skills": [
-    "Python",
-    "REST API’s",
-    "MCP / AI-koppelingen",
-    "AWS"
-   ],
-   "missing_realistic": [
-    "ervaring met specifieke research infrastructure zoals SURF"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je Python- en AI-ervaring sluiten goed aan bij deze web- en AI-ontwikkelaarsrol."
-  },
-  "aae5d08454a5": {
-   "is_junior": true,
-   "score": 70,
-   "matched_skills": [
-    "incidentbehandeling",
-    "gebersondersteuning",
-    "Active Directory",
-    "Windows Server"
-   ],
-   "missing_realistic": [
-    "specifieke ervaring met functioneel beheer in de lokale overheid"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je achtergrond in ICT-beheer en servicedesk past goed bij deze beheersrol."
-  },
-  "0f6e16317051": {
-   "is_junior": true,
-   "score": 75,
-   "matched_skills": [
-    "JavaScript",
-    "Vue / Nuxt",
-    "REST API’s",
-    "AWS (S3, Secrets)",
-    "Git / Bitbucket"
-   ],
-   "missing_realistic": [
-    "TypeScript",
-    "Node.js"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt goede frontend- en API-ervaring, hoewel je nog ervaring moet opdoen met TypeScript en Node.js."
-  },
-  "acb884a1548e": {
-   "is_junior": true,
-   "score": 85,
-   "matched_skills": [
-    "Windows Server",
-    "Active Directory",
-    "Ubuntu / Linux"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je achtergrond in ICT-beheer en servicedesk sluit uitstekend aan bij deze praktische buitendienstrol."
-  },
-  "880f78d1c9d7": {
-   "is_junior": true,
-   "score": 45,
-   "matched_skills": [
-    "JavaScript",
-    "Vue / Nuxt",
-    "Git / Bitbucket"
-   ],
-   "missing_realistic": [
-    "Ruby",
-    "Ruby on Rails"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je mist ervaring met Ruby en Rails, hoewel je frontend-kennis wel bruikbaar is."
-  },
-  "fc537f0c28e0": {
-   "is_junior": false,
-   "score": 60,
-   "matched_skills": [
-    "JavaScript",
-    "Vue / Nuxt",
-    "REST API’s",
-    "AWS (S3, Secrets)",
-    "Git / Bitbucket"
-   ],
-   "missing_realistic": [
-    "TypeScript",
-    "Node.js"
-   ],
-   "ignored_unrealistic": [
-    "minstens drie jaar ervaring"
-   ],
-   "reason": "Hoewel de eis van drie jaar ervaring onrealistisch is voor een junior, vraagt deze rol wel specifieke kennis in TypeScript en Nest.js die je grotendeels nog moet leren."
-  },
-  "573b0fe94e2d": {
-   "is_junior": false,
-   "score": 30,
-   "matched_skills": [],
-   "missing_realistic": [
-    "industriële automatisering"
-   ],
-   "ignored_unrealistic": [
-    "Tot €6.404 salaris"
-   ],
-   "reason": "Deze rol van software engineer in de procesautomatisering vraagt om ervaren medior/senior krachten met een achtergrond in industriële systemen."
-  },
-  "0b1a4c6e8f74": {
-   "is_junior": true,
-   "score": 75,
-   "matched_skills": [
-    "Playwright (testing)"
-   ],
-   "missing_realistic": [
-    "mechatronische systemen"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je test- en programmeerervaring sluit goed aan, al mis je diepgaande praktijkkennis van mechatronica en industriële machines."
-  },
-  "9e3885e61f2f": {
-   "is_junior": false,
-   "score": 25,
-   "matched_skills": [],
-   "missing_realistic": [
-    "Microsoft 365 consultancy ervaring"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Dit is een zelfstandige freelance consultantrol voor ervaren professionals op het gebied van Microsoft 365."
-  },
-  "805a96b9a679": {
-   "is_junior": false,
-   "score": 40,
-   "matched_skills": [
-    "Windows Server",
-    "Active Directory"
-   ],
-   "missing_realistic": [
-    "netwerkarchitectuur",
-    "firewalls"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt een basis in Systeembeheer, maar deze rol van netwerk consultant vraagt specifiek om diepgaande netwerkspecialisten en firewallepoging."
-  },
-  "154aa21e387c": {
-   "is_junior": true,
-   "score": 85,
-   "matched_skills": [
-    "Windows Server",
-    "Active Directory",
-    "Linux",
-    "Agile"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt sterke achtergrond in systeembeheer en IT-infrastructuur die naadloos aansluit bij deze rol."
-  },
-  "09cd32c881ce": {
-   "is_junior": true,
-   "score": 30,
-   "matched_skills": [],
-   "missing_realistic": [
-    "Treasury management",
-    "Financiële administratie",
-    "Cash management"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt een technische IT-achtergrond en mist de specifieke financiële en treasury-ervaring voor deze functie."
-  },
-  "a371d10fb3f4": {
-   "is_junior": true,
-   "score": 90,
-   "matched_skills": [
-    "Python",
-    "AI",
-    "REST API’s",
-    "MCP / AI-koppelingen"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt al relevante AI- en praktijkervaring opgedaan en past daardoor uitstekend bij deze junior AI-rol."
-  },
-  "7e8145ab76fb": {
-   "is_junior": false,
-   "score": 45,
-   "matched_skills": [
-    "AI",
-    "Klantgesprekken"
-   ],
-   "missing_realistic": [
-    "Ervaring als business analist",
-    "Salarisniveau duidt op senior functie"
-   ],
-   "ignored_unrealistic": [
-    "Salaris van € 4.223 tot € 6.033 past niet bij een echte junior functie"
-   ],
-   "reason": "Deze rol is qua salaris en verantwoordelijkheden te zwaar voor een junior en sluit beter aan bij een medior of senior."
-  },
   "0dde1ef8045a": {
    "is_junior": true,
    "score": 60,
@@ -360,34 +112,6 @@
    ],
    "ignored_unrealistic": [],
    "reason": "Je hebt geen ervaring met vastgoedontwikkeling en deze rol past niet bij je IT-achtergrond."
-  },
-  "44714963dac7": {
-   "is_junior": false,
-   "score": 35,
-   "matched_skills": [
-    "testing"
-   ],
-   "missing_realistic": [
-    "ervaring als business of system analyst"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je mist gerichte ervaring als business of system analyst voor e-commerceplatformen."
-  },
-  "730e96dcae2e": {
-   "is_junior": false,
-   "score": 30,
-   "matched_skills": [
-    "REST API’s",
-    "SQL"
-   ],
-   "missing_realistic": [
-    "Salesforce Marketing Cloud",
-    "Deployteq",
-    "Bloomreach",
-    "marketing automation"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Deze rol vraagt specifieke ervaring met marketing automation en platforms zoals Salesforce Marketing Cloud die niet in je achtergrond passen."
   },
   "53f48468a60e": {
    "is_junior": true,
@@ -1773,6 +1497,43 @@
    ],
    "ignored_unrealistic": [],
    "reason": "Dit is een financiële analistenrol op medior/senior niveau die niet aansluit bij je software engineering achtergrond."
+  },
+  "68cd7d12e35c": {
+   "is_junior": true,
+   "score": 75,
+   "matched_skills": [
+    "Python",
+    "SQL",
+    "Nederlands"
+   ],
+   "missing_realistic": [
+    "Asset management kennis"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt al ervaring met Python en SQL, wat goed aansluit bij deze data-analyse rol."
+  },
+  "b3e3650ffd28": {
+   "is_junior": false,
+   "score": 60,
+   "matched_skills": [
+    "Nederlands"
+   ],
+   "missing_realistic": [
+    "Ervaring als business analist"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Deze rol vraagt specifieke business analyse-ervaring die buiten jouw technische achtergrond valt."
+  },
+  "c8f69cd5db61": {
+   "is_junior": true,
+   "score": 80,
+   "matched_skills": [
+    "Nederlands",
+    "Online onderzoek"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je beheerst de Nederlandse taal en online vaardigheden goed voor deze flexibele online analyse taak."
   }
  }
 }
