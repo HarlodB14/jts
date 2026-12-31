@@ -1534,6 +1534,103 @@
    "missing_realistic": [],
    "ignored_unrealistic": [],
    "reason": "Je beheerst de Nederlandse taal en online vaardigheden goed voor deze flexibele online analyse taak."
+  },
+  "87cfae58bd6e": {
+   "is_junior": true,
+   "score": 90,
+   "matched_skills": [
+    "HBO-opleiding"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt een afgeronde hbo-bachelor en goede communicatieve vaardigheden die goed passen bij dit traineeship."
+  },
+  "a9852646c812": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "technisch ontwerp",
+    "testen",
+    "analyseren en oplossen van technische vraagstukken"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je technische achtergrond en ervaring met softwareontwikkeling sluiten mooi aan bij deze junior data-opdracht."
+  },
+  "32719cf1b08d": {
+   "is_junior": true,
+   "score": 90,
+   "matched_skills": [
+    "HBO-opleiding"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je hbo-diploma en analytische vaardigheden vormen een sterke basis voor dit data-traineeship."
+  },
+  "624679dbeb9a": {
+   "is_junior": true,
+   "score": 88,
+   "matched_skills": [
+    "softwareontwikkeling",
+    "programmeren en testen",
+    "incidenten oplossen",
+    "Agile/Scrum"
+   ],
+   "missing_realistic": [
+    "React",
+    "Kubernetes",
+    "Jenkins",
+    "Docker"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je achtergrond in softwareontwikkeling en beheer past uitstekend bij deze junior DevOps-rol."
+  },
+  "da264c37759b": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "softwareontwikkeling",
+    "IT-infrastructuur",
+    "security",
+    "OAuth / MFA",
+    "Linux",
+    "Agile"
+   ],
+   "missing_realistic": [
+    "Kubernetes",
+    "Docker",
+    "GitLab"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je ervaring met security, infrastructuur en softwareontwikkeling sluit goed aan bij dit platform-traineeship."
+  },
+  "4e3015dcd416": {
+   "is_junior": true,
+   "score": 82,
+   "matched_skills": [
+    ".NET",
+    "C#",
+    "API's",
+    "Azure",
+    "testen",
+    "Agile/Scrum"
+   ],
+   "missing_realistic": [
+    "Blazor"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je .NET- en C#-ervaring uit je werk sluit erg goed aan bij de eisen voor deze fullstack-functie."
+  },
+  "ea696695de63": {
+   "is_junior": false,
+   "score": 40,
+   "matched_skills": [],
+   "missing_realistic": [
+    "functioneel beheer",
+    "onderwijslogistiek"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Deze functie richt zich specifiek op functioneel beheer in de onderwijslogistiek, wat minder aansluit bij je technische achtergrond als developer."
   }
  }
 }
