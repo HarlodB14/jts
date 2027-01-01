@@ -1,14 +1,14 @@
 {
- "updated_at": "2027-01-01T16:38:06.194852+00:00",
+ "updated_at": "2027-01-01T22:40:23.630396+00:00",
  "sources": {
   "linkedin_apify": 0,
   "jsearch": 0,
-  "jobspy": 293,
+  "jobspy": 287,
   "jobicy": 200,
   "adzuna": 0,
   "jooble": 0,
   "careerjet": 0,
-  "arbeitnow": 897,
+  "arbeitnow": 900,
   "remotive": 20,
   "himalayas": 0
  },
@@ -162,52 +162,6 @@
    }
   },
   {
-   "id": "32719cf1b08d",
-   "source": "Arbeitnow",
-   "title": "Data & Analytics traineeship Noord-Brabant",
-   "company": "The Trainee Company",
-   "location": "Breda, Noord-Brabant, Nederland",
-   "remote": false,
-   "posted_at": "2026-12-31T06:31:51+00:00",
-   "url": "https://www.arbeitnow.nl/jobs/companies/the-trainee-company/data-analytics-traineeship-noord-brabant-breda-396948",
-   "salary": null,
-   "tags": [
-    "Data"
-   ],
-   "full_text": "Je weet dat data belangrijk is. Je voelt dat het iets voor jou is. Maar waar begin je? Met het Data & Analytics traineeship van TTC ontdek je waar jouw kracht ligt; of dat nou het slim bouwen van dashboards is, het analyseren van processen of het strategisch adviseren met cijfers. Samen zorgen we dat jij groeit tot een datagedreven professional die impact maakt vanaf dag één. Wat kan je verwachten? In 2 jaar groei jij uit tot een professional in data met sterke technische en communicatieve skills. Je haalt erkende certificaten, werkt bij één van onze toffe opdrachtgevers en ontwikkelt jezelf met behulp van persoonlijke coaching. Je start met een onboarding van twee weken bij ons op kantoor waar je je medetrainees ontmoet, gevolgd door twee jaar waarin je werkt, leert en groeit. Je volgt trainingen op ons kantoor in Bunnik, doet werkervaring op bij één van onze opdrachtgevers, en wordt begeleid door een eigen people manager. Het traject is opgedeeld in twee fasen. Gedurende fase 1 geven we niet alleen je persoonlijke ontwikkeling een boost, maar dompelen we je ook onder in de verschillende facetten van Data & Analytics. De tweede fase is aan jou om in te vullen, uiteraard word je daarin begeleid door ons: we stellen samen jouw unieke ontwikkelplan op! Dit bieden wij jou Geef je carrière binnen Data & Analytics een voorsprong Alles draait om jouw persoonlijke groei. Daarom krijg je één-op-één begeleiding tijdens je hele traject Een startsalaris tussen de €2600-€2800 dat past bij jouw ervaringsniveau Je ontwikkeling blijft niet onopgemerkt: na een jaar ligt er, afhankelijk van evaluatie, tot €500 bruto salarisverhoging voor je klaar als erkenning voor jouw inzet. Talloze interessante trainingen en masterclasses van experts én certificaten die je onderscheiden op de arbeidsmarkt 25 Vakantiedagen, vakantiegeld en reiskostenvergoeding op maat Work hard, play hard! Met leuke borrels, toffe teamuitjes en evenementen houden we het teamgevoel hoog! Dit vragen wij van jou Een afgeronde hbo-of wo-opleiding Een vlotte babbel, oplossingsgerichtheid en professionaliteit Een goede beheersing van de Nederlandse taal Sterk analytisch vermogen Find Jobs in Netherlands on Arbeitnow",
-   "applicants": null,
-   "publisher": "Arbeitnow",
-   "closed": false,
-   "closed_reason": "",
-   "date_known": true,
-   "title_junior": true,
-   "traineeship": true,
-   "short_desc": "Je weet dat data belangrijk is. Je voelt dat het iets voor jou is. Maar waar begin je? Met het Data & Analytics traineeship van TTC ontdek je waar jouw kracht ligt; of dat nou het slim bouwen van dashboards is, het analyseren van processen of het strategisch adviseren met cijfers. Samen zorgen we...",
-   "benefits": [
-    "Reiskosten",
-    "Coaching"
-   ],
-   "skills": [],
-   "lang": "nl",
-   "linkedin": false,
-   "unrealistic_hint": false,
-   "first_seen": "2026-12-31T10:38:03.889301+00:00",
-   "match": {
-    "is_junior": true,
-    "score": 90,
-    "matched_skills": [
-     "HBO-opleiding"
-    ],
-    "missing_realistic": [],
-    "ignored_unrealistic": [],
-    "reason": "Je hbo-diploma en analytische vaardigheden vormen een sterke basis voor dit data-traineeship.",
-    "local_score": 50,
-    "ai": true,
-    "check": false,
-    "visible": true
-   }
-  },
-  {
    "id": "624679dbeb9a",
    "source": "Arbeitnow",
    "title": "Junior Beheerder DevOps",
@@ -278,7 +232,7 @@
    "tags": [
     "Business & ICT"
    ],
-   "full_text": "Functieomschrijving Ben jij analytisch, nieuwsgierig en vind je het leuk om technische vraagstukken uit te pluizen? Werk je graag met software en wil je begrijpen hoe systemen en platformen met elkaar samenwerken? Dan is deze functie iets voor jou. Je gaat je bezighouden met Identity & Access Management en werkt mee aan het ontwikkelen, beheren en verbeteren van een technisch platform. Wat ga je doen? Als Junior IAM Platform Engineer werk je mee aan een platform rondom identity en toegangsbeheer. Je leert hoe je ervoor zorgt dat gebruikers en systemen op een veilige en betrouwbare manier toegang krijgen tot applicaties en informatie. Je werkzaamheden bestaan onder andere uit: ontwikkelen en beheren van onderdelen van het IAM-platform; werken aan identity- en authenticatieoplossingen; programmeren en testen van software; analyseren en oplossen van technische vraagstukken; werken met verschillende ontwikkel- en beheertools; meewerken aan verbeteringen en nieuwe functionaliteiten; samenwerken met collega's binnen een Agile/DevOps-team. Je hebt affiniteit met softwareontwikkeling, IT-infrastructuur en security en bij voorkeur basiskennis van één of meerdere van deze technologieën: Java; Kubernetes; Docker; GitLab; Linux; CI/CD; Identity & Access Management. Je hoeft nog niet alles te beheersen. Een relevante opleiding, stage of eigen projecten zijn een goede basis. Daarnaast ben je bereid om op locatie te werken in Den Haag óf in Zwolle. Het Business & IT-traineeship Via The Trainee Company combineer je werken, leren en persoonlijke ontwikkeling. Je start met een intensieve onboarding waarin je wordt voorbereid op je eerste opdracht. Tijdens het traineeship volg je trainingen en behaal je relevante certificaten die aansluiten bij jouw ontwikkeling binnen IT. Daarnaast krijg je persoonlijke begeleiding en blijf je jezelf ontwikkelen tijdens je opdracht. Zo leer je niet alleen in de praktijk, maar werk je ook gericht aan je technische én persoonlijke ontwikkeling. Deze vacature is onderdeel van onze werving voor de traineeshipklas die in maart 2027 start. We komen graag nu al met je in contact. Klaar om jouw carrière te starten op het snijvlak van IT, security en platform engineering? Solliciteer dan op het Business & IT-traineeship van The Trainee Company . Find Jobs in Netherlands on Arbeitnow",
+   "full_text": "Functieomschrijving Ben jij analytisch, nieuwsgierig en vind je het leuk om technische vraagstukken uit te pluizen? Werk je graag met software en wil je begrijpen hoe systemen en platformen met elkaar samenwerken? Dan is deze functie iets voor jou. Je gaat je bezighouden met Identity & Access Management en werkt mee aan het ontwikkelen, beheren en verbeteren van een technisch platform. Wat ga je doen? Als Junior IAM Platform Engineer werk je mee aan een platform rondom identity en toegangsbeheer. Je leert hoe je ervoor zorgt dat gebruikers en systemen op een veilige en betrouwbare manier toegang krijgen tot applicaties en informatie. Je werkzaamheden bestaan onder andere uit: ontwikkelen en beheren van onderdelen van het IAM-platform; werken aan identity- en authenticatieoplossingen; programmeren en testen van software; analyseren en oplossen van technische vraagstukken; werken met verschillende ontwikkel- en beheertools; meewerken aan verbeteringen en nieuwe functionaliteiten; samenwerken met collega's binnen een Agile/DevOps-team. Je hebt affiniteit met softwareontwikkeling, IT-infrastructuur en security en bij voorkeur basiskennis van één of meerdere van deze technologieën: Java; Kubernetes; Docker; GitLab; Linux; CI/CD; Identity & Access Management. Je hoeft nog niet alles te beheersen. Een relevante opleiding, stage of eigen projecten zijn een goede basis. Daarnaast ben je bereid om op locatie te werken in Den Haag óf in Zwolle. Het Business & IT-traineeship Via The Trainee Company combineer je werken, leren en persoonlijke ontwikkeling. Je start met een intensieve onboarding waarin je wordt voorbereid op je eerste opdracht. Tijdens het traineeship volg je trainingen en behaal je relevante certificaten die aansluiten bij jouw ontwikkeling binnen IT. Daarnaast krijg je persoonlijke begeleiding en blijf je jezelf ontwikkelen tijdens je opdracht. Zo leer je niet alleen in de praktijk, maar werk je ook gericht aan je technische én persoonlijke ontwikkeling. Deze vacature is onderdeel van onze werving voor de traineeshipklas die in maart 2027 start. We komen graag nu al met je in contact. Klaar om jouw carrière te starten op het snijvlak van IT, security en platform engineering? Solliciteer dan op het Business & IT-traineeship van The Trainee Company . Find more English Speaking Jobs in Netherlands on Arbeitnow",
    "applicants": null,
    "publisher": "Arbeitnow",
    "closed": false,
@@ -297,7 +251,8 @@
     "Linux",
     "Agile",
     "DevOps",
-    "Security"
+    "Security",
+    "Engels"
    ],
    "lang": "nl",
    "linkedin": false,
@@ -322,6 +277,52 @@
     "ignored_unrealistic": [],
     "reason": "Je ervaring met security, infrastructuur en softwareontwikkeling sluit goed aan bij dit platform-traineeship.",
     "local_score": 77,
+    "ai": true,
+    "check": false,
+    "visible": true
+   }
+  },
+  {
+   "id": "32719cf1b08d",
+   "source": "Arbeitnow",
+   "title": "Data & Analytics traineeship Noord-Brabant",
+   "company": "The Trainee Company",
+   "location": "Breda, Noord-Brabant, Nederland",
+   "remote": false,
+   "posted_at": "2026-12-31T06:31:51+00:00",
+   "url": "https://www.arbeitnow.nl/jobs/companies/the-trainee-company/data-analytics-traineeship-noord-brabant-breda-396948",
+   "salary": null,
+   "tags": [
+    "Data"
+   ],
+   "full_text": "Je weet dat data belangrijk is. Je voelt dat het iets voor jou is. Maar waar begin je? Met het Data & Analytics traineeship van TTC ontdek je waar jouw kracht ligt; of dat nou het slim bouwen van dashboards is, het analyseren van processen of het strategisch adviseren met cijfers. Samen zorgen we dat jij groeit tot een datagedreven professional die impact maakt vanaf dag één. Wat kan je verwachten? In 2 jaar groei jij uit tot een professional in data met sterke technische en communicatieve skills. Je haalt erkende certificaten, werkt bij één van onze toffe opdrachtgevers en ontwikkelt jezelf met behulp van persoonlijke coaching. Je start met een onboarding van twee weken bij ons op kantoor waar je je medetrainees ontmoet, gevolgd door twee jaar waarin je werkt, leert en groeit. Je volgt trainingen op ons kantoor in Bunnik, doet werkervaring op bij één van onze opdrachtgevers, en wordt begeleid door een eigen people manager. Het traject is opgedeeld in twee fasen. Gedurende fase 1 geven we niet alleen je persoonlijke ontwikkeling een boost, maar dompelen we je ook onder in de verschillende facetten van Data & Analytics. De tweede fase is aan jou om in te vullen, uiteraard word je daarin begeleid door ons: we stellen samen jouw unieke ontwikkelplan op! Dit bieden wij jou Geef je carrière binnen Data & Analytics een voorsprong Alles draait om jouw persoonlijke groei. Daarom krijg je één-op-één begeleiding tijdens je hele traject Een startsalaris tussen de €2600-€2800 dat past bij jouw ervaringsniveau Je ontwikkeling blijft niet onopgemerkt: na een jaar ligt er, afhankelijk van evaluatie, tot €500 bruto salarisverhoging voor je klaar als erkenning voor jouw inzet. Talloze interessante trainingen en masterclasses van experts én certificaten die je onderscheiden op de arbeidsmarkt 25 Vakantiedagen, vakantiegeld en reiskostenvergoeding op maat Work hard, play hard! Met leuke borrels, toffe teamuitjes en evenementen houden we het teamgevoel hoog! Dit vragen wij van jou Een afgeronde hbo-of wo-opleiding Een vlotte babbel, oplossingsgerichtheid en professionaliteit Een goede beheersing van de Nederlandse taal Sterk analytisch vermogen Find Jobs in Netherlands on Arbeitnow",
+   "applicants": null,
+   "publisher": "Arbeitnow",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": true,
+   "traineeship": true,
+   "short_desc": "Je weet dat data belangrijk is. Je voelt dat het iets voor jou is. Maar waar begin je? Met het Data & Analytics traineeship van TTC ontdek je waar jouw kracht ligt; of dat nou het slim bouwen van dashboards is, het analyseren van processen of het strategisch adviseren met cijfers. Samen zorgen we...",
+   "benefits": [
+    "Reiskosten",
+    "Coaching"
+   ],
+   "skills": [],
+   "lang": "nl",
+   "linkedin": false,
+   "unrealistic_hint": false,
+   "first_seen": "2026-12-31T10:38:03.889301+00:00",
+   "match": {
+    "is_junior": true,
+    "score": 90,
+    "matched_skills": [
+     "HBO-opleiding"
+    ],
+    "missing_realistic": [],
+    "ignored_unrealistic": [],
+    "reason": "Je hbo-diploma en analytische vaardigheden vormen een sterke basis voor dit data-traineeship.",
+    "local_score": 50,
     "ai": true,
     "check": false,
     "visible": true
@@ -2330,7 +2331,7 @@
    "tags": [
     "Research & Development"
    ],
-   "full_text": "About Us QuantWare is building the world’s most powerful quantum processors to solve humanity's greatest challenges. We do this with our unique VIO™ technology, the only QPU architecture that breaks the hardware barriers that have held quantum computing back, unlocking the path to MegaQubit quantum processors. With VIO, we are paving the way for the hyper-scale quantum computers that will change the world. And delivering on that vision demands people who don’t shy away from tackling the hardest challenges of our time. That’s where you come in! As a Junior Quantum Design Engineer , you will take on a vital, hands-on responsibility in creating our next-generation quantum processors. Your core focus will be centred on the layout, simulation, and verification of quantum processor components and superconducting circuits. Collaborating directly with other design engineers alongside cross-functional R&D teams spanning fabrication, measurement, and system integration, you will transform conceptual device architectures into production-ready designs while closing the feedback loop between theoretical design intent and empirical performance. Your work will be essential as we scale to increasingly complex systems and deliver on the promise of quantum computing. What you'll be doing Design and lay out superconducting circuit components and test structures, such as resonators, qubits, and control lines. Perform electromagnetic and circuit simulations to predict device parameters and optimise designs. Contribute to design verification, including design-rule checks and review of layouts against fabrication process constraints. Compare simulation results with measurement data to validate design models and feed learnings back into future design iterations. Help develop and maintain design tooling, automated layout scripts, and documentation to make our design flow faster and more robust. Your Profile MSc in Physics, Applied Physics, Electrical Engineering, or a related field, ideally with a concentration in Quantum Computing or Quantum Technology (PhD is a plus). Understanding of microwave engineering, circuit theory, or superconducting devices, gained through coursework, a thesis project, or an internship. Experience with EM simulation tools (e.g. HFSS, Q3D, Sonnet) and layout tools (e.g. KLayout, Qiskit Metal). Python skills for design automation, simulation workflows, or data analysis. Detail-oriented mindset with a structured approach to design, verification, and documentation. Eagerness to learn, take ownership, and grow within a fast-moving, multidisciplinary team. Familiarity with superconducting qubits, circuit quantisation, or cleanroom fabrication processes is a plus. Please note: for this role, we are unable to offer visa sponsorship. Candidates must already have the right to work in the Netherlands at the start of employment. Don't tick every box? Apply anyway! Research shows women often self-select out if they don't meet every requirement. Here's our take: nobody ticks every box. This is a description of our ideal candidate, not a filter. If most resonates and you're keen to learn the gaps, apply. We hire for trajectory, not perfection. What We Offer: At QuantWare, you’ll be part of a high-performing team of world-class experts in an ambitious, fast-moving environment. From day one, you’ll have the trust, tools, and support to do your best work. Here’s what you can expect: Competitive salary - A salary that reflects the impact and importance of the role (and of course 8% holiday allowance) Pension that’s built to last - A generous and future-proof pension plan that includes partner and dependent coverage. Flexibility built on trust - We focus on outcomes. Work flexibly, in a hybrid setup, with an open vacation policy that lets you manage your time Personal growth - We invest in your L&D, with a budget available to each team member, dependent on their individual ambitions, development needs, and performance A connected team - We make space to celebrate wins together, with team events, offsites, and spontaneous moments that bring us closer Diversity & Inclusion at QuantWare We’re an ambitious company, not only for our goals but also to become an even more diverse and inclusive team. We know great candidates don't always follow a straight path, and we value diverse experience, perspectives, and ways of thinking. We know this helps us make better decisions, drives more innovation, and strengthens our culture. Quantware is an equal opportunity employer. All qualified applicants will receive consideration without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other protected characteristic. As part of our recruitment process, candidates may be required to undergo pre-employment screening. Find Jobs in Netherlands on Arbeitnow",
+   "full_text": "About Us QuantWare is building the world’s most powerful quantum processors to solve humanity's greatest challenges. We do this with our unique VIO™ technology, the only QPU architecture that breaks the hardware barriers that have held quantum computing back, unlocking the path to MegaQubit quantum processors. With VIO, we are paving the way for the hyper-scale quantum computers that will change the world. And delivering on that vision demands people who don’t shy away from tackling the hardest challenges of our time. That’s where you come in! As a Junior Quantum Design Engineer , you will take on a vital, hands-on responsibility in creating our next-generation quantum processors. Your core focus will be centred on the layout, simulation, and verification of quantum processor components and superconducting circuits. Collaborating directly with other design engineers alongside cross-functional R&D teams spanning fabrication, measurement, and system integration, you will transform conceptual device architectures into production-ready designs while closing the feedback loop between theoretical design intent and empirical performance. Your work will be essential as we scale to increasingly complex systems and deliver on the promise of quantum computing. What you'll be doing Design and lay out superconducting circuit components and test structures, such as resonators, qubits, and control lines. Perform electromagnetic and circuit simulations to predict device parameters and optimise designs. Contribute to design verification, including design-rule checks and review of layouts against fabrication process constraints. Compare simulation results with measurement data to validate design models and feed learnings back into future design iterations. Help develop and maintain design tooling, automated layout scripts, and documentation to make our design flow faster and more robust. Your Profile MSc in Physics, Applied Physics, Electrical Engineering, or a related field, ideally with a concentration in Quantum Computing or Quantum Technology (PhD is a plus). Understanding of microwave engineering, circuit theory, or superconducting devices, gained through coursework, a thesis project, or an internship. Experience with EM simulation tools (e.g. HFSS, Q3D, Sonnet) and layout tools (e.g. KLayout, Qiskit Metal). Python skills for design automation, simulation workflows, or data analysis. Detail-oriented mindset with a structured approach to design, verification, and documentation. Eagerness to learn, take ownership, and grow within a fast-moving, multidisciplinary team. Familiarity with superconducting qubits, circuit quantisation, or cleanroom fabrication processes is a plus. Please note: for this role, we are unable to offer visa sponsorship. Candidates must already have the right to work in the Netherlands at the start of employment. Don't tick every box? Apply anyway! Research shows women often self-select out if they don't meet every requirement. Here's our take: nobody ticks every box. This is a description of our ideal candidate, not a filter. If most resonates and you're keen to learn the gaps, apply. We hire for trajectory, not perfection. What We Offer: At QuantWare, you’ll be part of a high-performing team of world-class experts in an ambitious, fast-moving environment. From day one, you’ll have the trust, tools, and support to do your best work. Here’s what you can expect: Competitive salary - A salary that reflects the impact and importance of the role (and of course 8% holiday allowance) Pension that’s built to last - A generous and future-proof pension plan that includes partner and dependent coverage. Flexibility built on trust - We focus on outcomes. Work flexibly, in a hybrid setup, with an open vacation policy that lets you manage your time Personal growth - We invest in your L&D, with a budget available to each team member, dependent on their individual ambitions, development needs, and performance A connected team - We make space to celebrate wins together, with team events, offsites, and spontaneous moments that bring us closer Diversity & Inclusion at QuantWare We’re an ambitious company, not only for our goals but also to become an even more diverse and inclusive team. We know great candidates don't always follow a straight path, and we value diverse experience, perspectives, and ways of thinking. We know this helps us make better decisions, drives more innovation, and strengthens our culture. Quantware is an equal opportunity employer. All qualified applicants will receive consideration without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other protected characteristic. As part of our recruitment process, candidates may be required to undergo pre-employment screening. Find more English Speaking Jobs in Netherlands on Arbeitnow",
    "applicants": null,
    "publisher": "Arbeitnow",
    "closed": false,
@@ -2345,7 +2346,8 @@
    ],
    "skills": [
     "Python",
-    "Data analyse"
+    "Data analyse",
+    "Engels"
    ],
    "lang": "en",
    "linkedin": false,
@@ -3494,7 +3496,7 @@
    "tags": [
     "Business & ICT"
    ],
-   "full_text": "Wil jij software ontwikkelen die letterlijk over Nederland gaat? Heb jij interesse in softwareontwikkeling, GIS en geografische data ? En wil je jezelf ontwikkelen tot een professionele IT'er binnen een organisatie met een maatschappelijk doel? Via het Business & IT-traineeship van The Trainee Company start je jouw carrière als junior IT-professional. Vanuit het traineeship kun je aan de slag binnen een GIS/GEO-ontwikkelomgeving. Je hoeft nog geen ervaren ontwikkelaar of GIS-specialist te zijn. We zijn juist op zoek naar starters die technisch nieuwsgierig zijn, graag leren en zich willen ontwikkelen in een professionele DevOps-omgeving. Wat ga je doen? Als Junior GIS/GEO Ontwikkelaar werk je aan software en applicaties waarin geografische informatie centraal staat. Je houdt je onder andere bezig met: ontwikkelen en onderhouden van GIS-applicaties; programmeren en testen van software; werken met geografische data; werken vanuit user stories; samenwerken binnen een Agile/Scrum- of DevOps-team. Je hebt affiniteit met softwareontwikkeling en bij voorkeur basiskennis van één of meerdere van deze technologieën: Containerplatformen Scrum en/of Agile manier van werken Unit testen Oracle database (basis) GitLab; SOAP/XML/JSON GIS (Geografische Informatie Systemen) Je hoeft nog niet alles te beheersen. Een relevante opleiding, stage of eigen projecten zijn een goede basis. Het Business & IT-traineeship Via The Trainee Company combineer je werken, leren en persoonlijke ontwikkeling. Je start met een intensieve onboarding en ontwikkelt je daarna verder in de praktijk. Deze vacature is onderdeel van onze werving voor de traineeshipklas die in maart 2027 start . We komen graag nu al met je in contact. Wie ben jij? Je bent leergierig en analytisch; je werkt nauwkeurig en proactief; je vindt softwareontwikkeling interessant; je hebt interesse in GIS, GEO en data; je kunt zelfstandig én in teamverband werken; je bent bereid minimaal 2 dagen per week in Assen te werken. Klaar om jouw carrière te starten op het snijvlak van IT, softwareontwikkeling en GEO? Solliciteer dan op het Business & IT-traineeship van The Trainee Company. Find more English Speaking Jobs in Netherlands on Arbeitnow",
+   "full_text": "Wil jij software ontwikkelen die letterlijk over Nederland gaat? Heb jij interesse in softwareontwikkeling, GIS en geografische data ? En wil je jezelf ontwikkelen tot een professionele IT'er binnen een organisatie met een maatschappelijk doel? Via het Business & IT-traineeship van The Trainee Company start je jouw carrière als junior IT-professional. Vanuit het traineeship kun je aan de slag binnen een GIS/GEO-ontwikkelomgeving. Je hoeft nog geen ervaren ontwikkelaar of GIS-specialist te zijn. We zijn juist op zoek naar starters die technisch nieuwsgierig zijn, graag leren en zich willen ontwikkelen in een professionele DevOps-omgeving. Wat ga je doen? Als Junior GIS/GEO Ontwikkelaar werk je aan software en applicaties waarin geografische informatie centraal staat. Je houdt je onder andere bezig met: ontwikkelen en onderhouden van GIS-applicaties; programmeren en testen van software; werken met geografische data; werken vanuit user stories; samenwerken binnen een Agile/Scrum- of DevOps-team. Je hebt affiniteit met softwareontwikkeling en bij voorkeur basiskennis van één of meerdere van deze technologieën: Containerplatformen Scrum en/of Agile manier van werken Unit testen Oracle database (basis) GitLab; SOAP/XML/JSON GIS (Geografische Informatie Systemen) Je hoeft nog niet alles te beheersen. Een relevante opleiding, stage of eigen projecten zijn een goede basis. Het Business & IT-traineeship Via The Trainee Company combineer je werken, leren en persoonlijke ontwikkeling. Je start met een intensieve onboarding en ontwikkelt je daarna verder in de praktijk. Deze vacature is onderdeel van onze werving voor de traineeshipklas die in maart 2027 start . We komen graag nu al met je in contact. Wie ben jij? Je bent leergierig en analytisch; je werkt nauwkeurig en proactief; je vindt softwareontwikkeling interessant; je hebt interesse in GIS, GEO en data; je kunt zelfstandig én in teamverband werken; je bent bereid minimaal 2 dagen per week in Assen te werken. Klaar om jouw carrière te starten op het snijvlak van IT, softwareontwikkeling en GEO? Solliciteer dan op het Business & IT-traineeship van The Trainee Company. Find Jobs in Netherlands on Arbeitnow",
    "applicants": null,
    "publisher": "Arbeitnow",
    "closed": false,
@@ -3507,8 +3509,7 @@
    "skills": [
     "Git",
     "Agile",
-    "DevOps",
-    "Engels"
+    "DevOps"
    ],
    "lang": "nl",
    "linkedin": false,
@@ -3870,6 +3871,66 @@
    }
   },
   {
+   "id": "d3bdc2107a28",
+   "source": "JobSpy",
+   "title": "Full Stack Developer (Web, App & AI) | Rotterdam",
+   "company": "Pameijer",
+   "location": "Rotterdam, ZH, Netherlands",
+   "remote": false,
+   "posted_at": "2026-12-29T00:00:00+00:00",
+   "url": "https://nl.indeed.com/viewjob?jk=283a1055a4dd7bb0",
+   "salary": "€3622 - €5304 per maand",
+   "tags": [
+    "",
+    "parttime, fulltime"
+   ],
+   "full_text": "Wil jij als Full Stack Developer werken aan slimme applicaties die écht het verschil maken in de zorg? Bij Pameijer ontwikkelen we onze eigen software en zetten we AI in om het werk van zorgprofessionals makkelijker te maken. Van webapplicaties tot mobiele apps en slimme AI-oplossingen. Jij krijgt de ruimte om nieuwe technologieën te ontdekken, ideeën uit te werken en applicaties te bouwen die dagelijks door collega's worden gebruikt. Klinkt dit als een uitdaging voor jou? Dan zoeken we jou! Wat ga je doen als Full Stack Developer? Als Full Stack Developer bij Pameijer ontwerp, ontwikkel en onderhoud je applicaties die het werk van zorgprofessionals makkelijker maken. Je werkt aan webapplicaties, mobiele apps en AI-oplossingen en krijgt de ruimte om projecten van idee tot productie te begeleiden. Je werkt in een klein team met data engineers en BI-specialisten. Samen met de teamleider bouw je aan onze applicaties en schakel je regelmatig met collega's en eindgebruikers om oplossingen te ontwikkelen die aansluiten bij hun behoeften. Je houdt je onder andere bezig met: Je ontwikkelt en verbetert webapplicaties met Next.js, TypeScript en React. Je werkt mee aan de ontwikkeling van mobiele apps met Flutter of React Native, bijvoorbeeld voor zorgprofessionals. Je integreert AI en taalmodellen vanuit Microsoft Foundry in onze applicaties. Je werkt met Azure Container Apps en Azure Key Vault voor het veilig beheren en beschikbaar maken van applicaties. Je gebruikt AI-assistenten bij het schrijven van code, tests en documentatie, maar houdt zelf de controle over de kwaliteit en werking. AI-ondersteund ontwikkelen, zonder 'vibe coding' Bij Pameijer is AI een vast onderdeel van het ontwikkelproces. We gebruiken AI om slimmer en efficiënter te werken, maar vinden het belangrijk dat je begrijpt wat je bouwt. Je beoordeelt AI-gegenereerde code kritisch, maakt bewuste keuzes en neemt verantwoordelijkheid voor wat je oplevert. Zeker in de zorg, waar we met gevoelige gegevens werken, staat veiligheid en betrouwbaarheid voorop. Waar kom je te werken? Je gaat aan de slag binnen het BI & Dev-team van Pameijer in Rotterdam. Een klein en betrokken team van BI-specialisten en data engineers dat zich bezighoudt met het ontwikkelen van slimme digitale oplossingen. Als Full Stack Developer werk je nauw samen met Richard, de teamleider die zelf ook ontwikkelt. Samen vormen jullie het ontwikkelteam. De lijnen zijn kort, er is veel ruimte voor eigen initiatief en je krijgt de mogelijkheid om invloed uit te oefenen op technische keuzes en de verdere ontwikkeling van onze applicaties. Binnen het team staat één vraag centraal: hoe kunnen we met technologie het werk van zorgprofessionals makkelijker maken? Je denkt mee over nieuwe mogelijkheden, onderzoekt technologieën en werkt aan oplossingen die daadwerkelijk worden gebruikt. Je krijgt de vrijheid om zelfstandig te ontwerpen en te ontwikkelen, maar werkt tegelijkertijd nauw samen met collega's om gezamenlijke doelen te bereiken. Wie ben jij? Je bent een nieuwsgierige en proactieve ontwikkelaar die graag nieuwe technologieën ontdekt. Je denkt in oplossingen, werkt zelfstandig en vindt het leuk om samen met collega's applicaties te ontwikkelen die écht worden gebruikt. Je maakt bewust gebruik van AI, maar begrijpt ook zelf de code die je schrijft en oplevert. Daarnaast herken jij jezelf in het volgende: Je hebt hbo-werk- en denkniveau en/of een relevante opleiding afgerond. Je hebt minimaal 2 jaar ervaring met het ontwikkelen van webapplicaties, bij voorkeur met TypeScript, Next.js of React. Je hebt ervaring met Azure, zoals Container Apps, Key Vault en Entra ID, of wilt je hierin verder ontwikkelen. Je hebt ervaring met AI-ondersteund programmeren en kunt AI-gegenereerde code kritisch beoordelen. Je schrijft tests en documentatie en gaat zorgvuldig om met gevoelige gegevens. Je hebt ervaring met of interesse in Flutter of React Native. Je beheerst de Nederlandse taal goed, zowel mondeling als schriftelijk. Je communiceert helder en werkt graag samen met collega's en eindgebruikers. Ervaring met het integreren van taalmodellen, zoals Microsoft Foundry of Azure OpenAI, is een pre. Hetzelfde geldt voor kennis van prompting, grounding en evaluatie, ervaring met mobiele apps en affiniteit met de zorg. Belangrijker vinden we dat je nieuwsgierig bent, verantwoordelijkheid neemt en kunt uitleggen waarom jij geen 'vibe coder' bent. Wat bieden wij jou? Een afwisselende functie waarin je met moderne technologie werkt aan digitale oplossingen voor de zorg. Een betrokken en deskundig team met korte lijnen en veel ruimte voor samenwerking. De vrijheid om eigen applicaties van idee tot productie te ontwikkelen. Ruimte om te experimenteren met nieuwe technologieën, zoals AI, Flutter en Azure. Opleidingsmogelijkheden om jezelf technisch en professioneel verder te ontwikkelen. Flexibele werktijden en de mogelijkheid om deels vanuit huis te werken. Een brutosalaris tussen € 3.622 en € 5.304 (cao Gehandicaptenzorg, FWG 55) bij een 36-urige werkweek, afhankelijk van je opleiding en ervaring. Betekenisvol werk waarmee je indirect bijdraagt aan de ondersteuning van duizenden cliënten en collega's. Waarom werken bij Pameijer? Bij Pameijer zetten we ons sinds 1926 in voor een samenleving waarin iedereen ertoe doet en meedoet. Dit geldt ook voor jou als medewerker. Je durft jezelf te zijn, fouten te maken en te kijken naar wat wel kan. We waarderen je persoonlijke inbreng en ondersteunen je groei, zowel persoonlijk als professioneel. We bieden een uitdagende werkomgeving die vraagt om jouw lef, eigen regie, doorzettingsvermogen en oplossingsgericht denken. Hierdoor is elke dag anders, en maak je een positieve impact in het leven van mensen. Dit vraagt om een bepaalde mentaliteit, eentje die niet iedereen heeft. Wij noemen dat de Pameijer Power. Het is de kracht om flexibel te zijn in elke situatie, om te blijven zoeken naar mogelijkheden, ook als het ingewikkeld wordt. Het werk kan pittig zij",
+   "applicants": null,
+   "publisher": "Indeed",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": false,
+   "traineeship": false,
+   "short_desc": "Wil jij als Full Stack Developer werken aan slimme applicaties die écht het verschil maken in de zorg? Bij Pameijer ontwikkelen we onze eigen software en zetten we AI in om het werk van zorgprofessionals makkelijker te maken. Van webapplicaties tot mobiele apps en slimme AI-oplossingen. Jij krijgt...",
+   "benefits": [
+    "Flexibele uren"
+   ],
+   "skills": [
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Next.js",
+    "Azure",
+    "AI"
+   ],
+   "lang": "nl",
+   "linkedin": false,
+   "unrealistic_hint": false,
+   "first_seen": "2026-12-29T23:28:23.980979+00:00",
+   "match": {
+    "is_junior": true,
+    "score": 75,
+    "matched_skills": [
+     "JavaScript",
+     "REST API’s",
+     "Microsoft Azure",
+     "AI-koppelingen"
+    ],
+    "missing_realistic": [
+     "Next.js",
+     "React",
+     "Flutter"
+    ],
+    "ignored_unrealistic": [],
+    "reason": "Je brete web- en AI-ervaring sluit goed aan bij deze full-stack zorgfunctie, al vragen ze specifiek om Next.js en React.",
+    "local_score": 65,
+    "ai": true,
+    "check": false,
+    "visible": true
+   }
+  },
+  {
    "id": "a428fd231c4a",
    "source": "JobSpy",
    "title": "Allround Digital & Software Developer",
@@ -3977,113 +4038,6 @@
     "ai": true,
     "check": false,
     "visible": true
-   }
-  },
-  {
-   "id": "d3bdc2107a28",
-   "source": "JobSpy",
-   "title": "Full Stack Developer (Web, App & AI) | Rotterdam",
-   "company": "Pameijer",
-   "location": "Rotterdam, ZH, Netherlands",
-   "remote": false,
-   "posted_at": "2026-12-29T00:00:00+00:00",
-   "url": "https://nl.indeed.com/viewjob?jk=283a1055a4dd7bb0",
-   "salary": "€3622 - €5304 per maand",
-   "tags": [
-    "",
-    "parttime, fulltime"
-   ],
-   "full_text": "Wil jij als Full Stack Developer werken aan slimme applicaties die écht het verschil maken in de zorg? Bij Pameijer ontwikkelen we onze eigen software en zetten we AI in om het werk van zorgprofessionals makkelijker te maken. Van webapplicaties tot mobiele apps en slimme AI-oplossingen. Jij krijgt de ruimte om nieuwe technologieën te ontdekken, ideeën uit te werken en applicaties te bouwen die dagelijks door collega's worden gebruikt. Klinkt dit als een uitdaging voor jou? Dan zoeken we jou! Wat ga je doen als Full Stack Developer? Als Full Stack Developer bij Pameijer ontwerp, ontwikkel en onderhoud je applicaties die het werk van zorgprofessionals makkelijker maken. Je werkt aan webapplicaties, mobiele apps en AI-oplossingen en krijgt de ruimte om projecten van idee tot productie te begeleiden. Je werkt in een klein team met data engineers en BI-specialisten. Samen met de teamleider bouw je aan onze applicaties en schakel je regelmatig met collega's en eindgebruikers om oplossingen te ontwikkelen die aansluiten bij hun behoeften. Je houdt je onder andere bezig met: Je ontwikkelt en verbetert webapplicaties met Next.js, TypeScript en React. Je werkt mee aan de ontwikkeling van mobiele apps met Flutter of React Native, bijvoorbeeld voor zorgprofessionals. Je integreert AI en taalmodellen vanuit Microsoft Foundry in onze applicaties. Je werkt met Azure Container Apps en Azure Key Vault voor het veilig beheren en beschikbaar maken van applicaties. Je gebruikt AI-assistenten bij het schrijven van code, tests en documentatie, maar houdt zelf de controle over de kwaliteit en werking. AI-ondersteund ontwikkelen, zonder 'vibe coding' Bij Pameijer is AI een vast onderdeel van het ontwikkelproces. We gebruiken AI om slimmer en efficiënter te werken, maar vinden het belangrijk dat je begrijpt wat je bouwt. Je beoordeelt AI-gegenereerde code kritisch, maakt bewuste keuzes en neemt verantwoordelijkheid voor wat je oplevert. Zeker in de zorg, waar we met gevoelige gegevens werken, staat veiligheid en betrouwbaarheid voorop. Waar kom je te werken? Je gaat aan de slag binnen het BI & Dev-team van Pameijer in Rotterdam. Een klein en betrokken team van BI-specialisten en data engineers dat zich bezighoudt met het ontwikkelen van slimme digitale oplossingen. Als Full Stack Developer werk je nauw samen met Richard, de teamleider die zelf ook ontwikkelt. Samen vormen jullie het ontwikkelteam. De lijnen zijn kort, er is veel ruimte voor eigen initiatief en je krijgt de mogelijkheid om invloed uit te oefenen op technische keuzes en de verdere ontwikkeling van onze applicaties. Binnen het team staat één vraag centraal: hoe kunnen we met technologie het werk van zorgprofessionals makkelijker maken? Je denkt mee over nieuwe mogelijkheden, onderzoekt technologieën en werkt aan oplossingen die daadwerkelijk worden gebruikt. Je krijgt de vrijheid om zelfstandig te ontwerpen en te ontwikkelen, maar werkt tegelijkertijd nauw samen met collega's om gezamenlijke doelen te bereiken. Wie ben jij? Je bent een nieuwsgierige en proactieve ontwikkelaar die graag nieuwe technologieën ontdekt. Je denkt in oplossingen, werkt zelfstandig en vindt het leuk om samen met collega's applicaties te ontwikkelen die écht worden gebruikt. Je maakt bewust gebruik van AI, maar begrijpt ook zelf de code die je schrijft en oplevert. Daarnaast herken jij jezelf in het volgende: Je hebt hbo-werk- en denkniveau en/of een relevante opleiding afgerond. Je hebt minimaal 2 jaar ervaring met het ontwikkelen van webapplicaties, bij voorkeur met TypeScript, Next.js of React. Je hebt ervaring met Azure, zoals Container Apps, Key Vault en Entra ID, of wilt je hierin verder ontwikkelen. Je hebt ervaring met AI-ondersteund programmeren en kunt AI-gegenereerde code kritisch beoordelen. Je schrijft tests en documentatie en gaat zorgvuldig om met gevoelige gegevens. Je hebt ervaring met of interesse in Flutter of React Native. Je beheerst de Nederlandse taal goed, zowel mondeling als schriftelijk. Je communiceert helder en werkt graag samen met collega's en eindgebruikers. Ervaring met het integreren van taalmodellen, zoals Microsoft Foundry of Azure OpenAI, is een pre. Hetzelfde geldt voor kennis van prompting, grounding en evaluatie, ervaring met mobiele apps en affiniteit met de zorg. Belangrijker vinden we dat je nieuwsgierig bent, verantwoordelijkheid neemt en kunt uitleggen waarom jij geen 'vibe coder' bent. Wat bieden wij jou? Een afwisselende functie waarin je met moderne technologie werkt aan digitale oplossingen voor de zorg. Een betrokken en deskundig team met korte lijnen en veel ruimte voor samenwerking. De vrijheid om eigen applicaties van idee tot productie te ontwikkelen. Ruimte om te experimenteren met nieuwe technologieën, zoals AI, Flutter en Azure. Opleidingsmogelijkheden om jezelf technisch en professioneel verder te ontwikkelen. Flexibele werktijden en de mogelijkheid om deels vanuit huis te werken. Een brutosalaris tussen € 3.622 en € 5.304 (cao Gehandicaptenzorg, FWG 55) bij een 36-urige werkweek, afhankelijk van je opleiding en ervaring. Betekenisvol werk waarmee je indirect bijdraagt aan de ondersteuning van duizenden cliënten en collega's. Waarom werken bij Pameijer? Bij Pameijer zetten we ons sinds 1926 in voor een samenleving waarin iedereen ertoe doet en meedoet. Dit geldt ook voor jou als medewerker. Je durft jezelf te zijn, fouten te maken en te kijken naar wat wel kan. We waarderen je persoonlijke inbreng en ondersteunen je groei, zowel persoonlijk als professioneel. We bieden een uitdagende werkomgeving die vraagt om jouw lef, eigen regie, doorzettingsvermogen en oplossingsgericht denken. Hierdoor is elke dag anders, en maak je een positieve impact in het leven van mensen. Dit vraagt om een bepaalde mentaliteit, eentje die niet iedereen heeft. Wij noemen dat de Pameijer Power. Het is de kracht om flexibel te zijn in elke situatie, om te blijven zoeken naar mogelijkheden, ook als het ingewikkeld wordt. Het werk kan pittig zij",
-   "applicants": null,
-   "publisher": "Indeed",
-   "closed": false,
-   "closed_reason": "",
-   "date_known": true,
-   "title_junior": false,
-   "traineeship": false,
-   "short_desc": "Wil jij als Full Stack Developer werken aan slimme applicaties die écht het verschil maken in de zorg? Bij Pameijer ontwikkelen we onze eigen software en zetten we AI in om het werk van zorgprofessionals makkelijker te maken. Van webapplicaties tot mobiele apps en slimme AI-oplossingen. Jij krijgt...",
-   "benefits": [
-    "Flexibele uren"
-   ],
-   "skills": [
-    "JavaScript",
-    "TypeScript",
-    "React",
-    "Next.js",
-    "Azure",
-    "AI"
-   ],
-   "lang": "nl",
-   "linkedin": false,
-   "unrealistic_hint": false,
-   "first_seen": "2026-12-29T23:28:23.980979+00:00",
-   "match": {
-    "is_junior": true,
-    "score": 75,
-    "matched_skills": [
-     "JavaScript",
-     "REST API’s",
-     "Microsoft Azure",
-     "AI-koppelingen"
-    ],
-    "missing_realistic": [
-     "Next.js",
-     "React",
-     "Flutter"
-    ],
-    "ignored_unrealistic": [],
-    "reason": "Je brete web- en AI-ervaring sluit goed aan bij deze full-stack zorgfunctie, al vragen ze specifiek om Next.js en React.",
-    "local_score": 65,
-    "ai": true,
-    "check": false,
-    "visible": true
-   }
-  },
-  {
-   "id": "03bb9cc7f48e",
-   "source": "JobSpy",
-   "title": "Product Developer",
-   "company": "Bw-engineering",
-   "location": "Eerbeek, GE, Netherlands",
-   "remote": false,
-   "posted_at": "2026-12-29T00:00:00+00:00",
-   "url": "https://nl.indeed.com/viewjob?jk=f6a57dd1c1287765",
-   "salary": "€4000 - €4800 per maand",
-   "tags": [
-    "",
-    "fulltime"
-   ],
-   "full_text": "Bedrijfsomschrijving Onze opdrachtgever is een internationale leider in de markt van precisiemetalen. Het bedrijf is in staat om metalen halffabricaten op grote schaal te galvaniseren met zeer hoge nauwkeurigheid en nauwe toleranties. Dankzij deze unieke methode bieden ze klanten over de hele wereld nauwkeurige, technisch geavanceerde oplossingen. De producten worden gebruikt in een grote verscheidenheid aan industrieën. Ze richten zich op verschillende marktgebieden, namelijk geprinte elektronica, medische instrumenten en filtratie, meet- en regelapparatuur en auto's. Onze opdrachtgever is een groeiend bedrijf dat zich dagelijks toelegt op de ontwikkeling van producten, processen en medewerkers. Functie inhoud Je bent verantwoordelijk voor het vertalen van klantwensen naar innovatieve, precieze toepassingen. Je gebruikt onze drie kerntechnologieën met de nadruk op elektroformeren. Deze taak is echter niet zo eenvoudig als het lijkt. Waarom niet? Je werkt aan de beperkingen van onze mogelijkheden en probeert deze verder uit te rekken. Je bent constant op zoek naar specifieke klantwensen. Daarom werk je vanaf het begin van het proces nauw samen met je klanten. Functie eisen Afgeronde HBO-opleiding Chemische technologie, Materiaal Engineering(Technische natuurkunde, Werktuigbouwkunde of aanverwante techniek). Reizen naar het buitenland (10% tot 30%). Ervaring met elektrochemie en / of lithografie is een voordeel. Wij bieden 8% vakantietoeslag. Winstdeling (voorwaardelijk). 27 vakantiedagen, 13 Ad dagen pensioenregeling met 50% werkgeversbijdrage. Dynamische en internationale werkomgeving met veel ruimte voor persoonlijke ontwikkeling. Een financieel gezond bedrijf. Afhankelijk van je kennis en ervaring bieden ze jou een startsalaris dat past bij deze uitdaging. Uitstekende arbeidsvoorwaarden.",
-   "applicants": null,
-   "publisher": "Indeed",
-   "closed": false,
-   "closed_reason": "",
-   "date_known": true,
-   "title_junior": false,
-   "traineeship": false,
-   "short_desc": "Bedrijfsomschrijving Onze opdrachtgever is een internationale leider in de markt van precisiemetalen. Het bedrijf is in staat om metalen halffabricaten op grote schaal te galvaniseren met zeer hoge nauwkeurigheid en nauwe toleranties. Dankzij deze unieke methode bieden ze klanten over de hele...",
-   "benefits": [
-    "Pensioen",
-    "Bonus"
-   ],
-   "skills": [],
-   "lang": "nl",
-   "linkedin": false,
-   "unrealistic_hint": false,
-   "first_seen": "2026-12-31T18:37:59.179091+00:00",
-   "match": {
-    "is_junior": false,
-    "score": 0,
-    "matched_skills": [],
-    "missing_realistic": [
-     "HBO-opleiding Chemische technologie of Materiaal Engineering"
-    ],
-    "ignored_unrealistic": [],
-    "reason": "Je achtergrond in Informatica en software engineering sluit niet aan bij de technische natuurkunde- en chemie-eisen van deze functie.",
-    "local_score": 50,
-    "ai": true,
-    "check": true,
-    "visible": false
    }
   },
   {
@@ -4488,6 +4442,63 @@
    }
   },
   {
+   "id": "f6d1c10c4a37",
+   "source": "JobSpy",
+   "title": "Customer Service Insights Analyst - Analytics Translator",
+   "company": "VodafoneZiggo",
+   "location": "Utrecht, UT, Netherlands",
+   "remote": false,
+   "posted_at": "2026-12-29T00:00:00+00:00",
+   "url": "https://nl.indeed.com/viewjob?jk=0fe348e1a41a4086",
+   "salary": "€4950 - €6100 per maand",
+   "tags": [
+    "",
+    "parttime, fulltime"
+   ],
+   "full_text": "Jouw baan Met jouw analyses help je VodafoneZiggo de klantenservice iedere dag een stukje beter te maken. Je legt verbanden tussen operationele prestaties, vertaalt complexe data naar heldere inzichten en concrete aanbevelingen. Samen met Insights Analysts en Improvement Managers zorg je dat inzichten leiden tot verbetering. Dit breng jij mee Dit breng jij mee : Je bent analytisch sterk, nieuwsgierig en weet complexe informatie terug te brengen tot de kern. Je begrijpt hoe verschillende KPI’s elkaar beïnvloeden binnen een complexe klantenserviceomgeving. Je schakelt gemakkelijk tussen verschillende stakeholders en weet met jouw verhaal anderen te overtuigen. Je kijkt verder dan de cijfers alleen: wat betekenen ze voor de operatie en waar liggen de kansen? Je krijgt energie van samenwerken, behoud graag het overzicht, en weet met jouw inzichten bij te dragen aan betere prestaties en een betere klantbeleving. Functie-eisen : Hbo- of wo-werk- en denkniveau en meerdere jaren relevante werkervaring Ervaring met complexe data- en performanceanalyses. Sterke advies- en stakeholdermanagementvaardigheden. Ervaring met datavisualisatie en data storytelling. Ervaring met BI-tools en dataplatformen voor het analyseren en visualiseren van data. Basiskennis van SQL, Python en datamodellen. Goede beheersing van de Nederlandse en Engelse taal. Kennis van Lean Six Sigma is een pre. een assessment is onderdeel van deze procedure In verband met de feestdagen en vakantieperiode komen we vanaf 4 januari bij je terug op je sollicitatie. Bedankt voor je geduld! Gaat dit over jou Je bent analytisch Hoofd- of bijzaak? Dat verschil zie jij meteen. Je komt makkelijk tot de kern en houdt tegelijk het overzicht. Je spreekt begrijpelijke taal Als je iets zegt, zorg je dat de ander het ook begrijpt. Je spreekt duidelijk en vlot, en kunt goed presenteren. Je zet inzicht om in actie Cijfers en feiten vormen de basis van je beslissingen. Je bent kritisch en maakt slimme keuzes om inzichten om te zetten in actie. Je vindt altijd een oplossing Je zet problemen om in kansen. Je onderzoekt ze grondig en hebt een scherp oog voor het inzichtelijk maken van mogelijke oorzaken. Je ziet het grote geheel Jij bent vaak drie stappen verder dan de rest en houdt van snel schakelen. Je ziet overal verbanden en bedenkt inventieve oplossingen. Je bent vernieuwend Hallo early adopter. Je volgt de nieuwste trends en AI-innovaties en weet hoe je ze inzet om slimmer te werken. Dit krijg je van ons Salaris dat groeit Bruto maandsalaris tussen €4.950 en €6.100 met individueel groeiperspectief. Extra flexibel budget Benefit Budget van 14,95% (incl. vakantiegeld) bovenop je brutosalaris. Laat het elke maand uitbetalen, koop extra vakantiedagen of spaar het op. Leren zoveel je kunt Trainingen om je skills te verbeteren, een eigen job coach en duizenden andere gratis opties om je te blijven ontwikkelen. Je eigen feestdagen Ruil je verlof op Hemelvaartsdag en Tweede Pinksterdag om voor dagen die juist voor jou feestelijk zijn. 20 vakantiedagen Standaard krijg je 20 vrije dagen. Wil je er meer? Die koop je bij van je Benefit Budget. Vodafone abonnement Je kunt je zakelijke nummer ook privé gebruiken en we sponsoren je nieuwe toestel met €425,-. Elke 2 jaar opnieuw. NS-Business Card naar keuze Altijd eersteklas reizen, ook als je vrij bent. Tram, bus én stallen op rekening zijn natuurlijk inclusief. Korting op onze merken Korting op veel van Vodafone, Ziggo en hollandsnieuwe. En extra snelle service bij vragen. Voor jou, je vrienden en familie. Nog meer voordeel Elk jaar budget voor je zorgverzekering, sportabonnement of kinderopvang. Bij verduurzaming van je huis krijg je zelfs meer.",
+   "applicants": null,
+   "publisher": "Indeed",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": false,
+   "traineeship": false,
+   "short_desc": "Jouw baan Met jouw analyses help je VodafoneZiggo de klantenservice iedere dag een stukje beter te maken. Je legt verbanden tussen operationele prestaties, vertaalt complexe data naar heldere inzichten en concrete aanbevelingen. Samen met Insights Analysts en Improvement Managers zorg je dat...",
+   "benefits": [
+    "Reiskosten",
+    "Coaching"
+   ],
+   "skills": [
+    "Python",
+    "SQL",
+    "REST",
+    "AI"
+   ],
+   "lang": "nl",
+   "linkedin": false,
+   "unrealistic_hint": false,
+   "first_seen": "2026-12-28T06:05:40.453203+00:00",
+   "match": {
+    "is_junior": false,
+    "score": 60,
+    "matched_skills": [
+     "SQL",
+     "Python"
+    ],
+    "missing_realistic": [
+     "meerdere jaren relevante werkervaring in BI"
+    ],
+    "ignored_unrealistic": [
+     "meerdere jaren relevante werkervaring"
+    ],
+    "reason": "Je hebt analytische vaardigheden en basiskennis van SQL en Python, maar mist de gevraagde jaren ervaring.",
+    "local_score": 100,
+    "ai": true,
+    "check": false,
+    "visible": false
+   }
+  },
+  {
    "id": "cadd616a6851",
    "source": "JobSpy",
    "title": "QA Analyst, Tax AI",
@@ -4545,63 +4556,6 @@
     "ai": true,
     "check": false,
     "visible": true
-   }
-  },
-  {
-   "id": "f6d1c10c4a37",
-   "source": "JobSpy",
-   "title": "Customer Service Insights Analyst - Analytics Translator",
-   "company": "VodafoneZiggo",
-   "location": "Utrecht, UT, Netherlands",
-   "remote": false,
-   "posted_at": "2026-12-29T00:00:00+00:00",
-   "url": "https://nl.indeed.com/viewjob?jk=0fe348e1a41a4086",
-   "salary": "€4950 - €6100 per maand",
-   "tags": [
-    "",
-    "parttime, fulltime"
-   ],
-   "full_text": "Jouw baan Met jouw analyses help je VodafoneZiggo de klantenservice iedere dag een stukje beter te maken. Je legt verbanden tussen operationele prestaties, vertaalt complexe data naar heldere inzichten en concrete aanbevelingen. Samen met Insights Analysts en Improvement Managers zorg je dat inzichten leiden tot verbetering. Dit breng jij mee Dit breng jij mee : Je bent analytisch sterk, nieuwsgierig en weet complexe informatie terug te brengen tot de kern. Je begrijpt hoe verschillende KPI’s elkaar beïnvloeden binnen een complexe klantenserviceomgeving. Je schakelt gemakkelijk tussen verschillende stakeholders en weet met jouw verhaal anderen te overtuigen. Je kijkt verder dan de cijfers alleen: wat betekenen ze voor de operatie en waar liggen de kansen? Je krijgt energie van samenwerken, behoud graag het overzicht, en weet met jouw inzichten bij te dragen aan betere prestaties en een betere klantbeleving. Functie-eisen : Hbo- of wo-werk- en denkniveau en meerdere jaren relevante werkervaring Ervaring met complexe data- en performanceanalyses. Sterke advies- en stakeholdermanagementvaardigheden. Ervaring met datavisualisatie en data storytelling. Ervaring met BI-tools en dataplatformen voor het analyseren en visualiseren van data. Basiskennis van SQL, Python en datamodellen. Goede beheersing van de Nederlandse en Engelse taal. Kennis van Lean Six Sigma is een pre. een assessment is onderdeel van deze procedure In verband met de feestdagen en vakantieperiode komen we vanaf 4 januari bij je terug op je sollicitatie. Bedankt voor je geduld! Gaat dit over jou Je bent analytisch Hoofd- of bijzaak? Dat verschil zie jij meteen. Je komt makkelijk tot de kern en houdt tegelijk het overzicht. Je spreekt begrijpelijke taal Als je iets zegt, zorg je dat de ander het ook begrijpt. Je spreekt duidelijk en vlot, en kunt goed presenteren. Je zet inzicht om in actie Cijfers en feiten vormen de basis van je beslissingen. Je bent kritisch en maakt slimme keuzes om inzichten om te zetten in actie. Je vindt altijd een oplossing Je zet problemen om in kansen. Je onderzoekt ze grondig en hebt een scherp oog voor het inzichtelijk maken van mogelijke oorzaken. Je ziet het grote geheel Jij bent vaak drie stappen verder dan de rest en houdt van snel schakelen. Je ziet overal verbanden en bedenkt inventieve oplossingen. Je bent vernieuwend Hallo early adopter. Je volgt de nieuwste trends en AI-innovaties en weet hoe je ze inzet om slimmer te werken. Dit krijg je van ons Salaris dat groeit Bruto maandsalaris tussen €4.950 en €6.100 met individueel groeiperspectief. Extra flexibel budget Benefit Budget van 14,95% (incl. vakantiegeld) bovenop je brutosalaris. Laat het elke maand uitbetalen, koop extra vakantiedagen of spaar het op. Leren zoveel je kunt Trainingen om je skills te verbeteren, een eigen job coach en duizenden andere gratis opties om je te blijven ontwikkelen. Je eigen feestdagen Ruil je verlof op Hemelvaartsdag en Tweede Pinksterdag om voor dagen die juist voor jou feestelijk zijn. 20 vakantiedagen Standaard krijg je 20 vrije dagen. Wil je er meer? Die koop je bij van je Benefit Budget. Vodafone abonnement Je kunt je zakelijke nummer ook privé gebruiken en we sponsoren je nieuwe toestel met €425,-. Elke 2 jaar opnieuw. NS-Business Card naar keuze Altijd eersteklas reizen, ook als je vrij bent. Tram, bus én stallen op rekening zijn natuurlijk inclusief. Korting op onze merken Korting op veel van Vodafone, Ziggo en hollandsnieuwe. En extra snelle service bij vragen. Voor jou, je vrienden en familie. Nog meer voordeel Elk jaar budget voor je zorgverzekering, sportabonnement of kinderopvang. Bij verduurzaming van je huis krijg je zelfs meer.",
-   "applicants": null,
-   "publisher": "Indeed",
-   "closed": false,
-   "closed_reason": "",
-   "date_known": true,
-   "title_junior": false,
-   "traineeship": false,
-   "short_desc": "Jouw baan Met jouw analyses help je VodafoneZiggo de klantenservice iedere dag een stukje beter te maken. Je legt verbanden tussen operationele prestaties, vertaalt complexe data naar heldere inzichten en concrete aanbevelingen. Samen met Insights Analysts en Improvement Managers zorg je dat...",
-   "benefits": [
-    "Reiskosten",
-    "Coaching"
-   ],
-   "skills": [
-    "Python",
-    "SQL",
-    "REST",
-    "AI"
-   ],
-   "lang": "nl",
-   "linkedin": false,
-   "unrealistic_hint": false,
-   "first_seen": "2026-12-28T06:05:40.453203+00:00",
-   "match": {
-    "is_junior": false,
-    "score": 60,
-    "matched_skills": [
-     "SQL",
-     "Python"
-    ],
-    "missing_realistic": [
-     "meerdere jaren relevante werkervaring in BI"
-    ],
-    "ignored_unrealistic": [
-     "meerdere jaren relevante werkervaring"
-    ],
-    "reason": "Je hebt analytische vaardigheden en basiskennis van SQL en Python, maar mist de gevraagde jaren ervaring.",
-    "local_score": 100,
-    "ai": true,
-    "check": false,
-    "visible": false
    }
   },
   {
@@ -4705,6 +4659,53 @@
     "ai": true,
     "check": false,
     "visible": true
+   }
+  },
+  {
+   "id": "03bb9cc7f48e",
+   "source": "JobSpy",
+   "title": "Product Developer",
+   "company": "Bw-engineering",
+   "location": "Eerbeek, GE, Netherlands",
+   "remote": false,
+   "posted_at": "2026-12-29T00:00:00+00:00",
+   "url": "https://nl.indeed.com/viewjob?jk=f6a57dd1c1287765",
+   "salary": "€4000 - €4800 per maand",
+   "tags": [
+    "",
+    "fulltime"
+   ],
+   "full_text": "Bedrijfsomschrijving Onze opdrachtgever is een internationale leider in de markt van precisiemetalen. Het bedrijf is in staat om metalen halffabricaten op grote schaal te galvaniseren met zeer hoge nauwkeurigheid en nauwe toleranties. Dankzij deze unieke methode bieden ze klanten over de hele wereld nauwkeurige, technisch geavanceerde oplossingen. De producten worden gebruikt in een grote verscheidenheid aan industrieën. Ze richten zich op verschillende marktgebieden, namelijk geprinte elektronica, medische instrumenten en filtratie, meet- en regelapparatuur en auto's. Onze opdrachtgever is een groeiend bedrijf dat zich dagelijks toelegt op de ontwikkeling van producten, processen en medewerkers. Functie inhoud Je bent verantwoordelijk voor het vertalen van klantwensen naar innovatieve, precieze toepassingen. Je gebruikt onze drie kerntechnologieën met de nadruk op elektroformeren. Deze taak is echter niet zo eenvoudig als het lijkt. Waarom niet? Je werkt aan de beperkingen van onze mogelijkheden en probeert deze verder uit te rekken. Je bent constant op zoek naar specifieke klantwensen. Daarom werk je vanaf het begin van het proces nauw samen met je klanten. Functie eisen Afgeronde HBO-opleiding Chemische technologie, Materiaal Engineering(Technische natuurkunde, Werktuigbouwkunde of aanverwante techniek). Reizen naar het buitenland (10% tot 30%). Ervaring met elektrochemie en / of lithografie is een voordeel. Wij bieden 8% vakantietoeslag. Winstdeling (voorwaardelijk). 27 vakantiedagen, 13 Ad dagen pensioenregeling met 50% werkgeversbijdrage. Dynamische en internationale werkomgeving met veel ruimte voor persoonlijke ontwikkeling. Een financieel gezond bedrijf. Afhankelijk van je kennis en ervaring bieden ze jou een startsalaris dat past bij deze uitdaging. Uitstekende arbeidsvoorwaarden.",
+   "applicants": null,
+   "publisher": "Indeed",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": false,
+   "traineeship": false,
+   "short_desc": "Bedrijfsomschrijving Onze opdrachtgever is een internationale leider in de markt van precisiemetalen. Het bedrijf is in staat om metalen halffabricaten op grote schaal te galvaniseren met zeer hoge nauwkeurigheid en nauwe toleranties. Dankzij deze unieke methode bieden ze klanten over de hele...",
+   "benefits": [
+    "Pensioen",
+    "Bonus"
+   ],
+   "skills": [],
+   "lang": "nl",
+   "linkedin": false,
+   "unrealistic_hint": false,
+   "first_seen": "2026-12-31T18:37:59.179091+00:00",
+   "match": {
+    "is_junior": false,
+    "score": 0,
+    "matched_skills": [],
+    "missing_realistic": [
+     "HBO-opleiding Chemische technologie of Materiaal Engineering"
+    ],
+    "ignored_unrealistic": [],
+    "reason": "Je achtergrond in Informatica en software engineering sluit niet aan bij de technische natuurkunde- en chemie-eisen van deze functie.",
+    "local_score": 50,
+    "ai": true,
+    "check": true,
+    "visible": false
    }
   },
   {
@@ -5797,59 +5798,6 @@
    }
   },
   {
-   "id": "fa0ce90354ef",
-   "source": "JobSpy",
-   "title": "Junior Usoft Ontwikkelaar",
-   "company": "OverheidZZP",
-   "location": "Den Haag, ZH, Netherlands",
-   "remote": false,
-   "posted_at": "2026-12-28T00:00:00+00:00",
-   "url": "https://nl.indeed.com/viewjob?jk=98f5ed828698e6e6",
-   "salary": null,
-   "tags": [
-    "",
-    ""
-   ],
-   "full_text": "Over de functie In het kort: Je gaat als junior Usoft ontwikkelaar applicaties bouwen, wijzigen en bugs oplossen binnen een scrumteam, samen met collega's en beheerders. Opdrachtomschrijving DICTU is op zoek naar een junior developer Usoft. Je krijgt te maken met een complexe, omvangrijke applicatie waarin grote subsidieprocessen/regelingen zijn ondergebracht die veelal hetzelfde proces volgen. Als voor de uitvoering specifieke aanpassingen nodig zijn dan is uitbreiding nodig van de structuur, regels en schermen. Het software-ontwikkelteam bestaat uit een PO, analisten, functioneel beheerders, testers, ontwikkelaars, test-automatiseerders, een scrummaster en een architect. Er wordt op basis van agile/scrum gewerkt waarbij de Product-owner de prioriteiten bepaalt en het team zorgt voor de refinement en oplevering van de nieuwe software. Naast wensen opnemen, maar nieuwe functionaliteiten wordt aandacht besteed aan versiebeheer, compliance en onderhoud. Er wordt gewerkt met een Jira/Kanban board en dagelijks wordt de voortgang verderop in het daarvoor besproken bestemde gedeelte. De Scrummaster faciliteert het proces en zorgt dat impediment worden weggenomen. Als ontwikkelaar voer je de volgende taken uit: Analyseren, bouwen van nieuwe functionaliteiten, wijzigingen in de applicatie; Analyseren, oplossen applicatie-bugs i.s.m. betrokken beheerders, gebruikers; Aandragen verbetering vanuit een nieuwsgierige, onderzoekende houding Samenwerken met je ontwikkel-collega's, testers, analisten/functioneel beheerders Meedenken over het verbeteren van het ontwikkel/leverproces Ondersteunen lead developer Achtergrond opdracht Voor het scrumteam dat het beheer/onderhoud doet op de applicatie BAS (basis administratie systeem), een primair systeem voor onze klant RVO (Rijksdienst voor Ondernemend Nederland), zijn wij op zoek naar een junior USoft ontwikkelaar. We zoeken iemand met enige ervaring in een soortgelijke rol. Dat wil zeggen, je bent dagelijks bezig met applicatie ontwikkeling op bestaande onderdelen en/of nieuw te bouwen onderdelen in samenwerking met je collega's. Je communiceert proactief. Je merkt snel op wanneer er calamiteiten, of misverstanden ontstaan en bent iemand die in een geïntegreerd DevOps team goed tot zijn recht komt Eisen Dienstverband: Detachering Minimaal 1 jaar aantoonbare ervaring met low code ontwikkeling/datamodelleren via opleiding, studie, stage en/of praktijk Minimaal 1 jaar aantoonbare ervaring met SQL via opleiding, studie, praktijk In het bezit van een HBO opleiding Business en IT management Minimaal 1 jaar aantoonbare ervaring met het vertalen van functionele wensen naar technische oplossingen via opleiding, stages en praktijk Wensen Kandidaat begrijpt opdracht Kandidaat past bij organisatie Competenties Maximaal 1 competentie per regel Enthousiast Communicatief Analytisch nieuwsgierig Zelfstandig maar zoekt actief de samenwerking Overige informatie Optie tot verlenging: Nee Gespreksdatum: Onbekend Dienstverband: Detachering Over de opdrachtgever Het Ministerie van Economische Zaken en Klimaat richt zich op het economisch beleid en het klimaatbeleid in Nederland. Het Ministerie werkt aan het stimuleren van de economie, het versterken van de concurrentiepositie van Nederlandse bedrijven en het bevorderen van duurzame economische groei. Daarnaast is het Ministerie verantwoordelijk voor het ontwikkelen van beleid op het gebied van energie, klimaatverandering en duurzaamheid. Het Ministerie van Economische Zaken en Klimaat speelt een belangrijke rol bij het vormgeven van het Nederlandse economische landschap en het streven naar een duurzame toekomst. De sluitingsdatum van deze opdracht is de harde deadline van onze opdrachtgever. Om je krachtig voor te kunnen dragen hebben wij minimaal één werkdag nodig om samen met jou alle bescheiden in orde te maken. Wanneer je interesse hebt in deze opdracht en overtuigd bent van een sterke match, reageer dan direct! - Naast een actueel en op de opdracht gericht CV zullen wij altijd vragen om een bondige persoonlijke motivatiebrief (inclusief een toelichting per functie-eis en -wens) en een indicatief uurtarief/maandloon. Op basis van deze informatie kunnen wij voor je aan de slag! We nemen contact met je op om alle verdere details goed door te nemen en duidelijke afspraken met je te maken.",
-   "applicants": null,
-   "publisher": "Indeed",
-   "closed": false,
-   "closed_reason": "",
-   "date_known": true,
-   "title_junior": true,
-   "traineeship": false,
-   "short_desc": "Over de functie In het kort: Je gaat als junior Usoft ontwikkelaar applicaties bouwen, wijzigen en bugs oplossen binnen een scrumteam, samen met collega's en beheerders. Opdrachtomschrijving DICTU is op zoek naar een junior developer Usoft. Je krijgt te maken met een complexe, omvangrijke...",
-   "benefits": [],
-   "skills": [
-    "SQL",
-    "Agile",
-    "Jira",
-    "DevOps"
-   ],
-   "lang": "nl",
-   "linkedin": false,
-   "unrealistic_hint": false,
-   "first_seen": "2026-12-28T16:26:34.675352+00:00",
-   "match": {
-    "is_junior": true,
-    "score": 85,
-    "matched_skills": [
-     "Agile/Scrum",
-     "Analyseren",
-     "Samenwerken"
-    ],
-    "missing_realistic": [
-     "Usoft kennis"
-    ],
-    "ignored_unrealistic": [],
-    "reason": "Je hebt al ervaring met Agile/Scrum en analytisch werk, waardoor je deze junior ontwikkelaarsrol goed aankunt.",
-    "local_score": 65,
-    "ai": true,
-    "check": false,
-    "visible": true
-   }
-  },
-  {
    "id": "69fd2f93b243",
    "source": "JobSpy",
    "title": "Java Developer",
@@ -6474,18 +6422,18 @@
   {
    "id": "a03ffbbb8814",
    "source": "JobSpy",
-   "title": "AI & Data Analist Assetmanagement",
+   "title": "AI & data analist Asset Management",
    "company": "Enexis",
-   "location": "Den Bosch, NB, Netherlands",
+   "location": "Zwolle, OV, Netherlands",
    "remote": false,
    "posted_at": "2026-12-28T00:00:00+00:00",
-   "url": "https://nl.indeed.com/viewjob?jk=4c5cdc83ddfc827d",
+   "url": "https://nl.indeed.com/viewjob?jk=103c3da1591e13f5",
    "salary": "€4953 - €7076 per maand",
    "tags": [
     "",
     "parttime, fulltime"
    ],
-   "full_text": "Den Bosch € 4.953,- en € 7.076,- HBO 32 tot 40 uur Wat ga je doen? Met jouw energie kan het Wil jij impact maken op het energienetwerk van morgen? Als AI & data analist Asset Management onderzoek je samen met collega’s hoe GenAI assetmanagement slimmer, sneller en beter maakt. Je bouwt prototypes en MVP’s en zorgt dat deze niet blijven liggen, maar daadwerkelijk in productie komen. Je helpt Enexis de energietransitie versnellen met betrouwbare data en slimme AI-toepassingen. Je verbindt de werelden van assetmanagement, data en Digital: van eerste idee tot oplossing die dagelijks wordt gebruikt. Je spreekt en schrijft goed Nederlands (minimaal B2-niveau) en kunt je duidelijk uitdrukken in een professionele werkomgeving. Je kunt daarbij rekenen op goede arbeidsvoorwaarden zoals een uitstekend salaris, een persoonlijk budget en volop ontwikkelmogelijkheden. Inclusief secundaire voorwaarden kan je salaris oplopen tot €9.426. Je hebt de mogelijkheid om hybride te werken. Deze vacature staat open in Zwolle en Den Bosch. Je werkt 2 dagen per week op kantoor in de buurt van je woonplaats en de rest thuis. Zo ga jij deze uitdaging aan Als AI & data analist Asset Management werk je op het snijvlak van assetmanagement, data en kunstmatige intelligentie. Je onderzoekt samen met collega’s uit assetmanagement en Digital welke vraagstukken zich lenen voor een AI-oplossing. Daarbij maak je de behoefte van de organisatie concreet en vertaal je die naar werkende prototypes en MVP’s. Ongeveer de helft van je tijd besteed je aan brede vraagstukken binnen Asset Informatie Management. De andere helft richt je op het toepassen en implementeren van AI binnen assetmanagement. Je gebruikt GenAI en agents om code te schrijven en sneller tot oplossingen te komen. Je zorgt er samen met Digital en de product owner voor dat prototypes doorgroeien naar productie. Ook denk je mee over datamodellen, datakwaliteit en het datafundament dat nodig is om AI-toepassingen betrouwbaar te laten werken. Zo help je niet alleen een oplossing te bouwen, maar ook om AI onderdeel te maken van het dagelijks werk binnen Enexis. Dit zijn jouw verantwoordelijkheden Je analyseert vraagstukken binnen assetmanagement en vertaalt businessbehoeften naar heldere AI-oplossingen. Je bouwt met behulp van GenAI en agents hoogwaardige prototypes en MVP’s die passen binnen de Enexis-architectuur. Je werkt samen met Digital en de product owner om oplossingen naar productie te brengen en goed over te dragen. Je denkt mee over datamodellen, datakwaliteit en het datafundament dat AI-toepassingen nodig hebben. Je helpt collega’s AI toe te passen in hun dagelijkse werk en stimuleert de adoptie binnen Enexis. Functie-eisen Zo pak jij het aan Je bent nieuwsgierig, analytisch en praktisch ingesteld. Je wilt begrijpen wat er achter een vraagstuk schuilgaat, maar bent pas tevreden als een oplossing ook echt werkt. Je neemt initiatief, stelt de juiste vragen en houdt overzicht wanneer je met verschillende disciplines samenwerkt. Met jouw heldere communicatie verbind je de behoeften van de organisatie aan technische mogelijkheden. Verder heb je: Hbo- of wo-werk- en -denkniveau. Minimaal vijf jaar ervaring in een vergelijkbare functie, bijvoorbeeld op het gebied van data, AI, informatievoorziening of assetmanagement. Ervaring met GenAI, Python en SQL en met het bouwen en naar productie brengen van prototypes of MVP’s. Je hebt daarnaast kennis van datamodellering en datakwaliteit. Je spreekt en schrijft goed Nederlands (minimaal B2-niveau) en kunt je duidelijk uitdrukken in een professionele werkomgeving. Team & cultuur Je zet je schouders eronder met Jouw collega’s van de afdeling Asset Informatie Management (AIM). Deze afdeling is eigenaar van asset- en sensordata en verantwoordelijk voor de toegankelijkheid en kwaliteit van data, dataproducten en het datafundament. AIM bestaat uit ongeveer 30 hoogopgeleide medewerkers. De afdeling is verdeeld over de clusters Datakwaliteit & Producten en Datamodel & OT. Je werkt veel samen met collega’s binnen assetmanagement, Digital en de verschillende waardeketens. Samen onderzoek je wat er nodig is, test je nieuwe mogelijkheden en zorg je dat goede ideeën hun weg vinden naar de praktijk. AIM is onderdeel van Assetmanagement binnen het CTO-domein. Assetmanagement werkt aan een veilige, toegankelijke en toekomstbestendige energievoorziening tegen de laagst mogelijke kosten. Collega aan het woord “In deze functie zie je direct wat er gebeurt met een goed idee. Je onderzoekt een vraagstuk, bouwt samen een oplossing en zorgt ervoor dat collega’s er echt mee kunnen werken. Juist die combinatie van inhoud, innovatie en resultaat maakt dit werk zo interessant.” – Sepcialist Asset Informatie Management (AIM). We vinden het belangrijk dat je je bij ons thuis voelt. We zijn allemaal anders en het mooie daarvan is dat we elkaar vanuit die verschillen aanvullen. We hebben elkaars perspectieven en meningen nodig voor een succesvolle energietransitie! Lees hier mee over ons beleid op diversiteit en inclusie. Wat krijg je van ons? En wij steken natuurlijk ook energie in jou Bij Enexis werk je in de voorhoede van een van de grootste uitdagingen van onze tijd: de energietransitie. Daarbij zorgen we goed voor je. Dat begint met een uitgebreid welkomstpakket en -programma om je collega’s te leren kennen. En met goede arbeidsvoorwaarden: Je wordt, afhankelijk van jouw ervaring en kennis, ingeschaald in salarisklasse 16. Dat betekent een salaris tussen €5127,- en €7324,- bruto per maand op basis van 40 uur per week. Boven op je salaris ontvang je een persoonlijk budget van 10% en een 13e maand van 10,7% van je brutojaarsalaris. Je kunt deze bedragen flexibel inzetten of maandelijks of jaarlijks laten uitbetalen. Inclusief secundaire voorwaarden kan je salaris oplopen t/m €9426,- Een bijdrage van 70% aan je ABP Keuzepensioen. 24,5 vakantiedagen bij een fulltime dienstverband. Meer oplaadtijd nodig? Met je persoonlijk budget en 13e maand koop je tot",
+   "full_text": "Zwolle € 4.953,- en € 7.076,- HBO 32 tot 40 uur Wat ga je doen? Met jouw energie kan het Wil jij impact maken op het energienetwerk van morgen? Als AI & data analist Asset Management onderzoek je samen met collega’s hoe GenAI assetmanagement slimmer, sneller en beter maakt. Je bouwt prototypes en MVP’s en zorgt dat deze niet blijven liggen, maar daadwerkelijk in productie komen. Je helpt Enexis de energietransitie versnellen met betrouwbare data en slimme AI-toepassingen. Je verbindt de werelden van assetmanagement, data en Digital: van eerste idee tot oplossing die dagelijks wordt gebruikt. Je kunt daarbij rekenen op goede arbeidsvoorwaarden zoals een uitstekend salaris, een persoonlijk budget en volop ontwikkelmogelijkheden. Inclusief secundaire voorwaarden kan je salaris oplopen tot €9.426. Je hebt de mogelijkheid om hybride te werken. Deze vacature staat open in Zwolle en Den Bosch. Je werkt 2 dagen per week op kantoor in de buurt van je woonplaats en de rest thuis. Zo ga jij deze uitdaging aan Als AI & data analist Asset Management werk je op het snijvlak van assetmanagement, data en kunstmatige intelligentie. Je onderzoekt samen met collega’s uit assetmanagement en Digital welke vraagstukken zich lenen voor een AI-oplossing. Daarbij maak je de behoefte van de organisatie concreet en vertaal je die naar werkende prototypes en MVP’s. Ongeveer de helft van je tijd besteed je aan brede vraagstukken binnen Asset Informatie Management. De andere helft richt je op het toepassen en implementeren van AI binnen assetmanagement. Je gebruikt GenAI en agents om code te schrijven en sneller tot oplossingen te komen. Je zorgt er samen met Digital en de product owner voor dat prototypes doorgroeien naar productie. Ook denk je mee over datamodellen, datakwaliteit en het datafundament dat nodig is om AI-toepassingen betrouwbaar te laten werken. Zo help je niet alleen een oplossing te bouwen, maar ook om AI onderdeel te maken van het dagelijks werk binnen Enexis. Dit zijn jouw verantwoordelijkheden Je analyseert vraagstukken binnen assetmanagement en vertaalt businessbehoeften naar heldere AI-oplossingen. Je bouwt met behulp van GenAI en agents hoogwaardige prototypes en MVP’s die passen binnen de Enexis-architectuur. Je werkt samen met Digital en de product owner om oplossingen naar productie te brengen en goed over te dragen. Je denkt mee over datamodellen, datakwaliteit en het datafundament dat AI-toepassingen nodig hebben. Je helpt collega’s AI toe te passen in hun dagelijkse werk en stimuleert de adoptie binnen Enexis. Functie-eisen Zo pak jij het aan Je bent nieuwsgierig, analytisch en praktisch ingesteld. Je wilt begrijpen wat er achter een vraagstuk schuilgaat, maar bent pas tevreden als een oplossing ook echt werkt. Je neemt initiatief, stelt de juiste vragen en houdt overzicht wanneer je met verschillende disciplines samenwerkt. Met jouw heldere communicatie verbind je de behoeften van de organisatie aan technische mogelijkheden. Verder heb je: Hbo- of wo-werk- en -denkniveau. Minimaal vijf jaar ervaring in een vergelijkbare functie, bijvoorbeeld op het gebied van data, AI, informatievoorziening of assetmanagement. Ervaring met GenAI, Python en SQL en met het bouwen en naar productie brengen van prototypes of MVP’s. Je hebt daarnaast kennis van datamodellering en datakwaliteit. Team & cultuur Je zet je schouders eronder met Jouw collega’s van de afdeling Asset Informatie Management (AIM). Deze afdeling is eigenaar van asset- en sensordata en verantwoordelijk voor de toegankelijkheid en kwaliteit van data, dataproducten en het datafundament. AIM bestaat uit ongeveer 30 hoogopgeleide medewerkers. De afdeling is verdeeld over de clusters Datakwaliteit & Producten en Datamodel & OT. Je werkt veel samen met collega’s binnen assetmanagement, Digital en de verschillende waardeketens. Samen onderzoek je wat er nodig is, test je nieuwe mogelijkheden en zorg je dat goede ideeën hun weg vinden naar de praktijk. AIM is onderdeel van Assetmanagement binnen het CTO-domein. Assetmanagement werkt aan een veilige, toegankelijke en toekomstbestendige energievoorziening tegen de laagst mogelijke kosten. Collega aan het woord “In deze functie zie je direct wat er gebeurt met een goed idee. Je onderzoekt een vraagstuk, bouwt samen een oplossing en zorgt ervoor dat collega’s er echt mee kunnen werken. Juist die combinatie van inhoud, innovatie en resultaat maakt dit werk zo interessant.” – Sepcialist Asset Informatie Management (AIM). We vinden het belangrijk dat je je bij ons thuis voelt. We zijn allemaal anders en het mooie daarvan is dat we elkaar vanuit die verschillen aanvullen. We hebben elkaars perspectieven en meningen nodig voor een succesvolle energietransitie! Lees hier mee over ons beleid op diversiteit en inclusie. Wat krijg je van ons? En wij steken natuurlijk ook energie in jou Bij Enexis werk je in de voorhoede van een van de grootste uitdagingen van onze tijd: de energietransitie. Daarbij zorgen we goed voor je. Dat begint met een uitgebreid welkomstpakket en -programma om je collega’s te leren kennen. En met goede arbeidsvoorwaarden: Je wordt, afhankelijk van jouw ervaring en kennis, ingeschaald in salarisklasse 16. Dat betekent een salaris tussen €5127,- en €7324,- bruto per maand op basis van 40 uur per week. Boven op je salaris ontvang je een persoonlijk budget van 10% en een 13e maand van 10,7% van je brutojaarsalaris. Je kunt deze bedragen flexibel inzetten of maandelijks of jaarlijks laten uitbetalen. Inclusief secundaire voorwaarden kan je salaris oplopen t/m €9426,- Een bijdrage van 70% aan je ABP Keuzepensioen. 24,5 vakantiedagen bij een fulltime dienstverband. Meer oplaadtijd nodig? Met je persoonlijk budget en 13e maand koop je tot wel 35,5 extra verlofdagen. Mogelijkheden om thuis te werken, inclusief een door ons ingerichte thuiswerkplek en een thuiswerkvergoeding van € 2,45 per thuiswerkdag. Een laptop of tablet en smartphone die je ook privé mag gebruiken. Reiskostenvergoeding en",
    "applicants": null,
    "publisher": "Indeed",
    "closed": false,
@@ -6493,18 +6441,19 @@
    "date_known": true,
    "title_junior": false,
    "traineeship": false,
-   "short_desc": "Den Bosch € 4.953,- en € 7.076,- HBO 32 tot 40 uur Wat ga je doen? Met jouw energie kan het Wil jij impact maken op het energienetwerk van morgen? Als AI & data analist Asset Management onderzoek je samen met collega’s hoe GenAI assetmanagement slimmer, sneller en beter maakt. Je bouwt prototypes...",
+   "short_desc": "Zwolle € 4.953,- en € 7.076,- HBO 32 tot 40 uur Wat ga je doen? Met jouw energie kan het Wil jij impact maken op het energienetwerk van morgen? Als AI & data analist Asset Management onderzoek je samen met collega’s hoe GenAI assetmanagement slimmer, sneller en beter maakt. Je bouwt prototypes en...",
    "benefits": [
     "Thuiswerken",
-    "Pensioen"
+    "Pensioen",
+    "Laptop",
+    "Reiskosten"
    ],
    "skills": [
     "Python",
     "SQL",
     "REST",
     "AI",
-    "LLM",
-    "Nederlands"
+    "LLM"
    ],
    "lang": "nl",
    "linkedin": false,
@@ -6525,66 +6474,6 @@
     ],
     "reason": "Je hebt affiniteit met data en AI, maar de functie is te senior voor een recent afgestudeerde starter.",
     "local_score": 100,
-    "ai": true,
-    "check": false,
-    "visible": false
-   }
-  },
-  {
-   "id": "d77e1885409a",
-   "source": "JobSpy",
-   "title": "Data Scientist",
-   "company": "BridgeFund",
-   "location": "Amsterdam Zuid, NH, Netherlands",
-   "remote": false,
-   "posted_at": "2026-12-28T00:00:00+00:00",
-   "url": "https://nl.indeed.com/viewjob?jk=97156485ce4ab35d",
-   "salary": "€5085 - €5743 per maand",
-   "tags": [
-    "",
-    "fulltime"
-   ],
-   "full_text": "Are you ready to turn complex data and signals into smarter lending decisions? As our Data Scientist, you’ll build and improve the models and decision logic that power credit acceptance and portfolio steering across BridgeFund. Your role As a Data Scientist, you help move BridgeFund further toward automated, data-driven lending decisions while balancing risk appetite and growth. Working alongside data scientists, engineers, analysts, and risk specialists, you’ll use modern tooling and agentic workflows to experiment, validate models, and partner with stakeholders to ship practical solutions across two streams: new clients (from application to payout: who we fund, for how much and on what terms) and existing clients (from payout onwards: monitoring risk, follow-up funding and recovery). Your responsibilities Develop and improve the models that estimate risk and help decide who we fund, for how much and on what terms. Dig into bank transaction, bureau and application data, and prove whether a new idea beats what we use today. Run impact analyses and align changes with Risk and business stakeholders. Bring your work to production together with our engineers, and investigate when something looks off. Refine automated modelling loops, agent instructions, and review checks. Brainstorm with other teams about their problems and turn ideas into practical solutions. Who we are While small businesses drive the economy, when it comes to financing, traditional systems still move at the speed of paper. We founded BridgeFund in 2018 to change that. We've stripped away the bureaucracy: an entrepreneur applies in just five minutes, and our advanced technology processes the data quickly and efficiently. By combining cutting-edge automation with real human logic, we make financing decisions that are both fast and fair. We grew 55% last year and we have proudly fast-tracked over €1B in loans to entrepreneurs. Our next goal? To scale our data capabilities by making our platform even sharper, ensuring support for the next generation of entrepreneurs. What you bring Minimum 2 years of experience in building predictive models that run in production. A solid foundation in statistics and machine learning (e.g. out-of-time validation, calibration). You know when a model is truly better, and when it only looks better. Good Python and SQL skills, and code that a teammate can review and build on Affinity with agentic development (e.g. Claude Code). You're curious what it can do and critical of what it produces. You're pragmatic, explain your choices clearly to people without a data background, and enjoy it when they challenge you Experience with credit risk, Databricks or bank transaction data is a plus, not a requirement What we offer A competitive salary between €5,085 and €5,743 based on 40 hours per week. Growth is intentional here. We use an internal competency framework to help you track your progress and continuously evolve in your role. A hybrid model, requiring three days per week in our office. 6% pension via ASR Doen Pensioen 25 paid vacation days and 8% holiday allowance Four weeks per year of remote work from abroad Travel allowance of €0.25 per kilometer (even if you cycle) €40 Epassi budget per month for things like TrainMore, Uber, or a day out BridgeFund Academy for personal growth, learning, and coaching Annual Learning & Development budget of €1,500 for your professional growth Modern workspace with a MacBook, open areas, quiet zones, and zero ceiling tiles Bridge Day: one extra day off for something that matters to you Company boat The Royal Ted for team events or private use Sports activities such as boxing classes and a running club 50% paid lunches Free snacks: healthy and not-so-healthy Friday drinks, quarterly parties, and team outings BridgeFun(d) bar with DJ booth, stage, and karaoke Curious? Good. That is usually how the best scientists start here at BridgeFund. Apply directly! For additional questions only, reach out to Anna-Maria at annamaria.oikonomou@bridgefund.nl. We would love to hear what you would build next.",
-   "applicants": null,
-   "publisher": "Indeed",
-   "closed": false,
-   "closed_reason": "",
-   "date_known": true,
-   "title_junior": false,
-   "traineeship": false,
-   "short_desc": "Are you ready to turn complex data and signals into smarter lending decisions? As our Data Scientist, you’ll build and improve the models and decision logic that power credit acceptance and portfolio steering across BridgeFund. Your role As a Data Scientist, you help move BridgeFund further toward...",
-   "benefits": [
-    "Thuiswerken",
-    "Opleidingsbudget",
-    "Pensioen",
-    "Laptop",
-    "Reiskosten",
-    "Coaching"
-   ],
-   "skills": [
-    "Python",
-    "SQL",
-    "Machine learning",
-    "Databricks"
-   ],
-   "lang": "en",
-   "linkedin": false,
-   "unrealistic_hint": false,
-   "first_seen": "2026-12-29T01:01:44.344910+00:00",
-   "match": {
-    "is_junior": false,
-    "score": 50,
-    "matched_skills": [
-     "Python"
-    ],
-    "missing_realistic": [
-     "Modelleren van kredietrisico's"
-    ],
-    "ignored_unrealistic": [
-     "Ervaren Data Scientist"
-    ],
-    "reason": "Je hebt enige ervaring met Python en data-analytische vakken tijdens je studie, maar de vacature vraagt om een zelfstandige data scientist voor risicomodellen.",
-    "local_score": 65,
     "ai": true,
     "check": false,
     "visible": false
@@ -6645,6 +6534,66 @@
     ],
     "reason": "Deze rol vraagt meer senior bedrijfskundige ervaring en specifieke data-stackkennis dan je als starter meeneemt.",
     "local_score": 72,
+    "ai": true,
+    "check": false,
+    "visible": false
+   }
+  },
+  {
+   "id": "d77e1885409a",
+   "source": "JobSpy",
+   "title": "Data Scientist",
+   "company": "BridgeFund",
+   "location": "Amsterdam Zuid, NH, Netherlands",
+   "remote": false,
+   "posted_at": "2026-12-28T00:00:00+00:00",
+   "url": "https://nl.indeed.com/viewjob?jk=97156485ce4ab35d",
+   "salary": "€5085 - €5743 per maand",
+   "tags": [
+    "",
+    "fulltime"
+   ],
+   "full_text": "Are you ready to turn complex data and signals into smarter lending decisions? As our Data Scientist, you’ll build and improve the models and decision logic that power credit acceptance and portfolio steering across BridgeFund. Your role As a Data Scientist, you help move BridgeFund further toward automated, data-driven lending decisions while balancing risk appetite and growth. Working alongside data scientists, engineers, analysts, and risk specialists, you’ll use modern tooling and agentic workflows to experiment, validate models, and partner with stakeholders to ship practical solutions across two streams: new clients (from application to payout: who we fund, for how much and on what terms) and existing clients (from payout onwards: monitoring risk, follow-up funding and recovery). Your responsibilities Develop and improve the models that estimate risk and help decide who we fund, for how much and on what terms. Dig into bank transaction, bureau and application data, and prove whether a new idea beats what we use today. Run impact analyses and align changes with Risk and business stakeholders. Bring your work to production together with our engineers, and investigate when something looks off. Refine automated modelling loops, agent instructions, and review checks. Brainstorm with other teams about their problems and turn ideas into practical solutions. Who we are While small businesses drive the economy, when it comes to financing, traditional systems still move at the speed of paper. We founded BridgeFund in 2018 to change that. We've stripped away the bureaucracy: an entrepreneur applies in just five minutes, and our advanced technology processes the data quickly and efficiently. By combining cutting-edge automation with real human logic, we make financing decisions that are both fast and fair. We grew 55% last year and we have proudly fast-tracked over €1B in loans to entrepreneurs. Our next goal? To scale our data capabilities by making our platform even sharper, ensuring support for the next generation of entrepreneurs. What you bring Minimum 2 years of experience in building predictive models that run in production. A solid foundation in statistics and machine learning (e.g. out-of-time validation, calibration). You know when a model is truly better, and when it only looks better. Good Python and SQL skills, and code that a teammate can review and build on Affinity with agentic development (e.g. Claude Code). You're curious what it can do and critical of what it produces. You're pragmatic, explain your choices clearly to people without a data background, and enjoy it when they challenge you Experience with credit risk, Databricks or bank transaction data is a plus, not a requirement What we offer A competitive salary between €5,085 and €5,743 based on 40 hours per week. Growth is intentional here. We use an internal competency framework to help you track your progress and continuously evolve in your role. A hybrid model, requiring three days per week in our office. 6% pension via ASR Doen Pensioen 25 paid vacation days and 8% holiday allowance Four weeks per year of remote work from abroad Travel allowance of €0.25 per kilometer (even if you cycle) €40 Epassi budget per month for things like TrainMore, Uber, or a day out BridgeFund Academy for personal growth, learning, and coaching Annual Learning & Development budget of €1,500 for your professional growth Modern workspace with a MacBook, open areas, quiet zones, and zero ceiling tiles Bridge Day: one extra day off for something that matters to you Company boat The Royal Ted for team events or private use Sports activities such as boxing classes and a running club 50% paid lunches Free snacks: healthy and not-so-healthy Friday drinks, quarterly parties, and team outings BridgeFun(d) bar with DJ booth, stage, and karaoke Curious? Good. That is usually how the best scientists start here at BridgeFund. Apply directly! For additional questions only, reach out to Anna-Maria at annamaria.oikonomou@bridgefund.nl. We would love to hear what you would build next.",
+   "applicants": null,
+   "publisher": "Indeed",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": false,
+   "traineeship": false,
+   "short_desc": "Are you ready to turn complex data and signals into smarter lending decisions? As our Data Scientist, you’ll build and improve the models and decision logic that power credit acceptance and portfolio steering across BridgeFund. Your role As a Data Scientist, you help move BridgeFund further toward...",
+   "benefits": [
+    "Thuiswerken",
+    "Opleidingsbudget",
+    "Pensioen",
+    "Laptop",
+    "Reiskosten",
+    "Coaching"
+   ],
+   "skills": [
+    "Python",
+    "SQL",
+    "Machine learning",
+    "Databricks"
+   ],
+   "lang": "en",
+   "linkedin": false,
+   "unrealistic_hint": false,
+   "first_seen": "2026-12-29T01:01:44.344910+00:00",
+   "match": {
+    "is_junior": false,
+    "score": 50,
+    "matched_skills": [
+     "Python"
+    ],
+    "missing_realistic": [
+     "Modelleren van kredietrisico's"
+    ],
+    "ignored_unrealistic": [
+     "Ervaren Data Scientist"
+    ],
+    "reason": "Je hebt enige ervaring met Python en data-analytische vakken tijdens je studie, maar de vacature vraagt om een zelfstandige data scientist voor risicomodellen.",
+    "local_score": 65,
     "ai": true,
     "check": false,
     "visible": false
@@ -6809,6 +6758,59 @@
     "ignored_unrealistic": [],
     "reason": "Je hebt goede communicatieve vaardigheden en ervaring met klantgesprekken, wat past bij een adviesrol.",
     "local_score": 30,
+    "ai": true,
+    "check": false,
+    "visible": true
+   }
+  },
+  {
+   "id": "fa0ce90354ef",
+   "source": "JobSpy",
+   "title": "Junior Usoft Ontwikkelaar",
+   "company": "OverheidZZP",
+   "location": "Den Haag, ZH, Netherlands",
+   "remote": false,
+   "posted_at": "2026-12-28T00:00:00+00:00",
+   "url": "https://nl.indeed.com/viewjob?jk=98f5ed828698e6e6",
+   "salary": null,
+   "tags": [
+    "",
+    ""
+   ],
+   "full_text": "Over de functie In het kort: Je gaat als junior Usoft ontwikkelaar applicaties bouwen, wijzigen en bugs oplossen binnen een scrumteam, samen met collega's en beheerders. Opdrachtomschrijving DICTU is op zoek naar een junior developer Usoft. Je krijgt te maken met een complexe, omvangrijke applicatie waarin grote subsidieprocessen/regelingen zijn ondergebracht die veelal hetzelfde proces volgen. Als voor de uitvoering specifieke aanpassingen nodig zijn dan is uitbreiding nodig van de structuur, regels en schermen. Het software-ontwikkelteam bestaat uit een PO, analisten, functioneel beheerders, testers, ontwikkelaars, test-automatiseerders, een scrummaster en een architect. Er wordt op basis van agile/scrum gewerkt waarbij de Product-owner de prioriteiten bepaalt en het team zorgt voor de refinement en oplevering van de nieuwe software. Naast wensen opnemen, maar nieuwe functionaliteiten wordt aandacht besteed aan versiebeheer, compliance en onderhoud. Er wordt gewerkt met een Jira/Kanban board en dagelijks wordt de voortgang verderop in het daarvoor besproken bestemde gedeelte. De Scrummaster faciliteert het proces en zorgt dat impediment worden weggenomen. Als ontwikkelaar voer je de volgende taken uit: Analyseren, bouwen van nieuwe functionaliteiten, wijzigingen in de applicatie; Analyseren, oplossen applicatie-bugs i.s.m. betrokken beheerders, gebruikers; Aandragen verbetering vanuit een nieuwsgierige, onderzoekende houding Samenwerken met je ontwikkel-collega's, testers, analisten/functioneel beheerders Meedenken over het verbeteren van het ontwikkel/leverproces Ondersteunen lead developer Achtergrond opdracht Voor het scrumteam dat het beheer/onderhoud doet op de applicatie BAS (basis administratie systeem), een primair systeem voor onze klant RVO (Rijksdienst voor Ondernemend Nederland), zijn wij op zoek naar een junior USoft ontwikkelaar. We zoeken iemand met enige ervaring in een soortgelijke rol. Dat wil zeggen, je bent dagelijks bezig met applicatie ontwikkeling op bestaande onderdelen en/of nieuw te bouwen onderdelen in samenwerking met je collega's. Je communiceert proactief. Je merkt snel op wanneer er calamiteiten, of misverstanden ontstaan en bent iemand die in een geïntegreerd DevOps team goed tot zijn recht komt Eisen Dienstverband: Detachering Minimaal 1 jaar aantoonbare ervaring met low code ontwikkeling/datamodelleren via opleiding, studie, stage en/of praktijk Minimaal 1 jaar aantoonbare ervaring met SQL via opleiding, studie, praktijk In het bezit van een HBO opleiding Business en IT management Minimaal 1 jaar aantoonbare ervaring met het vertalen van functionele wensen naar technische oplossingen via opleiding, stages en praktijk Wensen Kandidaat begrijpt opdracht Kandidaat past bij organisatie Competenties Maximaal 1 competentie per regel Enthousiast Communicatief Analytisch nieuwsgierig Zelfstandig maar zoekt actief de samenwerking Overige informatie Optie tot verlenging: Nee Gespreksdatum: Onbekend Dienstverband: Detachering Over de opdrachtgever Het Ministerie van Economische Zaken en Klimaat richt zich op het economisch beleid en het klimaatbeleid in Nederland. Het Ministerie werkt aan het stimuleren van de economie, het versterken van de concurrentiepositie van Nederlandse bedrijven en het bevorderen van duurzame economische groei. Daarnaast is het Ministerie verantwoordelijk voor het ontwikkelen van beleid op het gebied van energie, klimaatverandering en duurzaamheid. Het Ministerie van Economische Zaken en Klimaat speelt een belangrijke rol bij het vormgeven van het Nederlandse economische landschap en het streven naar een duurzame toekomst. De sluitingsdatum van deze opdracht is de harde deadline van onze opdrachtgever. Om je krachtig voor te kunnen dragen hebben wij minimaal één werkdag nodig om samen met jou alle bescheiden in orde te maken. Wanneer je interesse hebt in deze opdracht en overtuigd bent van een sterke match, reageer dan direct! - Naast een actueel en op de opdracht gericht CV zullen wij altijd vragen om een bondige persoonlijke motivatiebrief (inclusief een toelichting per functie-eis en -wens) en een indicatief uurtarief/maandloon. Op basis van deze informatie kunnen wij voor je aan de slag! We nemen contact met je op om alle verdere details goed door te nemen en duidelijke afspraken met je te maken.",
+   "applicants": null,
+   "publisher": "Indeed",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": true,
+   "traineeship": false,
+   "short_desc": "Over de functie In het kort: Je gaat als junior Usoft ontwikkelaar applicaties bouwen, wijzigen en bugs oplossen binnen een scrumteam, samen met collega's en beheerders. Opdrachtomschrijving DICTU is op zoek naar een junior developer Usoft. Je krijgt te maken met een complexe, omvangrijke...",
+   "benefits": [],
+   "skills": [
+    "SQL",
+    "Agile",
+    "Jira",
+    "DevOps"
+   ],
+   "lang": "nl",
+   "linkedin": false,
+   "unrealistic_hint": false,
+   "first_seen": "2026-12-28T16:26:34.675352+00:00",
+   "match": {
+    "is_junior": true,
+    "score": 85,
+    "matched_skills": [
+     "Agile/Scrum",
+     "Analyseren",
+     "Samenwerken"
+    ],
+    "missing_realistic": [
+     "Usoft kennis"
+    ],
+    "ignored_unrealistic": [],
+    "reason": "Je hebt al ervaring met Agile/Scrum en analytisch werk, waardoor je deze junior ontwikkelaarsrol goed aankunt.",
+    "local_score": 65,
     "ai": true,
     "check": false,
     "visible": true
