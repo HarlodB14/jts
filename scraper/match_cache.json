@@ -85,23 +85,6 @@
    "ignored_unrealistic": [],
    "reason": "Je hebt al ervaring met softwareontwikkeling, klantcontact en support, wat goed aansluit bij deze junior rol."
   },
-  "0dde1ef8045a": {
-   "is_junior": true,
-   "score": 60,
-   "matched_skills": [
-    "Python",
-    "SQL",
-    "REST API’s"
-   ],
-   "missing_realistic": [
-    "ervaring met datawarehouses",
-    "ETL pipeline development"
-   ],
-   "ignored_unrealistic": [
-    "1-2 jaar ervaring"
-   ],
-   "reason": "Je hebt affiniteit met Python en SQL, maar mist specifieke ervaring met datawarehouses en ETL-pipelines."
-  },
   "53f48468a60e": {
    "is_junior": true,
    "score": 60,
