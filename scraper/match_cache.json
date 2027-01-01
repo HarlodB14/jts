@@ -2023,6 +2023,20 @@
    ],
    "ignored_unrealistic": [],
    "reason": "Je ervaring met end-to-end testen via Playwright en softwareontwikkeling sluit goed aan bij deze testfunctie."
+  },
+  "03c65e10e62b": {
+   "is_junior": true,
+   "score": 90,
+   "matched_skills": [
+    "Windows Server",
+    "Active Directory",
+    "Microsoft Azure",
+    "AI",
+    "support"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je IT-beheer achtergrond en ervaring met systemen en automatisering sluiten uitstekend aan bij deze rol."
   }
  }
 }
