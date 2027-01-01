@@ -102,17 +102,6 @@
    ],
    "reason": "Je hebt affiniteit met Python en SQL, maar mist specifieke ervaring met datawarehouses en ETL-pipelines."
   },
-  "a8242ec86979": {
-   "is_junior": false,
-   "score": 0,
-   "matched_skills": [],
-   "missing_realistic": [
-    "vastgoedontwikkeling",
-    "ruimtelijk en financieel haalbaarheidsonderzoek"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt geen ervaring met vastgoedontwikkeling en deze rol past niet bij je IT-achtergrond."
-  },
   "53f48468a60e": {
    "is_junior": true,
    "score": 60,
@@ -1995,6 +1984,62 @@
    ],
    "ignored_unrealistic": [],
    "reason": "Je achtergrond in Informatica en software engineering sluit niet aan bij de technische natuurkunde- en chemie-eisen van deze functie."
+  },
+  "91b848eff934": {
+   "is_junior": true,
+   "score": 70,
+   "matched_skills": [
+    "REST API’s",
+    "Klantgesprekken",
+    "Adv PWR"
+   ],
+   "missing_realistic": [
+    "Installatietechniek kennis"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt sterke communicatieve vaardigheden en ervaring met klantcontact, maar de focus op installatietechniek is nieuw voor je."
+  },
+  "8d1f2254d126": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "Python",
+    "LLM’s",
+    "MCP / AI-koppelingen",
+    "REST API’s"
+   ],
+   "missing_realistic": [
+    "RAG-toepassingen bouwen"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je ervaring met AI-koppelingen en LLM's sluit goed aan bij deze rol voor een AI-engineer."
+  },
+  "f25dab4a8316": {
+   "is_junior": true,
+   "score": 90,
+   "matched_skills": [
+    "AWS",
+    "Microsoft Azure",
+    "Ubuntu / Linux",
+    "Python"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt al basiskennis van Azure en cloud-omgevingen, waardoor dit traineeship goed bij je past."
+  },
+  "d06fdad1622c": {
+   "is_junior": true,
+   "score": 80,
+   "matched_skills": [
+    "Playwright (testing)",
+    "C# / .NET",
+    "Python"
+   ],
+   "missing_realistic": [
+    "Ervaring met voertuigsoftware"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je ervaring met end-to-end testen via Playwright en softwareontwikkeling sluit goed aan bij deze testfunctie."
   }
  }
 }
