@@ -85,49 +85,6 @@
    "ignored_unrealistic": [],
    "reason": "Je hebt al ervaring met softwareontwikkeling, klantcontact en support, wat goed aansluit bij deze junior rol."
   },
-  "53f48468a60e": {
-   "is_junior": true,
-   "score": 60,
-   "matched_skills": [
-    "REST API’s",
-    "OAuth / MFA",
-    "AWS (S3, Secrets)"
-   ],
-   "missing_realistic": [
-    "IT Audit ervaring",
-    "RE opleiding"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je brede technische achtergrond en klantgerichtheid passen bij deze startersfunctie, al heb je nog geen specifieke IT-auditervaring."
-  },
-  "93c3a0b95f3f": {
-   "is_junior": true,
-   "score": 50,
-   "matched_skills": [],
-   "missing_realistic": [
-    "Ervaring met fraudedetectie of financiële dienstverlening"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je leert snel en hebt sterke communicatieve vaardigheden voor een traineeship, hoewel je achtergrond puur technisch is."
-  },
-  "c2c452241598": {
-   "is_junior": true,
-   "score": 85,
-   "matched_skills": [
-    "JavaScript",
-    "Python",
-    "Git / Bitbucket",
-    "Playwright (testing)",
-    "Nederlands",
-    "Engels"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [
-    "WO-masteropleiding",
-    "C1-niveau taal"
-   ],
-   "reason": "Je hbo-bachelor Informatica en praktijkervaring met testing en development sluiten goed aan bij deze QA-rol."
-  },
   "4dd8656fc645": {
    "is_junior": true,
    "score": 90,
@@ -155,16 +112,6 @@
    "ignored_unrealistic": [],
    "reason": "Je hebt sterke programmeerskills, maar mist de specifieke financiële modellering en achtergrond voor deze data-analist rol."
   },
-  "b22275a4e686": {
-   "is_junior": false,
-   "score": 20,
-   "matched_skills": [],
-   "missing_realistic": [
-    "Psychologie achtergrond"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Deze rol vraagt specifiek om een psychologiestud achtergrond in plaats van jouw technische IT-opleiding."
-  },
   "6064914b1434": {
    "is_junior": true,
    "score": 75,
@@ -180,94 +127,6 @@
    ],
    "ignored_unrealistic": [],
    "reason": "Je hebt een sterke basis in databases, cloud en programmeren die goed past bij een junior data engineering rol."
-  },
-  "b3d8e0a37293": {
-   "is_junior": true,
-   "score": 70,
-   "matched_skills": [
-    "Ubuntu / Linux",
-    "Git / Bitbucket",
-    "AWS (S3, Secrets)",
-    "Microsoft Azure"
-   ],
-   "missing_realistic": [
-    "OpenShift ervaring",
-    "Kubernetes ervaring"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt relevante Linux- en infrastructuurkennis opgedaan tijdens je beheeropleiding en stages, hoewel je nog moet starten met OpenShift."
-  },
-  "1543044ec3ac": {
-   "is_junior": true,
-   "score": 60,
-   "matched_skills": [
-    "Nederlands",
-    "Informatica"
-   ],
-   "missing_realistic": [
-    "PLC-programmering",
-    "Elektrische systemen"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Je hebt een relevante informatica-opleiding en goede communicatieve vaardigheden, maar mist specifieke PLC-ervaring."
-  },
-  "a54463db8659": {
-   "is_junior": true,
-   "score": 90,
-   "matched_skills": [
-    "AI",
-    "Python",
-    "REST API’s",
-    "MCP / AI-koppelingen",
-    "Consultancy"
-   ],
-   "missing_realistic": [],
-   "ignored_unrealistic": [],
-   "reason": "Je Python-ervaring, AI-integraties en adviesvaardigheden sluiten naadloos aan bij dit agentische AI-traineeship."
-  },
-  "40f0ca4c4a6e": {
-   "is_junior": false,
-   "score": 30,
-   "matched_skills": [
-    "Informatica",
-    "Data-analyse"
-   ],
-   "missing_realistic": [
-    "Bedrijfskunde",
-    "Zorglogistiek"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Deze consultancyrol vraagt om een achtergrond in bedrijfskunde of econometrie in plaats van jouw technische software-engineering."
-  },
-  "dd826ef41eb1": {
-   "is_junior": true,
-   "score": 75,
-   "matched_skills": [
-    "Windows Server",
-    "Active Directory",
-    "AWS",
-    "Cloud"
-   ],
-   "missing_realistic": [
-    "Ervaring als IT-projectmanager"
-   ],
-   "ignored_unrealistic": [
-    "Salaris tot €5.000 bruto per maand"
-   ],
-   "reason": "Je achtergrond in ICT-beheer en cloudtechnologie past goed bij deze technische projectmanagementrol."
-  },
-  "8962461cbf60": {
-   "is_junior": false,
-   "score": 25,
-   "matched_skills": [
-    "Data"
-   ],
-   "missing_realistic": [
-    "Supply chain",
-    "Inkoop"
-   ],
-   "ignored_unrealistic": [],
-   "reason": "Deze functie richt zich op supply chain en procurement, wat niet aansluit bij jouw software- en IT-beheerachtergrond."
   },
   "46d5e494d599": {
    "is_junior": true,
