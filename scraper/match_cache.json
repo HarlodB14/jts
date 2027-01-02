@@ -1896,6 +1896,121 @@
    "missing_realistic": [],
    "ignored_unrealistic": [],
    "reason": "Je IT-beheer achtergrond en ervaring met systemen en automatisering sluiten uitstekend aan bij deze rol."
+  },
+  "ac10e2435180": {
+   "is_junior": true,
+   "score": 45,
+   "matched_skills": [
+    "SQL"
+   ],
+   "missing_realistic": [
+    "Ervaring met hydrauliek en mechanica",
+    "Systeemontwerp en DFMEA"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt een goede technische achtergrond, maar deze rol vraagt specifiek om hardware-, mechanica- en systems engineering."
+  },
+  "610b7b0c7376": {
+   "is_junior": true,
+   "score": 85,
+   "matched_skills": [
+    "C#",
+    "SQL",
+    "REST API’s",
+    "Git"
+   ],
+   "missing_realistic": [
+    "Ervaring met Identity Governance and Administration (IGA)"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je C#-, API- en SQL-ervaring sluit erg goed aan bij deze IAM-software engineeringrol."
+  },
+  "24b53a36df85": {
+   "is_junior": true,
+   "score": 60,
+   "matched_skills": [],
+   "missing_realistic": [
+    "Ervaring als business analist"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt al ervaring met klantgesprekken en wensen ophalen, maar mist specifieke business analyse-ervaring."
+  },
+  "47f81235bfaf": {
+   "is_junior": true,
+   "score": 50,
+   "matched_skills": [],
+   "missing_realistic": [
+    "Consultancy-ervaring in de financiële sector"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je sterke communicatieve vaardigheden passen bij consultancy, maar je mist de focus op de financiële sector."
+  },
+  "d6cab97cf5c6": {
+   "is_junior": true,
+   "score": 65,
+   "matched_skills": [
+    "Python",
+    "SQL"
+   ],
+   "missing_realistic": [
+    "WO-masteropleiding",
+    "Ervaring met GRC-processen"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt je hbo-bachelor behaald in plaats van een wo-master, maar je technische affiniteit sluit wel aan."
+  },
+  "0e3db3a9eeae": {
+   "is_junior": true,
+   "score": 55,
+   "matched_skills": [
+    "Python"
+   ],
+   "missing_realistic": [
+    "Ervaring met industriële robotica en hardware-assemblage"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je hebt brede technische en klantgerichte vaardigheden, maar mist specifieke ervaring met robotica."
+  },
+  "51ea8c696569": {
+   "is_junior": true,
+   "score": 70,
+   "matched_skills": [
+    "Python",
+    "SQL"
+   ],
+   "missing_realistic": [
+    "Ervaring met kwantitatieve risicomodellen"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je Python- en SQL-vaardigheden zijn sterk, maar je mist ervaring met risicomodellering."
+  },
+  "7f004599a458": {
+   "is_junior": true,
+   "score": 90,
+   "matched_skills": [
+    "Python",
+    "SQL",
+    "Git"
+   ],
+   "missing_realistic": [],
+   "ignored_unrealistic": [],
+   "reason": "Je Python-, SQL- en Git-vaardigheden sluiten uitstekend aan bij deze software engineeringfunctie."
+  },
+  "22e6e27025f2": {
+   "is_junior": true,
+   "score": 75,
+   "matched_skills": [
+    "Microsoft Azure",
+    "Klantcontact",
+    "Support",
+    "Netwerk"
+   ],
+   "missing_realistic": [
+    "Kubernetes",
+    "Private cloudplatform"
+   ],
+   "ignored_unrealistic": [],
+   "reason": "Je achtergrond in ICT-beheer en ervaring met servicedesk en cloud sluiten goed aan bij deze ondersteunende rol."
   }
  }
 }

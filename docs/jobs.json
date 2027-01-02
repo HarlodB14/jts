@@ -1,19 +1,848 @@
 {
- "updated_at": "2027-01-02T11:20:57.098176+00:00",
+ "updated_at": "2027-01-02T18:15:49.364541+00:00",
  "sources": {
-  "linkedin_apify": 0,
+  "linkedin_apify": 33,
   "jsearch": 0,
-  "jobspy": 280,
-  "jobicy": 200,
+  "jobspy": 285,
+  "jobicy": 198,
   "adzuna": 0,
   "jooble": 0,
   "careerjet": 0,
-  "arbeitnow": 898,
+  "arbeitnow": 893,
   "remotive": 20,
   "himalayas": 0
  },
- "count": 138,
+ "count": 147,
  "jobs": [
+  {
+   "id": "ac10e2435180",
+   "source": "LinkedIn",
+   "title": "Systems Engineer",
+   "company": "Dosign",
+   "location": "Roosendaal, North Brabant, Netherlands",
+   "remote": false,
+   "posted_at": "2027-01-02T00:00:00+00:00",
+   "url": "https://nl.linkedin.com/jobs/view/systems-engineer-at-dosign-4507978677?position=9&pageNum=0&refId=WzJQZhfm5S1xNaYnIYLRdQ%3D%3D&trackingId=FhKV%2Fp3LRA0amkk4wGBd%2Fw%3D%3D",
+   "salary": null,
+   "tags": [
+    "Entry level",
+    "Engineering Services"
+   ],
+   "full_text": "Junior Systems Engineer Over de vacature Ondersteunen van de ontwikkeling van slimme landbouwmachines: als Junior Systems Engineer verbind je software, elektronica, hydrauliek en mechanica tot betrouwbare oogst- en verwerkingsmachines. Je analyseert product- en systeemvereisten, vertaalt gebruikerswensen naar specificaties en test nieuwe functies in praktijkomgevingen wereldwijd. De kern van je werk ligt in Systems Engineering: eisenbeheer, systeemintegratie, DFMEA, verificatie en validatie van machinebesturingen en embedded systemen binnen complexe agrarische machinebouwprojecten. Je gaat aan de slag bij een internationaal opererend maakbedrijf in de agrarische sector dat oogst-, sorteer- en verwerkingsmachines ontwikkelt, bouwt en verkoopt. De machines worden wereldwijd ingezet en combineren software, elektronica, hydrauliek en mechanica tot klantspecifieke oplossingen. Binnen de engineering wordt multidisciplinair samengewerkt tussen software-, elektro-, hydrauliek- en mechanische engineers. Systematische methodieken zoals DFMEA, systeemtesten, verificatie en validatie zijn onderdeel van het ontwikkelproces. Medewerkers ervaren veel ruimte om zich te ontwikkelen en waardering voor inzet, met mogelijkheden om door te groeien binnen verschillende afdelingen. Wat ga je doen? - Analyseren van product- en systeemvereisten; - Uitwerken en vastleggen van product- en systeemvereisten; - Vertalen van klant- en gebruikerswensen naar technische specificaties voor softwareontwikkeling; - Ondersteunen van de ontwikkeling van intelligente machinebesturingen en embedded systemen; - Samenwerken met software-, elektro-, hydrauliek- en mechanische engineers aan nieuwe en bestaande machines; - Afstemmen van systeemontwerpen op de bredere productarchitectuur; - Ondersteunen bij systeemtesten, verificatie en validatie van functies en systemen; - Deelnemen aan ontwerpbeoordelingen, veiligheidsanalyses en DFMEA-sessies; - Bezoeken van klanten, dealers en internationale locaties om gebruikersbehoeften te analyseren; - Verbinden van verschillende teams en disciplines om tot de beste technische oplossing te komen. Wat neem je mee? - Afgeronde hbo- of universitaire opleiding Elektrotechniek, Mechatronica, Engineering, Werktuigbouwkunde of vergelijkbaar of gelijkwaardig; - Interesse in machinebouw, voertuigtechniek en/of de agrarische sector; - Affiniteit met software, elektronica, mechanica en hydrauliek; - Sterke analytische vaardigheden en een gestructureerde werkwijze; - Gezonde werkethiek, positieve drive en een proactieve houding; - Goede communicatieve vaardigheden in het Nederlands en Engels; - Bereidheid om internationaal te reizen; - Ambitie om jezelf continu te ontwikkelen; - Pré: basiskennis van embedded systemen of machinebesturingen; - Pré: ervaring met Matlab/Simulink, C/C++ of PLC-programmering; - Pré: kennis van elektrische, mechanische of hydraulische systemen; - Pré: affiniteit met landbouwmachines of de agrarische sector. Wat bieden we jou? - Wij hanteren Gelijkwaardig Belonen. Dit betekent dat jouw arbeidsvoorwaarden als Dosign-professional volledig gelijkwaardig zijn aan die van een collega die rechtstreeks bij onze opdrachtgever in dienst is. Afhankelijk van de opdrachtgever en jouw profiel kun je rekenen op arbeidsvoorwaarden zoals:; - Een passend salaris op basis van opleiding, ervaring en functie-inhoud; - Verlofregelingen zoals vakantiedagen en ADV; - Eventuele extra’s zoals een dertiende maand, bonus- of winstdelingsregeling; - Een pensioenregeling en toegang tot collectieve verzekeringen; - Opleidings- en ontwikkelbudgetten, inclusief trainingen via onze eigen Dosign Academy; - Thuiswerkvergoeding, Overwerktoeslag en overige vergoedingen. Vragen over deze vacature? Heb je (technische) vragen over deze rol of wil je vrijblijvend sparren over de inhoud en de match met jouw expertise? Neem contact op met Tamsin Koolen via +31686856252 of tamsin.koolen@dosign.com.",
+   "applicants": 25,
+   "publisher": "LinkedIn",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": true,
+   "traineeship": false,
+   "short_desc": "Junior Systems Engineer Over de vacature Ondersteunen van de ontwikkeling van slimme landbouwmachines: als Junior Systems Engineer verbind je software, elektronica, hydrauliek en mechanica tot betrouwbare oogst- en verwerkingsmachines. Je analyseert product- en systeemvereisten, vertaalt...",
+   "benefits": [
+    "Thuiswerken",
+    "Opleidingsbudget",
+    "Pensioen",
+    "Bonus"
+   ],
+   "skills": [
+    "C++",
+    "C",
+    "Engels",
+    "Nederlands"
+   ],
+   "lang": "nl",
+   "linkedin": true,
+   "unrealistic_hint": false,
+   "first_seen": "2027-01-02T18:15:49.364541+00:00",
+   "match": {
+    "is_junior": true,
+    "score": 45,
+    "matched_skills": [
+     "SQL"
+    ],
+    "missing_realistic": [
+     "Ervaring met hydrauliek en mechanica",
+     "Systeemontwerp en DFMEA"
+    ],
+    "ignored_unrealistic": [],
+    "reason": "Je hebt een goede technische achtergrond, maar deze rol vraagt specifiek om hardware-, mechanica- en systems engineering.",
+    "local_score": 30,
+    "ai": true,
+    "check": false,
+    "visible": false
+   }
+  },
+  {
+   "id": "6ce5dd8692e2",
+   "source": "LinkedIn",
+   "title": "Test Automation Engineer",
+   "company": "Looper Engineering",
+   "location": "Eindhoven, North Brabant, Netherlands",
+   "remote": false,
+   "posted_at": "2027-01-02T00:00:00+00:00",
+   "url": "https://nl.linkedin.com/jobs/view/test-automation-engineer-at-looper-engineering-4507986606?position=16&pageNum=0&refId=R47NvjLWqQC9zk241ifGbQ%3D%3D&trackingId=HXkabW7dl6%2Fm5vcocGgbmg%3D%3D",
+   "salary": null,
+   "tags": [
+    "Not Applicable",
+    "IT System Custom Software Development, Software Development, and IT Services and IT Consulting"
+   ],
+   "full_text": "Wil jij dat software in hightech systemen niet alleen werkt, maar aantoonbaar betrouwbaar is? Bij Looper Engineering zoeken we een Test Automation Engineer die op het snijvlak van software en hardware werkt. Je bouwt testoplossingen die kwaliteit meetbaar maken, van geautomatiseerde productietests tot de validatie van embedded systemen, samen met ontwikkelaars, system engineers en testcollega's. De functie - Locatie: regio Eindhoven. - Dienstverband: fulltime. - Opleidingsniveau: hbo of wo. - Salaris: marktconform, afhankelijk van ervaring. Wat ga je doen - Opzetten, onderhouden en verbeteren van geautomatiseerde testframeworks met Python, C++ en CI/CD-tooling. - Systeem- en software-eisen omzetten naar testplannen en teststrategieën die echt iets opleveren. - Testresultaten analyseren, software debuggen en structurele verbeteringen aandragen. - Samenwerken in multidisciplinaire teams waar kennisdelen de norm is. - Afhankelijk van je ervaring: collega's coachen en code en testaanpakken reviewen. Wat vragen wij - Een afgeronde hbo- of wo-opleiding in (Technische) Informatica, Embedded Systems, Software Engineering of een vergelijkbare richting. - Ervaring met testautomatisering in een software- of embedded omgeving. - Programmeerervaring in Python, C++ of C#. - Een analytische, gestructureerde werkwijze met oog voor detail en kwaliteit. Wat bieden wij - Uitdagende hightech projecten waarin jouw werk direct zichtbaar is in de kwaliteit van het eindproduct. - Ruimte om te groeien in testarchitectuur, embedded validatie of een coachende rol. - Een marktconform salaris met goede secundaire arbeidsvoorwaarden. - Een omgeving waar vooruitgang in technologie én in mensen centraal staat. Interesse? Solliciteer direct bij Looper Engineering!",
+   "applicants": 25,
+   "publisher": "LinkedIn",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": false,
+   "traineeship": false,
+   "short_desc": "Wil jij dat software in hightech systemen niet alleen werkt, maar aantoonbaar betrouwbaar is? Bij Looper Engineering zoeken we een Test Automation Engineer die op het snijvlak van software en hardware werkt. Je bouwt testoplossingen die kwaliteit meetbaar maken, van geautomatiseerde productietests...",
+   "benefits": [
+    "Coaching"
+   ],
+   "skills": [
+    "Python",
+    "C#",
+    "C++",
+    "CI/CD",
+    "Testautomatisering",
+    "Consultancy"
+   ],
+   "lang": "nl",
+   "linkedin": true,
+   "unrealistic_hint": false,
+   "first_seen": "2026-12-31T18:37:59.179091+00:00",
+   "match": {
+    "is_junior": true,
+    "score": 85,
+    "matched_skills": [
+     "Python",
+     "C# / .NET",
+     "Playwright (testing)",
+     "Git / Bitbucket"
+    ],
+    "missing_realistic": [
+     "C++"
+    ],
+    "ignored_unrealistic": [],
+    "reason": "Je programmeerervaring en achtergrond in testing sluiten goed aan bij deze test engineering rol.",
+    "local_score": 65,
+    "ai": true,
+    "check": false,
+    "visible": true
+   }
+  },
+  {
+   "id": "77706034c7e2",
+   "source": "LinkedIn",
+   "title": "(Junior) DevOps Engineer",
+   "company": "Deloitte",
+   "location": "Breda, North Brabant, Netherlands",
+   "remote": false,
+   "posted_at": "2027-01-02T00:00:00+00:00",
+   "url": "https://nl.linkedin.com/jobs/view/junior-devops-engineer-at-deloitte-4506015908?position=11&pageNum=0&refId=R47NvjLWqQC9zk241ifGbQ%3D%3D&trackingId=%2FA85lQ3FNr5eiwm4dIZEcw%3D%3D",
+   "salary": null,
+   "tags": [
+    "Not Applicable",
+    "Business Consulting and Services"
+   ],
+   "full_text": "De rol in het kort Werk aan het beheer en continue verbeteringen van primaire systemen en platformen van onze klanten met de nieuwste technologieën en innovatieve toepassingen.Bij Deloitte. Benefits - Je deelt bij ons mee in de winst, boven op een vast salaris. - Altijd blijven groeien met ons development program. - Vergoeding om je thuiswerkplek op een ergonomisch verantwoorde manier in te richten én een internetvergoeding. - Parttime (32 uur) of fulltime (40 uur) werken. - Flexibele werktijden en hybride werken, afgestemd op je team en je klantverplichtingen. - 26 vakantiedagen per jaar bij een fulltime dienstverband en de mogelijkheid om extra dagen in te kopen. - Een goede mobiliteitsregeling: gebruik van een OV-kaart voor openbaar vervoer óf een tegemoetkoming in de reiskosten voor eigen vervoer. - Een laptop en iPhone. De iPhone mag je ook privé gebruiken. - Een tijd-voor-tijdregeling. Gebruik de tijd die je op het ene moment meer maakt op momenten die er voor jou toe doen. - Een pensioenregeling waarbij je eigen bijdrage slechts 2% is. - Mogelijkheid om deel te nemen aan de collectieve zorgkostenregeling. - Fiscaal voordelige regelingen, zoals bedrijfsfitness, het aanschaffen van een fiets tegen bruto salaris of de mogelijkheid om een fiets te leasen. - De mogelijkheid om gebruik te maken van 55 uur oppasdienst per kalenderjaar, als jouw kind 12 jaar of jonger is. - Een maandelijks budget waarmee je keuzes kunt maken in flexibele arbeidsvoorwaarden, zoals extra vakantiedagen of het financieren van een fietsplan. - Verschillende verlofopties, afgestemd op jouw behoeften, van ouderschapsverlof (ook voor regenbooggezinnen) tot de mogelijkheid om drie nationale feestdagen te ruilen voor andere dagen. Meer over benefits What's in it for you? - Je deelt bij ons mee in de winst, boven op een vast salaris. - Altijd blijven groeien met ons development program. - Vergoeding om je thuiswerkplek op een ergonomisch verantwoorde manier in te richten én een internetvergoeding. - Parttime (32 uur) of fulltime (40 uur) werken. - Flexibele werktijden en hybride werken, afgestemd op je team en je klantverplichtingen. - 26 vakantiedagen per jaar bij een fulltime dienstverband en de mogelijkheid om extra dagen in te kopen. - Een goede mobiliteitsregeling: gebruik van een OV-kaart voor openbaar vervoer óf een tegemoetkoming in de reiskosten voor eigen vervoer. - Een laptop en iPhone. De iPhone mag je ook privé gebruiken. - Een tijd-voor-tijdregeling. Gebruik de tijd die je op het ene moment meer maakt op momenten die er voor jou toe doen. - Een pensioenregeling waarbij je eigen bijdrage slechts 2% is. - Mogelijkheid om deel te nemen aan de collectieve zorgkostenregeling. - Fiscaal voordelige regelingen, zoals bedrijfsfitness, het aanschaffen van een fiets tegen bruto salaris of de mogelijkheid om een fiets te leasen. - De mogelijkheid om gebruik te maken van 55 uur oppasdienst per kalenderjaar, als jouw kind 12 jaar of jonger is. - Een maandelijks budget waarmee je keuzes kunt maken in flexibele arbeidsvoorwaarden, zoals extra vakantiedagen of het financieren van een fietsplan. - Verschillende verlofopties, afgestemd op jouw behoeften, van ouderschapsverlof (ook voor regenbooggezinnen) tot de mogelijkheid om drie nationale feestdagen te ruilen voor andere dagen. Be the true you Je bent een professional met 2+ jaar werkervaring. Je bent gedreven, leergierig en enthousiast om je expertise binnen het NL Delivery Center verder te ontwikkelen. Je werkt graag in multidisciplinaire teams. Je bent gemotiveerd om snel nieuwe kennis en vaardigheden op te doen en actief bij te dragen aan kennisdeling binnen de organisatie. Je bent flexibel, neemt initiatief om problemen op te lossen en processen te verbeteren. Je begrijpt het belang van het leveren van een betrouwbare en hoogwaardige dienstverlening aan onze klanten en bent gemotiveerd dit samen met je collega’s te realiseren. Daarnaast sta je klaar om mee te bouwen aan ons nieuwe NL Delivery Center en op deze manier de impact van onze dienstverlening op klanten te vergroten. Verder beschik je over: - 2+ jaar werkervaring in een relevante technische omgeving - Minimaal een afgeronde hbo opleiding, of autodidact met de juiste werkervaring - Een goede beheersing van de Nederlandse taal - Het vermogen om analytisch en kritisch te denken - Bewezen ervaring met het werken volgens Agile en Scrum - Een hands-on mentaliteit met oog voor detail en kwaliteit - De bereidheid om te leren, je vaardigheden continu te ontwikkelen en actief bij te dragen aan kennisdeling in een dynamische en groeiende omgeving Je hebt ervaring met: - DevOps & CI/CD - Python, SQL & ETL - Containerization (Docker, Kubernetes, OpenShift) Pluspunt: - ORM (SQLAlchemy) - (REST) API development (FastAPI) - Orchestration (Airflow) - Object storage solutions - Event driven; Kafka - Monitoring en observability (Splunk, Grafana) What impact will you make? Als (Junior) DevOps engineer bij Deloitte’s NL Delivery Center werk je aan de meest innovatieve systemen en platformen van onze klanten. Het NL Delivery Center is net gestart waardoor je de kans krijgt om samen met je collega’s iets vanaf de grond op te bouwen. In ons NL Delivery Center werken onder andere IT, Cyber en dataspecialisten die zich bezighouden met het runnen en onderhouden van essentiële bedrijfsdiensten, processen en functies van onze klanten. Wij bieden je een omgeving waarin persoonlijke groei, kennisdeling en experimenteren centraal staan. Je krijgt de beschikking over een ruim aanbod aan op maat gemaakte trainingen, erkende certificeringen en begeleiding binnen Deloitte. How do you do this? Als (Junior) DevOps Engineer ben jij de drijvende kracht achter het beheer, onderhoud en continue verbeteringen van systemen en platformen voor onze klanten. Je maakt onderdeel uit van het nieuwe NL Delivery Center van Deloitte binnen onze Operate practice waar je samen met je collega’s werkt aan het runnen en onderhouden van essentiële bedrijfsdienst",
+   "applicants": 25,
+   "publisher": "LinkedIn",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": true,
+   "traineeship": false,
+   "short_desc": "De rol in het kort Werk aan het beheer en continue verbeteringen van primaire systemen en platformen van onze klanten met de nieuwste technologieën en innovatieve toepassingen.Bij Deloitte. Benefits - Je deelt bij ons mee in de winst, boven op een vast salaris. - Altijd blijven groeien met ons...",
+   "benefits": [
+    "Thuiswerken",
+    "Opleidingsbudget",
+    "Pensioen",
+    "32-36 uur",
+    "Laptop",
+    "Reiskosten",
+    "Flexibele uren"
+   ],
+   "skills": [
+    "Python",
+    "SQL",
+    "FastAPI",
+    "REST",
+    "CI/CD",
+    "Docker",
+    "Kubernetes",
+    "Agile",
+    "DevOps",
+    "ETL",
+    "API",
+    "Consultancy"
+   ],
+   "lang": "nl",
+   "linkedin": true,
+   "unrealistic_hint": false,
+   "first_seen": "2026-12-31T18:37:59.179091+00:00",
+   "match": {
+    "is_junior": true,
+    "score": 80,
+    "matched_skills": [
+     "AWS (S3, Secrets)",
+     "Microsoft Azure",
+     "Ubuntu / Linux",
+     "Git / Bitbucket"
+    ],
+    "missing_realistic": [
+     "uitgebreide Kubernetes of Terraform ervaring"
+    ],
+    "ignored_unrealistic": [],
+    "reason": "Je ervaring met cloud en Linux sluit mooi aan bij deze junior DevOps functie.",
+    "local_score": 65,
+    "ai": true,
+    "check": false,
+    "visible": true
+   }
+  },
+  {
+   "id": "610b7b0c7376",
+   "source": "LinkedIn",
+   "title": "IAM Software Engineer",
+   "company": "SITS | Traxion",
+   "location": "Waardenburg, Gelderland, Netherlands",
+   "remote": false,
+   "posted_at": "2027-01-02T00:00:00+00:00",
+   "url": "https://nl.linkedin.com/jobs/view/iam-software-engineer-at-sits-traxion-4482543555?position=10&pageNum=0&refId=R47NvjLWqQC9zk241ifGbQ%3D%3D&trackingId=9ply52eHEc8P4h%2BG%2BBGhDg%3D%3D",
+   "salary": null,
+   "tags": [
+    "Mid-Senior level",
+    "IT Services and IT Consulting"
+   ],
+   "full_text": "As an IAM Software Engineer, you’ll focus on Identity Governance and Administration (IGA) solutions. Your work combines technical analysis, platform configuration, low-code implementation, integration, testing, and troubleshooting, with custom coding where needed. You’ll work closely with engineers, architects, consultants, and customer teams to deliver secure, reliable solutions. You’ll join an engineering delivery team of around 8–12 people, working across customer assignments in two-week sprints, often with a specific sprint focus. Our ‘you build it, you run it’ approach combines implementation, ongoing improvement, and troubleshooting after delivery, supported by team members in your own and neighbouring teams doing similar work. What You’ll Do As An IAM Software Engineer - Design and deliver IGA solutions that help customers govern access, using standard platform capabilities, low-code tools, and integration standards, with C#, SQL, and APIs where needed. - Translate customer needs into technical designs and engineering tasks, working with architects, security engineers, and customer stakeholders to meet security, compliance, scalability, and maintainability requirements. - Troubleshoot complex IAM issues, identify root causes, and implement lasting improvements that reduce recurrence and security risk. - Improve automation and delivery practices, using PowerShell and CI/CD where appropriate to make implementation and ongoing changes more reliable. - Share knowledge and support junior engineers through mentoring, design sessions, and reviews of configurations, integrations, AI, and code. The impact you’ll have Your engineering work will help leading organizations manage access confidently, protect sensitive data, and comply with evolving regulations. By building reliable IAM solutions and improving delivery practices, you’ll contribute to technical strategy and help the team deliver more effectively; strengthening client security and trust in the digital landscape. What We Can Offer You At SITS we are an advocate for a healthy work-life balance. By providing flexible hours and hybrid working options, we enable you to comfortably manage personal commitments while working on impactful projects and using dedicated learning time for you to earn certificates and visit industry events. Furthermore, we believe in the importance of autonomy in your work and support for your career development. - Hybrid working options (2-3 days per week at our office or client site). - Flexible training budget and dedicated learning hours. - Local and international career development opportunities. - 25 days of annual leave + 5 fixed company days. - Variable consulting bonus. - Company lease car OR NS business card. - Private pension scheme. - Home office setup budget and monthly work-from-home allowance. - Regular social and team events such as a biannual Hackathon. What You’ll Bring To The Team - 3–6 years in software or platform engineering, including at least one year designing and implementing IGA solutions such as Omada Identity or Microsoft Entra ID Governance. - Experience in solution design, configuration, API integration, testing, and deployment, using Git and CI/CD pipelines (e.g., Azure DevOps). Practical C# and SQL experience to troubleshoot and extend IAM solutions where needed. Experience with Azure or AI-assisted tools for analysis, configuration, testing, documentation, or coding are helpful. - A relevant bachelor’s degree (e.g., computer science or information security), or equivalent experience. Any relevant certifications, (e.g. Microsoft Certified: Identity and Access Administrator Associate, Omada Certified Engineer, or CISSP) are nice to have. - Strong analytical, design, and problem-solving skills, with a deep understanding of software security and the ability to turn security and compliance requirements into practical solutions. - How you work: Strong collaboration, stakeholder management, and communication skills, with a structured, proactive approach and the ability to drive work independently. Practical Requirements - English at C1 and Dutch at B2 or higher, written and spoken. - Client-site travel is within the Netherlands, with current major clients in the Randstad. You’re able and willing to travel to those sites and our Waardenburg office. - Currently residing in the Netherlands and eligible to work here. About SITS As a leading company for IT security, we stand for a holistic security approach. With over 700 employees, the SITS Group combines expertise, experience, and resources into a unified force for holistic security strategies. Our projects serve both local and international clients and span various sectors industries, including healthcare, pharma, energy, education, finance, retail, and government. The office in the Netherlands specializes in Identity & Access Management, with 24 years of consulting experience and a team of 120 specialists. We work with organizations across sectors, including Schiphol Group, dsm-firmenich, Gemeente Rotterdam, Belastingdienst, E.ON, and Ayvens. Join us to work on high-impact projects whilst shaping cybersecurity. With opportunities for continuous learning, flexible working, and involvement in both local and international initiatives, you will be part of a dynamic team where our expertise truly makes a difference. Ready to make an impact and secure Europe’s digital identities? Apply today! Interested but have questions before applying? Contact career@sits.com to learn more about the role and whether it matches your experience. At SITS, we believe diversity strengthens our teams and fosters innovation. We are committed to building an inclusive environment where everyone, regardless of gender, background, or experience, can thrive.",
+   "applicants": 31,
+   "publisher": "LinkedIn",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": false,
+   "traineeship": false,
+   "short_desc": "As an IAM Software Engineer, you’ll focus on Identity Governance and Administration (IGA) solutions. Your work combines technical analysis, platform configuration, low-code implementation, integration, testing, and troubleshooting, with custom coding where needed. You’ll work closely with...",
+   "benefits": [
+    "Thuiswerken",
+    "Opleidingsbudget",
+    "Leaseauto",
+    "Pensioen",
+    "Bonus",
+    "Reiskosten",
+    "Coaching",
+    "Flexibele uren"
+   ],
+   "skills": [
+    "C#",
+    "SQL",
+    "Git",
+    "CI/CD",
+    "PowerShell",
+    "Azure",
+    "DevOps",
+    "AI",
+    "Security",
+    "API",
+    "Consultancy",
+    "Requirements",
+    "Stakeholdermanagement",
+    "Engels",
+    "Nederlands"
+   ],
+   "lang": "en",
+   "linkedin": true,
+   "unrealistic_hint": false,
+   "first_seen": "2027-01-02T18:15:49.364541+00:00",
+   "match": {
+    "is_junior": true,
+    "score": 85,
+    "matched_skills": [
+     "C#",
+     "SQL",
+     "REST API’s",
+     "Git"
+    ],
+    "missing_realistic": [
+     "Ervaring met Identity Governance and Administration (IGA)"
+    ],
+    "ignored_unrealistic": [],
+    "reason": "Je C#-, API- en SQL-ervaring sluit erg goed aan bij deze IAM-software engineeringrol.",
+    "local_score": 73,
+    "ai": true,
+    "check": false,
+    "visible": true
+   }
+  },
+  {
+   "id": "24b53a36df85",
+   "source": "LinkedIn",
+   "title": "Business Analist",
+   "company": "BAM Nederland",
+   "location": "Bunnik, Utrecht, Netherlands",
+   "remote": false,
+   "posted_at": "2027-01-02T00:00:00+00:00",
+   "url": "https://nl.linkedin.com/jobs/view/business-analist-at-bam-nederland-4500182391?position=6&pageNum=0&refId=zw1611RchJ%2BYH2q%2FSY9Weg%3D%3D&trackingId=dwRuByds9bMnj472C3cdGA%3D%3D",
+   "salary": null,
+   "tags": [
+    "Not Applicable",
+    "Construction"
+   ],
+   "full_text": "Wat als jij bij BAM mee mag bouwen aan niet alleen wegen, gebouwen en infrastructuur, maar ook aan een steeds slimmere, duurzamere en digitaal ondersteunde organisatie? Dat vraagt om mensen die verder kijken dan de vraag die op tafel ligt. Mensen die nieuwsgierig zijn, verbanden leggen, kritisch durven doorvragen en samen met anderen oplossingen ontwikkelen die écht waarde toevoegen. Of je nu aan het begin van je carrière staat of al ruime ervaring hebt: bij BAM krijg je de kans om impact te maken op de digitale transformatie van het grootste bouwbedrijf van Nederland. Maak het mogelijk Als Business Analist binnen BAM speel je een essentiële rol bij het voortdurend verbeteren van onze IT en digitale diensten die gebruikt worden door duizenden collega’s binnen de diverse BAM-bedrijven. Je vormt de verbinding tussen bedrijfsstrategie, processen, mensen en technologie. Je helpt onze organisatie om complexe vraagstukken te begrijpen, verbeterkansen te ontdekken en de juiste keuzes te maken. Daarbij draait het niet alleen om het vertalen van businessbehoeften naar IT-oplossingen. Je kijkt juist naar het grotere geheel. Wat willen we bereiken? Waarom is verandering nodig? Welke mogelijkheden zijn er? En hoe zorgen we ervoor dat veranderingen daadwerkelijk waarde opleveren? Je werkt nauw samen met collega's uit de business, IT Business Partners, Product Managers, IT-architecten en, natuurlijk, de overige Business Analisten waarmee je een team vormt. Wat ga je doen? Als Business Analist houd je je onder andere bezig met: - Businessvraagstukken onderzoeken: je achterhaalt de werkelijke behoefte achter een vraag en brengt processen, knelpunten en verbetermogelijkheden in kaart; - Strategie vertalen naar verandering: je helpt om bedrijfsdoelstellingen te vertalen naar concrete verbeterinitiatieven; - Processen en waardeketens analyseren: je kijkt verder dan individuele systemen en onderzoekt hoe processen, informatie en technologie samenhangen; - Oplossingen ontwikkelen: je onderzoekt alternatieven, stelt requirements op en werkt samen met stakeholders aan passende oplossingen; - Besluitvorming ondersteunen: je ontwikkelt businesscases en impactanalyses en maakt kansen, risico's en afhankelijkheden inzichtelijk; - Innovatie stimuleren: je onderzoekt hoe digitalisering, data en AI kunnen bijdragen aan betere bedrijfsprocessen; - Verandering begeleiden: je helpt stakeholders om veranderingen te begrijpen en ondersteunt de succesvolle invoering ervan; - Samenwerken en kennis delen: je draagt bij aan de verdere professionalisering van Business Analyse binnen BAM. Jouw ontwikkeling binnen BAM Business Analyse is binnen BAM volop in ontwikkeling: met de vernieuwing van onze IT-organisatie zetten we sterker in op strategische advisering, samenwerking en het realiseren van aantoonbare bedrijfswaarde. Binnen ons team onderscheiden we drie expertisegebieden: - Consultancy Expertise: Je helpt de organisatie bij het onderzoeken van vraagstukken, het verbeteren van processen en het begeleiden van veranderingen; - Domein Expertise: Je ontwikkelt diepgaande kennis van een bedrijfsdomein en de bijbehorende processen, waardeketens en digitale oplossingen; - Business Expertise: Je ondersteunt management bij strategische vraagstukken, investeringskeuzes en organisatieveranderingen. Samen kijken we welk expertisegebied aansluit bij jouw talenten, interesses en ambities. Daarbij krijg je de ruimte om jezelf verder te ontwikkelen, zowel inhoudelijk als in jouw adviserende vaardigheden. Jouw team Je wordt onderdeel van het Business Analyse team binnen BAM IT. Dit is een enthousiast team van professionals met verschillende achtergronden en expertisegebieden, die samen werken aan de digitale ontwikkeling van BAM Nederland. Onze standplaats is Bunnik. We werken hybride en vinden het belangrijk om elkaar regelmatig op kantoor en op verschillende BAM-locaties te ontmoeten. Binnen ons team investeren we in kennisdeling, samenwerking en persoonlijke ontwikkeling. Wij bieden jou Bij BAM geloven we in het investeren in onze medewerkers en het creëren van een positieve en inclusieve werkcultuur. Bij BAM kun je hybride werken, waardoor je flexibel kunt werken en een goede balans kunt vinden tussen werk en privé. Daarnaast bieden we je: - Salaris tussen € 4.500 - € 6.300, afhankelijk van jouw kennis en ervaring. Dit is op basis van een 40-urige werkweek en exclusief 8% vakantiegeld; - Goede secundaire arbeidsvoorwaarden volgens de Bouw en Infra cao zoals een budget voor duurzame inzetbaarheid (2,30%), 25 vakantiedagen, 15 roostervrije dagen en 3 kortverzuimdagen per kalenderjaar; - Vergoeding van je reiskosten (100% OV of een kilometervergoeding), laptop en iPhone; - Een unieke kans om jezelf in de breedte te ontwikkelen, waarbij je via onze eigen ‘BAM Learning’ op de hoogte blijft van de nieuwste technieken en kennis. Daarnaast zijn andere cursussen en trainingen altijd bespreekbaar; - Fijne extra’s zoals gemiddeld 40 procent korting op jouw sport(school)abonnement en korting op o.a. privéverzekeringen, HP-producten en Microsoft Office. Hier herken jij jezelf in Je bent nieuwsgierig naar hoe organisaties werken en hoe processen, mensen en technologie elkaar beïnvloeden. Je neemt niet zomaar genoegen met het eerste antwoord, maar stelt vragen om de kern van een probleem te begrijpen. Je bent analytisch sterk, communiceert helder en vindt het leuk om met verschillende mensen samen te werken. Daarnaast herken je jezelf in het volgende: - Je beschikt over hbo- of wo-werk- en denkniveau; - Je hebt affiniteit met bedrijfsprocessen, digitalisering en technologie; - Je kunt complexe informatie analyseren en begrijpelijk uitleggen; - Je durft kritisch te denken en bestaande werkwijzen ter discussie te stellen; - Je hebt interesse in de mogelijkheden van data en AI; - Je neemt initiatief en voelt je verantwoordelijk voor de kwaliteit van je werk; - Je vindt het belangrijk om jezelf en het vakgebied continu te ontwikkelen. Ervaring binnen de ",
+   "applicants": 72,
+   "publisher": "LinkedIn",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": false,
+   "traineeship": false,
+   "short_desc": "Wat als jij bij BAM mee mag bouwen aan niet alleen wegen, gebouwen en infrastructuur, maar ook aan een steeds slimmere, duurzamere en digitaal ondersteunde organisatie? Dat vraagt om mensen die verder kijken dan de vraag die op tafel ligt. Mensen die nieuwsgierig zijn, verbanden leggen, kritisch...",
+   "benefits": [
+    "Thuiswerken",
+    "Opleidingsbudget",
+    "Laptop",
+    "Reiskosten"
+   ],
+   "skills": [
+    "AI",
+    "Consultancy",
+    "Requirements"
+   ],
+   "lang": "nl",
+   "linkedin": true,
+   "unrealistic_hint": false,
+   "first_seen": "2027-01-02T18:15:49.364541+00:00",
+   "match": {
+    "is_junior": true,
+    "score": 60,
+    "matched_skills": [],
+    "missing_realistic": [
+     "Ervaring als business analist"
+    ],
+    "ignored_unrealistic": [],
+    "reason": "Je hebt al ervaring met klantgesprekken en wensen ophalen, maar mist specifieke business analyse-ervaring.",
+    "local_score": 53,
+    "ai": true,
+    "check": false,
+    "visible": true
+   }
+  },
+  {
+   "id": "2c83d5cb8862",
+   "source": "LinkedIn",
+   "title": "Traineeship Business Analist",
+   "company": "House of Bèta",
+   "location": "Amersfoort, Utrecht, Netherlands",
+   "remote": false,
+   "posted_at": "2027-01-02T00:00:00+00:00",
+   "url": "https://nl.linkedin.com/jobs/view/traineeship-business-analist-at-house-of-b%C3%A8ta-4409931167?position=10&pageNum=0&refId=zw1611RchJ%2BYH2q%2FSY9Weg%3D%3D&trackingId=VkbTKcRB%2BTcdKygxh2D1tw%3D%3D",
+   "salary": null,
+   "tags": [
+    "Not Applicable",
+    "Financial Services, IT Services and IT Consulting, and Banking"
+   ],
+   "full_text": "De uitdaging :Dutch speaking and writing proficiency is required: Zoek je een carrière waarin jouw ontwikkeling centraal staat, je maatschappelijke impact maakt én je technologie inzet om organisaties slimmer en toekomstbestendig te maken? Ons Traineeship Business Analist is dé plek voor ambitieuze starters die energie krijgen van procesverbetering, graag verantwoordelijkheid nemen en sterk zijn in analyseren én communiceren. Wil jij al werkend en lerend doorgroeien tot dé specialist in procesoptimalisatie? Dan is dit traject jouw ideale start. Wij - Een vast contract met een maandsalaris van € 2.763,59 o.b.v. 36 uur incl. IKB. Daarnaast groeit je salaris jaarlijks mee met je ontwikkeling. - Heb jij een opdracht van 40 uur? Dan ontvang jij 125% over die 4 extra uren. Je zit dan op een bruto maandsalaris van € 3.079,00 inclusief het IKB. - 12,33% Individueel Keuze Budget (IKB), waarvan 8,33% vakantiegeld en 4% voor extra verlof, een sportabonnement, een leasefiets of uitbetaling. Bonus: IKB telt mee voor je hypotheek, dus jouw droomhuis komt een stap dichterbij. - Leaseauto met tank- of laadpas zonder eigen bijdrage. - Onbeperkt budget voor opleidingen, trainingen en bijscholing om jouw ontwikkeling te stimuleren. Daarnaast heb jij een Development Manager als persoonlijke carrièrecoach. - De mogelijkheid om mee te doen aan de leukste activiteiten zoals onze skitrip, de wekelijkse bootcamp of festival. Het traineeship Business Analist bestaat uit drie vaste onderdelen: - Iedere maand kan je beginnen met het beste onboardingsprogramma van Nederland! Solliciteer nu en start bij House of Bèta op bijvoorbeeld 8 januari, 22 januari of 5 februari 2027! - In korte tijd veel relevante werkervaring opdoen op detacheringsbasis bij aansprekende namen in verschillende sectoren, zoals ABN AMRO, a.s.r., Stedin en de Belastingdienst. - Een opleidingstraject met aandacht voor vakinhoudelijke opleidingen (o.a. Python, Excel/VBA, SQL en Power BI) en vaardigheidstrainingen zoals Assertiviteitstraining & Effectief Beïnvloeden. WAT GA JE DOEN Als trainee werk je via detachering aan uiteenlopende projecten bij verschillende opdrachtgevers. Denk aan banken, verzekeraars, overheidsinstanties, energiebedrijven en uitvoeringsorganisaties. Zo ontwikkel je snel brede kennis, ontdek je welke rol het beste bij jou past en bouw je aan een stevig fundament voor jouw carrière. Wanneer je start in het Traineeship Business Analist, begin je niet direct in een puur adviserende of strategische rol. Sterker nog: bij House of Bèta geloven we dat je alleen een sterke professional kunt worden als je eerst écht begrijpt hoe organisaties werken. Daarom start je bewust operationeel, midden in de business. Je gaat aan de slag met taken die je inzicht geven in processen, systemen en stakeholders. Denk aan het analyseren van workflows, het verwerken en beoordelen van dossiers, het uitwerken van processtappen en het ondersteunen van teams bij dagelijkse vraagstukken. Zo leer je waar knelpunten ontstaan, hoe besluitvorming plaatsvindt en waar procesoptimalisatie het verschil maakt. Jouw uiteindelijke ambitie is het werken aan vraagstukken binnen bijvoorbeeld de bancaire sector, de publieke sector of de energiemarkt. Denk aan het verbeteren van klantprocessen, het optimaliseren van ketens of het begeleiden van teams in verandertrajecten. Waar jouw eindstation ook ligt – jij zet jouw talent in voor de toekomst van Nederland. JOUW ONTWIKKELTRAJECT Je werkt aan meerdere projecten bij verschillende opdrachtgevers, waardoor je een breed scala aan ervaringen opdoet. Je leert werken met diverse processen, methodieken en vraagstukken en ontdekt gaandeweg waar jouw talenten het beste tot hun recht komen. Door deze afwisseling ontwikkel je niet alleen vakinhoudelijke vaardigheden, maar ook inzicht in wat wel en niet bij je past. Elke opdracht draagt bij aan jouw groei. Zo bouw je stap voor stap aan jouw carrière als procesprofessional met een sterke basis én een scherpe focus. BEGELEIDING & PERSOONLIJKE ONTWIKKELING Je staat er bij ons niet alleen voor. Tijdens het traineeship word je ondersteund door een sterk begeleidingsteam dat jou helpt het maximale uit jezelf te halen: - People Matcher – zorgt voor een passende en gestructureerde start bij jouw opdrachtgever - Development Manager – begeleidt jouw ontwikkeling, coacht je en houdt jouw groei scherp in de gaten - Expertiseboog – geeft je toegang tot een netwerk van experts en coaches voor inhoudelijke en persoonlijke ondersteuning Samen zorgen zij ervoor dat jij gericht stappen zet en het maximale uit jouw traineeship haalt. Opleidingen & Skills Je volgt opleidingen op maat, passend bij jouw ambities en leerdoelen , met een onbeperkt opleidingsbudget. Je behaalt relevante certificaten zoals Lean (Yellow/Green Belt), Scrum Master of BiSL. Daarnaast werk je aan je soft skills via onze House of Bèta Academy. Denk aan trainingen op het gebied van communicatie, stakeholdermanagement en beïnvloeding. Zo ontwikkel je jezelf niet alleen als professional, maar ook als persoon. KLAAR VOOR DE START? Wil jij jouw carrière starten met een stevige basis in procesoptimalisatie, maatschappelijke relevantie én volop ontwikkelmogelijkheden? Solliciteer dan nu en ontdek hoe jij het verschil maakt bij House of Bèta. Jij - In het bezit van een bèta hbo- of wo-diploma, óf in de afrondende fase van je studie. - Beschikbaar voor 36 of 40 uur. - Sterke beheersing van de Nederlands taal (C1). - Reisbereidheid binnen de randstad; vervoer regelen wij. - Enthousiast om te werken in de detachering; je werkt graag op verschillende opdrachten bij diverse opdrachtgevers. - Kennis en ervaring met hard skills zoals Python, SQL en Power BI. - Maatschappelijke impact is belangrijk voor jou. Contact info Ben je geïnteresseerd in deze vacature? Dan kun je twee dingen doen. Solliciteren met de solliciteerbutton, of contact opnemen met Floris Luikinga voor meer informatie.",
+   "applicants": 25,
+   "publisher": "LinkedIn",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": true,
+   "traineeship": true,
+   "short_desc": "De uitdaging :Dutch speaking and writing proficiency is required: Zoek je een carrière waarin jouw ontwikkeling centraal staat, je maatschappelijke impact maakt én je technologie inzet om organisaties slimmer en toekomstbestendig te maken? Ons Traineeship Business Analist is dé plek voor ambitieuze...",
+   "benefits": [
+    "Opleidingsbudget",
+    "Leaseauto",
+    "32-36 uur",
+    "Bonus",
+    "Vaste baan",
+    "Coaching"
+   ],
+   "skills": [
+    "Python",
+    "SQL",
+    "Agile",
+    "Power BI",
+    "Excel",
+    "Consultancy",
+    "Stakeholdermanagement",
+    "Nederlands"
+   ],
+   "lang": "nl",
+   "linkedin": true,
+   "unrealistic_hint": false,
+   "first_seen": "2026-12-28T06:05:40.453203+00:00",
+   "match": {
+    "is_junior": true,
+    "score": 95,
+    "matched_skills": [
+     "HBO Informatica",
+     "Analytisch vermogen",
+     "Communicatieve vaardigheden"
+    ],
+    "missing_realistic": [],
+    "ignored_unrealistic": [],
+    "reason": "Je hbo-opleiding, analytische achtergrond en sterke communicatieve skills passen perfect bij dit traineeship.",
+    "local_score": 60,
+    "ai": true,
+    "check": false,
+    "visible": true
+   }
+  },
+  {
+   "id": "47f81235bfaf",
+   "source": "LinkedIn",
+   "title": "Junior Consultant Financial Services",
+   "company": "IG&H",
+   "location": "Utrecht, Utrecht, Netherlands",
+   "remote": false,
+   "posted_at": "2027-01-02T00:00:00+00:00",
+   "url": "https://nl.linkedin.com/jobs/view/junior-consultant-financial-services-at-ig-h-4492926174?position=5&pageNum=0&refId=zw1611RchJ%2BYH2q%2FSY9Weg%3D%3D&trackingId=W8Y5YBmDd%2Fy3S0r9ctY7qA%3D%3D",
+   "salary": null,
+   "tags": [
+    "Entry level",
+    "Business Consulting and Services"
+   ],
+   "full_text": "Job Description Wil je je carrière een goede kickstart geven door te starten in consultancy? Als Business Analyst Financial Services bij IG&H maak je impact bij toonaangevende, financiële dienstverleners en organisaties in Nederland. Je helpt deze organisaties om in te spelen op nieuwe ontwikkelingen en om te gaan met uitdagingen in de markt. Als integraal onderdeel van een team van consultants krijg je vanaf dag één verantwoordelijkheid: of je nu werkt aan de strategie van onze klanten, gegeven adviezen implementeert of nieuwe oplossingen integreert. Wat ga je doen? Samen met collega's werk je aan strategieontwikkeling, het integreren van nieuwe oplossingen en digitaliseringsinitiatieven die invloed hebben op financiële diensten of producten. Als Junior Consultant Financial Services maak je deel uit van een team van sector-experts dat onze klanten in verzekeringen, pensioenen en banken begeleidt bij hun (digitale) transformatie. We ondersteunen hen bij het transformeren van hun praktijken om concurrerend te blijven en om te gaan met uitdagingen, zoals voortdurend veranderende regelgeving. Je raakt bekend met de nieuwste innovaties op het gebied van data en technologie die als versnellers kunnen worden gebruikt om financiële diensten te verbeteren. Tijdens deze projecten houd je je bezig met klant- en marktanalyse, het voorbereiden van adviesrapporten, het geven van presentaties en workshops, het onderhouden van regelmatig contact met je projectteam en natuurlijk het interacteren met klanten en stakeholders. Naast het werken met collega's binnen Advisory, kun je deel uitmaken van een smart collaboration met consultants van andere disciplines, zoals Business Engineering, Data & AI of Transformation, om zo langdurige impact te maken bij en voor onze klanten. Intern werk je vanuit het IG&H-kantoor, ontwikkel je nieuwe voorstellen en draag je bij aan de expertise van het bedrijf. Wat levert het jou op? Werken bij IG&H zal je carrière een vliegende start geven door een steile leercurve. Naast leren op de werkvloer zijn er volop trainingsmogelijkheden om je kernvaardigheden op het gebied van consultancy en interpersoonlijke vaardigheden te versterken via onze Junior Academy. Je krijgt toegewezen coaches die je begeleiden. Daarnaast biedt IG&H een inspirerend kantoor in Utrecht, een positieve werksfeer, leuke teamactiviteiten en sportevenementen. \"Bij IG&H kun je je persoonlijke en professionele ontwikkeling versnellen in een ondersteunende en veilige omgeving. Je wordt omringd door intelligente collega's die je dagelijks uitdagen, terwijl je ook de vrijheid hebt om je eigen leerpad vorm te geven. Binnen FS word je blootgesteld aan de nieuwste ontwikkelingen en trends, waardoor je een sector-expert wordt en dus over de juiste kennis beschikt om bedrijven te helpen voorop te blijven lopen.\" Samuel Tielkes (Consultant Financial Services) \"Bij IG&H voel je je meteen welkom als je begint. Er zijn veel leuke evenementen om je collega's te leren kennen; georganiseerd zowel door het bedrijf als door collega's zelf. Binnen het FS-team wissel je als consulant tussen projecten die gericht zijn op de verzekerings-, bank- en pensioensector. Dit stelt je in staat om je te verdiepen in de verschillende sectoren en te ontdekken waar je interesses liggen. Samen met collega's van het FS-team (en competentieteams) werk je naar een succesvol resultaat.\" Iris Böhm (Consultant Financial Services) Job Requirements Wat breng je mee: - MSc-diploma, bij voorkeur in de richting van Business, Finance, Econometrie, Economie, Bedrijfskunde, Technology of een vergelijkbare studie; - Uitstekende Nederlandse en Engelse communicatieve vaardigheden, vanwege klantbehoeften; - Uitstekende analytische vaardigheden; - Je kunt – en wilt – werken in een multidisciplinair team; - Je hebt een ondernemende instelling; - Je hebt een topsportmentaliteit; we zoeken talent dat continu beter wil worden. Wat wij jou bieden: - Werken bij een Great Place to Work met een prettige sfeer en enthousiaste collega's die je ondersteunen; - Mooie kans om een actieve bijdrage te leveren aan de verdere (internationale) groei van de organisatie; - Een bruto maandsalaris tussen de € 3.100,- en € 3.500,- op basis van 40 uur exclusief vakantiegeld (vakantiegeld wordt maandelijkse uitbetaald); - Auto van de zaak/goede mobiliteitsregeling; - Royale bonusregeling; - De mogelijkheid om parttime (32 uur) te werken, minimaal 4 dagen per week; - We ondersteunen incidenteel werken in het buitenland voor maximaal 4 weken per jaar; - 25 vakantiedagen met de mogelijkheid om meer op te nemen; - De mogelijkheid om na 3 jaar dienstverband een sabbatical op te nemen; - IG&H faciliteert een Healthy Human programma, waarbij je begeleiding krijgt bij alle aanpassingen in het leven, zoals het krijgen van een kind of mantelzorger zijn voor een ziek familielid. Waarom IG&H? IG&H transformeert toonaangevende bedrijven in de gezondheidszorg, retail en financiële sectoren. Samen met onze wereldklasse technologiepartners helpen we onze klanten vooruit te komen en relevant te blijven, met inzichtelijk advies, geweldig ontwerp en ongeëvenaarde digitale platforms. Onze uitzonderlijke resultaten komen voort uit het succesvol afstemmen van mensen, bedrijfsvoering en technologie. Met meer dan 650 getalenteerde collega’s aan boord, mensen die veranderingen en uitdagingen echt omarmen, hebben we een unieke cultuur gecreëerd die zowel hoog durft als hoog zorgt. We trekken buitengewone mensen aan en inspireren hen om de grenzen te verleggen voor zichzelf en onze klanten. Wat betekent dat voor jou? Enerzijds is dit, als deze vacature bij je past, een geweldige plek om te werken. We hebben zeer tevreden medewerkers en klanten (NPS > 60) en groeien met dubbele cijfers, met het oog op verdere internationale uitbreiding. We staan nog maar aan het begin van dit spannende avontuur. Waarom zou je er geen deel van uitmaken? Voor meer informatie n eem contact op met Veerle Schim van der Loeff (Recruite",
+   "applicants": 47,
+   "publisher": "LinkedIn",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": true,
+   "traineeship": false,
+   "short_desc": "Job Description Wil je je carrière een goede kickstart geven door te starten in consultancy? Als Business Analyst Financial Services bij IG&H maak je impact bij toonaangevende, financiële dienstverleners en organisaties in Nederland. Je helpt deze organisaties om in te spelen op nieuwe...",
+   "benefits": [
+    "Opleidingsbudget",
+    "Pensioen",
+    "32-36 uur",
+    "Bonus",
+    "Coaching"
+   ],
+   "skills": [
+    "AI",
+    "Consultancy",
+    "Requirements"
+   ],
+   "lang": "nl",
+   "linkedin": true,
+   "unrealistic_hint": false,
+   "first_seen": "2027-01-02T18:15:49.364541+00:00",
+   "match": {
+    "is_junior": true,
+    "score": 50,
+    "matched_skills": [],
+    "missing_realistic": [
+     "Consultancy-ervaring in de financiële sector"
+    ],
+    "ignored_unrealistic": [],
+    "reason": "Je sterke communicatieve vaardigheden passen bij consultancy, maar je mist de focus op de financiële sector.",
+    "local_score": 53,
+    "ai": true,
+    "check": false,
+    "visible": false
+   }
+  },
+  {
+   "id": "d6cab97cf5c6",
+   "source": "LinkedIn",
+   "title": "Consultant Tech Advisory | Sofy GRC",
+   "company": "KPMG Nederland",
+   "location": "Amstelveen, North Holland, Netherlands",
+   "remote": false,
+   "posted_at": "2027-01-02T00:00:00+00:00",
+   "url": "https://nl.linkedin.com/jobs/view/consultant-tech-advisory-sofy-grc-at-kpmg-nederland-4492192241?position=4&pageNum=0&refId=zw1611RchJ%2BYH2q%2FSY9Weg%3D%3D&trackingId=DR5o3rHyVvdgDv1PJ08YHQ%3D%3D",
+   "salary": null,
+   "tags": [
+    "Not Applicable",
+    "Financial Services"
+   ],
+   "full_text": "Als consultant help je organisaties bij het oplossen van complexe vraagstukken door technologie, data en domeinkennis samen te brengen. Jouw uitdagingen - Organisaties helpen bij het digitaliseren en automatiseren van Governance, Risk & Compliance processen. - Data, automatisering en AI inzetten om processen efficiënter en effectiever te maken. - SoD-analyses, risicoassessments en control frameworks ondersteunen met data en technologie. - Workshops faciliteren en klantbehoeften vertalen naar concrete oplossingen op basis van low-code technologie. - Samenwerken met klanten en collega's aan innovatieve GRC-oplossingen. - Bijdragen aan de verdere ontwikkeling van het Sofy-platform en nieuwe proposities. Dit neem jij mee - Een afgeronde WO-master, bijvoorbeeld in Bedrijfskunde, Business Information Management, Data & Analytics, Informatiekunde, Economie, Technology Management of een vergelijkbare studie. - Interesse in technologie, data, AI en hoe organisaties deze inzetten om risico's te beheersen en processen te verbeteren. - Een ondernemende instelling en de motivatie om mee te bouwen aan innovatieve oplossingen en proposities. - Sterke analytische vaardigheden en het vermogen om informatie snel te structureren en verbanden te leggen. - Goede communicatieve vaardigheden en een professionele houding richting klanten en collega's. - Affiniteit met IT en digitale technologie. Ervaring met SQL, Python of andere programmeertalen en data-analysetools is een pre maar geen vereiste - Goede beheersing van de Nederlandse en Engelse taal. Twijfel je of je moet solliciteren omdat je niet aan alle vereisten voldoet? Als deze functie je aanspreekt en je jezelf herkent in het profiel, dan horen we graag van je. Omdat wij geloven dat talent op veel verschillende manieren groeit en tot uiting komt. Wat ga je doen? Als Consultant binnen het KPMG Sofy GRC team help je organisaties om risico's beter te beheersen, compliance te versterken en bedrijfsprocessen slimmer te organiseren met behulp van technologie, data en AI. Je werkt op het snijvlak van business, risk en technologie en vertaalt complexe vraagstukken naar praktische en geautomatiseerde oplossingen die direct waarde opleveren voor klanten. Samen met klanten analyseer je processen en ontwerp je oplossingen op het KPMG Sofy-platform. Je helpt organisaties bij onderwerpen zoals Governance, Risk & Compliance (GRC), Internal Control, Segregation of Duties (SoD), Risk Management, Third Party Risk Management, Audit Management en Continuous Control Monitoring. Daarbij draag je niet alleen advies aan, maar realiseer je ook daadwerkelijk oplossingen die door klanten worden gebruikt in hun dagelijkse werkzaamheden. Je werkt nauw samen met klanten om processen te digitaliseren, controls te automatiseren op basis van data en managementinformatie inzichtelijk te maken. Afhankelijk van je interesses en ervaring houd je je bezig met workshops, procesanalyses, configuratie van oplossingen, data-analyses, implementaties en het begeleiden van verandertrajecten. Binnen het Sofy GRC team krijg je de mogelijkheid om te werken aan innovatieve oplossingen waarin low-code technologie, data analytics en AI samenkomen. Je werkt voor toonaangevende nationale en internationale organisaties in uiteenlopende sectoren, zoals financiële dienstverlening, industrie, retail en de publieke sector. Je maakt onderdeel uit van een ondernemend en groeiend team waarin technologie, innovatie en inhoudelijke expertise samenkomen. Hier krijg je veel ruimte om initiatief te nemen, nieuwe proposities te ontwikkelen en mee te bouwen aan de verdere groei van het KPMG Sofy-platform. Geïnteresseerd? Kijk verder op de pagina van ons team: https://www.kpmgsofy.com/ Dit bieden wij - Brutomaandsalaris tussen € 3.245,- en € 3.965,- afhankelijk van je werkervaring. - Winstuitkering, een vaste onkostenvergoeding en een thuiswerkvergoeding. - Een flexibel pensioen zonder verplichte eigen bijdrage. - 30 vakantiedagen (op fulltime basis) en de mogelijkheid om meer dagen te kopen of je vakantiedagen te verkopen. - Bij KPMG werken we hybride, dus een combinatie van zowel thuis, bij de klant als op kantoor. - Een volledig ingerichte thuiswerkplek. - Een leaseauto met NS business kaart of een mobiliteitsregeling. - Een laptop en iPhone - Een uitgebreid aanbod van trainingen en opleidingen die bijdragen aan jouw professionele en persoonlijke ontwikkeling. - Diversiteitsnetwerken op het gebied van pride, gender, ability, cultural diversity en generations die regelmatig verschillende activiteiten organiseren om verschil te vieren! - Aandacht voor vitaliteit! Sporten op het kantoor in Amstelveen of korting op een sportschool bij jou in de buurt én toegang tot coaching, gezondheids- en vitaliteitprogramma’s. - ‘Together’ is één van onze kernwaarden. Je kunt dus rekenen op verschillende sociale activiteiten zoals teamuitjes, borrels en evenementen samen met je collega’s. Sollicitatieprocedure Stap 1. Jouw sollicitatie Heb je gesolliciteerd? Wat leuk dat je interesse hebt in werken bij KPMG. Na je sollicitatie belt een van onze recruiters jou voor een korte kennismaking en om te kijken of de functie bij jou zou passen. In dit gesprek heb jij ook de mogelijkheid om een aantal vragen te stellen die je misschien nog hebt. Stap 2. Het eerste gesprek Na de kennismaking nodigen wij jou uit voor het eerste gesprek en tegelijkertijd ook voor de KPMG Talent Pitch. In de Talent Pitch leren wij jou niet alleen kennen, maar leer jij ons ook beter kennen door een rondleiding in de wereld van KPMG. Je vult tijdens de pitch een persoonlijkheidsvragenlijst in en je maakt een capaciteitentest. Het eerste gesprek is met een recruiter en in sommige gevallen is er ook direct al een collega van de betreffende afdeling bij het gesprek aanwezig. Dit gesprek is een wederzijdse kennismaking, waarbij jij dus ook de kans krijgt om alle vragen die je waarschijnlijk hebt te stellen. Stap 3. Vervolg gesprek Vond je het een positief gesprek en ben j",
+   "applicants": 25,
+   "publisher": "LinkedIn",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": false,
+   "traineeship": false,
+   "short_desc": "Als consultant help je organisaties bij het oplossen van complexe vraagstukken door technologie, data en domeinkennis samen te brengen. Jouw uitdagingen - Organisaties helpen bij het digitaliseren en automatiseren van Governance, Risk & Compliance processen. - Data, automatisering en AI inzetten om...",
+   "benefits": [
+    "Thuiswerken",
+    "Opleidingsbudget",
+    "Leaseauto",
+    "Pensioen",
+    "Laptop",
+    "Reiskosten",
+    "Coaching"
+   ],
+   "skills": [
+    "Python",
+    "SQL",
+    "AI"
+   ],
+   "lang": "nl",
+   "linkedin": true,
+   "unrealistic_hint": false,
+   "first_seen": "2027-01-02T18:15:49.364541+00:00",
+   "match": {
+    "is_junior": true,
+    "score": 65,
+    "matched_skills": [
+     "Python",
+     "SQL"
+    ],
+    "missing_realistic": [
+     "WO-masteropleiding",
+     "Ervaring met GRC-processen"
+    ],
+    "ignored_unrealistic": [],
+    "reason": "Je hebt je hbo-bachelor behaald in plaats van een wo-master, maar je technische affiniteit sluit wel aan.",
+    "local_score": 100,
+    "ai": true,
+    "check": false,
+    "visible": true
+   }
+  },
+  {
+   "id": "85522b9e82d2",
+   "source": "LinkedIn",
+   "title": "Junior Consultant Business of Technology Strategy",
+   "company": "Deloitte",
+   "location": "Amsterdam, North Holland, Netherlands",
+   "remote": false,
+   "posted_at": "2027-01-02T00:00:00+00:00",
+   "url": "https://nl.linkedin.com/jobs/view/junior-consultant-business-of-technology-strategy-at-deloitte-4506017795?position=1&pageNum=0&refId=zw1611RchJ%2BYH2q%2FSY9Weg%3D%3D&trackingId=1PeGkZHhnrQbQNWBEH8xLw%3D%3D",
+   "salary": null,
+   "tags": [
+    "Not Applicable",
+    "Business Consulting and Services"
+   ],
+   "full_text": "De rol in het kort Ondersteun klanten bij het herdefiniëren van hun IT-strategie en de bijbehorende IT-organisatie, met als doel hen technologisch klaar te maken voor de toekomst. Bij Deloitte. Benefits - Je deelt bij ons mee in de winst, boven op een vast salaris. - Altijd blijven groeien met ons development program. - Flexibele werktijden en hybride werken, afgestemd op je team en je klantverplichtingen. - 26 vakantiedagen per jaar bij een fulltime dienstverband en de mogelijkheid om extra dagen in te kopen. - Parttime (32 uur) of fulltime (40 uur) werken. - Ruil 3 nationale feestdagen voor 3 niet-nationale feestdagen, als je wilt. - Een tijd-voor-tijdregeling. Gebruik de tijd die je op het ene moment meer maakt op momenten die er voor jou toe doen. - De mogelijkheid om minimaal 2 maanden op sabbatical te gaan. - Een goede mobiliteitsregeling: de keuze uit verschillende opties zoals een leaseauto, reizen met het OV, een cash budget of een combinatie daarvan. - Vergoeding om je thuiswerkplek op een ergonomisch verantwoorde manier in te richten én een internetvergoeding. - De mogelijkheid om gebruik te maken van 55 uur oppasdienst per kalenderjaar, als jouw kind 12 jaar of jonger is. - Een laptop en iPhone. De iPhone mag je ook privé gebruiken. - Een pensioenregeling waarbij je eigen bijdrage slechts 2% is. - Mogelijkheid om deel te nemen aan de collectieve zorgkostenregeling. - Fiscaal voordelige regelingen, zoals bedrijfsfitness, het aanschaffen van een fiets tegen bruto salaris of de mogelijkheid om een fiets te leasen. - Een maandelijks budget waarmee je keuzes kunt maken in flexibele arbeidsvoorwaarden, zoals extra vakantiedagen of het financieren van een fietsplan. - Zes weken volledig betaald geboorteverlof voor traditionele huishoudens en regenbooggezinnen. Meer over benefits What's in it for you? - Je deelt bij ons mee in de winst, boven op een vast salaris. - Altijd blijven groeien met ons development program. - Flexibele werktijden en hybride werken, afgestemd op je team en je klantverplichtingen. - 26 vakantiedagen per jaar bij een fulltime dienstverband en de mogelijkheid om extra dagen in te kopen. - Parttime (32 uur) of fulltime (40 uur) werken. - Ruil 3 nationale feestdagen voor 3 niet-nationale feestdagen, als je wilt. - Een tijd-voor-tijdregeling. Gebruik de tijd die je op het ene moment meer maakt op momenten die er voor jou toe doen. - De mogelijkheid om minimaal 2 maanden op sabbatical te gaan. - Een goede mobiliteitsregeling: de keuze uit verschillende opties zoals een leaseauto, reizen met het OV, een cash budget of een combinatie daarvan. - Vergoeding om je thuiswerkplek op een ergonomisch verantwoorde manier in te richten én een internetvergoeding. - De mogelijkheid om gebruik te maken van 55 uur oppasdienst per kalenderjaar, als jouw kind 12 jaar of jonger is. - Een laptop en iPhone. De iPhone mag je ook privé gebruiken. - Een pensioenregeling waarbij je eigen bijdrage slechts 2% is. - Mogelijkheid om deel te nemen aan de collectieve zorgkostenregeling. - Fiscaal voordelige regelingen, zoals bedrijfsfitness, het aanschaffen van een fiets tegen bruto salaris of de mogelijkheid om een fiets te leasen. - Een maandelijks budget waarmee je keuzes kunt maken in flexibele arbeidsvoorwaarden, zoals extra vakantiedagen of het financieren van een fietsplan. - Zes weken volledig betaald geboorteverlof voor traditionele huishoudens en regenbooggezinnen. Be the true you Je bent scherp, analytisch en ambitieus. Bij Deloitte adviseer je topbedrijven op het gebied van groei, innovatie en strategie. Je ziet oneindig veel kansen voor je klanten. Als bedrijfskundig en IT-talent heb je ervaring en interesse in IT-afdelingen van organisaties, en kan dit vertalen naar een bedrijfskundige context. Verder heb je voor deze vacature Junior Consultant BoTA: - Een afgeronde (technische) universitaire Masteropleiding; zoals Management of Technology, Business Information Management, Information Science, Computer Science, of een andere master met sterk technisch component, OF een relevante masteropleiding met een sterke affiniteit voor IT. - Affiniteit en ervaring met werken in een team (zowel met een klant als interne collega’s); - Uitstekende communicatieve skills en analytische vaardigheden; - De skills om problemen goed te kunnen structureren en oplossingen te bedenken, én de wil om deze te realiseren; - Grote passie en interesse voor IT, die terug te zien is in je studie, commissie of werkervaring; - Een groot verantwoordelijkheidsgevoel, veel ambitie, en sta je open om te leren; - Een uitstekende beheersing van de Nederlandse en Engelse taal, in woord en geschrift. Je cv en motivatiebrief ontvangen wij daarom ook graag in Engels. What impact will you make? Als Junior Consultant Business of Technology help je (internationale) bedrijven hun technologie organisatie, de organisatie binnen klanten onder de CIO/CTO, opnieuw vorm te geven en toekomstbestendig te maken. Dit doe je samen met een team van Deloitte experts, en werk je in intensieve trajecten aan het oplossen van de complexe vraagstukken die een CIO/CTO bezig houden. Hierbij helpen we klanten om relevante ontwikkelingen in de markt én op het gebied van technologie te vertalen naar een specifieke en waarde-toevoegende strategie. Het BoTA team, dat uit zo’n 35 collega’s bestaat, richt zich met name op het ontwikkelen van de technologie strategie en -visie, en hoe de klant deze in hun technologie organisatie kan laten landen (het ontwerpen van het Technology Operating Model). Projecten variëren van o.a. het definiëren van IT-strategieën, het uitvoeren van IT-assessments, ontwerpen van het technology operating models, en het ontwerpen van IT-sourcing modellen. How do you do this? Als junior consultant binnen het Business of Technology Strategy team zal jij: - Werken op het snijvlak van business en IT; - De impact identificeren die nieuwe ontwikkelingen op de organisatie van de klant kunnen hebben en hen helpen strategieën te ontwikkele",
+   "applicants": 25,
+   "publisher": "LinkedIn",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": true,
+   "traineeship": false,
+   "short_desc": "De rol in het kort Ondersteun klanten bij het herdefiniëren van hun IT-strategie en de bijbehorende IT-organisatie, met als doel hen technologisch klaar te maken voor de toekomst. Bij Deloitte. Benefits - Je deelt bij ons mee in de winst, boven op een vast salaris. - Altijd blijven groeien met ons...",
+   "benefits": [
+    "Thuiswerken",
+    "Leaseauto",
+    "Pensioen",
+    "32-36 uur",
+    "Laptop",
+    "Flexibele uren"
+   ],
+   "skills": [
+    "Consultancy",
+    "Engels"
+   ],
+   "lang": "nl",
+   "linkedin": true,
+   "unrealistic_hint": false,
+   "first_seen": "2026-12-16T12:18:57.856641+00:00",
+   "match": {
+    "is_junior": true,
+    "score": 75,
+    "matched_skills": [
+     "Nederlands",
+     "Engels"
+    ],
+    "missing_realistic": [
+     "strategische IT-advieservaring"
+    ],
+    "ignored_unrealistic": [],
+    "reason": "Je hbo-diploma en klantgerichte ervaring sluiten goed aan bij een junior rol in IT-strategie.",
+    "local_score": 30,
+    "ai": true,
+    "check": true,
+    "visible": true
+   }
+  },
+  {
+   "id": "0e3db3a9eeae",
+   "source": "LinkedIn",
+   "title": "Robot Software Engineer",
+   "company": "deBanenSite",
+   "location": "Tilburg, North Brabant, Netherlands",
+   "remote": false,
+   "posted_at": "2027-01-02T00:00:00+00:00",
+   "url": "https://nl.linkedin.com/jobs/view/robot-software-engineer-at-debanensite-4507115977?position=5&pageNum=0&refId=WzJQZhfm5S1xNaYnIYLRdQ%3D%3D&trackingId=Iw%2FXJSWh5wm4rQrJHtAyvg%3D%3D",
+   "salary": null,
+   "tags": [
+    "Not Applicable",
+    "Information Services"
+   ],
+   "full_text": "Bedrijfsomschrijving Locatie: Tilburg. In Tilburg is deze organisatie actief in hightech industriële robotica en automatisering. De werkzaamheden richten zich op het ontwerpen, assembleren en programmeren van robottoepassingen en op het simuleren, testen en in bedrijf stellen van complete systemen. Daarmee omvat het werk zowel softwarematige als praktische technische activiteiten. Binnen het kleine team werken medewerkers aan verschillende onderdelen van robottoepassingen, van technisch ontwerp en tekenwerk tot assemblage en besturingssoftware. Ook het overdragen van kennis aan klanten hoort bij de werkzaamheden: medewerkers verzorgen trainingen op locatie bij klanten. De organisatie biedt begeleiding en training tijdens het werk, aangevuld met klassikale en online trainingen. Medewerkers kunnen zo kennis opbouwen terwijl zij betrokken zijn bij het ontwerp, de programmering en het testen van toepassingen. De functie brengt meerdere stappen samen, van het eerste ontwerp tot het in bedrijf stellen van complete systemen. Ook klanttrainingen maken deel uit van die werkzaamheden. De combinatie van engineering, assemblage, software en klantgerichte uitleg geeft de rol een breed technisch karakter. De medewerkers werken in een klein team en dragen bij aan de verschillende activiteiten rond robottoepassingen. De organisatie is actief binnen de hightech industriële robotica en automatisering. Wil jij in regio Tilburg tot €4800 verdienen als Robot Software Engineer? Solliciteer dan direct! Functie-inhoud - Als Robot Software Engineer ben je verantwoordelijk voor het ontwerpen, bouwen en programmeren van robottoepassingen - Als Robot Software Engineer ontwerp en teken je robottoepassingen technisch - Je assembleert de robottoepassingen en schrijft de besturingssoftware - Je simuleert en test complete systemen - Als Robot Software Engineer stel je complete systemen in bedrijf - Je verzorgt trainingen bij klanten op locatie Functie-eisen - Je hebt een technische opleiding op mbo+- of hbo-niveau in Werktuigbouwkunde of Mechatronica - Je hebt enige ervaring met het programmeren van industriële robots en cobots - Je hebt kennis van 2 D- en 3 D-tekenpakketten - Je bent 40 uur per week beschikbaar, flexibel, stressbestendig en bereid om naar het buitenland te reizen - Je hebt een rijbewijs B en eventueel een VCA Basisveiligheidscertificaat - Je beheerst het Nederlands en Engels, neemt verantwoordelijkheid en bent oplossingsgericht, creatief, leergierig en een aanpakker Wij Bieden - Salaris: €2.900 – €4.800 bruto per maand - Je werkt in een klein team - Begeleiding en training op de werkvloer, aangevuld met klassikale en online trainingen - 25 vakantiedagen, 8% vakantiegeld - Een goede pensioenregeling - Reiskostenvergoeding - Laptop en telefoon van de zaak - Volop mogelijkheden om jezelf te ontwikkelen en door te groeien",
+   "applicants": 25,
+   "publisher": "LinkedIn",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": false,
+   "traineeship": false,
+   "short_desc": "Bedrijfsomschrijving Locatie: Tilburg. In Tilburg is deze organisatie actief in hightech industriële robotica en automatisering. De werkzaamheden richten zich op het ontwerpen, assembleren en programmeren van robottoepassingen en op het simuleren, testen en in bedrijf stellen van complete systemen....",
+   "benefits": [
+    "Pensioen",
+    "Laptop",
+    "Reiskosten"
+   ],
+   "skills": [
+    "Engels",
+    "Nederlands"
+   ],
+   "lang": "nl",
+   "linkedin": true,
+   "unrealistic_hint": false,
+   "first_seen": "2027-01-02T18:15:49.364541+00:00",
+   "match": {
+    "is_junior": true,
+    "score": 55,
+    "matched_skills": [
+     "Python"
+    ],
+    "missing_realistic": [
+     "Ervaring met industriële robotica en hardware-assemblage"
+    ],
+    "ignored_unrealistic": [],
+    "reason": "Je hebt brede technische en klantgerichte vaardigheden, maar mist specifieke ervaring met robotica.",
+    "local_score": 50,
+    "ai": true,
+    "check": false,
+    "visible": true
+   }
+  },
+  {
+   "id": "51ea8c696569",
+   "source": "LinkedIn",
+   "title": "Junior Model Developer Pillar II",
+   "company": "Ayvens",
+   "location": "Amsterdam, North Holland, Netherlands",
+   "remote": false,
+   "posted_at": "2027-01-02T00:00:00+00:00",
+   "url": "https://nl.linkedin.com/jobs/view/junior-model-developer-pillar-ii-at-ayvens-4506037320?position=4&pageNum=0&refId=WzJQZhfm5S1xNaYnIYLRdQ%3D%3D&trackingId=DMCYIayaJ6eRKA6ux%2BpVbQ%3D%3D",
+   "salary": null,
+   "tags": [
+    "Not Applicable",
+    "Financial Services"
+   ],
+   "full_text": "At Ayvens, progress starts with you. Our ambitions to shape the future of sustainable mobility are powered by our talent. Join us, and get better with every move. At Ayvens we have an opening for a Junior Model Developer Pillar II. What are you going to do? As our new Junior Model Developer Pillar II , you will be responsible for supporting the development, implementation and monitoring of quantitative risk models across Ayvens’ risk framework. Working closely with experienced colleagues, you will contribute to modelling activities covering residual value risk, stress testing, credit risk economic capital and other key risk areas, while developing your expertise in advanced analytics, machine learning and model governance. Your Responsibilities Will Include - Supporting the development, implementation and governance of quantitative models across Ayvens' Pillar 2 risk framework. - Contributing to the enhancement of quantitative, machine learning and residual value pricing models. - Analysing portfolio and market data while ensuring data quality, traceability and consistency. - Building and maintaining Python and SQL workflows to support risk modelling activities. - Performing model testing, back-testing, sensitivity analysis and benchmarking exercises. - Monitoring model performance, investigating model outcomes and supporting remediation activities when needed. - Supporting model documentation, validation activities, audits and collaboration with Risk, Finance, Treasury, Asset Management and Data/IT teams. Who are we looking for? The ideal candidate has a strong quantitative mindset and a genuine interest in financial risk modelling, data analytics and machine learning. You enjoy solving complex problems, working with data and collaborating with stakeholders across different functions while continuously developing your technical expertise. You will have relevant experience in a similar role, internship or academic project, preferably holding a Master's degree in Quantitative Finance, Statistics, Mathematics, Econometrics, Data Science, Engineering or a related quantitative discipline. Knowledge of statistical modelling techniques and data analysis methods. Proficiency in Python and SQL, gained through professional, academic or personal projects. Strong Analytical And Problem-solving Skills With Attention To Detail. Interest in quantitative risk modelling, machine learning and financial risk management. Ability to communicate technical concepts clearly and work collaboratively with multiple stakeholders. Knowledge of version control tools and data management practices is considered an advantage. Fluency in English is required. What do we offer? We're on this journey together. By investing in professional growth, rewards and incentives, plus plenty of training and experience on the job, we create an inspiring environment for our colleagues that fosters high performance with positive impact. Enjoy comprehensive rewards and recognition. undefined Discover your talent. Benefit from a healthy, positive work atmosphere. Find a shared sense of belonging. Build a sustainable future. Make your Move at AyvensAyvens provides a unique opportunity: the chance to accelerate the transition to electric, lead the way to decarbonisation and shape the industry’s digital transformation. Behind the wheel, our people make the difference, driving us towards our ambitions. Ayvens is home to the best talent in the industry – so if you’re looking for a fulfilling career with positive impact, we’d love to discuss your opportunities with us!Ready to make your move at Ayvens? Join a global leader in sustainable mobility and follow @ayvens, @lifeatayvens, and Ayvens on LinkedIn to check out what’s happening at Ayvens! Our commitmentWe’re committed to building a culture where everyone can be themselves and where everyone gets an equal chance to make their journey count. If you’d like to learn more about our DE&I journey – and how you can contribute – please find out more on Career pages of our website. Why Ayvens? With over 3.1 million vehicles managed across more than 40 countries, we provide full-service leasing, flexible subscription services, fleet management services and multi-mobility solutions to customers of all sizes, including large corporates, SMEs, professionals, and private individuals. By leveraging our unique position to lead the way to net zero and further shape the digital transformation of the industry, we are well-positioned to meet the evolving mobility needs of our clients and provide them with the solutions they need to thrive. At Ayvens, we believe that our success is driven by our commitment to customer satisfaction. Our team is dedicated to delivering innovative solutions and technology-enabled services that help our customers focus on their everyday business. We’re committed to sustainable mobility and have made it a core part of our strategy. In everything we do, we’re guided by the principles of authenticity, curiosity, commitment and collaboration. We aim to foster an organisation that's diverse in people and ideas, where everyone can thrive and be themselves, no matter who they are. Join us on this exciting journey as we continue to enable the transformation towards large scale adoption of sustainable mobility and provide our customers with the solutions they need to succeed. Follow our page for the latest updates, news, and insights.",
+   "applicants": 31,
+   "publisher": "LinkedIn",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": true,
+   "traineeship": false,
+   "short_desc": "At Ayvens, progress starts with you. Our ambitions to shape the future of sustainable mobility are powered by our talent. Join us, and get better with every move. At Ayvens we have an opening for a Junior Model Developer Pillar II. What are you going to do? As our new Junior Model Developer Pillar...",
+   "benefits": [],
+   "skills": [
+    "Python",
+    "SQL",
+    "Machine learning",
+    "Data analyse",
+    "Engels"
+   ],
+   "lang": "en",
+   "linkedin": true,
+   "unrealistic_hint": false,
+   "first_seen": "2027-01-02T18:15:49.364541+00:00",
+   "match": {
+    "is_junior": true,
+    "score": 70,
+    "matched_skills": [
+     "Python",
+     "SQL"
+    ],
+    "missing_realistic": [
+     "Ervaring met kwantitatieve risicomodellen"
+    ],
+    "ignored_unrealistic": [],
+    "reason": "Je Python- en SQL-vaardigheden zijn sterk, maar je mist ervaring met risicomodellering.",
+    "local_score": 65,
+    "ai": true,
+    "check": false,
+    "visible": true
+   }
+  },
+  {
+   "id": "d960bcc86b23",
+   "source": "LinkedIn",
+   "title": "Junior Engineer next-generation Customer Solutions",
+   "company": "Deloitte",
+   "location": "Amsterdam, North Holland, Netherlands",
+   "remote": false,
+   "posted_at": "2027-01-02T00:00:00+00:00",
+   "url": "https://nl.linkedin.com/jobs/view/junior-engineer-next-generation-customer-solutions-at-deloitte-4506020669?position=1&pageNum=0&refId=WzJQZhfm5S1xNaYnIYLRdQ%3D%3D&trackingId=lG7lvwQLe6WigKooE%2B7ssQ%3D%3D",
+   "salary": null,
+   "tags": [
+    "Not Applicable",
+    "Business Consulting and Services"
+   ],
+   "full_text": "De rol in het kort Start in ons team en ontwikkel jezelf tot world-class Developer, Release Engineer, System Integrator of Architect. Bij Deloitte. Benefits - Je deelt bij ons mee in de winst, boven op een vast salaris. - Altijd blijven groeien met ons development program. - Flexibele werktijden en hybride werken, afgestemd op je team en je klantverplichtingen. - 26 vakantiedagen per jaar bij een fulltime dienstverband en de mogelijkheid om extra dagen in te kopen. - Parttime (32 uur) of fulltime (40 uur) werken. - Ruil 3 nationale feestdagen voor 3 niet-nationale feestdagen, als je wilt. - Een tijd-voor-tijdregeling. Gebruik de tijd die je op het ene moment meer maakt op momenten die er voor jou toe doen. - De mogelijkheid om minimaal 2 maanden op sabbatical te gaan. - Een goede mobiliteitsregeling: de keuze uit verschillende opties zoals een leaseauto, reizen met het OV, een cash budget of een combinatie daarvan. - Vergoeding om je thuiswerkplek op een ergonomisch verantwoorde manier in te richten én een internetvergoeding. - De mogelijkheid om gebruik te maken van 55 uur oppasdienst per kalenderjaar, als jouw kind 12 jaar of jonger is. - Een laptop en iPhone. De iPhone mag je ook privé gebruiken. - Een pensioenregeling waarbij je eigen bijdrage slechts 2% is. - Mogelijkheid om deel te nemen aan de collectieve zorgkostenregeling. - Fiscaal voordelige regelingen, zoals bedrijfsfitness, het aanschaffen van een fiets tegen bruto salaris of de mogelijkheid om een fiets te leasen. - Een maandelijks budget waarmee je keuzes kunt maken in flexibele arbeidsvoorwaarden, zoals extra vakantiedagen of het financieren van een fietsplan. - Zes weken volledig betaald geboorteverlof voor traditionele huishoudens en regenbooggezinnen. Meer over benefits What's in it for you? - Je deelt bij ons mee in de winst, boven op een vast salaris. - Altijd blijven groeien met ons development program. - Flexibele werktijden en hybride werken, afgestemd op je team en je klantverplichtingen. - 26 vakantiedagen per jaar bij een fulltime dienstverband en de mogelijkheid om extra dagen in te kopen. - Parttime (32 uur) of fulltime (40 uur) werken. - Ruil 3 nationale feestdagen voor 3 niet-nationale feestdagen, als je wilt. - Een tijd-voor-tijdregeling. Gebruik de tijd die je op het ene moment meer maakt op momenten die er voor jou toe doen. - De mogelijkheid om minimaal 2 maanden op sabbatical te gaan. - Een goede mobiliteitsregeling: de keuze uit verschillende opties zoals een leaseauto, reizen met het OV, een cash budget of een combinatie daarvan. - Vergoeding om je thuiswerkplek op een ergonomisch verantwoorde manier in te richten én een internetvergoeding. - De mogelijkheid om gebruik te maken van 55 uur oppasdienst per kalenderjaar, als jouw kind 12 jaar of jonger is. - Een laptop en iPhone. De iPhone mag je ook privé gebruiken. - Een pensioenregeling waarbij je eigen bijdrage slechts 2% is. - Mogelijkheid om deel te nemen aan de collectieve zorgkostenregeling. - Fiscaal voordelige regelingen, zoals bedrijfsfitness, het aanschaffen van een fiets tegen bruto salaris of de mogelijkheid om een fiets te leasen. - Een maandelijks budget waarmee je keuzes kunt maken in flexibele arbeidsvoorwaarden, zoals extra vakantiedagen of het financieren van een fietsplan. - Zes weken volledig betaald geboorteverlof voor traditionele huishoudens en regenbooggezinnen. Be the true you Natuurlijk ontdek je voortdurend nieuwe manieren om moeilijke problemen op te lossen en wil je tot de kern van het echte probleem van de klant komen. Maar het allerbelangrijkste is dat je de ware jij bent. De enige echte jij. Met jouw persoonlijke sterktes, kijk op de wereld en unieke persoonlijkheid. Voor de functie van Junior Engineer binnen ons Customer team heb je de volgende kwalificaties nodig: - Een diploma in het universitair onderwijs op het gebied van Computer Science, Software Engineering/Development, Artificial Intelligence, of andere relevante formele onderwijservaring. - Ervaring met programmeertalen zoals Python, Apex (zeer vergelijkbaar met Java), JavaScript, SQL, HTML en CSS. - Vaardigheid in Git-versiebeheer, inclusief branching-strategieën (feature branches, main/develop), commit-hygiene, en merge-management, aangevuld met basiskennis van CI/CD-pipelines voor productie-deployments. - Kennis van en ervaring met methoden en technieken zoals Salesforce, Mendix, en Agile/SCRUM zijn een pluspunt. Alle kandidaten krijgen support en trainingen in Salesforce en Agile/SCRUM methoden, afgestemd op de kennis en ervaring die je al hebt. - Je wordt enthousiast van het oplossen van complexe puzzels en je hebt gedemonstreerde interesse in IT/Technologie en procesoptimalisatie, met bijzondere focus op het implementeren van geavanceerde AI-technologieën (GenAI, Conversational AI, Voice Assistants) voor klantgerichte oplossingen. - Wij werken met klanten en teams over de hele wereld. Een uitstekende beheersing van de Nederlandse en Engelse taal in woord en geschrift is een vereiste. What impact will you make? Bij ons Customer team bouwen we de toekomst van sales en service. We ontwerpen en implementeren next-generation, digitally enabled capabilities die welbekende bedrijven transformeren. Met cutting-edge technologieën zoals Salesforce en MuleSoft als ons arsenaal, vertalen we complexe bedrijfsuitdagingen in elegante technische oplossingen. Jij bent de katalysator van deze transformatie: je schrijft code, configureert systemen en fungeert als technisch sparringpartner voor onze klanten. Tegelijk groei je voortdurend via ons Delivery Excellence Program—een intensief ecosysteem van trainingen, kennisdelingssessies en certificeringen die je naar het volgende level tillen. Wil je graag meer weten over Deloitte Digital? Bezoek onze pagina of neem een kijkje op onze LinkedIn . How do you do this? We zijn op zoek naar een nieuwe Junior Engineer om ons bestaande en gevestigde Engineering team te versterken om klantgerichte digitale oplossingen te ontwikkelen o",
+   "applicants": 25,
+   "publisher": "LinkedIn",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": true,
+   "traineeship": false,
+   "short_desc": "De rol in het kort Start in ons team en ontwikkel jezelf tot world-class Developer, Release Engineer, System Integrator of Architect. Bij Deloitte. Benefits - Je deelt bij ons mee in de winst, boven op een vast salaris. - Altijd blijven groeien met ons development program. - Flexibele werktijden en...",
+   "benefits": [
+    "Thuiswerken",
+    "Opleidingsbudget",
+    "Leaseauto",
+    "Pensioen",
+    "32-36 uur",
+    "Laptop",
+    "Flexibele uren"
+   ],
+   "skills": [
+    "Python",
+    "Java",
+    "JavaScript",
+    "SQL",
+    "HTML",
+    "CSS",
+    "Git",
+    "CI/CD",
+    "Agile",
+    "AI",
+    "LLM",
+    "Consultancy"
+   ],
+   "lang": "nl",
+   "linkedin": true,
+   "unrealistic_hint": false,
+   "first_seen": "2026-12-16T12:18:57.856641+00:00",
+   "match": {
+    "is_junior": true,
+    "score": 80,
+    "matched_skills": [
+     "Python",
+     "JavaScript",
+     "Java",
+     "C# / .NET",
+     "Git / Bitbucket"
+    ],
+    "missing_realistic": [],
+    "ignored_unrealistic": [],
+    "reason": "Je brede technische achtergrond in meerdere programmeertalen sluit naadloos aan bij een brede junior startrol.",
+    "local_score": 82,
+    "ai": true,
+    "check": false,
+    "visible": true
+   }
+  },
+  {
+   "id": "7f004599a458",
+   "source": "LinkedIn",
+   "title": "Software Engineer",
+   "company": "Working Quarter",
+   "location": "Rotterdam, South Holland, Netherlands",
+   "remote": false,
+   "posted_at": "2027-01-02T00:00:00+00:00",
+   "url": "https://nl.linkedin.com/jobs/view/software-engineer-at-working-quarter-4507155171?position=3&pageNum=0&refId=WzJQZhfm5S1xNaYnIYLRdQ%3D%3D&trackingId=ND7KiT5h%2FDilrsNv1OxP8g%3D%3D",
+   "salary": null,
+   "tags": [
+    "Associate",
+    "Accounting"
+   ],
+   "full_text": "Working Quarter prepares monthly financial reports and the close schedules behind them for businesses in the United States. We are a small accounting firm based in Philadelphia, and we work alongside each client's existing bookkeeping. Our services are monthly financials, close support and controller work. What this job covers This is a Software Engineer role, full-time and permanent, remote from anywhere in the Netherlands. You join our own team, which builds and maintains the scripts and small internal tools that keep the reporting calendar moving. Our colleagues are in Philadelphia, so you will work across locations and some overlap with United States working hours is expected. The role sits on the reporting side of the firm, where the close calendar, the schedules and the monthly report pack are produced. Each month - Maintain the scripts that build report packs from exported trial balances - Check ledger exports arrive complete and in the expected format - Fix failures in the bank reconciliation and schedule workflows - Add comparatives and commentary blocks to the report templates - Review log output with the accounting team on the close calendar - Write short notes on what changed in each release To be considered - Basic programming in Python or a similar language, from studies, an internship or a side project - Comfort reading and writing SQL against a relational database - Some experience with spreadsheets: formulas, lookups and pivots - Familiarity with Git, enough to work on a branch and open a pull request A plus - Exposure to accounting data, such as trial balances or bank statements - A degree in computer science, accounting or a related field - Previous work in a small team or at a firm that runs a recurring deadline Working Quarter Working Quarter prepares monthly financial reports and the close schedules behind them for businesses in the United States. The firm is based in Philadelphia and works alongside each client's existing bookkeeping. Working Quarter is an equal opportunity employer and considers applicants for all roles without regard to race, color, religion, sex, national origin, age, disability or any other protected status.",
+   "applicants": 36,
+   "publisher": "LinkedIn",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": true,
+   "traineeship": false,
+   "short_desc": "Working Quarter prepares monthly financial reports and the close schedules behind them for businesses in the United States. We are a small accounting firm based in Philadelphia, and we work alongside each client's existing bookkeeping. Our services are monthly financials, close support and...",
+   "benefits": [
+    "Thuiswerken"
+   ],
+   "skills": [
+    "Python",
+    "SQL",
+    "Git"
+   ],
+   "lang": "en",
+   "linkedin": true,
+   "unrealistic_hint": false,
+   "first_seen": "2027-01-02T18:15:49.364541+00:00",
+   "match": {
+    "is_junior": true,
+    "score": 90,
+    "matched_skills": [
+     "Python",
+     "SQL",
+     "Git"
+    ],
+    "missing_realistic": [],
+    "ignored_unrealistic": [],
+    "reason": "Je Python-, SQL- en Git-vaardigheden sluiten uitstekend aan bij deze software engineeringfunctie.",
+    "local_score": 100,
+    "ai": true,
+    "check": false,
+    "visible": true
+   }
+  },
+  {
+   "id": "22e6e27025f2",
+   "source": "LinkedIn",
+   "title": "Customer Operations Engineer",
+   "company": "Eurofiber",
+   "location": "Maarssen, Utrecht, Netherlands",
+   "remote": false,
+   "posted_at": "2027-01-02T00:00:00+00:00",
+   "url": "https://nl.linkedin.com/jobs/view/customer-operations-engineer-at-eurofiber-4508206031?position=12&pageNum=0&refId=JzGXyNK91MPKEOhcA1vPiA%3D%3D&trackingId=AOR1VAJrAk86ErNbNDImbg%3D%3D",
+   "salary": null,
+   "tags": [
+    "Associate",
+    "Telecommunications"
+   ],
+   "full_text": "Vacatureomschrijving Functieomschrijving Wil je werk doen dat ertoe doet en doorgroeien naar een rol als cloud engineer? Als Customer Operations Engineer combineer je direct klantcontact met praktische technische ondersteuning voor ons private cloudplatform, Kubernetes, Microsoft Azure publieke clouddiensten, DCspine, passieve DWDM en Hybrid Cloud Gateway. Of je nu een telefoontje beantwoordt, een alert opvolgt of klanten op de hoogte houdt tijdens een storing: je helpt klanten naar een oplossing en zorgt dat vitale infrastructuur betrouwbaar blijft draaien. Je hebt inzicht in de verschillen tussen onze producten en de motivatie om je technische vaardigheden verder te ontwikkelen. Jouw team Onze Cloud Operations-organisatie bestaat uit drie teams: Design, Build en Run. Je maakt deel uit van Customer Operations binnen het Run-team: het eerste aanspreekpunt voor klanten met vragen, incidenten en serviceverzoeken. Samen beheer je binnenkomende telefoontjes, monitoring alerts en de wachtrij met supporttickets, los je problemen op binnen jouw bevoegdheid en schakel je waar nodig specialistische collega’s in. Je blijft betrokken bij de opvolging, zodat klanten weten wat er gebeurt en wat ze kunnen verwachten. Belangrijkste verantwoordelijkheden - Klantgesprekken aannemen, gerichte vragen stellen en technische informatie in duidelijke, praktische taal uitleggen. - Incidenten en serviceverzoeken registreren en classificeren in ons support- en ticketing systeem, met vastlegging van symptomen, getroffen diensten, impact voor de klant en de vervolgactie. - Binnenkomende alerts monitoren, onderzoeken wat ze betekenen en passende actie ondernemen. Onderscheid maken tussen gebeurtenissen die opvolging vragen en problemen die klantdiensten raken. - Een eerste onderzoek uitvoeren naar problemen binnen onze cloud- en connectiviteitsproducten, op basis van monitoringinformatie, logs en gedocumenteerde procedures. Problemen oplossen binnen je kennis en bevoegdheden en waar nodig specialistische collega’s inschakelen. - Openstaande tickets, prioriteiten en afgesproken responstijden bijhouden. Klanten en collega’s opvolgen, de voortgang vastleggen en controleren of elk ticket een duidelijke vervolgstap heeft. - Complexe problemen escaleren naar de juiste specialisten met bruikbare diagnostische informatie, en de communicatie en opvolging richting de klant blijven coördineren. - Verantwoordelijk zijn voor klantupdates bij incidenten die meerdere klanten raken. Bevestigde informatie verzamelen bij de engineers die aan het probleem werken en de impact, voortgang en het volgende updatemoment duidelijk en consistent communiceren, volgens het incidentcommunicatieproces. - Statuspagina’s bijwerken wanneer nodig, zodat de gepubliceerde informatie over getroffen diensten, incidentvoortgang en herstel van de dienstverlening juist is en aansluit op de communicatie naar klanten. - Klantvragen beantwoorden over gepland onderhoud aan onze producten, met uitleg over het aangekondigde schema, de getroffen diensten, de verwachte impact en eventuele acties van de klant. Navraag doen bij het verantwoordelijke team als meer duidelijkheid nodig is. - Serviceverzoeken afhandelen binnen de afgesproken procedures en bevoegdheden. Als een verzoek een wijziging vereist, het geldende wijzigingsproces volgen. - De uitkomst met de klant bevestigen, de oplossing documenteren en tickets afsluiten met een duidelijke vastlegging van het uitgevoerde werk. - De kennisbank actueel houden: artikelen, troubleshooting stappen en bekende oplossingen aanmaken en herzien, zodat klanten en collega’s accurate, praktische richtlijnen kunnen vinden. Terugkerende problemen en verbetermogelijkheden voor de support delen. - Bijdragen aan de dagelijkse teamafstemming, collega’s ondersteunen bij grote incidenten en deelnemen aan het piketrooster. Wat Eurofiber biedt Ontwikkel je cloud engineering vaardigheden en doe werk dat ertoe doet. Zo krijg je de kans om met een breed scala aan technologieën te werken en te leren van collega’s met expertise in al deze lagen, waaronder Kubernetes, een van onze kerntechnologieën. We geven je ruimte om je technische vaardigheden te ontwikkelen, praktische ondersteuning om thuis en op kantoor te werken en voordelen die het leven buiten werk ondersteunen. - Mobiliteitsopties: Een NS Business Card plus thuiswerkvergoeding, of een vergoeding voor woon-werkkilometers plus thuiswerkvergoeding, conform het geldende mobiliteitsbeleid. - Budget voor thuiswerkplek: €750 excl. btw (€907,50 incl. btw) elke vijf jaar om je werkplek in te richten via onze webshop voor thuiswerkplekken. Kies uit ergonomisch meubilair en IT-accessoires, onder de voorwaarden van de regeling, inclusief terugbetalingsbepalingen als je binnen vijf jaar vertrekt. - Tijd om op te laden: 29 vakantiedagen bij een fulltime dienstverband, met de mogelijkheid om extra verlof te kopen volgens het geldende beleid. - Vakantiegeld: 8% vakantiegeld bovenop je salaris. - Pensioen: deelname aan onze pensioenregeling, met de bijbehorende werknemersbijdrage. - Ontwikkeling richting cloud engineering: bouw je expertise op door praktijkwerk, kennisdeling en leren van specialistische collega’s. Samen bespreken we ontwikkelmogelijkheden die passen bij jouw ambities en de functie. - De juiste middelen voor je werk: de apparatuur en hulpmiddelen die je nodig hebt om klanten te ondersteunen en met je team samen te werken. - Lunch op kantoor: toegang tot lunchfaciliteiten in Maarssen tegen een kleine eigen bijdrage. - Impact op ons aller leven: met je werk help je de cloud- en connectiviteitsdiensten achter essentiële voorzieningen, zoals publieke diensten, draaiende te houden, zodat mensen er elke dag op kunnen vertrouwen. We bieden de flexibiliteit om thuis te werken, in balans met werken op kantoor, omdat dat de nauwe samenwerking, kennisdeling en het leren van collega’s ondersteunt. Bedrijfsomschrijving Bij Eurofiber Cloud Infra maken we het verschil met betrouwbare cloud- en co",
+   "applicants": 25,
+   "publisher": "LinkedIn",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": true,
+   "traineeship": false,
+   "short_desc": "Vacatureomschrijving Functieomschrijving Wil je werk doen dat ertoe doet en doorgroeien naar een rol als cloud engineer? Als Customer Operations Engineer combineer je direct klantcontact met praktische technische ondersteuning voor ons private cloudplatform, Kubernetes, Microsoft Azure publieke...",
+   "benefits": [
+    "Thuiswerken",
+    "Pensioen",
+    "Reiskosten"
+   ],
+   "skills": [
+    "Kubernetes",
+    "Azure"
+   ],
+   "lang": "nl",
+   "linkedin": true,
+   "unrealistic_hint": false,
+   "first_seen": "2027-01-02T18:15:49.364541+00:00",
+   "match": {
+    "is_junior": true,
+    "score": 75,
+    "matched_skills": [
+     "Microsoft Azure",
+     "Klantcontact",
+     "Support",
+     "Netwerk"
+    ],
+    "missing_realistic": [
+     "Kubernetes",
+     "Private cloudplatform"
+    ],
+    "ignored_unrealistic": [],
+    "reason": "Je achtergrond in ICT-beheer en ervaring met servicedesk en cloud sluiten goed aan bij deze ondersteunende rol.",
+    "local_score": 65,
+    "ai": true,
+    "check": false,
+    "visible": true
+   }
+  },
   {
    "id": "03c65e10e62b",
    "source": "JobSpy",
@@ -81,7 +910,7 @@
    "tags": [
     "Data"
    ],
-   "full_text": "Ben je nieuwsgierig naar de dynamische wereld van data, maar geen idee waar je moet beginnen? Ons traineeship Data & Analytics biedt dé oplossing! We gaan samen kijken waar jij energie van krijgt, of dit nu bijvoorbeeld projectmatig knallen is of strategisch puzzelen. Wat kan je verwachten? Met ons traineeship Data & Analytics geven we jouw carrière een flitsende start! In slechts twee jaar tijd haal jij niet alleen toffe certificaten binnen, maar krijg je ook volop trainingen op ons gezellige kantoor in Bunnik. En dat is nog niet alles – je groeit als een speer door aan de slag te gaan bij één van onze opdrachtgevers. Het traject is opgedeeld in twee fasen. Het eerste jaar geven we niet alleen je persoonlijke ontwikkeling een boost, maar dompelen we je ook onder in de verschillende facetten van de databranche. Hoe we dit doen? In de eerste twee weken ben je te vinden op ons Bunnikse kantoor, waar je niet alleen je nieuwe collega’s ontmoet, maar ook toffe trainingen volgt om je hard en soft skills bij te schaven. Het tweede jaar is aan jou om in te vullen, uiteraard word je daarin begeleid door ons: we stellen samen jouw unieke ontwikkelplan op! Wat neem jij mee Educatieve achtergrond: Een afgeronde HBO- of WO-opleiding is een must. We zijn op zoek naar kandidaten die een solide academische basis hebben gelegd en klaar zijn om deze kennis in de praktijk toe te passen; Uitstekende communicatievaardigheden en professionaliteit : We waarderen mensen die niet alleen een vlotte babbel hebben, maar ook de kunst verstaan van effectieve communicatie en zich professioneel weten te gedragen in elke situatie; Taalvaardigheid : Een goede beheersing van de Nederlandse taal is essentieel. We zoeken kandidaten die comfortabel zijn in het Nederlands, zowel mondeling als schriftelijk. Dit bieden wij jou Een flitsende start van jouw carrière in Data & Analytics, in de vorm van een tweejarig traineeship bomvol interessante trainingen & masterclasses, waardevolle certificaten en uitdagende opdrachten; Bij ons draait alles om jouw persoonlijke groei, en dat menen we serieus. We staan je met één-op-één begeleiding bij gedurende het hele traject; Een startsalaris tussen de € 2.600 - € 2.800 dat past bij jouw ervaringsniveau; De mogelijkheid om je kennis een extra boost te geven met betaalde cursussen en opleidingen; 25 vakantiedagen, vakantiegeld en reiskostenvergoeding op maat; Aan de slag bij een opdrachtgever die bij jou past; Work hard, play hard! Met leuke borrels, toffe teamuitjes en evenementen houden we het teamgevoel hoog! Find Jobs in Netherlands on Arbeitnow",
+   "full_text": "Ben je nieuwsgierig naar de dynamische wereld van data, maar geen idee waar je moet beginnen? Ons traineeship Data & Analytics biedt dé oplossing! We gaan samen kijken waar jij energie van krijgt, of dit nu bijvoorbeeld projectmatig knallen is of strategisch puzzelen. Wat kan je verwachten? Met ons traineeship Data & Analytics geven we jouw carrière een flitsende start! In slechts twee jaar tijd haal jij niet alleen toffe certificaten binnen, maar krijg je ook volop trainingen op ons gezellige kantoor in Bunnik. En dat is nog niet alles – je groeit als een speer door aan de slag te gaan bij één van onze opdrachtgevers. Het traject is opgedeeld in twee fasen. Het eerste jaar geven we niet alleen je persoonlijke ontwikkeling een boost, maar dompelen we je ook onder in de verschillende facetten van de databranche. Hoe we dit doen? In de eerste twee weken ben je te vinden op ons Bunnikse kantoor, waar je niet alleen je nieuwe collega’s ontmoet, maar ook toffe trainingen volgt om je hard en soft skills bij te schaven. Het tweede jaar is aan jou om in te vullen, uiteraard word je daarin begeleid door ons: we stellen samen jouw unieke ontwikkelplan op! Wat neem jij mee Educatieve achtergrond: Een afgeronde HBO- of WO-opleiding is een must. We zijn op zoek naar kandidaten die een solide academische basis hebben gelegd en klaar zijn om deze kennis in de praktijk toe te passen; Uitstekende communicatievaardigheden en professionaliteit : We waarderen mensen die niet alleen een vlotte babbel hebben, maar ook de kunst verstaan van effectieve communicatie en zich professioneel weten te gedragen in elke situatie; Taalvaardigheid : Een goede beheersing van de Nederlandse taal is essentieel. We zoeken kandidaten die comfortabel zijn in het Nederlands, zowel mondeling als schriftelijk. Dit bieden wij jou Een flitsende start van jouw carrière in Data & Analytics, in de vorm van een tweejarig traineeship bomvol interessante trainingen & masterclasses, waardevolle certificaten en uitdagende opdrachten; Bij ons draait alles om jouw persoonlijke groei, en dat menen we serieus. We staan je met één-op-één begeleiding bij gedurende het hele traject; Een startsalaris tussen de € 2.600 - € 2.800 dat past bij jouw ervaringsniveau; De mogelijkheid om je kennis een extra boost te geven met betaalde cursussen en opleidingen; 25 vakantiedagen, vakantiegeld en reiskostenvergoeding op maat; Aan de slag bij een opdrachtgever die bij jou past; Work hard, play hard! Met leuke borrels, toffe teamuitjes en evenementen houden we het teamgevoel hoog! Find more English Speaking Jobs in Netherlands on Arbeitnow",
    "applicants": null,
    "publisher": "Arbeitnow",
    "closed": false,
@@ -95,6 +924,7 @@
     "Reiskosten"
    ],
    "skills": [
+    "Engels",
     "Nederlands"
    ],
    "lang": "nl",
@@ -129,7 +959,7 @@
    "tags": [
     "Data"
    ],
-   "full_text": "Je bent vol energie om aan je carrière te beginnen. Het pad van data engineer klinkt als muziek in je oren, maar hoe je in die rol gaat groeien en waar je dat precies wilt doen, dat is nog een vraagteken. No worries, de opdracht Data Engineer is het antwoord! Samen gaan we ontdekken welke weg het beste bij jou past. Wat kan je verwachten? Met deze opdracht geven we jouw carrière als data engineer een flitsende start! In slechts twee jaar tijd haal jij niet alleen toffe certificaten binnen, maar krijg je ook volop trainingen op ons gezellige kantoor in Bunnik. En dat is nog niet alles – je groeit als een speer door aan de slag te gaan bij (één van) onze opdrachtgevers. Het traject is opgedeeld in twee fasen. Het eerste jaar geven we niet alleen je persoonlijke ontwikkeling een boost, maar dompelen we je ook onder in de verschillende facetten van een data engineer. Hoe we dit doen? In de eerste twee weken ben je te vinden op ons Bunnikse kantoor, waar je niet alleen je nieuwe collega’s ontmoet, maar ook toffe trainingen volgt om je hard en soft skills bij te schaven. Het tweede jaar is aan jou om in te vullen, uiteraard word je daarin begeleid door ons: we stellen samen jouw unieke ontwikkelplan op! Als data engineer ga je van technisch ontwerp, het opdelen van code in logische blokken tot het bouwen en inbouwen van controles. Jij houdt je dagelijks bezig met de ontwikkeling en het beheer van risicomodellen, dashboards en andere productfuncties. Dit doe je samen met vakspecialisten zoals datascientists, business analisten en functioneel beheerders. Je zorgt voor een soepele overgang van ontwikkeling naar productie. Elk product en elke productfase daagt je uit. Dit vragen wij van jou Een afgeronde HBO- of WO-opleiding, bij voorkeur op het gebied van IT of Data Science. Een vlotte babbel, oplossingsgerichtheid en professionaliteit Een goede beheersing van de Nederlandse taal Find more English Speaking Jobs in Netherlands on Arbeitnow",
+   "full_text": "Je bent vol energie om aan je carrière te beginnen. Het pad van data engineer klinkt als muziek in je oren, maar hoe je in die rol gaat groeien en waar je dat precies wilt doen, dat is nog een vraagteken. No worries, de opdracht Data Engineer is het antwoord! Samen gaan we ontdekken welke weg het beste bij jou past. Wat kan je verwachten? Met deze opdracht geven we jouw carrière als data engineer een flitsende start! In slechts twee jaar tijd haal jij niet alleen toffe certificaten binnen, maar krijg je ook volop trainingen op ons gezellige kantoor in Bunnik. En dat is nog niet alles – je groeit als een speer door aan de slag te gaan bij (één van) onze opdrachtgevers. Het traject is opgedeeld in twee fasen. Het eerste jaar geven we niet alleen je persoonlijke ontwikkeling een boost, maar dompelen we je ook onder in de verschillende facetten van een data engineer. Hoe we dit doen? In de eerste twee weken ben je te vinden op ons Bunnikse kantoor, waar je niet alleen je nieuwe collega’s ontmoet, maar ook toffe trainingen volgt om je hard en soft skills bij te schaven. Het tweede jaar is aan jou om in te vullen, uiteraard word je daarin begeleid door ons: we stellen samen jouw unieke ontwikkelplan op! Als data engineer ga je van technisch ontwerp, het opdelen van code in logische blokken tot het bouwen en inbouwen van controles. Jij houdt je dagelijks bezig met de ontwikkeling en het beheer van risicomodellen, dashboards en andere productfuncties. Dit doe je samen met vakspecialisten zoals datascientists, business analisten en functioneel beheerders. Je zorgt voor een soepele overgang van ontwikkeling naar productie. Elk product en elke productfase daagt je uit. Dit vragen wij van jou Een afgeronde HBO- of WO-opleiding, bij voorkeur op het gebied van IT of Data Science. Een vlotte babbel, oplossingsgerichtheid en professionaliteit Een goede beheersing van de Nederlandse taal Find Jobs in Netherlands on Arbeitnow",
    "applicants": null,
    "publisher": "Arbeitnow",
    "closed": false,
@@ -139,9 +969,7 @@
    "traineeship": false,
    "short_desc": "Je bent vol energie om aan je carrière te beginnen. Het pad van data engineer klinkt als muziek in je oren, maar hoe je in die rol gaat groeien en waar je dat precies wilt doen, dat is nog een vraagteken. No worries, de opdracht Data Engineer is het antwoord! Samen gaan we ontdekken welke weg het...",
    "benefits": [],
-   "skills": [
-    "Engels"
-   ],
+   "skills": [],
    "lang": "nl",
    "linkedin": false,
    "unrealistic_hint": false,
@@ -176,7 +1004,7 @@
    "tags": [
     "Data"
    ],
-   "full_text": "Je weet dat data belangrijk is. Je voelt dat het iets voor jou is. Maar waar begin je? Met het Data & Analytics traineeship van TTC ontdek je waar jouw kracht ligt; of dat nou het slim bouwen van dashboards is, het analyseren van processen of het strategisch adviseren met cijfers. Samen zorgen we dat jij groeit tot een datagedreven professional die impact maakt vanaf dag één. Wat kan je verwachten? In 2 jaar groei jij uit tot een professional in data met sterke technische en communicatieve skills. Je haalt erkende certificaten, werkt bij één van onze toffe opdrachtgevers en ontwikkelt jezelf met behulp van persoonlijke coaching. Je start met een onboarding van twee weken bij ons op kantoor waar je je medetrainees ontmoet, gevolgd door twee jaar waarin je werkt, leert en groeit. Je volgt trainingen op ons kantoor in Bunnik, doet werkervaring op bij één van onze opdrachtgevers, en wordt begeleid door een eigen people manager. Het traject is opgedeeld in twee fasen. Gedurende fase 1 geven we niet alleen je persoonlijke ontwikkeling een boost, maar dompelen we je ook onder in de verschillende facetten van Data & Analytics. De tweede fase is aan jou om in te vullen, uiteraard word je daarin begeleid door ons: we stellen samen jouw unieke ontwikkelplan op! Dit bieden wij jou Geef je carrière binnen Data & Analytics een voorsprong Alles draait om jouw persoonlijke groei. Daarom krijg je één-op-één begeleiding tijdens je hele traject Een startsalaris tussen de €2600-€2800 dat past bij jouw ervaringsniveau Je ontwikkeling blijft niet onopgemerkt: na een jaar ligt er, afhankelijk van evaluatie, tot €500 bruto salarisverhoging voor je klaar als erkenning voor jouw inzet. Talloze interessante trainingen en masterclasses van experts én certificaten die je onderscheiden op de arbeidsmarkt 25 Vakantiedagen, vakantiegeld en reiskostenvergoeding op maat Work hard, play hard! Met leuke borrels, toffe teamuitjes en evenementen houden we het teamgevoel hoog! Dit vragen wij van jou Een afgeronde hbo-of wo-opleiding Een vlotte babbel, oplossingsgerichtheid en professionaliteit Een goede beheersing van de Nederlandse taal Sterk analytisch vermogen Find Jobs in Netherlands on Arbeitnow",
+   "full_text": "Je weet dat data belangrijk is. Je voelt dat het iets voor jou is. Maar waar begin je? Met het Data & Analytics traineeship van TTC ontdek je waar jouw kracht ligt; of dat nou het slim bouwen van dashboards is, het analyseren van processen of het strategisch adviseren met cijfers. Samen zorgen we dat jij groeit tot een datagedreven professional die impact maakt vanaf dag één. Wat kan je verwachten? In 2 jaar groei jij uit tot een professional in data met sterke technische en communicatieve skills. Je haalt erkende certificaten, werkt bij één van onze toffe opdrachtgevers en ontwikkelt jezelf met behulp van persoonlijke coaching. Je start met een onboarding van twee weken bij ons op kantoor waar je je medetrainees ontmoet, gevolgd door twee jaar waarin je werkt, leert en groeit. Je volgt trainingen op ons kantoor in Bunnik, doet werkervaring op bij één van onze opdrachtgevers, en wordt begeleid door een eigen people manager. Het traject is opgedeeld in twee fasen. Gedurende fase 1 geven we niet alleen je persoonlijke ontwikkeling een boost, maar dompelen we je ook onder in de verschillende facetten van Data & Analytics. De tweede fase is aan jou om in te vullen, uiteraard word je daarin begeleid door ons: we stellen samen jouw unieke ontwikkelplan op! Dit bieden wij jou Geef je carrière binnen Data & Analytics een voorsprong Alles draait om jouw persoonlijke groei. Daarom krijg je één-op-één begeleiding tijdens je hele traject Een startsalaris tussen de €2600-€2800 dat past bij jouw ervaringsniveau Je ontwikkeling blijft niet onopgemerkt: na een jaar ligt er, afhankelijk van evaluatie, tot €500 bruto salarisverhoging voor je klaar als erkenning voor jouw inzet. Talloze interessante trainingen en masterclasses van experts én certificaten die je onderscheiden op de arbeidsmarkt 25 Vakantiedagen, vakantiegeld en reiskostenvergoeding op maat Work hard, play hard! Met leuke borrels, toffe teamuitjes en evenementen houden we het teamgevoel hoog! Dit vragen wij van jou Een afgeronde hbo-of wo-opleiding Een vlotte babbel, oplossingsgerichtheid en professionaliteit Een goede beheersing van de Nederlandse taal Sterk analytisch vermogen Find more English Speaking Jobs in Netherlands on Arbeitnow",
    "applicants": null,
    "publisher": "Arbeitnow",
    "closed": false,
@@ -189,7 +1017,9 @@
     "Reiskosten",
     "Coaching"
    ],
-   "skills": [],
+   "skills": [
+    "Engels"
+   ],
    "lang": "nl",
    "linkedin": false,
    "unrealistic_hint": false,
@@ -943,64 +1773,6 @@
    }
   },
   {
-   "id": "6ce5dd8692e2",
-   "source": "LinkedIn",
-   "title": "Test Automation Engineer",
-   "company": "Looper Engineering",
-   "location": "Eindhoven, North Brabant, Netherlands",
-   "remote": false,
-   "posted_at": "2026-12-31T00:00:00+00:00",
-   "url": "https://nl.linkedin.com/jobs/view/test-automation-engineer-at-looper-engineering-4507805114?position=15&pageNum=0&refId=cXDHoEM5dktJE8ro309ygg%3D%3D&trackingId=O6LXhupMsKskcslcDjM0jg%3D%3D",
-   "salary": null,
-   "tags": [
-    "Not Applicable",
-    "IT System Custom Software Development, Software Development, and IT Services and IT Consulting"
-   ],
-   "full_text": "Wil jij dat software in hightech systemen niet alleen werkt, maar aantoonbaar betrouwbaar is? Bij Looper Engineering zoeken we een Test Automation Engineer die op het snijvlak van software en hardware werkt. Je bouwt testoplossingen die kwaliteit meetbaar maken, van geautomatiseerde productietests tot de validatie van embedded systemen, samen met ontwikkelaars, system engineers en testcollega's. De functie - Locatie: regio Eindhoven. - Dienstverband: fulltime. - Opleidingsniveau: hbo of wo. - Salaris: marktconform, afhankelijk van ervaring. Wat ga je doen - Opzetten, onderhouden en verbeteren van geautomatiseerde testframeworks met Python, C++ en CI/CD-tooling. - Systeem- en software-eisen omzetten naar testplannen en teststrategieën die echt iets opleveren. - Testresultaten analyseren, software debuggen en structurele verbeteringen aandragen. - Samenwerken in multidisciplinaire teams waar kennisdelen de norm is. - Afhankelijk van je ervaring: collega's coachen en code en testaanpakken reviewen. Wat vragen wij - Een afgeronde hbo- of wo-opleiding in (Technische) Informatica, Embedded Systems, Software Engineering of een vergelijkbare richting. - Ervaring met testautomatisering in een software- of embedded omgeving. - Programmeerervaring in Python, C++ of C#. - Een analytische, gestructureerde werkwijze met oog voor detail en kwaliteit. Wat bieden wij - Uitdagende hightech projecten waarin jouw werk direct zichtbaar is in de kwaliteit van het eindproduct. - Ruimte om te groeien in testarchitectuur, embedded validatie of een coachende rol. - Een marktconform salaris met goede secundaire arbeidsvoorwaarden. - Een omgeving waar vooruitgang in technologie én in mensen centraal staat. Interesse? Solliciteer direct bij Looper Engineering!",
-   "applicants": 25,
-   "publisher": "LinkedIn",
-   "closed": false,
-   "closed_reason": "",
-   "date_known": true,
-   "title_junior": false,
-   "traineeship": false,
-   "short_desc": "Wil jij dat software in hightech systemen niet alleen werkt, maar aantoonbaar betrouwbaar is? Bij Looper Engineering zoeken we een Test Automation Engineer die op het snijvlak van software en hardware werkt. Je bouwt testoplossingen die kwaliteit meetbaar maken, van geautomatiseerde productietests...",
-   "benefits": [
-    "Coaching"
-   ],
-   "skills": [
-    "Python",
-    "C#",
-    "C++",
-    "CI/CD",
-    "Testautomatisering",
-    "Consultancy"
-   ],
-   "lang": "nl",
-   "linkedin": true,
-   "unrealistic_hint": false,
-   "first_seen": "2026-12-31T18:37:59.179091+00:00",
-   "match": {
-    "is_junior": true,
-    "score": 85,
-    "matched_skills": [
-     "Python",
-     "C# / .NET",
-     "Playwright (testing)",
-     "Git / Bitbucket"
-    ],
-    "missing_realistic": [
-     "C++"
-    ],
-    "ignored_unrealistic": [],
-    "reason": "Je programmeerervaring en achtergrond in testing sluiten goed aan bij deze test engineering rol.",
-    "local_score": 65,
-    "ai": true,
-    "check": false,
-    "visible": true
-   }
-  },
-  {
    "id": "bceccfab5030",
    "source": "LinkedIn",
    "title": "Traineeship ServiceNow Consultant",
@@ -1185,138 +1957,6 @@
     "ignored_unrealistic": [],
     "reason": "Je technische achtergrond past redelijk, maar je mist specifieke ervaring met Power BI.",
     "local_score": 72,
-    "ai": true,
-    "check": false,
-    "visible": true
-   }
-  },
-  {
-   "id": "2c83d5cb8862",
-   "source": "LinkedIn",
-   "title": "Traineeship Business Analist",
-   "company": "House of Bèta",
-   "location": "The Hague, South Holland, Netherlands",
-   "remote": false,
-   "posted_at": "2026-12-31T00:00:00+00:00",
-   "url": "https://nl.linkedin.com/jobs/view/traineeship-business-analist-at-house-of-b%C3%A8ta-4409929218?position=9&pageNum=0&refId=B7oZLLh29amjPHAZiynI2w%3D%3D&trackingId=RTQlvFmfRATsMeyYeg6Gjg%3D%3D",
-   "salary": null,
-   "tags": [
-    "Not Applicable",
-    "Financial Services, IT Services and IT Consulting, and Banking"
-   ],
-   "full_text": "De uitdaging :Dutch speaking and writing proficiency is required: Zoek je een carrière waarin jouw ontwikkeling centraal staat, je maatschappelijke impact maakt én je technologie inzet om organisaties slimmer en toekomstbestendig te maken? Ons Traineeship Business Analist is dé plek voor ambitieuze starters die energie krijgen van procesverbetering, graag verantwoordelijkheid nemen en sterk zijn in analyseren én communiceren. Wil jij al werkend en lerend doorgroeien tot dé specialist in procesoptimalisatie? Dan is dit traject jouw ideale start. Wij - Een vast contract met een maandsalaris van € 2.763,59 o.b.v. 36 uur incl. IKB. Daarnaast groeit je salaris jaarlijks mee met je ontwikkeling. - Heb jij een opdracht van 40 uur? Dan ontvang jij 125% over die 4 extra uren. Je zit dan op een bruto maandsalaris van € 3.079,00 inclusief het IKB. - 12,33% Individueel Keuze Budget (IKB), waarvan 8,33% vakantiegeld en 4% voor extra verlof, een sportabonnement, een leasefiets of uitbetaling. Bonus: IKB telt mee voor je hypotheek, dus jouw droomhuis komt een stap dichterbij. - Leaseauto met tank- of laadpas zonder eigen bijdrage. - Onbeperkt budget voor opleidingen, trainingen en bijscholing om jouw ontwikkeling te stimuleren. Daarnaast heb jij een Development Manager als persoonlijke carrièrecoach. - De mogelijkheid om mee te doen aan de leukste activiteiten zoals onze skitrip, de wekelijkse bootcamp of festival. Het traineeship Business Analist bestaat uit drie vaste onderdelen: - Iedere maand kan je beginnen met het beste onboardingsprogramma van Nederland! Solliciteer nu en start bij House of Bèta op bijvoorbeeld 8 januari, 22 januari of 5 februari 2027! - In korte tijd veel relevante werkervaring opdoen op detacheringsbasis bij aansprekende namen in verschillende sectoren, zoals ABN AMRO, a.s.r., Stedin en de Belastingdienst. - Een opleidingstraject met aandacht voor vakinhoudelijke opleidingen (o.a. Python, Excel/VBA, SQL en Power BI) en vaardigheidstrainingen zoals Assertiviteitstraining & Effectief Beïnvloeden. WAT GA JE DOEN Als trainee werk je via detachering aan uiteenlopende projecten bij verschillende opdrachtgevers. Denk aan banken, verzekeraars, overheidsinstanties, energiebedrijven en uitvoeringsorganisaties. Zo ontwikkel je snel brede kennis, ontdek je welke rol het beste bij jou past en bouw je aan een stevig fundament voor jouw carrière. Wanneer je start in het Traineeship Business Analist, begin je niet direct in een puur adviserende of strategische rol. Sterker nog: bij House of Bèta geloven we dat je alleen een sterke professional kunt worden als je eerst écht begrijpt hoe organisaties werken. Daarom start je bewust operationeel, midden in de business. Je gaat aan de slag met taken die je inzicht geven in processen, systemen en stakeholders. Denk aan het analyseren van workflows, het verwerken en beoordelen van dossiers, het uitwerken van processtappen en het ondersteunen van teams bij dagelijkse vraagstukken. Zo leer je waar knelpunten ontstaan, hoe besluitvorming plaatsvindt en waar procesoptimalisatie het verschil maakt. Jouw uiteindelijke ambitie is het werken aan vraagstukken binnen bijvoorbeeld de bancaire sector, de publieke sector of de energiemarkt. Denk aan het verbeteren van klantprocessen, het optimaliseren van ketens of het begeleiden van teams in verandertrajecten. Waar jouw eindstation ook ligt – jij zet jouw talent in voor de toekomst van Nederland. JOUW ONTWIKKELTRAJECT Je werkt aan meerdere projecten bij verschillende opdrachtgevers, waardoor je een breed scala aan ervaringen opdoet. Je leert werken met diverse processen, methodieken en vraagstukken en ontdekt gaandeweg waar jouw talenten het beste tot hun recht komen. Door deze afwisseling ontwikkel je niet alleen vakinhoudelijke vaardigheden, maar ook inzicht in wat wel en niet bij je past. Elke opdracht draagt bij aan jouw groei. Zo bouw je stap voor stap aan jouw carrière als procesprofessional met een sterke basis én een scherpe focus. BEGELEIDING & PERSOONLIJKE ONTWIKKELING Je staat er bij ons niet alleen voor. Tijdens het traineeship word je ondersteund door een sterk begeleidingsteam dat jou helpt het maximale uit jezelf te halen: - People Matcher – zorgt voor een passende en gestructureerde start bij jouw opdrachtgever - Development Manager – begeleidt jouw ontwikkeling, coacht je en houdt jouw groei scherp in de gaten - Expertiseboog – geeft je toegang tot een netwerk van experts en coaches voor inhoudelijke en persoonlijke ondersteuning Samen zorgen zij ervoor dat jij gericht stappen zet en het maximale uit jouw traineeship haalt. Opleidingen & Skills Je volgt opleidingen op maat, passend bij jouw ambities en leerdoelen , met een onbeperkt opleidingsbudget. Je behaalt relevante certificaten zoals Lean (Yellow/Green Belt), Scrum Master of BiSL. Daarnaast werk je aan je soft skills via onze House of Bèta Academy. Denk aan trainingen op het gebied van communicatie, stakeholdermanagement en beïnvloeding. Zo ontwikkel je jezelf niet alleen als professional, maar ook als persoon. KLAAR VOOR DE START? Wil jij jouw carrière starten met een stevige basis in procesoptimalisatie, maatschappelijke relevantie én volop ontwikkelmogelijkheden? Solliciteer dan nu en ontdek hoe jij het verschil maakt bij House of Bèta. Jij - In het bezit van een bèta hbo- of wo-diploma, óf in de afrondende fase van je studie. - Beschikbaar voor 36 of 40 uur. - Sterke beheersing van de Nederlands taal (C1). - Reisbereidheid binnen de randstad; vervoer regelen wij. - Enthousiast om te werken in de detachering; je werkt graag op verschillende opdrachten bij diverse opdrachtgevers. - Kennis en ervaring met hard skills zoals Python, SQL en Power BI. - Maatschappelijke impact is belangrijk voor jou. Contact info Ben je geïnteresseerd in deze vacature? Dan kun je twee dingen doen. Solliciteren met de solliciteerbutton, of contact opnemen met Floris Luikinga voor meer informatie.",
-   "applicants": 36,
-   "publisher": "LinkedIn",
-   "closed": false,
-   "closed_reason": "",
-   "date_known": true,
-   "title_junior": true,
-   "traineeship": true,
-   "short_desc": "De uitdaging :Dutch speaking and writing proficiency is required: Zoek je een carrière waarin jouw ontwikkeling centraal staat, je maatschappelijke impact maakt én je technologie inzet om organisaties slimmer en toekomstbestendig te maken? Ons Traineeship Business Analist is dé plek voor ambitieuze...",
-   "benefits": [
-    "Opleidingsbudget",
-    "Leaseauto",
-    "32-36 uur",
-    "Bonus",
-    "Vaste baan",
-    "Coaching"
-   ],
-   "skills": [
-    "Python",
-    "SQL",
-    "Agile",
-    "Power BI",
-    "Excel",
-    "Consultancy",
-    "Stakeholdermanagement",
-    "Nederlands"
-   ],
-   "lang": "nl",
-   "linkedin": true,
-   "unrealistic_hint": false,
-   "first_seen": "2026-12-28T06:05:40.453203+00:00",
-   "match": {
-    "is_junior": true,
-    "score": 95,
-    "matched_skills": [
-     "HBO Informatica",
-     "Analytisch vermogen",
-     "Communicatieve vaardigheden"
-    ],
-    "missing_realistic": [],
-    "ignored_unrealistic": [],
-    "reason": "Je hbo-opleiding, analytische achtergrond en sterke communicatieve skills passen perfect bij dit traineeship.",
-    "local_score": 60,
-    "ai": true,
-    "check": false,
-    "visible": true
-   }
-  },
-  {
-   "id": "77706034c7e2",
-   "source": "LinkedIn",
-   "title": "(Junior) DevOps Engineer",
-   "company": "Deloitte",
-   "location": "Breda, North Brabant, Netherlands",
-   "remote": false,
-   "posted_at": "2026-12-31T00:00:00+00:00",
-   "url": "https://nl.linkedin.com/jobs/view/junior-devops-engineer-at-deloitte-4505727352?position=11&pageNum=0&refId=cXDHoEM5dktJE8ro309ygg%3D%3D&trackingId=DPPKTbx8uMh9AFaNiE1KkQ%3D%3D",
-   "salary": null,
-   "tags": [
-    "Not Applicable",
-    "Business Consulting and Services"
-   ],
-   "full_text": "De rol in het kort Werk aan het beheer en continue verbeteringen van primaire systemen en platformen van onze klanten met de nieuwste technologieën en innovatieve toepassingen.Bij Deloitte. Benefits - Je deelt bij ons mee in de winst, boven op een vast salaris. - Altijd blijven groeien met ons development program. - Vergoeding om je thuiswerkplek op een ergonomisch verantwoorde manier in te richten én een internetvergoeding. - Parttime (32 uur) of fulltime (40 uur) werken. - Flexibele werktijden en hybride werken, afgestemd op je team en je klantverplichtingen. - 26 vakantiedagen per jaar bij een fulltime dienstverband en de mogelijkheid om extra dagen in te kopen. - Een goede mobiliteitsregeling: gebruik van een OV-kaart voor openbaar vervoer óf een tegemoetkoming in de reiskosten voor eigen vervoer. - Een laptop en iPhone. De iPhone mag je ook privé gebruiken. - Een tijd-voor-tijdregeling. Gebruik de tijd die je op het ene moment meer maakt op momenten die er voor jou toe doen. - Een pensioenregeling waarbij je eigen bijdrage slechts 2% is. - Mogelijkheid om deel te nemen aan de collectieve zorgkostenregeling. - Fiscaal voordelige regelingen, zoals bedrijfsfitness, het aanschaffen van een fiets tegen bruto salaris of de mogelijkheid om een fiets te leasen. - De mogelijkheid om gebruik te maken van 55 uur oppasdienst per kalenderjaar, als jouw kind 12 jaar of jonger is. - Een maandelijks budget waarmee je keuzes kunt maken in flexibele arbeidsvoorwaarden, zoals extra vakantiedagen of het financieren van een fietsplan. - Verschillende verlofopties, afgestemd op jouw behoeften, van ouderschapsverlof (ook voor regenbooggezinnen) tot de mogelijkheid om drie nationale feestdagen te ruilen voor andere dagen. Meer over benefits What's in it for you? - Je deelt bij ons mee in de winst, boven op een vast salaris. - Altijd blijven groeien met ons development program. - Vergoeding om je thuiswerkplek op een ergonomisch verantwoorde manier in te richten én een internetvergoeding. - Parttime (32 uur) of fulltime (40 uur) werken. - Flexibele werktijden en hybride werken, afgestemd op je team en je klantverplichtingen. - 26 vakantiedagen per jaar bij een fulltime dienstverband en de mogelijkheid om extra dagen in te kopen. - Een goede mobiliteitsregeling: gebruik van een OV-kaart voor openbaar vervoer óf een tegemoetkoming in de reiskosten voor eigen vervoer. - Een laptop en iPhone. De iPhone mag je ook privé gebruiken. - Een tijd-voor-tijdregeling. Gebruik de tijd die je op het ene moment meer maakt op momenten die er voor jou toe doen. - Een pensioenregeling waarbij je eigen bijdrage slechts 2% is. - Mogelijkheid om deel te nemen aan de collectieve zorgkostenregeling. - Fiscaal voordelige regelingen, zoals bedrijfsfitness, het aanschaffen van een fiets tegen bruto salaris of de mogelijkheid om een fiets te leasen. - De mogelijkheid om gebruik te maken van 55 uur oppasdienst per kalenderjaar, als jouw kind 12 jaar of jonger is. - Een maandelijks budget waarmee je keuzes kunt maken in flexibele arbeidsvoorwaarden, zoals extra vakantiedagen of het financieren van een fietsplan. - Verschillende verlofopties, afgestemd op jouw behoeften, van ouderschapsverlof (ook voor regenbooggezinnen) tot de mogelijkheid om drie nationale feestdagen te ruilen voor andere dagen. Be the true you Je bent een professional met 2+ jaar werkervaring. Je bent gedreven, leergierig en enthousiast om je expertise binnen het NL Delivery Center verder te ontwikkelen. Je werkt graag in multidisciplinaire teams. Je bent gemotiveerd om snel nieuwe kennis en vaardigheden op te doen en actief bij te dragen aan kennisdeling binnen de organisatie. Je bent flexibel, neemt initiatief om problemen op te lossen en processen te verbeteren. Je begrijpt het belang van het leveren van een betrouwbare en hoogwaardige dienstverlening aan onze klanten en bent gemotiveerd dit samen met je collega’s te realiseren. Daarnaast sta je klaar om mee te bouwen aan ons nieuwe NL Delivery Center en op deze manier de impact van onze dienstverlening op klanten te vergroten. Verder beschik je over: - 2+ jaar werkervaring in een relevante technische omgeving - Minimaal een afgeronde hbo opleiding, of autodidact met de juiste werkervaring - Een goede beheersing van de Nederlandse taal - Het vermogen om analytisch en kritisch te denken - Bewezen ervaring met het werken volgens Agile en Scrum - Een hands-on mentaliteit met oog voor detail en kwaliteit - De bereidheid om te leren, je vaardigheden continu te ontwikkelen en actief bij te dragen aan kennisdeling in een dynamische en groeiende omgeving Je hebt ervaring met: - DevOps & CI/CD - Python, SQL & ETL - Containerization (Docker, Kubernetes, OpenShift) Pluspunt: - ORM (SQLAlchemy) - (REST) API development (FastAPI) - Orchestration (Airflow) - Object storage solutions - Event driven; Kafka - Monitoring en observability (Splunk, Grafana) What impact will you make? Als (Junior) DevOps engineer bij Deloitte’s NL Delivery Center werk je aan de meest innovatieve systemen en platformen van onze klanten. Het NL Delivery Center is net gestart waardoor je de kans krijgt om samen met je collega’s iets vanaf de grond op te bouwen. In ons NL Delivery Center werken onder andere IT, Cyber en dataspecialisten die zich bezighouden met het runnen en onderhouden van essentiële bedrijfsdiensten, processen en functies van onze klanten. Wij bieden je een omgeving waarin persoonlijke groei, kennisdeling en experimenteren centraal staan. Je krijgt de beschikking over een ruim aanbod aan op maat gemaakte trainingen, erkende certificeringen en begeleiding binnen Deloitte. How do you do this? Als (Junior) DevOps Engineer ben jij de drijvende kracht achter het beheer, onderhoud en continue verbeteringen van systemen en platformen voor onze klanten. Je maakt onderdeel uit van het nieuwe NL Delivery Center van Deloitte binnen onze Operate practice waar je samen met je collega’s werkt aan het runnen en onderhouden van essentiële bedrijfsdienst",
-   "applicants": 25,
-   "publisher": "LinkedIn",
-   "closed": false,
-   "closed_reason": "",
-   "date_known": true,
-   "title_junior": true,
-   "traineeship": false,
-   "short_desc": "De rol in het kort Werk aan het beheer en continue verbeteringen van primaire systemen en platformen van onze klanten met de nieuwste technologieën en innovatieve toepassingen.Bij Deloitte. Benefits - Je deelt bij ons mee in de winst, boven op een vast salaris. - Altijd blijven groeien met ons...",
-   "benefits": [
-    "Thuiswerken",
-    "Opleidingsbudget",
-    "Pensioen",
-    "32-36 uur",
-    "Laptop",
-    "Reiskosten",
-    "Flexibele uren"
-   ],
-   "skills": [
-    "Python",
-    "SQL",
-    "FastAPI",
-    "REST",
-    "CI/CD",
-    "Docker",
-    "Kubernetes",
-    "Agile",
-    "DevOps",
-    "ETL",
-    "API",
-    "Consultancy"
-   ],
-   "lang": "nl",
-   "linkedin": true,
-   "unrealistic_hint": false,
-   "first_seen": "2026-12-31T18:37:59.179091+00:00",
-   "match": {
-    "is_junior": true,
-    "score": 80,
-    "matched_skills": [
-     "AWS (S3, Secrets)",
-     "Microsoft Azure",
-     "Ubuntu / Linux",
-     "Git / Bitbucket"
-    ],
-    "missing_realistic": [
-     "uitgebreide Kubernetes of Terraform ervaring"
-    ],
-    "ignored_unrealistic": [],
-    "reason": "Je ervaring met cloud en Linux sluit mooi aan bij deze junior DevOps functie.",
-    "local_score": 65,
     "ai": true,
     "check": false,
     "visible": true
@@ -1560,63 +2200,6 @@
     "local_score": 77,
     "ai": true,
     "check": false,
-    "visible": true
-   }
-  },
-  {
-   "id": "85522b9e82d2",
-   "source": "LinkedIn",
-   "title": "Junior Consultant Business of Technology Strategy",
-   "company": "Deloitte",
-   "location": "Amsterdam, North Holland, Netherlands",
-   "remote": false,
-   "posted_at": "2026-12-31T00:00:00+00:00",
-   "url": "https://nl.linkedin.com/jobs/view/junior-consultant-business-of-technology-strategy-at-deloitte-4505717723?position=1&pageNum=0&refId=IGkF28LwH6txNYxT%2F5u53A%3D%3D&trackingId=cr7hNMKEr7%2BXd0LVPoyvKA%3D%3D",
-   "salary": null,
-   "tags": [
-    "Not Applicable",
-    "Business Consulting and Services"
-   ],
-   "full_text": "De rol in het kort Ondersteun klanten bij het herdefiniëren van hun IT-strategie en de bijbehorende IT-organisatie, met als doel hen technologisch klaar te maken voor de toekomst. Bij Deloitte. Benefits - Je deelt bij ons mee in de winst, boven op een vast salaris. - Altijd blijven groeien met ons development program. - Flexibele werktijden en hybride werken, afgestemd op je team en je klantverplichtingen. - 26 vakantiedagen per jaar bij een fulltime dienstverband en de mogelijkheid om extra dagen in te kopen. - Parttime (32 uur) of fulltime (40 uur) werken. - Ruil 3 nationale feestdagen voor 3 niet-nationale feestdagen, als je wilt. - Een tijd-voor-tijdregeling. Gebruik de tijd die je op het ene moment meer maakt op momenten die er voor jou toe doen. - De mogelijkheid om minimaal 2 maanden op sabbatical te gaan. - Een goede mobiliteitsregeling: de keuze uit verschillende opties zoals een leaseauto, reizen met het OV, een cash budget of een combinatie daarvan. - Vergoeding om je thuiswerkplek op een ergonomisch verantwoorde manier in te richten én een internetvergoeding. - De mogelijkheid om gebruik te maken van 55 uur oppasdienst per kalenderjaar, als jouw kind 12 jaar of jonger is. - Een laptop en iPhone. De iPhone mag je ook privé gebruiken. - Een pensioenregeling waarbij je eigen bijdrage slechts 2% is. - Mogelijkheid om deel te nemen aan de collectieve zorgkostenregeling. - Fiscaal voordelige regelingen, zoals bedrijfsfitness, het aanschaffen van een fiets tegen bruto salaris of de mogelijkheid om een fiets te leasen. - Een maandelijks budget waarmee je keuzes kunt maken in flexibele arbeidsvoorwaarden, zoals extra vakantiedagen of het financieren van een fietsplan. - Zes weken volledig betaald geboorteverlof voor traditionele huishoudens en regenbooggezinnen. Meer over benefits What's in it for you? - Je deelt bij ons mee in de winst, boven op een vast salaris. - Altijd blijven groeien met ons development program. - Flexibele werktijden en hybride werken, afgestemd op je team en je klantverplichtingen. - 26 vakantiedagen per jaar bij een fulltime dienstverband en de mogelijkheid om extra dagen in te kopen. - Parttime (32 uur) of fulltime (40 uur) werken. - Ruil 3 nationale feestdagen voor 3 niet-nationale feestdagen, als je wilt. - Een tijd-voor-tijdregeling. Gebruik de tijd die je op het ene moment meer maakt op momenten die er voor jou toe doen. - De mogelijkheid om minimaal 2 maanden op sabbatical te gaan. - Een goede mobiliteitsregeling: de keuze uit verschillende opties zoals een leaseauto, reizen met het OV, een cash budget of een combinatie daarvan. - Vergoeding om je thuiswerkplek op een ergonomisch verantwoorde manier in te richten én een internetvergoeding. - De mogelijkheid om gebruik te maken van 55 uur oppasdienst per kalenderjaar, als jouw kind 12 jaar of jonger is. - Een laptop en iPhone. De iPhone mag je ook privé gebruiken. - Een pensioenregeling waarbij je eigen bijdrage slechts 2% is. - Mogelijkheid om deel te nemen aan de collectieve zorgkostenregeling. - Fiscaal voordelige regelingen, zoals bedrijfsfitness, het aanschaffen van een fiets tegen bruto salaris of de mogelijkheid om een fiets te leasen. - Een maandelijks budget waarmee je keuzes kunt maken in flexibele arbeidsvoorwaarden, zoals extra vakantiedagen of het financieren van een fietsplan. - Zes weken volledig betaald geboorteverlof voor traditionele huishoudens en regenbooggezinnen. Be the true you Je bent scherp, analytisch en ambitieus. Bij Deloitte adviseer je topbedrijven op het gebied van groei, innovatie en strategie. Je ziet oneindig veel kansen voor je klanten. Als bedrijfskundig en IT-talent heb je ervaring en interesse in IT-afdelingen van organisaties, en kan dit vertalen naar een bedrijfskundige context. Verder heb je voor deze vacature Junior Consultant BoTA: - Een afgeronde (technische) universitaire Masteropleiding; zoals Management of Technology, Business Information Management, Information Science, Computer Science, of een andere master met sterk technisch component, OF een relevante masteropleiding met een sterke affiniteit voor IT. - Affiniteit en ervaring met werken in een team (zowel met een klant als interne collega’s); - Uitstekende communicatieve skills en analytische vaardigheden; - De skills om problemen goed te kunnen structureren en oplossingen te bedenken, én de wil om deze te realiseren; - Grote passie en interesse voor IT, die terug te zien is in je studie, commissie of werkervaring; - Een groot verantwoordelijkheidsgevoel, veel ambitie, en sta je open om te leren; - Een uitstekende beheersing van de Nederlandse en Engelse taal, in woord en geschrift. Je cv en motivatiebrief ontvangen wij daarom ook graag in Engels. What impact will you make? Als Junior Consultant Business of Technology help je (internationale) bedrijven hun technologie organisatie, de organisatie binnen klanten onder de CIO/CTO, opnieuw vorm te geven en toekomstbestendig te maken. Dit doe je samen met een team van Deloitte experts, en werk je in intensieve trajecten aan het oplossen van de complexe vraagstukken die een CIO/CTO bezig houden. Hierbij helpen we klanten om relevante ontwikkelingen in de markt én op het gebied van technologie te vertalen naar een specifieke en waarde-toevoegende strategie. Het BoTA team, dat uit zo’n 35 collega’s bestaat, richt zich met name op het ontwikkelen van de technologie strategie en -visie, en hoe de klant deze in hun technologie organisatie kan laten landen (het ontwerpen van het Technology Operating Model). Projecten variëren van o.a. het definiëren van IT-strategieën, het uitvoeren van IT-assessments, ontwerpen van het technology operating models, en het ontwerpen van IT-sourcing modellen. How do you do this? Als junior consultant binnen het Business of Technology Strategy team zal jij: - Werken op het snijvlak van business en IT; - De impact identificeren die nieuwe ontwikkelingen op de organisatie van de klant kunnen hebben en hen helpen strategieën te ontwikkele",
-   "applicants": 25,
-   "publisher": "LinkedIn",
-   "closed": false,
-   "closed_reason": "",
-   "date_known": true,
-   "title_junior": true,
-   "traineeship": false,
-   "short_desc": "De rol in het kort Ondersteun klanten bij het herdefiniëren van hun IT-strategie en de bijbehorende IT-organisatie, met als doel hen technologisch klaar te maken voor de toekomst. Bij Deloitte. Benefits - Je deelt bij ons mee in de winst, boven op een vast salaris. - Altijd blijven groeien met ons...",
-   "benefits": [
-    "Thuiswerken",
-    "Leaseauto",
-    "Pensioen",
-    "32-36 uur",
-    "Laptop",
-    "Flexibele uren"
-   ],
-   "skills": [
-    "Consultancy",
-    "Engels"
-   ],
-   "lang": "nl",
-   "linkedin": true,
-   "unrealistic_hint": false,
-   "first_seen": "2026-12-16T12:18:57.856641+00:00",
-   "match": {
-    "is_junior": true,
-    "score": 75,
-    "matched_skills": [
-     "Nederlands",
-     "Engels"
-    ],
-    "missing_realistic": [
-     "strategische IT-advieservaring"
-    ],
-    "ignored_unrealistic": [],
-    "reason": "Je hbo-diploma en klantgerichte ervaring sluiten goed aan bij een junior rol in IT-strategie.",
-    "local_score": 30,
-    "ai": true,
-    "check": true,
     "visible": true
    }
   },
@@ -1907,75 +2490,6 @@
     "ignored_unrealistic": [],
     "reason": "Je achtergrond in IT-beheer en applicatieontwikkeling sluit goed aan, al moet je de specifieke tools nog leren.",
     "local_score": 69,
-    "ai": true,
-    "check": false,
-    "visible": true
-   }
-  },
-  {
-   "id": "d960bcc86b23",
-   "source": "LinkedIn",
-   "title": "Junior Engineer next-generation Customer Solutions",
-   "company": "Deloitte",
-   "location": "Amsterdam, North Holland, Netherlands",
-   "remote": false,
-   "posted_at": "2026-12-31T00:00:00+00:00",
-   "url": "https://nl.linkedin.com/jobs/view/junior-engineer-next-generation-customer-solutions-at-deloitte-4505720622?position=1&pageNum=0&refId=Agh0BzmujPnAiCHyimWKcg%3D%3D&trackingId=1kgL%2BNORcW4diJTzJjQgIg%3D%3D",
-   "salary": null,
-   "tags": [
-    "Not Applicable",
-    "Business Consulting and Services"
-   ],
-   "full_text": "De rol in het kort Start in ons team en ontwikkel jezelf tot world-class Developer, Release Engineer, System Integrator of Architect. Bij Deloitte. Benefits - Je deelt bij ons mee in de winst, boven op een vast salaris. - Altijd blijven groeien met ons development program. - Flexibele werktijden en hybride werken, afgestemd op je team en je klantverplichtingen. - 26 vakantiedagen per jaar bij een fulltime dienstverband en de mogelijkheid om extra dagen in te kopen. - Parttime (32 uur) of fulltime (40 uur) werken. - Ruil 3 nationale feestdagen voor 3 niet-nationale feestdagen, als je wilt. - Een tijd-voor-tijdregeling. Gebruik de tijd die je op het ene moment meer maakt op momenten die er voor jou toe doen. - De mogelijkheid om minimaal 2 maanden op sabbatical te gaan. - Een goede mobiliteitsregeling: de keuze uit verschillende opties zoals een leaseauto, reizen met het OV, een cash budget of een combinatie daarvan. - Vergoeding om je thuiswerkplek op een ergonomisch verantwoorde manier in te richten én een internetvergoeding. - De mogelijkheid om gebruik te maken van 55 uur oppasdienst per kalenderjaar, als jouw kind 12 jaar of jonger is. - Een laptop en iPhone. De iPhone mag je ook privé gebruiken. - Een pensioenregeling waarbij je eigen bijdrage slechts 2% is. - Mogelijkheid om deel te nemen aan de collectieve zorgkostenregeling. - Fiscaal voordelige regelingen, zoals bedrijfsfitness, het aanschaffen van een fiets tegen bruto salaris of de mogelijkheid om een fiets te leasen. - Een maandelijks budget waarmee je keuzes kunt maken in flexibele arbeidsvoorwaarden, zoals extra vakantiedagen of het financieren van een fietsplan. - Zes weken volledig betaald geboorteverlof voor traditionele huishoudens en regenbooggezinnen. Meer over benefits What's in it for you? - Je deelt bij ons mee in de winst, boven op een vast salaris. - Altijd blijven groeien met ons development program. - Flexibele werktijden en hybride werken, afgestemd op je team en je klantverplichtingen. - 26 vakantiedagen per jaar bij een fulltime dienstverband en de mogelijkheid om extra dagen in te kopen. - Parttime (32 uur) of fulltime (40 uur) werken. - Ruil 3 nationale feestdagen voor 3 niet-nationale feestdagen, als je wilt. - Een tijd-voor-tijdregeling. Gebruik de tijd die je op het ene moment meer maakt op momenten die er voor jou toe doen. - De mogelijkheid om minimaal 2 maanden op sabbatical te gaan. - Een goede mobiliteitsregeling: de keuze uit verschillende opties zoals een leaseauto, reizen met het OV, een cash budget of een combinatie daarvan. - Vergoeding om je thuiswerkplek op een ergonomisch verantwoorde manier in te richten én een internetvergoeding. - De mogelijkheid om gebruik te maken van 55 uur oppasdienst per kalenderjaar, als jouw kind 12 jaar of jonger is. - Een laptop en iPhone. De iPhone mag je ook privé gebruiken. - Een pensioenregeling waarbij je eigen bijdrage slechts 2% is. - Mogelijkheid om deel te nemen aan de collectieve zorgkostenregeling. - Fiscaal voordelige regelingen, zoals bedrijfsfitness, het aanschaffen van een fiets tegen bruto salaris of de mogelijkheid om een fiets te leasen. - Een maandelijks budget waarmee je keuzes kunt maken in flexibele arbeidsvoorwaarden, zoals extra vakantiedagen of het financieren van een fietsplan. - Zes weken volledig betaald geboorteverlof voor traditionele huishoudens en regenbooggezinnen. Be the true you Natuurlijk ontdek je voortdurend nieuwe manieren om moeilijke problemen op te lossen en wil je tot de kern van het echte probleem van de klant komen. Maar het allerbelangrijkste is dat je de ware jij bent. De enige echte jij. Met jouw persoonlijke sterktes, kijk op de wereld en unieke persoonlijkheid. Voor de functie van Junior Engineer binnen ons Customer team heb je de volgende kwalificaties nodig: - Een diploma in het universitair onderwijs op het gebied van Computer Science, Software Engineering/Development, Artificial Intelligence, of andere relevante formele onderwijservaring. - Ervaring met programmeertalen zoals Python, Apex (zeer vergelijkbaar met Java), JavaScript, SQL, HTML en CSS. - Vaardigheid in Git-versiebeheer, inclusief branching-strategieën (feature branches, main/develop), commit-hygiene, en merge-management, aangevuld met basiskennis van CI/CD-pipelines voor productie-deployments. - Kennis van en ervaring met methoden en technieken zoals Salesforce, Mendix, en Agile/SCRUM zijn een pluspunt. Alle kandidaten krijgen support en trainingen in Salesforce en Agile/SCRUM methoden, afgestemd op de kennis en ervaring die je al hebt. - Je wordt enthousiast van het oplossen van complexe puzzels en je hebt gedemonstreerde interesse in IT/Technologie en procesoptimalisatie, met bijzondere focus op het implementeren van geavanceerde AI-technologieën (GenAI, Conversational AI, Voice Assistants) voor klantgerichte oplossingen. - Wij werken met klanten en teams over de hele wereld. Een uitstekende beheersing van de Nederlandse en Engelse taal in woord en geschrift is een vereiste. What impact will you make? Bij ons Customer team bouwen we de toekomst van sales en service. We ontwerpen en implementeren next-generation, digitally enabled capabilities die welbekende bedrijven transformeren. Met cutting-edge technologieën zoals Salesforce en MuleSoft als ons arsenaal, vertalen we complexe bedrijfsuitdagingen in elegante technische oplossingen. Jij bent de katalysator van deze transformatie: je schrijft code, configureert systemen en fungeert als technisch sparringpartner voor onze klanten. Tegelijk groei je voortdurend via ons Delivery Excellence Program—een intensief ecosysteem van trainingen, kennisdelingssessies en certificeringen die je naar het volgende level tillen. Wil je graag meer weten over Deloitte Digital? Bezoek onze pagina of neem een kijkje op onze LinkedIn . How do you do this? We zijn op zoek naar een nieuwe Junior Engineer om ons bestaande en gevestigde Engineering team te versterken om klantgerichte digitale oplossingen te ontwikkelen o",
-   "applicants": 25,
-   "publisher": "LinkedIn",
-   "closed": false,
-   "closed_reason": "",
-   "date_known": true,
-   "title_junior": true,
-   "traineeship": false,
-   "short_desc": "De rol in het kort Start in ons team en ontwikkel jezelf tot world-class Developer, Release Engineer, System Integrator of Architect. Bij Deloitte. Benefits - Je deelt bij ons mee in de winst, boven op een vast salaris. - Altijd blijven groeien met ons development program. - Flexibele werktijden en...",
-   "benefits": [
-    "Thuiswerken",
-    "Opleidingsbudget",
-    "Leaseauto",
-    "Pensioen",
-    "32-36 uur",
-    "Laptop",
-    "Flexibele uren"
-   ],
-   "skills": [
-    "Python",
-    "Java",
-    "JavaScript",
-    "SQL",
-    "HTML",
-    "CSS",
-    "Git",
-    "CI/CD",
-    "Agile",
-    "AI",
-    "LLM",
-    "Consultancy"
-   ],
-   "lang": "nl",
-   "linkedin": true,
-   "unrealistic_hint": false,
-   "first_seen": "2026-12-16T12:18:57.856641+00:00",
-   "match": {
-    "is_junior": true,
-    "score": 80,
-    "matched_skills": [
-     "Python",
-     "JavaScript",
-     "Java",
-     "C# / .NET",
-     "Git / Bitbucket"
-    ],
-    "missing_realistic": [],
-    "ignored_unrealistic": [],
-    "reason": "Je brede technische achtergrond in meerdere programmeertalen sluit naadloos aan bij een brede junior startrol.",
-    "local_score": 82,
     "ai": true,
     "check": false,
     "visible": true
@@ -2616,59 +3130,6 @@
    }
   },
   {
-   "id": "ba8bd6b0cdc1",
-   "source": "JobSpy",
-   "title": "Front-end Developer",
-   "company": "Ledgnd",
-   "location": "Utrecht Oost, UT, Netherlands",
-   "remote": false,
-   "posted_at": "2026-12-30T00:00:00+00:00",
-   "url": "https://nl.indeed.com/viewjob?jk=6c5274c50c31136f",
-   "salary": null,
-   "tags": [
-    "",
-    ""
-   ],
-   "full_text": "Ben jij een enthousiaste en creatieve Front-end Developer met een passie voor online platformen? Dan zijn wij op zoek naar jou! Als Front-end Developer ben je verantwoordelijk voor het ontwerpen en doorontwikkelen van de gebruiksvriendelijke interface van ons dataplatform MyLedgnd. Samen met het ontwikkelteam til je de gebruikerservaring naar een hoger niveau en zorg je ervoor dat gebruikers alles uit het systeem kunnen halen. Daarnaast worden je vaardigheden ook ingezet voor de doorontwikkeling van onze WordPress-website. Wat ga jij doen? Ontwerpen en implementeren van UI/UX elementen Zorgen voor optimale prestaties en responsiviteit van MyLedgnd Testen en debuggen van frontend code om bugs en performance issues op te lossen Wat bieden wij jou? Een uitdagende en dynamische werkomgeving bij een snelgroeiend bedrijf Mogelijkheden voor persoonlijke ontwikkeling en doorgroeimogelijkheden Marktconform salaris en goede secundaire arbeidsvoorwaarden Functie-eisen Uitstekende beheersing van HTML5, CSS3, JavaScript, en andere moderne JavaScript-frameworks Opleiding richting HBO Informatica of Multimedia Design Ervaring met verschillende backend programmeertalen zoals, C# en API’s Kennis van online platformen Ervaring met WordPress Ervaring met responsive design Sterk oog voor detail en gebruikerservaring Goede communicatieve vaardigheden en in staat om in teamverband te werken Ervaring met het werken in Sprints Waarom werken bij Ledgnd? Werkomgeving Dynamische en informele werkomgeving Arbeidsvoorwaarden Competitief salaris en goede secundaire arbeidsvoorwaarden Groei Focus op jouw persoonlijke en professionele groei Passie Een leuke omgeving waar passie voor LED en glastuinbouw heerst Gezelligheid Ook buiten werktijd om ondernemen we leuke dingen met elkaar Team Een jong, open en informeel bedrijf met een hecht team Over Ledgnd Bij Ledgnd zijn we pioniers in data-gedreven glastuinbouw. Met onze SaaS-oplossing, ons platform MyLedgnd, zetten we meetdata uit de kas om in waardevolle inzichten. Door de data van het gewas en microklimaat inzichtelijk te maken en te analyseren, kunnen telers weloverwogen beslissingen nemen en hun teeltproces optimaliseren. Hoe gaan wij te werk? CV & Motivatiebrief Stuur je cv en korte motivatiebrief naar matthea@ledgnd.com of vul het onderstaande formulier in. Ontvangstbevestiging Als we je sollicitatie hebben ontvangen, krijg je een ontvangstbevestiging. Uitnodiging Na de sluitingsdatum van de vacature laten we je weten of je bent uitgenodigd voor een kennismakingsgesprek. Kennismaking Tijdens de kennismaking leren we elkaar beter kennen en kun je beoordelen of jij ook een echte Ledgnd wilt worden. Solliciteer nu Ben je klaar om een echte Ledgnd te worden en bij te dragen aan de groei en het succes van onze organisatie? Solliciteer dan nu door je CV en korte motivatiebrief te sturen naar Matthea@ledgnd.com. We kijken uit naar jouw sollicitatie!",
-   "applicants": null,
-   "publisher": "Indeed",
-   "closed": false,
-   "closed_reason": "",
-   "date_known": true,
-   "title_junior": false,
-   "traineeship": false,
-   "short_desc": "Ben jij een enthousiaste en creatieve Front-end Developer met een passie voor online platformen? Dan zijn wij op zoek naar jou! Als Front-end Developer ben je verantwoordelijk voor het ontwerpen en doorontwikkelen van de gebruiksvriendelijke interface van ons dataplatform MyLedgnd. Samen met het...",
-   "benefits": [],
-   "skills": [
-    "JavaScript",
-    "C#",
-    "UX",
-    "API"
-   ],
-   "lang": "nl",
-   "linkedin": false,
-   "unrealistic_hint": false,
-   "first_seen": "2026-12-30T14:08:01.343560+00:00",
-   "match": {
-    "is_junior": true,
-    "score": 85,
-    "matched_skills": [
-     "JavaScript",
-     "C#",
-     "REST API's"
-    ],
-    "missing_realistic": [
-     "WordPress"
-    ],
-    "ignored_unrealistic": [],
-    "reason": "Je hebt sterke programmeervaardigheden in JavaScript en C#, hoewel je WordPress mist.",
-    "local_score": 82,
-    "ai": true,
-    "check": false,
-    "visible": true
-   }
-  },
-  {
    "id": "a05c5965d23d",
    "source": "JobSpy",
    "title": "Backend Developer",
@@ -3212,6 +3673,59 @@
     "ignored_unrealistic": [],
     "reason": "Je beheerst de Nederlandse taal en online vaardigheden goed voor deze flexibele online analyse taak.",
     "local_score": 65,
+    "ai": true,
+    "check": false,
+    "visible": true
+   }
+  },
+  {
+   "id": "ba8bd6b0cdc1",
+   "source": "JobSpy",
+   "title": "Front-end Developer",
+   "company": "Ledgnd",
+   "location": "Utrecht Oost, UT, Netherlands",
+   "remote": false,
+   "posted_at": "2026-12-30T00:00:00+00:00",
+   "url": "https://nl.indeed.com/viewjob?jk=6c5274c50c31136f",
+   "salary": null,
+   "tags": [
+    "",
+    ""
+   ],
+   "full_text": "Ben jij een enthousiaste en creatieve Front-end Developer met een passie voor online platformen? Dan zijn wij op zoek naar jou! Als Front-end Developer ben je verantwoordelijk voor het ontwerpen en doorontwikkelen van de gebruiksvriendelijke interface van ons dataplatform MyLedgnd. Samen met het ontwikkelteam til je de gebruikerservaring naar een hoger niveau en zorg je ervoor dat gebruikers alles uit het systeem kunnen halen. Daarnaast worden je vaardigheden ook ingezet voor de doorontwikkeling van onze WordPress-website. Wat ga jij doen? Ontwerpen en implementeren van UI/UX elementen Zorgen voor optimale prestaties en responsiviteit van MyLedgnd Testen en debuggen van frontend code om bugs en performance issues op te lossen Wat bieden wij jou? Een uitdagende en dynamische werkomgeving bij een snelgroeiend bedrijf Mogelijkheden voor persoonlijke ontwikkeling en doorgroeimogelijkheden Marktconform salaris en goede secundaire arbeidsvoorwaarden Functie-eisen Uitstekende beheersing van HTML5, CSS3, JavaScript, en andere moderne JavaScript-frameworks Opleiding richting HBO Informatica of Multimedia Design Ervaring met verschillende backend programmeertalen zoals, C# en API’s Kennis van online platformen Ervaring met WordPress Ervaring met responsive design Sterk oog voor detail en gebruikerservaring Goede communicatieve vaardigheden en in staat om in teamverband te werken Ervaring met het werken in Sprints Waarom werken bij Ledgnd? Werkomgeving Dynamische en informele werkomgeving Arbeidsvoorwaarden Competitief salaris en goede secundaire arbeidsvoorwaarden Groei Focus op jouw persoonlijke en professionele groei Passie Een leuke omgeving waar passie voor LED en glastuinbouw heerst Gezelligheid Ook buiten werktijd om ondernemen we leuke dingen met elkaar Team Een jong, open en informeel bedrijf met een hecht team Over Ledgnd Bij Ledgnd zijn we pioniers in data-gedreven glastuinbouw. Met onze SaaS-oplossing, ons platform MyLedgnd, zetten we meetdata uit de kas om in waardevolle inzichten. Door de data van het gewas en microklimaat inzichtelijk te maken en te analyseren, kunnen telers weloverwogen beslissingen nemen en hun teeltproces optimaliseren. Hoe gaan wij te werk? CV & Motivatiebrief Stuur je cv en korte motivatiebrief naar matthea@ledgnd.com of vul het onderstaande formulier in. Ontvangstbevestiging Als we je sollicitatie hebben ontvangen, krijg je een ontvangstbevestiging. Uitnodiging Na de sluitingsdatum van de vacature laten we je weten of je bent uitgenodigd voor een kennismakingsgesprek. Kennismaking Tijdens de kennismaking leren we elkaar beter kennen en kun je beoordelen of jij ook een echte Ledgnd wilt worden. Solliciteer nu Ben je klaar om een echte Ledgnd te worden en bij te dragen aan de groei en het succes van onze organisatie? Solliciteer dan nu door je CV en korte motivatiebrief te sturen naar Matthea@ledgnd.com. We kijken uit naar jouw sollicitatie!",
+   "applicants": null,
+   "publisher": "Indeed",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": false,
+   "traineeship": false,
+   "short_desc": "Ben jij een enthousiaste en creatieve Front-end Developer met een passie voor online platformen? Dan zijn wij op zoek naar jou! Als Front-end Developer ben je verantwoordelijk voor het ontwerpen en doorontwikkelen van de gebruiksvriendelijke interface van ons dataplatform MyLedgnd. Samen met het...",
+   "benefits": [],
+   "skills": [
+    "JavaScript",
+    "C#",
+    "UX",
+    "API"
+   ],
+   "lang": "nl",
+   "linkedin": false,
+   "unrealistic_hint": false,
+   "first_seen": "2026-12-30T14:08:01.343560+00:00",
+   "match": {
+    "is_junior": true,
+    "score": 85,
+    "matched_skills": [
+     "JavaScript",
+     "C#",
+     "REST API's"
+    ],
+    "missing_realistic": [
+     "WordPress"
+    ],
+    "ignored_unrealistic": [],
+    "reason": "Je hebt sterke programmeervaardigheden in JavaScript en C#, hoewel je WordPress mist.",
+    "local_score": 82,
     "ai": true,
     "check": false,
     "visible": true
@@ -5926,11 +6440,11 @@
    "location": "Werk van thuis, Netherlands",
    "remote": true,
    "posted_at": "2026-12-28T00:00:00+00:00",
-   "url": "https://nl.indeed.com/viewjob?jk=4e6a0302ced97317",
+   "url": "https://nl.indeed.com/viewjob?jk=df188279e3317b60",
    "salary": null,
    "tags": [
     "",
-    "fulltime"
+    ""
    ],
    "full_text": "About the role Shopify Front-end Developer | Freelance to full-time | 100% Remote Want the code you ship judged by conversion rate? Catalyzed is the Rotterdam e-commerce agency that helps Shopify brands scale with sharp strategy and tight execution. We test everything. Every design goes live as an A/B test against the original, with real traffic, and the winner stays. You're the one who makes it live. As Shopify Front-end Developer you turn Figma designs into fast, pixel-perfect test variants and theme changes. You work with heavy hitters: CRO specialists who know what to test and a UX designer who knows how it should look. Spotted a good idea? Live tomorrow. Built by you. Fully remote, flexible hours. Let's catalyze. Together. Responsibilities What will your day-to-day look like? Build A/B test variants and theme changes from Figma: product pages, collections, carts and landing pages. Ship clean, fast, mobile-first front-end that works in every browser. You QA your own work before anyone else sees it. Set up variants in the testing tool and check the tracking, so every result can be trusted. Tell the team what's buildable, and how to build it faster or better. Write code the next test can build on: reusable sections and snippets, not one-off hacks. Your goal: tests live fast, bug-free, and results we can trust. Requirements You bring the code. And the care for every pixel and millisecond. At least 3 years of front-end development, with Shopify stores in production. Strong in Liquid, JavaScript, HTML and CSS, and Online Store 2.0 themes (sections, blocks, metafields). You build from Figma accurately, mobile first, and you care about page speed. Git and Shopify CLI are part of your daily work. AI-savvy: AI is part of how you code, test and QA, and you still review every line yourself. Plus: Shopify Plus and checkout extensibility, A/B testing tools (Shogun, Intelligems, Convert, VWO), Klaviyo, Rebuy, GA4 and GTM. You work independently and own your work from handover to live. Fluent English is required. Dutch is a plus. What we offer What do we bring to the table? 100% remote. Work where you work best, on hours you plan yourself. See what your code earns. Every variant you build runs as an A/B test on real traffic. Moving the reviews right under the add-to-cart button lifted add-to-cart by 25.87%. Small builds, real numbers, and you see your own. ️ Brands that want to scale. Cloudpillo, plnktn, Boombrush, Somnox: real products, real customers, real stakes. Heavy hitters. CRO specialists and designers who hand over clear briefs and clean Figma files. Start freelance, grow into the team. Show us your work for a few weeks; if it clicks on both sides, we go full-time. Ready to catalyze? Email hr@catalyzed.com (click the address, the email is ready for you). Subject: your full name exactly as on LinkedIn + Shopify Developer. Example: Ana Silva - Shopify Developer In the email: Link to your LinkedIn profile Links to 2 or 3 live Shopify stores you built or worked on, and what you did on each One build you are proud of: the challenge, how you built it, and what happened after it went live Your GitHub or code samples, if you can share them Where you are based Your availability: full-time, or how many days a week (minimum 2), and from when Your salary or rate expectation: gross, in EUR, per month (full-time) or per day (freelance) How you use AI in your development work, in one or two lines No live stores, no review. We answer every application, including a no. Niet lullen maar poetsen. We'd love to see what you build. About Catalyzed Catalyzed is the Rotterdam e-commerce agency that helps online stores scale for real, with sharp strategy and tight execution. We combine data, creativity and sprint-driven teamwork into measurable revenue growth. ‍ You work with heavy hitters: senior specialists and founders who have taken several stores from 0 to millions. You learn from real practitioners every day and see the results straight away in the numbers. ‍ Our culture is no-nonsense and ambitious. No vague retainers or endless meetings, just clear goals, smart tools and fast feedback loops. Spotted a good idea? Live tomorrow. ‍ Clients who break records and a team that makes each other better, wherever they work from: that is Catalyzed. Join us and become the catalyst behind the next growth spurt. Sounds like you? Apply via hr@catalyzed.com",
    "applicants": null,
@@ -6260,6 +6774,61 @@
    }
   },
   {
+   "id": "44acff354dce",
+   "source": "JobSpy",
+   "title": "Functioneel Beheerder Zorgapplicaties",
+   "company": "BrabantZorg",
+   "location": "Oss, NB, Netherlands",
+   "remote": false,
+   "posted_at": "2026-12-28T00:00:00+00:00",
+   "url": "https://nl.indeed.com/viewjob?jk=39dbe780ac221fab",
+   "salary": "€3502 - €4822 per maand",
+   "tags": [
+    "",
+    "parttime"
+   ],
+   "full_text": "Dit ga je doen Technologie die het werk van zorgprofessionals écht makkelijker maakt. Daar zet jij je als Functioneel Beheerder Zorgapplicaties bij BrabantZorg dagelijks voor in. Met jouw expertise zorg je ervoor dat onze zorgapplicaties PUUR., Medimo en Ysis optimaal aansluiten op de dagelijkse zorgpraktijk. Binnen BrabantZorg werken we vanuit een ‘cloud tenzij’-strategie in een moderne, agile IT-omgeving. Technologische ontwikkelingen, updates en nieuwe functionaliteiten volgen elkaar in hoog tempo op. Juist die dynamiek maakt jouw werk uitdagend. Vanuit jouw expertise behoud je het overzicht, anticipeer je op veranderingen en vertaal je gebruikersbehoeften naar slimme, toekomstbestendige oplossingen. Jouw werkzaamheden bestaan onder andere uit: Functioneel beheren, optimaliseren en doorontwikkelen van de zorgapplicaties PUUR., Medimo en Ysis. Analyseren en oplossen van tweedelijns gebruikersvragen en beoordelen van incidenten en wijzigingsverzoeken, aanvullend op de werkzaamheden van het Serviceteam. Vertalen van gebruikerswensen naar functionele oplossingen en concrete wijzigingsvoorstellen. Opstellen van functionele ontwerpen, wijzigingsnotities, testscenario's en werkinstructies. Monitoren van updates en upgrades, beoordelen van de impact op zorgprocessen en begeleiden van implementaties. Adviseren van zorgprofessionals en leidinggevenden over het optimale gebruik van applicaties. Bewaken van kwaliteit, informatiebeveiliging, autorisaties en naleving van AVG-richtlijnen. Signaleren van verbeterkansen binnen zorgprocessen en applicaties en deze vertalen naar concrete verbeterinitiatieven. Als verbindende schakel tussen zorgprofessionals, leveranciers, ICT en Informatiemanagement zorg je ervoor dat onze applicaties betrouwbaar, gebruiksvriendelijk en toekomstbestendig blijven. Dit krijg je van ons Een veelzijdige functie waarin jouw technische en procesmatige expertise direct bijdraagt aan de kwaliteit van onze zorg. Volop ruimte voor eigen initiatief, verantwoordelijkheid en professionele ontwikkeling binnen een organisatie die volop investeert in digitalisering. Daarnaast kun je rekenen op: Een dienstverband van 32 tot 36 uur per week. Salaris volgens de cao VVT, FWG 50, aangevuld met 8% vakantiegeld, een volledige dertiende maand en een goede pensioenregeling. Persoonlijke en professionele ontwikkelmogelijkheden via de BrabantZorg Academie en GoodHabitz. Een werkomgeving met vertrouwen, verantwoordelijkheid en korte lijnen. Aandacht voor jouw gezondheid en vitaliteit, onder andere met gratis fruit op de werkvloer. Aantrekkelijke extra's, zoals een fiets- of laptopregeling met fiscaal voordeel en collectieve verzekeringsmogelijkheden. Dit ben jij Met jouw analytische vermogen en procesgerichte blik weet je snel de verbinding te leggen tussen gebruikersbehoeften, zorgprocessen en technologische mogelijkheden. Een omgeving waarin veranderingen elkaar snel opvolgen geeft jou energie. Daarbij houd je overzicht, neem je initiatief en weet je verschillende stakeholders mee te nemen in ontwikkelingen. Voor jou is een wijziging pas succesvol wanneer gebruikers er daadwerkelijk beter mee kunnen werken. Verder breng je mee: Hbo werk- en denkniveau. Ervaring als functioneel beheerder, applicatiebeheerder of in een vergelijkbare functie. Affiniteit met de zorg en inzicht in de manier waarop applicaties het primaire zorgproces ondersteunen. Sterke analytische, procesmatige en communicatieve vaardigheden. Bij voorkeur ervaring met PUUR., Medimo, Ysis of andere zorgapplicaties. Kennis van TOPdesk en zorgprocessen binnen de VVT is een pré. Bouw met jouw expertise mee aan de digitale toekomst van onze zorg. Solliciteer via de sollicitatiebutton. Wil je eerst meer weten over de functie? Neem dan voor inhoudelijke vragen contact op met een van de teammanagers: Marije Brugman via 06-48008789 of Ellen van den Brand via 06-55160739. We beoordelen sollicitaties doorlopend en sluiten de vacature zodra we de juiste persoon hebben gevonden. Acquisitie naar aanleiding van deze vacature wordt niet op prijs gesteld. Opleidingsniveau: hbo/wo",
+   "applicants": null,
+   "publisher": "Indeed",
+   "closed": false,
+   "closed_reason": "",
+   "date_known": true,
+   "title_junior": false,
+   "traineeship": false,
+   "short_desc": "Dit ga je doen Technologie die het werk van zorgprofessionals écht makkelijker maakt. Daar zet jij je als Functioneel Beheerder Zorgapplicaties bij BrabantZorg dagelijks voor in. Met jouw expertise zorg je ervoor dat onze zorgapplicaties PUUR., Medimo en Ysis optimaal aansluiten op de dagelijkse...",
+   "benefits": [
+    "Pensioen",
+    "32-36 uur",
+    "Laptop"
+   ],
+   "skills": [
+    "Agile",
+    "Security"
+   ],
+   "lang": "nl",
+   "linkedin": false,
+   "unrealistic_hint": false,
+   "first_seen": "2026-12-28T16:26:34.675352+00:00",
+   "match": {
+    "is_junior": true,
+    "score": 80,
+    "matched_skills": [
+     "Agile",
+     "Klantgericht",
+     "Informatiebeveiliging"
+    ],
+    "missing_realistic": [
+     "Ervaring met specifiek functioneel beheer in de zorg"
+    ],
+    "ignored_unrealistic": [],
+    "reason": "Je analytische en communicatieve vaardigheden passen goed bij een functie waarin je processen vertaalt naar IT-oplossingen.",
+    "local_score": 100,
+    "ai": true,
+    "check": false,
+    "visible": true
+   }
+  },
+  {
    "id": "dbe860bba59e",
    "source": "JobSpy",
    "title": "Functioneel beheerder AFAS ERP",
@@ -6311,61 +6880,6 @@
     "ignored_unrealistic": [],
     "reason": "Je hebt ervaring met support en testen, maar mist specifieke kennis van AFAS ERP.",
     "local_score": 65,
-    "ai": true,
-    "check": false,
-    "visible": true
-   }
-  },
-  {
-   "id": "44acff354dce",
-   "source": "JobSpy",
-   "title": "Functioneel Beheerder Zorgapplicaties",
-   "company": "BrabantZorg",
-   "location": "Oss, NB, Netherlands",
-   "remote": false,
-   "posted_at": "2026-12-28T00:00:00+00:00",
-   "url": "https://nl.indeed.com/viewjob?jk=39dbe780ac221fab",
-   "salary": "€3502 - €4822 per maand",
-   "tags": [
-    "",
-    "parttime"
-   ],
-   "full_text": "Dit ga je doen Technologie die het werk van zorgprofessionals écht makkelijker maakt. Daar zet jij je als Functioneel Beheerder Zorgapplicaties bij BrabantZorg dagelijks voor in. Met jouw expertise zorg je ervoor dat onze zorgapplicaties PUUR., Medimo en Ysis optimaal aansluiten op de dagelijkse zorgpraktijk. Binnen BrabantZorg werken we vanuit een ‘cloud tenzij’-strategie in een moderne, agile IT-omgeving. Technologische ontwikkelingen, updates en nieuwe functionaliteiten volgen elkaar in hoog tempo op. Juist die dynamiek maakt jouw werk uitdagend. Vanuit jouw expertise behoud je het overzicht, anticipeer je op veranderingen en vertaal je gebruikersbehoeften naar slimme, toekomstbestendige oplossingen. Jouw werkzaamheden bestaan onder andere uit: Functioneel beheren, optimaliseren en doorontwikkelen van de zorgapplicaties PUUR., Medimo en Ysis. Analyseren en oplossen van tweedelijns gebruikersvragen en beoordelen van incidenten en wijzigingsverzoeken, aanvullend op de werkzaamheden van het Serviceteam. Vertalen van gebruikerswensen naar functionele oplossingen en concrete wijzigingsvoorstellen. Opstellen van functionele ontwerpen, wijzigingsnotities, testscenario's en werkinstructies. Monitoren van updates en upgrades, beoordelen van de impact op zorgprocessen en begeleiden van implementaties. Adviseren van zorgprofessionals en leidinggevenden over het optimale gebruik van applicaties. Bewaken van kwaliteit, informatiebeveiliging, autorisaties en naleving van AVG-richtlijnen. Signaleren van verbeterkansen binnen zorgprocessen en applicaties en deze vertalen naar concrete verbeterinitiatieven. Als verbindende schakel tussen zorgprofessionals, leveranciers, ICT en Informatiemanagement zorg je ervoor dat onze applicaties betrouwbaar, gebruiksvriendelijk en toekomstbestendig blijven. Dit krijg je van ons Een veelzijdige functie waarin jouw technische en procesmatige expertise direct bijdraagt aan de kwaliteit van onze zorg. Volop ruimte voor eigen initiatief, verantwoordelijkheid en professionele ontwikkeling binnen een organisatie die volop investeert in digitalisering. Daarnaast kun je rekenen op: Een dienstverband van 32 tot 36 uur per week. Salaris volgens de cao VVT, FWG 50, aangevuld met 8% vakantiegeld, een volledige dertiende maand en een goede pensioenregeling. Persoonlijke en professionele ontwikkelmogelijkheden via de BrabantZorg Academie en GoodHabitz. Een werkomgeving met vertrouwen, verantwoordelijkheid en korte lijnen. Aandacht voor jouw gezondheid en vitaliteit, onder andere met gratis fruit op de werkvloer. Aantrekkelijke extra's, zoals een fiets- of laptopregeling met fiscaal voordeel en collectieve verzekeringsmogelijkheden. Dit ben jij Met jouw analytische vermogen en procesgerichte blik weet je snel de verbinding te leggen tussen gebruikersbehoeften, zorgprocessen en technologische mogelijkheden. Een omgeving waarin veranderingen elkaar snel opvolgen geeft jou energie. Daarbij houd je overzicht, neem je initiatief en weet je verschillende stakeholders mee te nemen in ontwikkelingen. Voor jou is een wijziging pas succesvol wanneer gebruikers er daadwerkelijk beter mee kunnen werken. Verder breng je mee: Hbo werk- en denkniveau. Ervaring als functioneel beheerder, applicatiebeheerder of in een vergelijkbare functie. Affiniteit met de zorg en inzicht in de manier waarop applicaties het primaire zorgproces ondersteunen. Sterke analytische, procesmatige en communicatieve vaardigheden. Bij voorkeur ervaring met PUUR., Medimo, Ysis of andere zorgapplicaties. Kennis van TOPdesk en zorgprocessen binnen de VVT is een pré. Bouw met jouw expertise mee aan de digitale toekomst van onze zorg. Solliciteer via de sollicitatiebutton. Wil je eerst meer weten over de functie? Neem dan voor inhoudelijke vragen contact op met een van de teammanagers: Marije Brugman via 06-48008789 of Ellen van den Brand via 06-55160739. We beoordelen sollicitaties doorlopend en sluiten de vacature zodra we de juiste persoon hebben gevonden. Acquisitie naar aanleiding van deze vacature wordt niet op prijs gesteld. Opleidingsniveau: hbo/wo",
-   "applicants": null,
-   "publisher": "Indeed",
-   "closed": false,
-   "closed_reason": "",
-   "date_known": true,
-   "title_junior": false,
-   "traineeship": false,
-   "short_desc": "Dit ga je doen Technologie die het werk van zorgprofessionals écht makkelijker maakt. Daar zet jij je als Functioneel Beheerder Zorgapplicaties bij BrabantZorg dagelijks voor in. Met jouw expertise zorg je ervoor dat onze zorgapplicaties PUUR., Medimo en Ysis optimaal aansluiten op de dagelijkse...",
-   "benefits": [
-    "Pensioen",
-    "32-36 uur",
-    "Laptop"
-   ],
-   "skills": [
-    "Agile",
-    "Security"
-   ],
-   "lang": "nl",
-   "linkedin": false,
-   "unrealistic_hint": false,
-   "first_seen": "2026-12-28T16:26:34.675352+00:00",
-   "match": {
-    "is_junior": true,
-    "score": 80,
-    "matched_skills": [
-     "Agile",
-     "Klantgericht",
-     "Informatiebeveiliging"
-    ],
-    "missing_realistic": [
-     "Ervaring met specifiek functioneel beheer in de zorg"
-    ],
-    "ignored_unrealistic": [],
-    "reason": "Je analytische en communicatieve vaardigheden passen goed bij een functie waarin je processen vertaalt naar IT-oplossingen.",
-    "local_score": 100,
     "ai": true,
     "check": false,
     "visible": true
